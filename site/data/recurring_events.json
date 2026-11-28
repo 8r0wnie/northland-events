@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T20:28:14",
+  "generated": "2026-11-28T19:25:17",
   "confirmed": [
     {
       "key": "northshore inline marathon|duluth",
@@ -2164,6 +2164,26 @@
       "owner_decision": ""
     },
     {
+      "key": "north coast cycling association meeting|washburn",
+      "title": "North Coast Cycling Association Annual Meeting",
+      "venue": "South Shore Brewery Taphouse",
+      "city": "Washburn",
+      "area": "Washburn",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-10",
+      "last_url": "https://allevents.in/washburn/north-coast-cycling-association-annual-meeting/200031156383936",
+      "predicted_next": "2027-12-10",
+      "owner_decision": ""
+    },
+    {
       "key": "christmas park holiday music show|hayward",
       "title": "Christmas@The Park 3rd Annual Holiday Music Show",
       "venue": "15791 US Highway 63, Hayward, WI, United States, Wisconsin 54843",
@@ -2240,6 +2260,46 @@
       ],
       "last_date": "2026-12-12",
       "last_url": "https://allevents.in/two-harbors/annual-tom-and-jerry-party/200031071797840",
+      "predicted_next": "2027-12-12",
+      "owner_decision": ""
+    },
+    {
+      "key": "ashland winter market|ashland",
+      "title": "Ashland Winter Market- 6th Annual",
+      "venue": "Pearson Plaza",
+      "city": "Ashland",
+      "area": "Ashland",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 6,
+      "signal_reasons": [
+        "title says \"6th Annual\""
+      ],
+      "last_date": "2026-12-12",
+      "last_url": "https://allevents.in/ashland/ashland-winter-market-6th-annual/200031158582916",
+      "predicted_next": "2027-12-12",
+      "owner_decision": ""
+    },
+    {
+      "key": "christmas bash|bayfield county",
+      "title": "Annual Christmas Bash",
+      "venue": "",
+      "city": "Iron River",
+      "area": "Bayfield County",
+      "category": "holiday",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-12",
+      "last_url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=6791",
       "predicted_next": "2027-12-12",
       "owner_decision": ""
     },
@@ -2340,6 +2400,26 @@
       ],
       "last_date": "2026-12-19",
       "last_url": "https://allevents.in/moose-lake/3rd-annual-cookie-buffet/200031091943223",
+      "predicted_next": "2027-12-19",
+      "owner_decision": ""
+    },
+    {
+      "key": "eleve elite winter showcasw|washburn",
+      "title": "Eleve Elite 5th Annual Winter Showcasw",
+      "venue": "Washburn Middle/High School 305 W 4th St, Washburn, WI 54891",
+      "city": "Washburn",
+      "area": "Washburn",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 5,
+      "signal_reasons": [
+        "title says \"5th Annual\""
+      ],
+      "last_date": "2026-12-19",
+      "last_url": "https://allevents.in/washburn/eleve-elite-5th-annual-winter-showcasw/200031156375824",
       "predicted_next": "2027-12-19",
       "owner_decision": ""
     },

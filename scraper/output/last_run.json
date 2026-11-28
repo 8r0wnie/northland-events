@@ -1,16 +1,16 @@
 {
-  "when": "2026-11-27T20:28:13Z",
-  "raw": 4726,
-  "merged": 4124,
-  "published": 3987,
-  "queued": 137,
+  "when": "2026-11-28T19:25:17Z",
+  "raw": 4689,
+  "merged": 4095,
+  "published": 3961,
+  "queued": 134,
   "verification": {
-    "confirmed": 3896,
-    "multi_source": 357,
-    "trusted_single": 3539,
-    "reviewed_in": 91,
+    "confirmed": 3873,
+    "multi_source": 353,
+    "trusted_single": 3520,
+    "reviewed_in": 88,
     "reviewed_out": 0,
-    "queued": 137,
+    "queued": 134,
     "corrected": 0,
     "hidden": 0,
     "learned_category": 0
@@ -23,8 +23,8 @@
     },
     {
       "source": "visit-duluth",
-      "detail": "tribe: 333 events",
-      "events": 253
+      "detail": "tribe: 328 events",
+      "events": 248
     },
     {
       "source": "explore-minnesota",
@@ -38,12 +38,12 @@
     },
     {
       "source": "felivelife",
-      "detail": "tribe: 271 events",
-      "events": 237
+      "detail": "tribe: 267 events",
+      "events": 233
     },
     {
       "source": "naturally-better-here",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
+      "detail": "tribe: 12 events",
       "events": 12
     },
     {
@@ -58,13 +58,13 @@
     },
     {
       "source": "mesabi-tribune-events",
-      "detail": "evvnt: 427 events (publisher 7093, 436 listings)",
-      "events": 362
+      "detail": "evvnt: 421 events (publisher 7093, 429 listings)",
+      "events": 356
     },
     {
       "source": "apg-wisconsin-events",
-      "detail": "evvnt: 30 events (publisher 7120, 33 listings)",
-      "events": 20
+      "detail": "evvnt: 29 events (publisher 7120, 32 listings)",
+      "events": 19
     },
     {
       "source": "kaxe-events-up-north",
@@ -73,7 +73,7 @@
     },
     {
       "source": "duluth-chamber",
-      "detail": "weblink: 7 events (tenant duluthmncoc)",
+      "detail": "no adapter produced events  [carried forward from 2026-11-27]",
       "events": 7
     },
     {
@@ -98,13 +98,13 @@
     },
     {
       "source": "hibbing-chamber",
-      "detail": "chamberorganizer: 4 events (org HIBB)",
+      "detail": "no adapter produced events  [carried forward from 2026-11-27]",
       "events": 3
     },
     {
       "source": "ely-chamber",
-      "detail": "ics: 327 events from https://ely.org/?mec-ical-feed=1",
-      "events": 327
+      "detail": "ics: 332 events from https://ely.org/?mec-ical-feed=1",
+      "events": 332
     },
     {
       "source": "elc-chamber",
@@ -113,7 +113,7 @@
     },
     {
       "source": "grand-rapids-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
+      "detail": "tribe: 6 events",
       "events": 6
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "source": "mcgregor-chamber",
-      "detail": "no adapter produced events",
+      "detail": "jsonld: 3 events (rendered)",
       "events": 0
     },
     {
@@ -133,8 +133,8 @@
     },
     {
       "source": "bayfield-chamber",
-      "detail": "simpleview: 110 events (2 pages, 43/43 event pages)",
-      "events": 108
+      "detail": "simpleview: 111 events (2 pages, 43/43 event pages)",
+      "events": 109
     },
     {
       "source": "visit-ashland",
@@ -144,7 +144,7 @@
     {
       "source": "hayward-chamber",
       "detail": "simplecalendar: 176 events",
-      "events": 19
+      "events": 14
     },
     {
       "source": "spooner-chamber",
@@ -168,12 +168,12 @@
     },
     {
       "source": "hermantown-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
-      "events": 45
+      "detail": "tribe: 44 events",
+      "events": 44
     },
     {
       "source": "proctor-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-11-25]",
+      "detail": "tribe: 13 events",
       "events": 8
     },
     {
@@ -183,8 +183,8 @@
     },
     {
       "source": "hibbing-mn",
-      "detail": "civicplus: 11 events",
-      "events": 11
+      "detail": "civicplus: 10 events",
+      "events": 10
     },
     {
       "source": "eveleth-mn",
@@ -198,27 +198,27 @@
     },
     {
       "source": "ely-mn",
-      "detail": "ics: 153 events from 1 Google calendar(s)",
-      "events": 147
+      "detail": "ics: 154 events from 1 Google calendar(s)",
+      "events": 148
     },
     {
       "source": "mountain-iron-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
+      "detail": "mycalendar: 30 events",
       "events": 30
     },
     {
       "source": "gilbert-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
+      "detail": "mycalendar: 10 events",
       "events": 10
     },
     {
       "source": "hoyt-lakes-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
+      "detail": "posts: 14 inferred events from 7 docs",
       "events": 14
     },
     {
       "source": "babbitt-mn",
-      "detail": "dpcalendar: 665 events from 10 calendar(s)",
+      "detail": "dpcalendar: 664 events from 10 calendar(s)",
       "events": 324
     },
     {
@@ -238,7 +238,7 @@
     },
     {
       "source": "tower-soudan-history",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
+      "detail": "ics: 4 events from https://towersoudanhistory.com/events.ics",
       "events": 4
     },
     {
@@ -274,7 +274,7 @@
     {
       "source": "esko-township-mn",
       "detail": "heygov: 10 events",
-      "events": 3
+      "events": 2
     },
     {
       "source": "lake-county-mn",
@@ -283,18 +283,18 @@
     },
     {
       "source": "two-harbors-mn",
-      "detail": "revize: 125 events (webspace twoharborsmn)",
-      "events": 120
+      "detail": "revize: 124 events (webspace twoharborsmn)",
+      "events": 121
     },
     {
       "source": "silver-bay-mn",
-      "detail": "revize: 89 events (webspace silverbaymn)",
-      "events": 76
+      "detail": "revize: 85 events (webspace silverbaymn)",
+      "events": 74
     },
     {
       "source": "cook-county-mn",
-      "detail": "revize: 82 events (webspace cookcountymn)",
-      "events": 75
+      "detail": "revize: 81 events (webspace cookcountymn)",
+      "events": 76
     },
     {
       "source": "grand-marais-city-mn",
@@ -353,8 +353,8 @@
     },
     {
       "source": "pine-county-mn",
-      "detail": "revize: 21 events (webspace pinecounty)",
-      "events": 20
+      "detail": "revize: 20 events (webspace pinecounty)",
+      "events": 19
     },
     {
       "source": "sandstone-mn",
@@ -364,7 +364,7 @@
     {
       "source": "pine-city-mn",
       "detail": "ics: 42 events from 1 Google calendar(s)",
-      "events": 37
+      "events": 38
     },
     {
       "source": "douglas-county-wi",
@@ -383,13 +383,13 @@
     },
     {
       "source": "bayfield-county-wi",
-      "detail": "civicplus: 98 events",
-      "events": 98
+      "detail": "civicplus: 105 events",
+      "events": 104
     },
     {
       "source": "bayfield-city-wi",
-      "detail": "ics: 76 events from 1 Google calendar(s)",
-      "events": 76
+      "detail": "ics: 78 events from 1 Google calendar(s)",
+      "events": 78
     },
     {
       "source": "washburn-wi",
@@ -413,8 +413,8 @@
     },
     {
       "source": "burnett-county-wi",
-      "detail": "civicplus: 7 events",
-      "events": 7
+      "detail": "civicplus: 6 events",
+      "events": 6
     },
     {
       "source": "siren-wi",
@@ -423,8 +423,8 @@
     },
     {
       "source": "washburn-county-wi",
-      "detail": "simpleview: 30 events (3 pages, 29/29 event pages)",
-      "events": 29
+      "detail": "simpleview: 29 events (3 pages, 28/28 event pages)",
+      "events": 28
     },
     {
       "source": "spooner-wi",
@@ -443,7 +443,7 @@
     },
     {
       "source": "gogebic-county-mi",
-      "detail": "revize: 12 events (old XML)",
+      "detail": "revize: 11 events (old XML)",
       "events": 7
     },
     {
@@ -458,53 +458,53 @@
     },
     {
       "source": "allevents-superior",
-      "detail": "allevents: 164 events",
-      "events": 163
+      "detail": "allevents: 167 events",
+      "events": 166
     },
     {
       "source": "allevents-cloquet",
-      "detail": "allevents: 44 events",
-      "events": 44
-    },
-    {
-      "source": "allevents-hibbing",
       "detail": "allevents: 39 events",
       "events": 39
     },
     {
+      "source": "allevents-hibbing",
+      "detail": "allevents: 38 events",
+      "events": 38
+    },
+    {
       "source": "allevents-grand-rapids",
-      "detail": "allevents: 16 events",
-      "events": 16
+      "detail": "allevents: 13 events",
+      "events": 13
     },
     {
       "source": "allevents-two-harbors",
-      "detail": "allevents: 27 events",
-      "events": 27
+      "detail": "allevents: 24 events",
+      "events": 24
     },
     {
       "source": "allevents-ashland",
-      "detail": "allevents: 16 events",
-      "events": 16
+      "detail": "allevents: 19 events",
+      "events": 19
     },
     {
       "source": "allevents-intl-falls",
-      "detail": "allevents: 11 events",
-      "events": 11
+      "detail": "allevents: 8 events",
+      "events": 8
     },
     {
       "source": "allevents-virginia",
-      "detail": "allevents: 23 events",
-      "events": 23
+      "detail": "allevents: 21 events",
+      "events": 21
     },
     {
       "source": "allevents-ely",
-      "detail": "allevents: 65 events",
-      "events": 65
+      "detail": "allevents: 62 events",
+      "events": 62
     },
     {
       "source": "allevents-grand-marais",
-      "detail": "allevents: 5 events",
-      "events": 5
+      "detail": "allevents: 6 events",
+      "events": 6
     },
     {
       "source": "allevents-hayward",
@@ -513,13 +513,13 @@
     },
     {
       "source": "allevents-ironwood",
-      "detail": "allevents: 22 events",
-      "events": 22
+      "detail": "allevents: 23 events",
+      "events": 23
     },
     {
       "source": "allevents-spooner",
-      "detail": "allevents: 36 events",
-      "events": 36
+      "detail": "allevents: 35 events",
+      "events": 35
     },
     {
       "source": "allevents-silver-bay",
@@ -533,8 +533,8 @@
     },
     {
       "source": "allevents-aitkin",
-      "detail": "allevents: 20 events",
-      "events": 20
+      "detail": "allevents: 14 events",
+      "events": 14
     },
     {
       "source": "allevents-hinckley",
@@ -543,8 +543,8 @@
     },
     {
       "source": "allevents-washburn",
-      "detail": "allevents: 15 events",
-      "events": 15
+      "detail": "allevents: 18 events",
+      "events": 18
     },
     {
       "source": "umd-bulldogs",
@@ -568,13 +568,13 @@
     },
     {
       "source": "reif-center",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
+      "detail": "tribe: 65 events",
       "events": 65
     },
     {
       "source": "sacred-heart",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
-      "events": 7
+      "detail": "tribe: 6 events",
+      "events": 6
     },
     {
       "source": "minnesota-ballet",
@@ -588,7 +588,7 @@
     },
     {
       "source": "ls-railroad-museum",
-      "detail": "no adapter produced events  [carried forward from 2026-11-25]",
+      "detail": "tribe: 7 events",
       "events": 7
     },
     {
@@ -598,18 +598,18 @@
     },
     {
       "source": "wild-state-cider",
-      "detail": "tribe: 8 events",
-      "events": 8
+      "detail": "tribe: 7 events",
+      "events": 7
     },
     {
       "source": "castle-danger",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
-      "events": 114
+      "detail": "tribe: 237 events",
+      "events": 115
     },
     {
       "source": "zeitgeist",
-      "detail": "agile: 23 performances at venues matching 'teatro'",
-      "events": 23
+      "detail": "agile: 22 performances at venues matching 'teatro'",
+      "events": 22
     },
     {
       "source": "voyageur-brewing",
@@ -633,8 +633,8 @@
     },
     {
       "source": "ursa-minor",
-      "detail": "posts: 5 inferred events from 7 docs",
-      "events": 5
+      "detail": "posts: 4 inferred events from 7 docs",
+      "events": 4
     },
     {
       "source": "duluth-cider",
@@ -658,8 +658,8 @@
     },
     {
       "source": "fitgers-brewhouse",
-      "detail": "squarespace: 14 upcoming events",
-      "events": 14
+      "detail": "squarespace: 13 upcoming events",
+      "events": 13
     },
     {
       "source": "gunflint-tavern",
@@ -723,8 +723,8 @@
     },
     {
       "source": "hurley-area-chamber",
-      "detail": "no adapter produced events  [carried forward from 2026-11-26]",
-      "events": 20
+      "detail": "jsonld: 16 events",
+      "events": 16
     },
     {
       "source": "spirit-mountain",
@@ -739,7 +739,7 @@
     {
       "source": "birkie",
       "detail": "birkie: 10 events",
-      "events": 9
+      "events": 8
     },
     {
       "source": "north-house-folk-school",
@@ -768,8 +768,8 @@
     },
     {
       "source": "fond-du-lac-band",
-      "detail": "revize: 56 events (webspace fonddulac)",
-      "events": 33
+      "detail": "revize: 55 events (webspace fonddulac)",
+      "events": 32
     }
   ]
 }
