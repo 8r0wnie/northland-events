@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T19:25:17",
+  "generated": "2026-11-29T19:49:59",
   "confirmed": [
     {
       "key": "northshore inline marathon|duluth",
@@ -1786,7 +1786,7 @@
     {
       "key": "winter wonderland market|superior",
       "title": "The 5th Annual Winter Wonderland Market",
-      "venue": "The Superior Elks Lodge #403",
+      "venue": "Superior WI Elks Lodge #403",
       "city": "Superior",
       "area": "Superior",
       "category": "community",
@@ -1799,7 +1799,7 @@
         "title says \"5th Annual\""
       ],
       "last_date": "2026-11-29",
-      "last_url": "https://www.superiorchamber.org/events/details/the-5th-annual-winter-wonderland-market-11-29-2026-22092",
+      "last_url": "https://allevents.in/superior/the-5th-annual-winter-wonderland-market/200030022007104",
       "predicted_next": "2027-11-29",
       "owner_decision": ""
     },
@@ -2300,6 +2300,26 @@
       ],
       "last_date": "2026-12-12",
       "last_url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=6791",
+      "predicted_next": "2027-12-12",
+      "owner_decision": ""
+    },
+    {
+      "key": "christmas tree lighting|grand rapids",
+      "title": "\u2764\ufe0f\ud83c\udf84Annual Christmas Tree Lighting \ud83c\udf84\ud83d\udc9a",
+      "venue": "13A Duggan Street, Grand Falls, NL, Canada",
+      "city": "Grand Falls-windsor",
+      "area": "Grand Rapids",
+      "category": "holiday",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-12",
+      "last_url": "https://allevents.in/grand-falls-windsor/annual-christmas-tree-lighting/200031161620515",
       "predicted_next": "2027-12-12",
       "owner_decision": ""
     },
