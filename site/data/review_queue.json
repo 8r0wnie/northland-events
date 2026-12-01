@@ -1,61 +1,33 @@
 {
-  "generated": "2026-11-29T19:49:59Z",
-  "count": 130,
+  "generated": "2026-12-01T00:35:20Z",
+  "count": 129,
   "events": [
     {
-      "key": "54e66bcc3ec253bc",
+      "key": "abcc2a99ef291019",
       "reason": "read from page text",
       "source_ids": [
-        "hoyt-lakes-mn"
+        "ironwood-chamber"
       ],
       "sources": [
         {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "CALENDAR PARKING REGULATIONS",
-      "start": "2026-11-29T00:00:00",
+      "title": "Monday Evening Art Classes at Downtown Art Place",
+      "start": "2026-11-30T16:30:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
+      "city": "Ironwood",
+      "area": "Ironwood",
       "category": "community",
       "price": "",
-      "description": "Calendar Parking for November & December: November 1 - Even November 8 - Odd November 15 - Even November 22 - Odd November 29 - Even December 6 - Odd December 13 - Even December 20 - Odd December 27\u2026",
+      "description": "November 30 @ 4:30 pm",
       "image": "",
       "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "b75ce33011321ce4",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "Even",
-      "start": "2026-11-29T00:00:00",
-      "end": null,
-      "all_day": true,
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "November 1 - Even November 8 - Odd November 15 - Even November 22 - Odd November 29 - Even",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -143,34 +115,6 @@
       }
     },
     {
-      "key": "1ff6cde2ce91c6d6",
-      "reason": "read from page text",
-      "source_ids": [
-        "ursa-minor"
-      ],
-      "sources": [
-        {
-          "name": "Ursa Minor Brewing",
-          "url": "https://ursaminorbrewing.com/events/"
-        }
-      ],
-      "title": "Live: Adam Moe",
-      "start": "2026-12-02T18:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "December 2 @ 6:00 PM \u2013 8:00 PM",
-      "image": "",
-      "source": {
-        "name": "Ursa Minor Brewing",
-        "url": "https://ursaminorbrewing.com/events/"
-      }
-    },
-    {
       "key": "727fa520ffc3da23",
       "reason": "read from page text",
       "source_ids": [
@@ -252,34 +196,6 @@
       "source": {
         "name": "KAXE Events Up North (weekly roundup)",
         "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-      }
-    },
-    {
-      "key": "ceaa41943b755e11",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Ladies of the 80s - Tribute to Fabulous Females of the 1980s: A Totally Awesome 80s Christmas Show! @ The West Theatre",
-      "start": "2026-12-03T19:30:00",
-      "end": "2026-12-03T23:30:00",
-      "all_day": false,
-      "venue": "The West Theatre",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "holiday",
-      "price": "",
-      "description": "It's never too early to book your holiday fun! Especially when it involves big hair, bigger music, and Christmas nostalgia served with a generous helping of 1980s ridiculousness. Remember when your biggest responsibility during the Christmas season was circling everything you wanted in the Toys \"R\" Us catalog and then casually leaving it on the kitchen table where your parents could \"accidentally\" find it? There were no online wish lists. No Amazon. No \"Your package has been delayed.\" You had a catalog, a red crayon, and a dream. \ud83c\udf81 Well, we're bringing that Christmas back!",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
@@ -2327,34 +2243,6 @@
       }
     },
     {
-      "key": "a0eeda869077925e",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Conner Smith",
-      "start": "2027-02-21T19:00:00",
-      "end": "2027-02-21T23:00:00",
-      "all_day": false,
-      "venue": "DECC Symphony Hall",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
       "key": "2bde129ecec5ebe4",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -3640,6 +3528,90 @@
       "source": {
         "name": "Adams Publishing Wisconsin Local Events (evvnt)",
         "url": "https://www.apg-wi.com"
+      }
+    },
+    {
+      "key": "c8f6b377fa146f36",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "2027 Grandma's Marathon Race Weekend",
+      "start": "2027-06-18T13:00:00",
+      "end": "2027-06-18T17:00:00",
+      "all_day": false,
+      "venue": "350 Harbor Dr",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Earn your entry to the 2027 entry to Grandma's Marathon, Garry Bjorklund Half Marathon, or William A. Irvin 5K by raising funds and awareness for Semper Fi & America's Fund. Semper Fi & America\u2019s Fund cares for our nation\u2019s critically wounded, ill, and injured service members, veterans, and military families. Supporting all branches of the U.S. Armed Forces, we provide one-on-one case management, connection, and lifetime support. Today. Tomorrow. Together. To learn more about Semper Fi & America's Fund please visit thefund.org.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "233cff1f72a407e8",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Presence Music: Blessed Fest Minnesota 2027",
+      "start": "2027-06-18T15:00:00",
+      "end": "2027-06-18T19:00:00",
+      "all_day": false,
+      "venue": "Banning RV Park & Campground",
+      "city": "Finlayson",
+      "area": "Iron Range",
+      "category": "music",
+      "price": "",
+      "description": "One of the largest free Christian festivals in Minnesota. Donations welcome. Tons of vendors and food options for purchase. Lineup subject to change but currently features Friday: Presence Music Consumed by Fire Saturday: Josh Wilson Love & the Outcome Sunday: Joel Vaughn Presence Music Sanctus Real Presence Music is a high energy pop worship band from Duluth MN. What started as a group of area worship leaders banding together to play for youth camps, has blossomed into a professional Christian artist that has performed all over the Midwest.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "e400f5f4927e3062",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Josh Wilson at Blessed Fest Minnesota 2027",
+      "start": "2027-06-18T19:00:00",
+      "end": "2027-06-18T23:00:00",
+      "all_day": false,
+      "venue": "Banning RV Park & Campground",
+      "city": "Finlayson",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "Bring the whole family for an uplifting night of songs, stories, and hope with Josh Wilson. Known for his dynamic one-man-band looping performances, Josh showcases his skills on multiple instruments to create a full, captivating sound. Enjoy radio favorites like \"Revolutionary,\" \"Dream Small,\" and \"That Was Then, This Is Now,\" along with inspiring new music from his latest album, Mental Help. Through honest stories about his journey with anxiety, depression, and addiction, Josh shares the hope and healing he's found in Jesus.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     }
   ]
