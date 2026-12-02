@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T00:35:21",
+  "generated": "2026-12-02T09:37:06",
   "confirmed": [
     {
       "key": "northshore inline marathon|duluth",
@@ -2621,6 +2621,26 @@
       "last_date": "2027-02-05",
       "last_url": "https://allevents.in/cloquet/7th-annual-ojibwe-language-symposium/200031040103847",
       "predicted_next": "2028-02-05",
+      "owner_decision": ""
+    },
+    {
+      "key": "plaid tie event|ely",
+      "title": "Annual Plaid Tie Event",
+      "venue": "400 N Pioneer Rd, Ely, MN 55731-1057, United States",
+      "city": "Ely",
+      "area": "Ely",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-02-06",
+      "last_url": "https://allevents.in/ely/annual-plaid-tie-event/200031186877354",
+      "predicted_next": "2028-02-06",
       "owner_decision": ""
     },
     {

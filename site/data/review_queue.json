@@ -1,91 +1,7 @@
 {
-  "generated": "2026-12-01T00:35:20Z",
-  "count": 129,
+  "generated": "2026-12-02T09:37:06Z",
+  "count": 130,
   "events": [
-    {
-      "key": "abcc2a99ef291019",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Monday Evening Art Classes at Downtown Art Place",
-      "start": "2026-11-30T16:30:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "November 30 @ 4:30 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "c26a2e176fe2f642",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "BINGO Night at VFW Post 3673",
-      "start": "2026-11-30T18:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "November 30 @ 6:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "436aa1acca20333a",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/tags/events-up-north"
-        }
-      ],
-      "title": "Conversation Events Up North",
-      "start": "2026-12-01T00:00:00",
-      "end": "2026-12-06T00:00:00",
-      "all_day": true,
-      "venue": "",
-      "city": "Virginia",
-      "area": "Virginia",
-      "category": "sports-rec",
-      "price": "",
-      "description": "Conversation Events Up North Dec. 1-6: Holiday crafts and 'The Play That Goes Wrong' in Virginia Events this week include a ski swap in Grand Rapids and a grand opening of a new art space in Hibbing.",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/tags/events-up-north"
-      }
-    },
     {
       "key": "edc3dd244d1381f5",
       "reason": "read from page text",
@@ -115,31 +31,59 @@
       }
     },
     {
-      "key": "727fa520ffc3da23",
+      "key": "f065591ae92802e7",
       "reason": "read from page text",
       "source_ids": [
-        "kaxe-events-up-north"
+        "ironwood-chamber"
       ],
       "sources": [
         {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "The Play That Goes Wrong",
-      "start": "2026-12-02T19:00:00",
+      "title": "Christmas for Kids Live After 5",
+      "start": "2026-12-02T17:00:00",
       "end": null,
       "all_day": false,
       "venue": "",
-      "city": "Virginia",
-      "area": "Virginia",
-      "category": "community",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
       "price": "",
-      "description": "7 p.m. at Minnesota North College in Virginia. Tickets",
+      "description": "December 2 @ 5:00 pm",
       "image": "",
       "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "c3eaa55ecbb4e463",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "BINGO Night",
+      "start": "2026-12-02T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "December 2 @ 6:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -196,6 +140,34 @@
       "source": {
         "name": "KAXE Events Up North (weekly roundup)",
         "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
+      }
+    },
+    {
+      "key": "ceaa41943b755e11",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Ladies of the 80s - Tribute to Fabulous Females of the 1980s: A Totally Awesome 80s Christmas Show! @ The West Theatre",
+      "start": "2026-12-03T19:30:00",
+      "end": "2026-12-03T23:30:00",
+      "all_day": false,
+      "venue": "The West Theatre",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "holiday",
+      "price": "",
+      "description": "It's never too early to book your holiday fun! Especially when it involves big hair, bigger music, and Christmas nostalgia served with a generous helping of 1980s ridiculousness. Remember when your biggest responsibility during the Christmas season was circling everything you wanted in the Toys \"R\" Us catalog and then casually leaving it on the kitchen table where your parents could \"accidentally\" find it? There were no online wish lists. No Amazon. No \"Your package has been delayed.\" You had a catalog, a red crayon, and a dream. \ud83c\udf81 Well, we're bringing that Christmas back!",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
@@ -1179,6 +1151,34 @@
       }
     },
     {
+      "key": "c81a938a716ef682",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3948248-twin-ports-comedy-presents-new-year-s-eve-stravaganza"
+        }
+      ],
+      "title": "Twin Ports Comedy Presents: New Year's Eve-Stravaganza",
+      "start": "2026-12-31T20:00:00",
+      "end": "2026-12-31T22:00:00",
+      "all_day": false,
+      "venue": "The Caddy Shack Indoor Golf & Pub",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "holiday",
+      "price": "",
+      "description": "Come ring in the New Year here at TCS with some of your favorite Twin Ports comedians! Join Justin Rademacher, Brian Robertson, Emen Essien, Bob Oesterreich, and Danielle Thralow for a night full of laughs! Tickets available here: https://www.twinportscomedy.com/.../2026-new-years-eve...",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3948248-twin-ports-comedy-presents-new-year-s-eve-stravaganza"
+      }
+    },
+    {
       "key": "94159d7b788ab7ad",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1655,6 +1655,34 @@
       }
     },
     {
+      "key": "3c275ebf75153c39",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "UMD Women's Hockey v. Minnesota State Mankato",
+      "start": "2027-01-23T14:00:00",
+      "end": "2027-01-23T18:00:00",
+      "all_day": false,
+      "venue": "AMSOIL Arena",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
       "key": "bbb850bfb573654f",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1683,7 +1711,7 @@
       }
     },
     {
-      "key": "25fc0790e7d5d3d2",
+      "key": "b72c813c7f95c6aa",
       "reason": "single source, not yet corroborated",
       "source_ids": [
         "mesabi-tribune-events"
@@ -1694,11 +1722,11 @@
           "url": "https://www.mesabitribune.com/local-events"
         }
       ],
-      "title": "Shucked",
+      "title": "Shucked (Touring)",
       "start": "2027-01-24T19:00:00",
       "end": "2027-01-24T23:00:00",
       "all_day": false,
-      "venue": "Duluth Entertainment Convention Center",
+      "venue": "DECC Symphony Hall",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "other",
@@ -2231,6 +2259,34 @@
       "end": "2027-02-21T18:00:00",
       "all_day": false,
       "venue": "NorShor Theatre",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "a0eeda869077925e",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Conner Smith",
+      "start": "2027-02-21T19:00:00",
+      "end": "2027-02-21T23:00:00",
+      "all_day": false,
+      "venue": "DECC Symphony Hall",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "other",
@@ -2852,34 +2908,6 @@
       "category": "sports-rec",
       "price": "",
       "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "55c21f29cd2f829f",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "BLACKFRIDAY - World Championship: Slovakia vs. Czechia",
-      "start": "2027-04-24T11:00:00",
-      "end": "2027-04-24T15:00:00",
-      "all_day": false,
-      "venue": "AMSOIL Arena",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "sports-rec",
-      "price": "",
-      "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00am Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden 7:00pm Sunday, April 25th 2027 - Norway vs.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
