@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T09:37:06",
+  "generated": "2026-12-03T14:03:49",
   "confirmed": [
     {
       "key": "northshore inline marathon|duluth",
@@ -1924,6 +1924,26 @@
       "owner_decision": ""
     },
     {
+      "key": "cacc meeting|cromwell",
+      "title": "CACC Annual Meeting",
+      "venue": "",
+      "city": "Cromwell",
+      "area": "Cromwell",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-03",
+      "last_url": "https://www.cromwellmn.org/calendar.php",
+      "predicted_next": "2027-12-03",
+      "owner_decision": ""
+    },
+    {
       "key": "christmas ukulele jam|spooner",
       "title": "Annual Christmas Ukulele Jam",
       "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
@@ -2120,6 +2140,46 @@
       ],
       "last_date": "2026-12-06",
       "last_url": "https://felivelife.org/event/8th-annual-boozy-bake-off/",
+      "predicted_next": "2027-12-06",
+      "owner_decision": ""
+    },
+    {
+      "key": "northwoods classic|ironwood",
+      "title": "2nd Annual Northwoods Classic",
+      "venue": "Wakefield Marenisco School",
+      "city": "Wakefield",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 2,
+      "signal_reasons": [
+        "title says \"2nd Annual\""
+      ],
+      "last_date": "2026-12-06",
+      "last_url": "https://felivelife.org/event/2nd-annual-northwoods-classic/2026-12-06/",
+      "predicted_next": "2027-12-06",
+      "owner_decision": ""
+    },
+    {
+      "key": "candlelight vigil|duluth",
+      "title": "Annual Candlelight Vigil",
+      "venue": "1301 London Rd, Duluth, MN",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-06",
+      "last_url": "https://allevents.in/duluth/annual-candlelight-vigil/200031191348452",
       "predicted_next": "2027-12-06",
       "owner_decision": ""
     },
@@ -2541,6 +2601,26 @@
       "last_date": "2026-12-31",
       "last_url": "https://allevents.in/ely/nlaas-annual-nye-gala-and-concert-ft-irene-hartfield-and-the-chickadee-dee-dees/200030937446013",
       "predicted_next": "2027-12-31",
+      "owner_decision": ""
+    },
+    {
+      "key": "new years night ride|hayward",
+      "title": "4th Annual New Years Night Ride 2027",
+      "venue": "Sevenwinds Casino, Lodge & Conference Center",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "holiday",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 4,
+      "signal_reasons": [
+        "title says \"4th Annual\""
+      ],
+      "last_date": "2027-01-02",
+      "last_url": "https://allevents.in/hayward/4th-annual-new-years-night-ride-2027/200031195812818",
+      "predicted_next": "2028-01-02",
       "owner_decision": ""
     },
     {

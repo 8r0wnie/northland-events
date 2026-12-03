@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-02T09:37:06Z",
-  "count": 130,
+  "generated": "2026-12-03T14:03:48Z",
+  "count": 142,
   "events": [
     {
-      "key": "edc3dd244d1381f5",
+      "key": "727fa520ffc3da23",
       "reason": "read from page text",
       "source_ids": [
         "kaxe-events-up-north"
@@ -14,76 +14,20 @@
           "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
         }
       ],
-      "title": "Parkinson's disease support group",
-      "start": "2026-12-01T13:00:00",
+      "title": "The Play That Goes Wrong",
+      "start": "2026-12-02T19:00:00",
       "end": null,
       "all_day": false,
       "venue": "",
-      "city": "Grand Rapids",
-      "area": "Grand Rapids",
+      "city": "Virginia",
+      "area": "Virginia",
       "category": "community",
       "price": "",
-      "description": "1 p.m. at Central Square Mall meeting room in Grand Rapids",
+      "description": "7 p.m. at Minnesota North College in Virginia. Tickets",
       "image": "",
       "source": {
         "name": "KAXE Events Up North (weekly roundup)",
         "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-      }
-    },
-    {
-      "key": "f065591ae92802e7",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Christmas for Kids Live After 5",
-      "start": "2026-12-02T17:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "holiday",
-      "price": "",
-      "description": "December 2 @ 5:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "c3eaa55ecbb4e463",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "BINGO Night",
-      "start": "2026-12-02T18:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "December 2 @ 6:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -311,6 +255,34 @@
       }
     },
     {
+      "key": "8cd5859aa6c84747",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Gavin St. Clair",
+      "start": "2026-12-05T17:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 5 @ 5:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
       "key": "82079cc17e2a1a3e",
       "reason": "read from page text",
       "source_ids": [
@@ -336,6 +308,34 @@
       "source": {
         "name": "KAXE Events Up North (weekly roundup)",
         "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
+      }
+    },
+    {
+      "key": "79b7c47d4e0dc8dc",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Fix-It with Paige from Bolt West",
+      "start": "2026-12-05T19:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 5 @ 7:00 PM \u2013 9:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
@@ -507,6 +507,34 @@
       }
     },
     {
+      "key": "5653d35c28d3bd19",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: The Brothers Burn Mountain",
+      "start": "2026-12-09T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 9 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
       "key": "fd65d3ac3f86a14a",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -535,6 +563,34 @@
       }
     },
     {
+      "key": "7b39e6fbb3c14376",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Bingo Night!",
+      "start": "2026-12-10T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 10 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
       "key": "e921842d84d64177",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -560,6 +616,34 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "81d268f6e15c5295",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Woodblind w/Teague Alexy",
+      "start": "2026-12-11T19:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 11 @ 7:00 PM \u2013 9:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
@@ -759,6 +843,62 @@
       }
     },
     {
+      "key": "b483a7c891c4f7e5",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Adam Moe",
+      "start": "2026-12-16T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 16 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "de767099d9680855",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Christmas Movie Trivia!",
+      "start": "2026-12-17T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "holiday",
+      "price": "",
+      "description": "December 17 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
       "key": "68f0bca6f38583af",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -868,6 +1008,34 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "9aabb3dc61997ea9",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: The Hot Club of Duluth",
+      "start": "2026-12-19T19:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 19 @ 7:00 PM \u2013 9:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
@@ -983,6 +1151,62 @@
       }
     },
     {
+      "key": "c110ed98d6649989",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: The Lindula Brothers",
+      "start": "2026-12-20T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 20 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "724b5b2b6010d9e1",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Darin Bergsven",
+      "start": "2026-12-21T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 21 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
       "key": "395c0d2c5d2a5591",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1039,6 +1263,34 @@
       }
     },
     {
+      "key": "313d5cf5f1ccaabd",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Rory Van James",
+      "start": "2026-12-23T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 23 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
       "key": "6d08bc4d8a8ac5ca",
       "reason": "read from page text",
       "source_ids": [
@@ -1092,6 +1344,62 @@
       "source": {
         "name": "City of Hoyt Lakes",
         "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "95863895d4607b4e",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Christopher David Hanson",
+      "start": "2026-12-27T13:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 27 @ 1:00 PM \u2013 3:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "7ce11aedc60b4c0b",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Hannah rey",
+      "start": "2026-12-30T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "December 30 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
@@ -2887,7 +3195,7 @@
       }
     },
     {
-      "key": "d0a04d6fc0d1d77d",
+      "key": "e12b228129f8f342",
       "reason": "single source, not yet corroborated",
       "source_ids": [
         "mesabi-tribune-events"
@@ -2898,37 +3206,9 @@
           "url": "https://www.mesabitribune.com/local-events"
         }
       ],
-      "title": "IIHF Ice Hockey U18 World Championship (Sweden vs Denmark)",
-      "start": "2027-04-23T15:00:00",
-      "end": "2027-04-23T19:00:00",
-      "all_day": false,
-      "venue": "AMSOIL Arena",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "sports-rec",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "6d22a739e30cee14",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "BLACKFRIDAY - World Championship: Norway vs. Latvia",
-      "start": "2027-04-25T11:00:00",
-      "end": "2027-04-25T15:00:00",
+      "title": "World Championship: Slovakia vs. Czechia",
+      "start": "2027-04-24T11:00:00",
+      "end": "2027-04-24T15:00:00",
       "all_day": false,
       "venue": "AMSOIL Arena",
       "city": "Duluth",
@@ -2936,6 +3216,34 @@
       "category": "sports-rec",
       "price": "",
       "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00am Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden 7:00pm Sunday, April 25th 2027 - Norway vs.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "9602e49a9adc7d0a",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "World Championship: USA vs. Sweden",
+      "start": "2027-04-24T19:00:00",
+      "end": "2027-04-24T23:00:00",
+      "all_day": false,
+      "venue": "AMSOIL Arena",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00pm Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden @ 7:00pm Sunday, April 25th 2027 - Norway vs.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -3055,7 +3363,7 @@
       }
     },
     {
-      "key": "57277dbcd8c1e462",
+      "key": "76f96f5562d2bd94",
       "reason": "single source, not yet corroborated",
       "source_ids": [
         "mesabi-tribune-events"
@@ -3066,7 +3374,7 @@
           "url": "https://www.mesabitribune.com/local-events"
         }
       ],
-      "title": "BLACKFRIDAY - World Championship: Denmark vs. USA",
+      "title": "World Championship: Denmark vs. USA",
       "start": "2027-04-26T19:00:00",
       "end": "2027-04-26T23:00:00",
       "all_day": false,
@@ -3636,6 +3944,34 @@
       "category": "other",
       "price": "",
       "description": "Bring the whole family for an uplifting night of songs, stories, and hope with Josh Wilson. Known for his dynamic one-man-band looping performances, Josh showcases his skills on multiple instruments to create a full, captivating sound. Enjoy radio favorites like \"Revolutionary,\" \"Dream Small,\" and \"That Was Then, This Is Now,\" along with inspiring new music from his latest album, Mental Help. Through honest stories about his journey with anxiety, depression, and addiction, Josh shares the hope and healing he's found in Jesus.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "8c95216dee63f2cb",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Joel Vaughn",
+      "start": "2027-06-20T17:00:00",
+      "end": "2027-06-20T21:00:00",
+      "all_day": false,
+      "venue": "60545 Hwy 23",
+      "city": "Finlayson",
+      "area": "Iron Range",
+      "category": "arts",
+      "price": "",
+      "description": "Joel Vaughn is a contemporary Christian artist whose music has garnered national attention and consistent radio airplay. His upbringing was geographically diverse, spending his childhood in multiple states across the southern U.S., though he considers both Alabama and Texas his formative homes. Joel's musical journey began early, singing in church from the age of seven. He honed his skills by self-teaching guitar at 14 and began writing his own songs at 17.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
