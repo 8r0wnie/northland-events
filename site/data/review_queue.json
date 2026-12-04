@@ -1,119 +1,7 @@
 {
-  "generated": "2026-12-03T14:03:48Z",
-  "count": 142,
+  "generated": "2026-12-04T20:16:05Z",
+  "count": 143,
   "events": [
-    {
-      "key": "727fa520ffc3da23",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-        }
-      ],
-      "title": "The Play That Goes Wrong",
-      "start": "2026-12-02T19:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Virginia",
-      "area": "Virginia",
-      "category": "community",
-      "price": "",
-      "description": "7 p.m. at Minnesota North College in Virginia. Tickets",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-      }
-    },
-    {
-      "key": "c004f32a19f012a1",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Ian Alexy",
-      "start": "2026-12-03T17:00:00",
-      "end": "2026-12-03T21:00:00",
-      "all_day": false,
-      "venue": "Thirsty Pagan Brewing",
-      "city": "Superior",
-      "area": "Iron Range",
-      "category": "music",
-      "price": "",
-      "description": "Troubadour 21st Century is the new record by singer-songwriter Ian Alexy. Best known for his work with Americana duo Hobo Nephews Of Uncle Frank, Ian expands the possibilities on Troubadour 21st Century with rock grooves and spine-tingling electric guitar flourishes. This is Ian Alexy\u2019s fifth album as a solo artist, in addition to five albums with Hobo Nephews Of Uncle Frank. Hobo Nephews first earned their live reputation by opening a sold-out national tour for Trampled By Turtles before touring all over the United States as a headliner.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "d04959ecb5e6948d",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-        }
-      ],
-      "title": "The Play That Goes Wrong",
-      "start": "2026-12-03T19:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Virginia",
-      "area": "Virginia",
-      "category": "community",
-      "price": "",
-      "description": "7 p.m. at Minnesota North College in Virginia. Tickets",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-      }
-    },
-    {
-      "key": "ceaa41943b755e11",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Ladies of the 80s - Tribute to Fabulous Females of the 1980s: A Totally Awesome 80s Christmas Show! @ The West Theatre",
-      "start": "2026-12-03T19:30:00",
-      "end": "2026-12-03T23:30:00",
-      "all_day": false,
-      "venue": "The West Theatre",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "holiday",
-      "price": "",
-      "description": "It's never too early to book your holiday fun! Especially when it involves big hair, bigger music, and Christmas nostalgia served with a generous helping of 1980s ridiculousness. Remember when your biggest responsibility during the Christmas season was circling everything you wanted in the Toys \"R\" Us catalog and then casually leaving it on the kitchen table where your parents could \"accidentally\" find it? There were no online wish lists. No Amazon. No \"Your package has been delayed.\" You had a catalog, a red crayon, and a dream. \ud83c\udf81 Well, we're bringing that Christmas back!",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
     {
       "key": "42bf0b2bc45a0d9c",
       "reason": "read from page text",
@@ -479,6 +367,62 @@
       }
     },
     {
+      "key": "3bbcd7f8eb0cb096",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/tags/events-up-north"
+        }
+      ],
+      "title": "Holiday concerts",
+      "start": "2026-12-07T00:00:00",
+      "end": "2026-12-13T00:00:00",
+      "all_day": true,
+      "venue": "",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "holiday",
+      "price": "",
+      "description": "Conversation Events Up North Dec. 7-13: Holiday concerts, plays, events galore Events this week include \"The Nutcracker\" in Grand Rapids, a staged reading of \"It's a Wonderful Life\" in Walker, and several holiday music concerts.",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/tags/events-up-north"
+      }
+    },
+    {
+      "key": "951d7cb39dc7af72",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Community conversation on threats to free expression",
+      "start": "2026-12-08T18:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "community",
+      "price": "",
+      "description": "6 p.m. in Johnson Hall on the Itasca campus of Minnesota North College in Grand Rapids",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+      }
+    },
+    {
       "key": "6855cceeb1b92985",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -563,6 +507,62 @@
       }
     },
     {
+      "key": "a0ca5840b826c42e",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Bringing Light to Chisholm",
+      "start": "2026-12-10T17:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Chisholm",
+      "area": "Chisholm",
+      "category": "community",
+      "price": "",
+      "description": "5-7 p.m. on Lake Street in Chisholm",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+      }
+    },
+    {
+      "key": "00c8f41473f5d804",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Shutout Cancer Night",
+      "start": "2026-12-10T17:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "sports-rec",
+      "price": "",
+      "description": "5-9 p.m. at Yanmar Arena in Grand Rapids. Grand Rapids Greenway girls hockey plays at 5 p.m. and Grand Rapids boys at 7 p.m. The event includes a silent auction and pulled pork sandwiches. Proceeds benefit the Itasca Area Cancer Crisis Fund .",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+      }
+    },
+    {
       "key": "7b39e6fbb3c14376",
       "reason": "read from page text",
       "source_ids": [
@@ -616,6 +616,34 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "a85d7467dcf92987",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Classic Movie Series",
+      "start": "2026-12-10T18:30:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Bigfork",
+      "area": "Bigfork",
+      "category": "arts",
+      "price": "",
+      "description": "6:30 p.m. at Edge Center for the Arts in Bigfork. This month's film is The Sound of Music from 1965.",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
       }
     },
     {
@@ -703,6 +731,34 @@
       }
     },
     {
+      "key": "6f41e16a29262065",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Merry Tuba Christmas",
+      "start": "2026-12-12T13:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Virginia",
+      "area": "Virginia",
+      "category": "holiday",
+      "price": "",
+      "description": "1 p.m. at Rock Ridge High School in Virginia",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+      }
+    },
+    {
       "key": "508a151464d009be",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -784,6 +840,62 @@
       "source": {
         "name": "City of Hoyt Lakes",
         "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "e23461006e383034",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Christmas at the Edge",
+      "start": "2026-12-13T14:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Bigfork",
+      "area": "Bigfork",
+      "category": "holiday",
+      "price": "",
+      "description": "2 p.m. at the Edge Center for the Arts in Bigfork",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+      }
+    },
+    {
+      "key": "bf71fda7ce855218",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Group hike on North Country Trail",
+      "start": "2026-12-13T15:00:00",
+      "end": null,
+      "all_day": false,
+      "venue": "",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "sports-rec",
+      "price": "",
+      "description": "3 p.m. at Forest History Center trails in Grand Rapids. Email to RSVP.",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
       }
     },
     {
@@ -1431,59 +1543,31 @@
       }
     },
     {
-      "key": "d4821e5a93cd5b2c",
-      "reason": "single source, not yet corroborated",
+      "key": "449fbe1d6be399ba",
+      "reason": "read from page text",
       "source_ids": [
-        "apg-wisconsin-events"
+        "ursa-minor"
       ],
       "sources": [
         {
-          "name": "Adams Publishing Wisconsin Local Events (evvnt)",
-          "url": "https://www.apg-wi.com"
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
         }
       ],
-      "title": "Red Corvette - A Prince Tribute Band",
+      "title": "General Knowledge Trivia Night!",
       "start": "2026-12-31T18:00:00",
-      "end": "2026-12-31T22:00:00",
+      "end": null,
       "all_day": false,
-      "venue": "Sevenwinds Casino, Lodge & Conference Center",
-      "city": "Hayward",
-      "area": "Hayward",
-      "category": "music",
-      "price": "",
-      "description": "Red Corvette \u2014 A Prince Tribute Band brings the sound, style, and energy of Prince to the stage. With a tight live band, powerhouse vocals, unforgettable hits, and the classic moves fans love, Red Corvette delivers a high-energy celebration of Prince\u2019s extraordinary legacy. Get ready to dance, sing along, and take a ride with Red Corvette. Red Corvette \u2014 A Prince Tribute Band \u2014 delivers the music, energy, and electric spirit of Prince in a high-impact live tribute experience.",
-      "image": "",
-      "source": {
-        "name": "Adams Publishing Wisconsin Local Events (evvnt)",
-        "url": "https://www.apg-wi.com"
-      }
-    },
-    {
-      "key": "c81a938a716ef682",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3948248-twin-ports-comedy-presents-new-year-s-eve-stravaganza"
-        }
-      ],
-      "title": "Twin Ports Comedy Presents: New Year's Eve-Stravaganza",
-      "start": "2026-12-31T20:00:00",
-      "end": "2026-12-31T22:00:00",
-      "all_day": false,
-      "venue": "The Caddy Shack Indoor Golf & Pub",
+      "venue": "",
       "city": "Duluth",
-      "area": "Iron Range",
-      "category": "holiday",
+      "area": "Duluth",
+      "category": "community",
       "price": "",
-      "description": "Come ring in the New Year here at TCS with some of your favorite Twin Ports comedians! Join Justin Rademacher, Brian Robertson, Emen Essien, Bob Oesterreich, and Danielle Thralow for a night full of laughs! Tickets available here: https://www.twinportscomedy.com/.../2026-new-years-eve...",
+      "description": "December 31 @ 6:00 PM \u2013 8:00 PM",
       "image": "",
       "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3948248-twin-ports-comedy-presents-new-year-s-eve-stravaganza"
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
@@ -1956,34 +2040,6 @@
       "category": "sports-rec",
       "price": "",
       "description": "The Freeze Yer Gizzard Blizzard Run is the zaniest winter running event in North America! Only the bold run the cold in this famous little northern border town of International Falls, Minnesota (https://en.wikipedia.org/wiki/International_Falls,_Minnesota) - aka the Icebox of the Nation! Choose between the 5K or the 10K - or if you are really tough....run both. The legendary Gizzard Girls will be on hand to register, assist and cheer on all racers! We hope to see all the runners at the Runner\u2019s Reception after the race!",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "3c275ebf75153c39",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "UMD Women's Hockey v. Minnesota State Mankato",
-      "start": "2027-01-23T14:00:00",
-      "end": "2027-01-23T18:00:00",
-      "all_day": false,
-      "venue": "AMSOIL Arena",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "sports-rec",
-      "price": "",
-      "description": "",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -3216,34 +3272,6 @@
       "category": "sports-rec",
       "price": "",
       "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00am Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden 7:00pm Sunday, April 25th 2027 - Norway vs.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "9602e49a9adc7d0a",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "World Championship: USA vs. Sweden",
-      "start": "2027-04-24T19:00:00",
-      "end": "2027-04-24T23:00:00",
-      "all_day": false,
-      "venue": "AMSOIL Arena",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "sports-rec",
-      "price": "",
-      "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00pm Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden @ 7:00pm Sunday, April 25th 2027 - Norway vs.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
