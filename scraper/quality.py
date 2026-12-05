@@ -30,7 +30,27 @@ CHECKS = {
         e.get("end") and not e.get("all_day")
         and datetime.fromisoformat(e["end"]) - datetime.fromisoformat(e["start"]) > timedelta(days=6))),
     "no-title": ("empty or one-character title", lambda e, d: len((e.get("title") or "").strip()) < 2),
+    "stacked": ("one source repeats a title on a day or over a span (collapse.py missed it)",
+                lambda e, d: id(e) in STACKED),
 }
+STACKED: set[int] = set()
+
+
+def find_stacked(events: list[dict]) -> set[int]:
+    """Copies collapse.py should have folded: same source, title and city,
+    on the same day or with a span reaching past a later copy's start."""
+    norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())
+    groups: dict[tuple, list[dict]] = defaultdict(list)
+    for e in events:
+        groups[(e["source_id"], norm(e["title"]), norm(e.get("city")))].append(e)
+    out: set[int] = set()
+    for es in groups.values():
+        es.sort(key=lambda e: e["start"])
+        for i, a in enumerate(es):
+            for b in es[i + 1:]:
+                if b["start"][:10] == a["start"][:10] or (a.get("end") and b["start"] < a["end"]):
+                    out.update((id(a), id(b)))
+    return out
 
 
 def main() -> None:
@@ -43,6 +63,7 @@ def main() -> None:
     args = ap.parse_args()
 
     events = json.loads(EVENTS.read_text(encoding="utf-8"))["events"]
+    STACKED.update(find_stacked(events))
     hits: dict[str, list[dict]] = defaultdict(list)
     for e in events:
         desc = e.get("description") or ""

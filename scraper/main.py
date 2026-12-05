@@ -29,6 +29,7 @@ from registry import load_sources, Source
 from adapters import GENERIC, BY_PLATFORM
 from models import Event, truncate_desc
 from verify import group_events, classify, review_reason, load_decisions
+from collapse import collapse_repeats
 from tabling import classify_tabling
 import recurrence
 import feedback
@@ -183,6 +184,13 @@ def cmd_scrape(args) -> None:
     if carried:
         print(f"   ({carried} source(s) carried forward from cache after an empty scrape)")
 
+    # ── one source's repeated listings → one entry (collapse.py) ──────────
+    raw_count = len(all_events)
+    all_events, cstats = collapse_repeats(all_events)
+    print(f"   collapse: {raw_count} → {len(all_events)} listings "
+          f"({cstats['runs']} runs made one span, {cstats['trimmed']} bogus spans trimmed, "
+          f"{cstats['multi_time']} multi-time days, {cstats['dropped']} copies folded in)")
+
     # ── cross-source confirmation + review queue ──────────────────────────
     all_sources = {s.id: s for s in load_sources()}
     merged = group_events(all_events, all_sources)
@@ -238,6 +246,7 @@ def cmd_scrape(args) -> None:
                 "start": d["start"],
                 "end": d["end"],
                 "all_day": d["all_day"],
+                "times": d["times"],
                 "venue": d["venue"],
                 "city": d["city"],
                 "area": d["area"],
@@ -255,7 +264,7 @@ def cmd_scrape(args) -> None:
 
     if args.only:
         # a partial run must not overwrite the published site data
-        print(f"\n[--only] {len(all_events)} raw → {len(merged)} merged → "
+        print(f"\n[--only] {raw_count} raw → {len(merged)} merged → "
               f"{len(published)} would publish, {len(queue)} would queue "
               f"(site/data/ NOT written)")
         fetch.shutdown()
@@ -286,7 +295,7 @@ def cmd_scrape(args) -> None:
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     (REPORT_DIR / "last_run.json").write_text(json.dumps(
-        {"when": generated, "raw": len(all_events), "merged": len(merged),
+        {"when": generated, "raw": raw_count, "merged": len(merged),
          "published": len(published), "queued": len(queue),
          "verification": stats, "sources": report}, indent=2), encoding="utf-8")
 
@@ -315,13 +324,13 @@ def cmd_scrape(args) -> None:
         category_counts[e["category"]] = category_counts.get(e["category"], 0) + 1
     recurrence.append_stats_snapshot(STATS_HISTORY_PATH, {
         "date": generated[:10],
-        "raw": len(all_events), "merged": len(merged),
+        "raw": raw_count, "merged": len(merged),
         "published": len(published), "queued": len(queue),
         "active_sources": len(sources),
         "categories": category_counts,
     })
 
-    print(f"\n{len(all_events)} raw → {len(merged)} merged → "
+    print(f"\n{raw_count} raw → {len(merged)} merged → "
           f"{len(published)} published ({stats['multi_source']} multi-source, "
           f"{stats['trusted_single']} trusted, {stats['reviewed_in']} admin-approved), "
           f"{len(queue)} in review queue")

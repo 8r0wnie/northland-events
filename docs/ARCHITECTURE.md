@@ -16,6 +16,7 @@ sources/sources.yaml (status: active)
        └─ empty     → reuse cached events if ≤ 6 days old     CACHE_MAX_AGE_DAYS
                       (≤ 10 days for `refresh: local`)        LOCAL_CACHE_MAX_AGE_DAYS
   └─ Event.normalize()          models.py   clean text, infer category
+  └─ collapse_repeats           collapse.py one source's repeated listings → one entry
   └─ group_events + classify    verify.py   fuzzy dedup, tier rules, decisions.csv
   └─ source history + promote   main.py     potential -> source after 5/7 producing runs
   └─ classify_tabling           tabling.py  PBS North tabling flag (title only)
@@ -78,6 +79,32 @@ weekly class as a week-long bar (Chair Yoga, Bayfield, 2026-10-12). So:
 
 Cases are in `tests/test_series.py`.
 
+## Repeated listings (`collapse.py`)
+
+Some sources list one event many times. On 2026-12-05 Hurley Chamber's
+Red Light Rally Poker Run was 23 daily copies, each ending Jan 18, so the
+month view drew 23 stacked bars. `collapse_repeats` runs on every event
+before cross-source grouping. It only touches listings from **one source
+with the same title and city**:
+
+1. **One run.** The copies overlap (a span reaches past a later copy's start)
+   and every copy has the same end. The result is one entry, from the first
+   start to that end (Red Light Rally, a two-day snocross).
+2. **Bogus spans.** The copies overlap but their ends differ. Each multi-day
+   copy is trimmed back to its own day. Visit Duluth gave every Glensheen
+   tour night a 30-day span, and Babbitt's Friday teen night ran into Saturday.
+3. **Same day, several times.** The result is one entry per day: start = the
+   earliest, end = the latest, and `times` lists every start ("7:30 AM",
+   "11:15 AM"). `index.html` shows "(N times)" on the calendar and the
+   list in the detail panel. Exact duplicates (same day, same time) are
+   dropped.
+
+Different days with no overlapping span stay separate, so a theater run is
+still one entry per date. The collapsed entry keeps the richest copy's
+details and its date's fingerprint. `raw` in the run stats is counted
+before collapsing, so the trend stays comparable. Tests:
+`tests/test_collapse.py`. Scan: `python quality.py` (`stacked`).
+
 ## Data files
 
 | file | written by | read by | committed by CI | notes |
@@ -122,6 +149,7 @@ From `models.Event.to_dict()` plus fields added downstream:
 | `sources`, `source_count` | `[{name,url}]` of every source in the merged group |
 | `tabling`, `tabling_reasons` | PBS North flag — only `tabling.html` uses it |
 | `inferred` | `true` when the `posts` adapter read the event out of prose; drives review (below) |
+| `times` | start times ("7:30 AM", …) when one source listed the event several times that day; empty otherwise (`collapse.py`). Also in `review_queue.json` |
 | `corrected` | `true` when an owner-approved community correction changed the event |
 
 Top level: `generated`, `count`, `areas`, `categories`, `events`.

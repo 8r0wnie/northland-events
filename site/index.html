@@ -157,6 +157,11 @@ function openDetail(ev) {
   const h = document.createElement('h2'); h.textContent = ev.title; b.appendChild(h);
   const when = document.createElement('div'); when.className = 'when';
   when.textContent = fmtRange(ev.start, ev.end, ev.all_day); b.appendChild(when);
+  if (ev.times && ev.times.length > 1) {
+    // one source listed this several times that day (collapse.py)
+    const t = document.createElement('div'); t.className = 'when';
+    t.textContent = 'Times: ' + ev.times.join(' · '); b.appendChild(t);
+  }
   const where = document.createElement('div'); where.className = 'where';
   where.textContent = [ev.venue, ev.city || ev.area].filter(Boolean).join(' · '); b.appendChild(where);
   const tags = document.createElement('div');
@@ -290,7 +295,8 @@ function applyFilters(cal) {
     .map(e => {
       const col = catColor(e.category);
       return {
-        title: e.title, start: e.start, end: e.end, allDay: e.all_day, extendedProps: e,
+        title: (e.times && e.times.length > 1) ? `${e.title} (${e.times.length} times)` : e.title,
+        start: e.start, end: e.end, allDay: e.all_day, extendedProps: e,
         backgroundColor: col.bg, borderColor: col.bg, textColor: col.text,
       };
     }));

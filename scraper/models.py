@@ -329,6 +329,9 @@ class Event:
     # page prose) rather than a structured calendar. A single-source inferred
     # event always goes to the review queue, whatever the source's trust tier.
     inferred: bool = False
+    # Start times when one source lists the same event several times a day
+    # ("7:30 AM", "11:15 AM"); set by collapse.py, empty otherwise.
+    times: list = field(default_factory=list)
     scraped_at: str = field(default_factory=lambda: datetime.now(UTC).isoformat(timespec="seconds").replace("+00:00", "Z"))
 
     def normalize(self) -> "Event":
@@ -416,7 +419,7 @@ class Event:
         ev = cls(source_id=d.get("source_id", ""), title=d.get("title", ""), start=start)
         ev.end = parse_dt(d.get("end"))
         for f in ("all_day", "venue", "city", "state", "area", "address", "url",
-                  "description", "category", "price", "image", "inferred"):
+                  "description", "category", "price", "image", "inferred", "times"):
             if d.get(f) is not None:
                 setattr(ev, f, d[f])
         return ev

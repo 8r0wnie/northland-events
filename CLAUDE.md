@@ -102,7 +102,7 @@ python main.py scrape                    # all status: active sources -> ../site
 python main.py refresh-local             # `refresh: local` sources -> cache only (owner's PC)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -119,7 +119,9 @@ file.
 each through its pinned adapter chain (or the generic chain), trims
 high-frequency series to 60 days, carries a source's cached events forward
 if it comes back empty (6 days, or 10 for `refresh: local`), normalizes and
-infers categories (`models.py`), groups duplicates and applies trust rules
+infers categories (`models.py`), collapses one source's repeated listings
+(daily copies of one run, several showtimes a day → one entry with `times`;
+`collapse.py`), groups duplicates and applies trust rules
 (`verify.py`), tags tabling candidates (`tabling.py`), files events into the
 year-over-year archive (`recurrence.py`), and writes `site/data/*.json`.
 GitHub Actions runs this daily (~05:20 America/Chicago, plus
@@ -178,7 +180,7 @@ Compare `published` with the trend in `site/data/scrape_stats_history.json`.
 A source that used to produce and now shows 0 is a regression to investigate.
 
 ```bash
-python quality.py                 # encoded text, CSS/HTML left, 12:00 AM times, 1-5 AM times, series bars
+python quality.py                 # encoded text, CSS/HTML left, 12:00 AM times, 1-5 AM times, series bars, stacked copies
 python quality.py --show midnight # the events behind one count
 ```
 
@@ -224,6 +226,9 @@ The exception is a few `midnight` events that really start at 12 AM.
   - Carried-forward cache events skipped normalize.
   - Modern Events Calendar sites publishing local time as UTC (Ely, Ashland
     fair → `timefix: utc-wall`).
+  - Found 2026-12-05: one source listing an event many times. Red Light
+    Rally was 23 stacked bars, Glensheen tours had 30-day spans, and Open
+    Gym ran twice a day. Now handled by `collapse.py`.
 
   New adapters tend to repeat these, so run the quality scan in the health
   check after adding one.
