@@ -1,119 +1,7 @@
 {
-  "generated": "2026-12-04T20:16:05Z",
-  "count": 143,
+  "generated": "2026-12-05T19:51:18Z",
+  "count": 132,
   "events": [
-    {
-      "key": "42bf0b2bc45a0d9c",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-        }
-      ],
-      "title": "Cross-country ski swap",
-      "start": "2026-12-04T16:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Grand Rapids",
-      "area": "Grand Rapids",
-      "category": "sports-rec",
-      "price": "",
-      "description": "4-6 p.m. at Ardent Bicycles in Grand Rapids. Hosted by Northern Lights Nordic Ski Club .",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-      }
-    },
-    {
-      "key": "b9b8db74ec13f6e4",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Dead North",
-      "start": "2026-12-04T16:30:00",
-      "end": "2026-12-04T20:30:00",
-      "all_day": false,
-      "venue": "North Shore Winery",
-      "city": "Lutsen",
-      "area": "Iron Range",
-      "category": "music",
-      "price": "",
-      "description": "Dead North is a progressive bluegrass band from the northwoods of Michigan\u2019s Keweenaw Peninsula. Now residing in Minneapolis, the band is comprised of Luke Pascot (guitar, vocals, banjo), Kora Melia (mandolin, fiddle, vocals), and Nate Miller (bass, vocals). Together, they push the limits of the bluegrass genre with bold experimentation while still maintaining a high level of respect for tradition. Their sound elegantly mixes bluegrass with elements of jazz, rock, country, funk, and so much more.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "4f90fc4e76b30038",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-        }
-      ],
-      "title": "Burger Night",
-      "start": "2026-12-04T17:30:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Eveleth",
-      "area": "Eveleth",
-      "category": "community",
-      "price": "",
-      "description": "5:30-8 p.m. at Curl Mesabi in Eveleth",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-      }
-    },
-    {
-      "key": "54341b8aab308667",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-        }
-      ],
-      "title": "The Play That Goes Wrong",
-      "start": "2026-12-04T19:00:00",
-      "end": null,
-      "all_day": false,
-      "venue": "",
-      "city": "Virginia",
-      "area": "Virginia",
-      "category": "community",
-      "price": "",
-      "description": "7 p.m. at Minnesota North College in Virginia. Tickets",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
-      }
-    },
     {
       "key": "63a241dce5a6b322",
       "reason": "read from page text",
@@ -130,6 +18,7 @@
       "start": "2026-12-05T10:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Cohasset",
       "area": "Cohasset",
@@ -143,31 +32,61 @@
       }
     },
     {
-      "key": "8cd5859aa6c84747",
+      "key": "3b58af5a2206c5fc",
       "reason": "read from page text",
       "source_ids": [
-        "ursa-minor"
+        "ironwood-chamber"
       ],
       "sources": [
         {
-          "name": "Ursa Minor Brewing",
-          "url": "https://ursaminorbrewing.com/events/"
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "Live: Gavin St. Clair",
-      "start": "2026-12-05T17:00:00",
+      "title": "Holiday Bazaar",
+      "start": "2026-12-05T10:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
+      "city": "Ironwood",
+      "area": "Ironwood",
       "category": "community",
       "price": "",
-      "description": "December 5 @ 5:00 PM \u2013 8:00 PM",
+      "description": "December 5 @ 10:00 am",
       "image": "",
       "source": {
-        "name": "Ursa Minor Brewing",
-        "url": "https://ursaminorbrewing.com/events/"
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "8269d9e77313787b",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "European Christmas Market",
+      "start": "2026-12-05T15:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
+      "price": "",
+      "description": "December 5 @ 3:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -186,6 +105,7 @@
       "start": "2026-12-05T19:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Virginia",
       "area": "Virginia",
@@ -214,6 +134,7 @@
       "start": "2026-12-05T19:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -242,6 +163,7 @@
       "start": "2026-12-05T20:00:00",
       "end": "2026-12-06T00:00:00",
       "all_day": false,
+      "times": [],
       "venue": "The Other Place Bar & Grill",
       "city": "Duluth",
       "area": "Iron Range",
@@ -270,6 +192,7 @@
       "start": "2026-12-06T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -298,6 +221,7 @@
       "start": "2026-12-06T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -326,6 +250,7 @@
       "start": "2026-12-06T14:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Virginia",
       "area": "Virginia",
@@ -354,6 +279,7 @@
       "start": "2026-12-06T16:00:00",
       "end": "2026-12-06T17:30:00",
       "all_day": false,
+      "times": [],
       "venue": "Presbyterian Congregational Church",
       "city": "Ashland",
       "area": "Hayward",
@@ -382,6 +308,7 @@
       "start": "2026-12-07T00:00:00",
       "end": "2026-12-13T00:00:00",
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Grand Rapids",
       "area": "Grand Rapids",
@@ -410,6 +337,7 @@
       "start": "2026-12-08T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Grand Rapids",
       "area": "Grand Rapids",
@@ -438,6 +366,7 @@
       "start": "2026-12-09T15:30:00",
       "end": "2026-12-09T16:30:00",
       "all_day": false,
+      "times": [],
       "venue": "Presbyterian Congregational Church",
       "city": "Ashland",
       "area": "Hayward",
@@ -466,6 +395,7 @@
       "start": "2026-12-09T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -494,6 +424,7 @@
       "start": "2026-12-09T18:30:00",
       "end": "2026-12-09T22:30:00",
       "all_day": false,
+      "times": [],
       "venue": "TBD",
       "city": "Duluth",
       "area": "Iron Range",
@@ -522,6 +453,7 @@
       "start": "2026-12-10T17:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Chisholm",
       "area": "Chisholm",
@@ -550,6 +482,7 @@
       "start": "2026-12-10T17:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Grand Rapids",
       "area": "Grand Rapids",
@@ -578,6 +511,7 @@
       "start": "2026-12-10T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -606,6 +540,7 @@
       "start": "2026-12-10T18:00:00",
       "end": "2026-12-10T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Ursa Minor Brewing",
       "city": "Duluth",
       "area": "Iron Range",
@@ -634,6 +569,7 @@
       "start": "2026-12-10T18:30:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Bigfork",
       "area": "Bigfork",
@@ -662,6 +598,7 @@
       "start": "2026-12-11T19:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -690,6 +627,7 @@
       "start": "2026-12-11T19:00:00",
       "end": "2026-12-11T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Pine County Historical Society & The Little Mermaid Cafe",
       "city": "Askov",
       "area": "Iron Range",
@@ -718,6 +656,7 @@
       "start": "2026-12-11T20:00:00",
       "end": "2026-12-11T23:59:00",
       "all_day": false,
+      "times": [],
       "venue": "The Caddy Shack Indoor Golf & Pub",
       "city": "Duluth",
       "area": "Iron Range",
@@ -746,6 +685,7 @@
       "start": "2026-12-12T13:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Virginia",
       "area": "Virginia",
@@ -774,6 +714,7 @@
       "start": "2026-12-12T15:00:00",
       "end": "2026-12-12T19:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Duluth Entertainment Convention Center",
       "city": "Duluth",
       "area": "Iron Range",
@@ -802,6 +743,7 @@
       "start": "2026-12-13T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -830,6 +772,7 @@
       "start": "2026-12-13T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -858,6 +801,7 @@
       "start": "2026-12-13T14:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Bigfork",
       "area": "Bigfork",
@@ -886,6 +830,7 @@
       "start": "2026-12-13T15:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Grand Rapids",
       "area": "Grand Rapids",
@@ -896,6 +841,35 @@
       "source": {
         "name": "KAXE Events Up North (weekly roundup)",
         "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+      }
+    },
+    {
+      "key": "836627d9237d2487",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "An Irish Christmas with Rend Collective",
+      "start": "2026-12-13T19:00:00",
+      "end": "2026-12-13T23:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "DECC Lake Superior Ballroom",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "holiday",
+      "price": "",
+      "description": "There's nothing quite like Christmas with Rend Collective. The Northern Irish folk-worship crew brings their signature banjos, foot-stomping singalongs, and living-room warmth to a night of carols and originals you'll be humming all the way home. Expect big joy in close quarters --- the kind of evening where a room full of strangers ends up feeling like family by the last chorus. Bring the whole crew and celebrate the season the Irish way: loud, joyful, and together.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
@@ -914,6 +888,7 @@
       "start": "2026-12-16T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -942,6 +917,7 @@
       "start": "2026-12-16T17:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -970,6 +946,7 @@
       "start": "2026-12-16T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -998,6 +975,7 @@
       "start": "2026-12-17T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1026,6 +1004,7 @@
       "start": "2026-12-17T19:30:00",
       "end": "2026-12-17T23:30:00",
       "all_day": false,
+      "times": [],
       "venue": "West Theater",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1054,6 +1033,7 @@
       "start": "2026-12-18T18:00:00",
       "end": "2026-12-18T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Sir Benedicts Tavern on the Lake",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1082,6 +1062,7 @@
       "start": "2026-12-18T19:00:00",
       "end": "2026-12-18T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Main Club",
       "city": "Superior",
       "area": "Iron Range",
@@ -1110,6 +1091,7 @@
       "start": "2026-12-19T09:00:00",
       "end": "2026-12-19T10:00:00",
       "all_day": false,
+      "times": [],
       "venue": "1026 E Superior St",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1138,6 +1120,7 @@
       "start": "2026-12-19T19:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1166,6 +1149,7 @@
       "start": "2026-12-19T19:00:00",
       "end": "2026-12-19T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Two Rivers Event Center",
       "city": "Aitkin",
       "area": "Iron Range",
@@ -1194,6 +1178,7 @@
       "start": "2026-12-19T19:15:00",
       "end": "2026-12-19T23:15:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Credit Union Arena",
       "city": "Cloquet",
       "area": "Iron Range",
@@ -1222,6 +1207,7 @@
       "start": "2026-12-20T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -1250,6 +1236,7 @@
       "start": "2026-12-20T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -1278,6 +1265,7 @@
       "start": "2026-12-20T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1306,6 +1294,7 @@
       "start": "2026-12-21T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1334,6 +1323,7 @@
       "start": "2026-12-22T17:00:00",
       "end": "2026-12-22T21:00:00",
       "all_day": false,
+      "times": [],
       "venue": "UpNorth Social",
       "city": "Crosslake",
       "area": "Iron Range",
@@ -1362,6 +1352,7 @@
       "start": "2026-12-22T17:00:00",
       "end": "2026-12-22T21:00:00",
       "all_day": false,
+      "times": [],
       "venue": "The Steakhouse & Lodge",
       "city": "Hayward",
       "area": "Hayward",
@@ -1390,6 +1381,7 @@
       "start": "2026-12-23T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1418,6 +1410,7 @@
       "start": "2026-12-27T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -1446,6 +1439,7 @@
       "start": "2026-12-27T00:00:00",
       "end": null,
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Hoyt Lakes",
       "area": "Hoyt Lakes",
@@ -1474,6 +1468,7 @@
       "start": "2026-12-27T13:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1502,6 +1497,7 @@
       "start": "2026-12-30T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1530,6 +1526,7 @@
       "start": "2026-12-30T19:00:00",
       "end": "2026-12-30T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Duluth Entertainment Convention Center",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1558,6 +1555,7 @@
       "start": "2026-12-31T18:00:00",
       "end": null,
       "all_day": false,
+      "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
@@ -1586,6 +1584,7 @@
       "start": "2027-01-01T18:00:00",
       "end": "2027-01-01T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Sevenwinds Casino, Lodge & Conference Center",
       "city": "Hayward",
       "area": "Hayward",
@@ -1614,6 +1613,7 @@
       "start": "2027-01-02T18:00:00",
       "end": "2027-01-02T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Sevenwinds Casino, Lodge & Conference Center",
       "city": "Hayward",
       "area": "Hayward",
@@ -1642,6 +1642,7 @@
       "start": "2027-01-02T19:00:00",
       "end": "2027-01-02T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Private event, Duluth, Minnesota",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1670,40 +1671,16 @@
       "start": "2027-01-03T18:00:00",
       "end": "2027-01-03T22:00:00",
       "all_day": false,
+      "times": [
+        "6:00 PM",
+        "8:30 PM"
+      ],
       "venue": "The West Theatre",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "arts",
       "price": "",
       "description": "One show in Duluth. Please come. Geoffrey Asmus began performing stand-up in 2013 immediately after wasting $143,548 on seven college degrees. Geoffrey is a regular performer at the famous Comedy Cellar in New York City and was featured at Just For Laughs in Montreal as a \u2018New Face.\u2019 Geoffrey has opened for Dave Attell, Mark Normand, Dan Soder, Fortune Feimster, Sam Morrill, and Daniel Sloss among others. He headlines comedy clubs nationwide and sleeps on Greyhounds around the world. In 2021 his debut album \u201cProdigal Little Bitch\u201d went to #1 on iTunes.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "bdbbd4399d077ff6",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Geoffrey Asmus",
-      "start": "2027-01-03T20:30:00",
-      "end": "2027-01-04T00:30:00",
-      "all_day": false,
-      "venue": "The West Theatre",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "arts",
-      "price": "",
-      "description": "Another show in Duluth. Please come. Geoffrey Asmus began performing stand-up in 2013 immediately after wasting $143,548 on seven college degrees. Geoffrey is a regular performer at the famous Comedy Cellar in New York City and was featured at Just For Laughs in Montreal as a \u2018New Face.\u2019 Geoffrey has opened for Dave Attell, Mark Normand, Dan Soder, Fortune Feimster, Sam Morrill, and Daniel Sloss among others. He headlines comedy clubs nationwide and sleeps on Greyhounds around the world. In 2021 his debut album \u201cProdigal Little Bitch\u201d went to #1 on iTunes.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -1726,6 +1703,7 @@
       "start": "2027-01-05T18:00:00",
       "end": "2027-02-12T13:00:00",
       "all_day": false,
+      "times": [],
       "venue": "4348 Rice Lake Rd",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1754,6 +1732,7 @@
       "start": "2027-01-08T00:00:00",
       "end": "2027-01-10T00:00:00",
       "all_day": true,
+      "times": [],
       "venue": "",
       "city": "Sandstone",
       "area": "Sandstone",
@@ -1782,6 +1761,7 @@
       "start": "2027-01-08T17:30:00",
       "end": "2027-01-09T17:00:00",
       "all_day": false,
+      "times": [],
       "venue": "3719 West Hwy 61",
       "city": "Lutsen",
       "area": "Iron Range",
@@ -1810,12 +1790,42 @@
       "start": "2027-01-09T18:07:00",
       "end": "2027-01-09T22:07:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "sports-rec",
       "price": "",
       "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "f253810dcadf910f",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Banff Centre Mountain Film Festival World Tour",
+      "start": "2027-01-09T19:00:00",
+      "end": "2027-01-09T23:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "DECC Symphony Hall",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "arts",
+      "price": "",
+      "description": "Duluth Cross-Country Ski ClubBANFF CENTER MOUNTAIN FILM FESTIVAL Friday & Saturday, January 8-9th, 2027 Banff Centre Mountain Film Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -1838,6 +1848,7 @@
       "start": "2027-01-09T19:00:00",
       "end": "2027-01-09T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Duluth Entertainment Convention Center",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1866,40 +1877,13 @@
       "start": "2027-01-09T19:00:00",
       "end": "2027-01-09T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Bent Paddle Brewing Co.",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "music",
       "price": "",
       "description": "Solo acoustic performance. Kid Dakota is the musical moniker of Darren Jackson. Formed in 1999, Kid Dakota has released two albums on LOW's Chairkicker's Union - So Pretty (2002), and The West is the Future (2004) - and four albums on Graveface Records - A Winner's Shadow (2008), Listen to the Crows As They Take Flight (2011), Denervation (2018), and most recently, Age of Roaches (2020). Darren is a multi-instrumentalist, composer, engineer, teacher, and producer. He owns and operates Homesteader Studio in Minneapolis, MN.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "f253810dcadf910f",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Banff Centre Mountain Film Festival World Tour",
-      "start": "2027-01-09T19:00:00",
-      "end": "2027-01-09T23:00:00",
-      "all_day": false,
-      "venue": "DECC Symphony Hall",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "arts",
-      "price": "",
-      "description": "Duluth Cross-Country Ski ClubBANFF CENTER MOUNTAIN FILM FESTIVAL Friday & Saturday, January 8-9th, 2027 Banff Centre Mountain Film Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -1922,6 +1906,7 @@
       "start": "2027-01-11T16:00:00",
       "end": "2027-03-10T17:30:00",
       "all_day": false,
+      "times": [],
       "venue": "P.O. Box 3315",
       "city": "Duluth",
       "area": "Iron Range",
@@ -1950,6 +1935,7 @@
       "start": "2027-01-16T19:15:00",
       "end": "2027-01-16T23:15:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Credit Union Arena",
       "city": "Cloquet",
       "area": "Iron Range",
@@ -1978,6 +1964,7 @@
       "start": "2027-01-17T19:00:00",
       "end": "2027-01-17T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Duluth Entertainment Convention Center",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2006,6 +1993,7 @@
       "start": "2027-01-22T18:00:00",
       "end": "2027-01-22T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Sir Benedicts Tavern on the Lake",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2034,6 +2022,7 @@
       "start": "2027-01-23T09:00:00",
       "end": "2027-01-23T11:59:00",
       "all_day": false,
+      "times": [],
       "venue": "900 5th St",
       "city": "International Falls",
       "area": "Iron Range",
@@ -2062,6 +2051,7 @@
       "start": "2027-01-23T18:00:00",
       "end": "2027-01-23T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2090,6 +2080,7 @@
       "start": "2027-01-24T19:00:00",
       "end": "2027-01-24T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "DECC Symphony Hall",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2118,6 +2109,7 @@
       "start": "2027-01-29T17:00:00",
       "end": "2027-01-31T12:00:00",
       "all_day": false,
+      "times": [],
       "venue": "2940 Seven Bridges Rd",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2146,6 +2138,7 @@
       "start": "2027-01-30T00:00:00",
       "end": "2027-01-31T23:59:00",
       "all_day": true,
+      "times": [],
       "venue": "Trinity Woods Catholic Retreat Center",
       "city": "Trego",
       "area": "Hayward",
@@ -2174,6 +2167,7 @@
       "start": "2027-01-30T09:00:00",
       "end": "2027-01-30T13:00:00",
       "all_day": false,
+      "times": [],
       "venue": "7543 Squirrel Hill Rd",
       "city": "Minocqua",
       "area": "Hayward",
@@ -2184,34 +2178,6 @@
       "source": {
         "name": "Adams Publishing Wisconsin Local Events (evvnt)",
         "url": "https://www.apg-wi.com"
-      }
-    },
-    {
-      "key": "26a6fe6f61389cd7",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Cirque Alice",
-      "start": "2027-02-04T19:30:00",
-      "end": "2027-02-04T23:30:00",
-      "all_day": false,
-      "venue": "Duluth Entertainment Convention Center",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
@@ -2230,6 +2196,7 @@
       "start": "2027-02-05T18:00:00",
       "end": "2027-02-05T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Cohaus",
       "city": "Grand Rapids",
       "area": "Iron Range",
@@ -2258,6 +2225,7 @@
       "start": "2027-02-06T00:00:00",
       "end": "2027-02-07T23:59:00",
       "all_day": true,
+      "times": [],
       "venue": "Trinity Woods Catholic Retreat Center",
       "city": "Trego",
       "area": "Hayward",
@@ -2286,6 +2254,7 @@
       "start": "2027-02-06T15:02:00",
       "end": "2027-02-06T19:02:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2312,36 +2281,12 @@
       ],
       "title": "Guys On Ice",
       "start": "2027-02-07T14:00:00",
-      "end": "2027-02-07T18:00:00",
-      "all_day": false,
-      "venue": "West Theater",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "arts",
-      "price": "",
-      "description": "Grab your thermos, drill a hole in the ice, and settle in for the hilarious musical comedy about friendship, fishing, and frozen winters. The Quintessential Comedy of the North From the land of ten thousand lakes to the frozen bays of the Great Lakes, Guys on Ice is hitting the road to celebrate the secret language of the North: ice fishing. This beloved musical comedy invites audiences into a world where the beer is cold, the stove is warm, and the wisdom is as thick as the ice on the lake. More than just a play, Guys on Ice is a musical tribute to the stubborn resilience of Midwesterners.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "5b0be22698f10732",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Guys On Ice",
-      "start": "2027-02-07T18:30:00",
       "end": "2027-02-07T22:30:00",
       "all_day": false,
+      "times": [
+        "2:00 PM",
+        "6:30 PM"
+      ],
       "venue": "West Theater",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2370,6 +2315,7 @@
       "start": "2027-02-12T19:00:00",
       "end": "2027-02-12T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2398,6 +2344,7 @@
       "start": "2027-02-13T09:30:00",
       "end": "2027-02-13T13:30:00",
       "all_day": false,
+      "times": [],
       "venue": "PO BOX 306",
       "city": "Hayward",
       "area": "Hayward",
@@ -2426,6 +2373,7 @@
       "start": "2027-02-13T14:00:00",
       "end": "2027-02-13T18:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2454,6 +2402,7 @@
       "start": "2027-02-13T18:00:00",
       "end": "2027-02-13T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Harbor Rail Pub, Loft & Events",
       "city": "Two Harbors",
       "area": "Iron Range",
@@ -2482,6 +2431,7 @@
       "start": "2027-02-13T18:00:00",
       "end": "2027-02-13T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2510,6 +2460,7 @@
       "start": "2027-02-13T19:15:00",
       "end": "2027-02-13T23:15:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Credit Union Arena",
       "city": "Cloquet",
       "area": "Iron Range",
@@ -2538,10 +2489,11 @@
       "start": "2027-02-18T19:00:00",
       "end": "2027-02-18T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Black Bear Casino Resort",
       "city": "Carlton",
       "area": "Iron Range",
-      "category": "music",
+      "category": "other",
       "price": "",
       "description": "KC and The Sunshine Band formed in 1973 with one single purpose: to create instant happiness through music - and the group has done just that, topping the charts with singles including \u201cGive It Up\u201d, \u201cThat\u2019s the Way (I Like It),\u201d \u201cPlease Don\u2019t Go,\u201d \u201cGet Down Tonight,\u201d \u201cBoogie Shoes\u201d, \u201cI\u2019m Your Boogie Man\u201d and \u201c(Shake, Shake, Shake) Shake Your Booty,\u201d tallying worldwide sales of over 100 million.",
       "image": "",
@@ -2566,6 +2518,7 @@
       "start": "2027-02-19T19:30:00",
       "end": "2027-02-19T23:30:00",
       "all_day": false,
+      "times": [],
       "venue": "NorShor Theatre",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2594,6 +2547,7 @@
       "start": "2027-02-20T19:15:00",
       "end": "2027-02-20T23:15:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Credit Union Arena",
       "city": "Cloquet",
       "area": "Iron Range",
@@ -2622,6 +2576,7 @@
       "start": "2027-02-21T14:00:00",
       "end": "2027-02-21T18:00:00",
       "all_day": false,
+      "times": [],
       "venue": "NorShor Theatre",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2650,6 +2605,7 @@
       "start": "2027-02-21T19:00:00",
       "end": "2027-02-21T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "DECC Symphony Hall",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2678,6 +2634,7 @@
       "start": "2027-02-26T19:30:00",
       "end": "2027-02-26T23:30:00",
       "all_day": false,
+      "times": [],
       "venue": "NorShor Theatre",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2706,6 +2663,7 @@
       "start": "2027-02-27T00:00:00",
       "end": "2027-02-28T23:59:00",
       "all_day": true,
+      "times": [],
       "venue": "Resurrection Catholic Church",
       "city": "Eveleth",
       "area": "Iron Range",
@@ -2734,6 +2692,7 @@
       "start": "2027-02-27T18:00:00",
       "end": "2027-02-27T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2762,6 +2721,7 @@
       "start": "2027-02-28T14:00:00",
       "end": "2027-02-28T18:00:00",
       "all_day": false,
+      "times": [],
       "venue": "NorShor Theatre",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2788,37 +2748,13 @@
       ],
       "title": "Kansas",
       "start": "2027-02-28T19:00:00",
-      "end": "2027-02-28T23:00:00",
-      "all_day": false,
-      "venue": "Duluth Entertainment Convention Center",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "family",
-      "price": "",
-      "description": "With a legendary career spanning five decades, KANSAS has firmly established itself as one of America\u2019s iconic classic rock bands. This \"garage band\" from Topeka released their debut album in 1974 after being discovered by Wally Gold, who worked for Don Kirshner, and have gone on to sell more than 30 million albums worldwide.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "e0a3767a86b99c74",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Kansas",
-      "start": "2027-02-28T19:30:00",
       "end": "2027-02-28T23:30:00",
       "all_day": false,
-      "venue": "DECC Symphony Hall",
+      "times": [
+        "7:00 PM",
+        "7:30 PM"
+      ],
+      "venue": "Duluth Entertainment Convention Center",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "family",
@@ -2846,6 +2782,7 @@
       "start": "2027-03-11T17:00:00",
       "end": "2027-03-11T21:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Sir Benedicts Tavern on the Lake",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2874,6 +2811,7 @@
       "start": "2027-03-13T18:30:00",
       "end": "2027-03-13T22:30:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Community Church",
       "city": "Aitkin",
       "area": "Iron Range",
@@ -2902,40 +2840,13 @@
       "start": "2027-03-13T19:15:00",
       "end": "2027-03-13T23:15:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Credit Union Arena",
       "city": "Cloquet",
       "area": "Iron Range",
       "category": "other",
       "price": "",
       "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "5ec8114434373618",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Dear Evan Hansen",
-      "start": "2027-03-14T14:00:00",
-      "end": "2027-03-14T18:00:00",
-      "all_day": false,
-      "venue": "NorShor Theatre",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "arts",
-      "price": "",
-      "description": "\u201cONE OF THE MOST REMARKABLE SHOWS IN MUSICAL THEATRE HISTORY\u201d The Washington Post A letter that was never meant to be seen, a lie that was never meant to be told, a life he never dreamed he could have. Evan Hansen is about to get the one thing he\u2019s always wanted: a chance to finally fit in. From the Tony, Oscar and Golden Globe-winning songwriting team Ben Pasek and Justin Paul (The Greatest Showman, La La Land), DEAR EVAN HANSEN is a new musical about life and the way we live it. Opening in November 2019. Book your tickets today.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -2958,6 +2869,7 @@
       "start": "2027-03-14T20:00:00",
       "end": "2027-03-15T00:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Wussow's Concert Cafe",
       "city": "Duluth",
       "area": "Iron Range",
@@ -2986,40 +2898,13 @@
       "start": "2027-03-20T19:15:00",
       "end": "2027-03-20T23:15:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Credit Union Arena",
       "city": "Cloquet",
       "area": "Iron Range",
       "category": "other",
       "price": "",
       "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "7f73b657b7fc836f",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Dear Evan Hansen",
-      "start": "2027-03-21T14:00:00",
-      "end": "2027-03-21T18:00:00",
-      "all_day": false,
-      "venue": "NorShor Theatre",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "arts",
-      "price": "",
-      "description": "\u201cONE OF THE MOST REMARKABLE SHOWS IN MUSICAL THEATRE HISTORY\u201d The Washington Post A letter that was never meant to be seen, a lie that was never meant to be told, a life he never dreamed he could have. Evan Hansen is about to get the one thing he\u2019s always wanted: a chance to finally fit in. From the Tony, Oscar and Golden Globe-winning songwriting team Ben Pasek and Justin Paul (The Greatest Showman, La La Land), DEAR EVAN HANSEN is a new musical about life and the way we live it. Opening in November 2019. Book your tickets today.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -3042,6 +2927,7 @@
       "start": "2027-03-21T18:59:00",
       "end": "2027-03-21T22:59:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3070,6 +2956,7 @@
       "start": "2027-03-27T17:00:00",
       "end": "2027-03-27T21:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Superior Shores Resort",
       "city": "Two Harbors",
       "area": "Iron Range",
@@ -3098,6 +2985,7 @@
       "start": "2027-03-27T19:15:00",
       "end": "2027-03-27T23:15:00",
       "all_day": false,
+      "times": [],
       "venue": "Northwoods Credit Union Arena",
       "city": "Cloquet",
       "area": "Iron Range",
@@ -3126,6 +3014,7 @@
       "start": "2027-04-09T19:00:00",
       "end": "2027-04-09T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "The Caddy Shack Indoor Golf & Pub",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3154,6 +3043,7 @@
       "start": "2027-04-17T00:00:00",
       "end": "2027-04-18T23:59:00",
       "all_day": true,
+      "times": [],
       "venue": "St. Joseph's Catholic Church",
       "city": "Crosby",
       "area": "Iron Range",
@@ -3182,6 +3072,7 @@
       "start": "2027-04-17T09:00:00",
       "end": "2027-04-17T10:30:00",
       "all_day": false,
+      "times": [],
       "venue": "206 E 39th St",
       "city": "Hibbing",
       "area": "Iron Range",
@@ -3210,6 +3101,7 @@
       "start": "2027-04-21T09:59:00",
       "end": "2027-04-21T13:59:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3238,6 +3130,7 @@
       "start": "2027-04-22T19:30:00",
       "end": "2027-04-22T23:30:00",
       "all_day": false,
+      "times": [],
       "venue": "Duluth Entertainment Convention Center",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3266,40 +3159,13 @@
       "start": "2027-04-24T11:00:00",
       "end": "2027-04-24T15:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "sports-rec",
       "price": "",
       "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00am Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden 7:00pm Sunday, April 25th 2027 - Norway vs.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "a89ee00e8c526324",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Charlie and the Chocolate Factory Jr.",
-      "start": "2027-04-25T14:00:00",
-      "end": "2027-04-25T18:00:00",
-      "all_day": false,
-      "venue": "NorShor Theatre",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -3322,40 +3188,13 @@
       "start": "2027-04-25T15:00:00",
       "end": "2027-04-25T19:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "sports-rec",
       "price": "",
       "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00am Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden 7:00pm Sunday, April 25th 2027 - Norway vs.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "f76044a23b6117d4",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Roald Dahl's Charlie and the Chocolate Factory JR",
-      "start": "2027-04-25T17:00:00",
-      "end": "2027-04-25T21:00:00",
-      "all_day": false,
-      "venue": "NorShor Theatre",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -3378,6 +3217,7 @@
       "start": "2027-04-26T15:00:00",
       "end": "2027-04-26T19:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3406,6 +3246,7 @@
       "start": "2027-04-26T19:00:00",
       "end": "2027-04-26T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3434,6 +3275,7 @@
       "start": "2027-04-27T11:00:00",
       "end": "2027-04-27T15:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3462,6 +3304,7 @@
       "start": "2027-04-27T15:00:00",
       "end": "2027-04-27T19:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3490,6 +3333,7 @@
       "start": "2027-04-30T12:00:00",
       "end": "2027-04-30T16:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3516,36 +3360,12 @@
       ],
       "title": "IIHF Ice Hockey U18 World Championship (Semifinals)",
       "start": "2027-05-01T15:00:00",
-      "end": "2027-05-01T19:00:00",
-      "all_day": false,
-      "venue": "AMSOIL Arena",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "sports-rec",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "6645f6c389926c99",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "IIHF Ice Hockey U18 World Championship (Semifinals)",
-      "start": "2027-05-01T19:00:00",
       "end": "2027-05-01T23:00:00",
       "all_day": false,
+      "times": [
+        "3:00 PM",
+        "7:00 PM"
+      ],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3574,6 +3394,7 @@
       "start": "2027-05-02T13:00:00",
       "end": "2027-05-02T17:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3602,6 +3423,7 @@
       "start": "2027-05-02T17:00:00",
       "end": "2027-05-02T21:00:00",
       "all_day": false,
+      "times": [],
       "venue": "AMSOIL Arena",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3630,6 +3452,7 @@
       "start": "2027-05-06T20:00:00",
       "end": "2027-05-07T00:00:00",
       "all_day": false,
+      "times": [],
       "venue": "The West Theatre",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3658,6 +3481,7 @@
       "start": "2027-05-15T19:00:00",
       "end": "2027-05-15T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Open Range Concerts",
       "city": "International Falls",
       "area": "Iron Range",
@@ -3686,6 +3510,7 @@
       "start": "2027-05-18T18:00:00",
       "end": "2027-05-18T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Sir Benedicts Tavern on the Lake",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3714,6 +3539,7 @@
       "start": "2027-05-22T10:00:00",
       "end": "2027-05-22T15:00:00",
       "all_day": false,
+      "times": [],
       "venue": "350 Harbor Drive",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3742,6 +3568,7 @@
       "start": "2027-05-22T18:00:00",
       "end": "2027-05-22T22:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Harbor Rail Pub, Loft & Events",
       "city": "Two Harbors",
       "area": "Iron Range",
@@ -3770,6 +3597,7 @@
       "start": "2027-05-22T19:00:00",
       "end": "2027-05-22T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Historic Ironwood Theatre",
       "city": "Ironwood",
       "area": "Hayward",
@@ -3798,6 +3626,7 @@
       "start": "2027-05-29T08:00:00",
       "end": "2027-05-29T11:40:00",
       "all_day": false,
+      "times": [],
       "venue": "Pike Lake Golf & Beach Club",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3826,6 +3655,7 @@
       "start": "2027-06-05T10:00:00",
       "end": "2027-06-05T13:00:00",
       "all_day": false,
+      "times": [],
       "venue": "7210 Fremont St",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3854,6 +3684,7 @@
       "start": "2027-06-11T19:30:00",
       "end": "2027-06-11T23:30:00",
       "all_day": false,
+      "times": [],
       "venue": "NorShor Theatre",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3882,6 +3713,7 @@
       "start": "2027-06-12T16:30:00",
       "end": "2027-06-12T20:30:00",
       "all_day": false,
+      "times": [],
       "venue": "Dead squirrel bar and grille",
       "city": "Glidden",
       "area": "Hayward",
@@ -3910,6 +3742,7 @@
       "start": "2027-06-18T13:00:00",
       "end": "2027-06-18T17:00:00",
       "all_day": false,
+      "times": [],
       "venue": "350 Harbor Dr",
       "city": "Duluth",
       "area": "Iron Range",
@@ -3938,6 +3771,7 @@
       "start": "2027-06-18T15:00:00",
       "end": "2027-06-18T19:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Banning RV Park & Campground",
       "city": "Finlayson",
       "area": "Iron Range",
@@ -3966,6 +3800,7 @@
       "start": "2027-06-18T19:00:00",
       "end": "2027-06-18T23:00:00",
       "all_day": false,
+      "times": [],
       "venue": "Banning RV Park & Campground",
       "city": "Finlayson",
       "area": "Iron Range",
@@ -3994,6 +3829,7 @@
       "start": "2027-06-20T17:00:00",
       "end": "2027-06-20T21:00:00",
       "all_day": false,
+      "times": [],
       "venue": "60545 Hwy 23",
       "city": "Finlayson",
       "area": "Iron Range",

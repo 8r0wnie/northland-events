@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:16:05",
+  "generated": "2026-12-05T19:51:18",
   "confirmed": [
     {
       "key": "northshore inline marathon|duluth",
@@ -2404,6 +2404,26 @@
       "owner_decision": ""
     },
     {
+      "key": "borealis chorale orchestra winter concerts|grand marais",
+      "title": "Borealis Chorale & Orchestra Annual Winter Concerts",
+      "venue": "Bethlehem Lutheran Church",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "music",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-12",
+      "last_url": "https://www.visitcookcounty.com/event/borealis-chorale-%26-orchestra-annual-winter-concerts/6003/",
+      "predicted_next": "2027-12-12",
+      "owner_decision": ""
+    },
+    {
       "key": "spartan hockey pancake breakfast|superior",
       "title": "30th Annual Spartan Hockey Pancake Breakfast",
       "venue": "2600 Catlin Avenue, Superior, WI, United States, Wisconsin 54880",
@@ -2520,6 +2540,26 @@
       ],
       "last_date": "2026-12-19",
       "last_url": "https://allevents.in/washburn/eleve-elite-5th-annual-winter-showcasw/200031156375824",
+      "predicted_next": "2027-12-19",
+      "owner_decision": ""
+    },
+    {
+      "key": "eleve elite holiday show|bayfield county",
+      "title": "Eleve Elite Annual Holiday Show",
+      "venue": "",
+      "city": "Washburn",
+      "area": "Bayfield County",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-19",
+      "last_url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=9901",
       "predicted_next": "2027-12-19",
       "owner_decision": ""
     },
