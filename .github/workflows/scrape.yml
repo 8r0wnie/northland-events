@@ -48,21 +48,33 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           # moderation/*.csv is owner-written (admin page); CI never commits it.
           # sources/sources.yaml changes only when a potential source auto-promotes.
-          git add site/data/events.json site/data/review_queue.json site/data/decisions.csv \
-                  site/data/event_history.json site/data/recurring_events.json \
-                  site/data/scrape_stats_history.json site/data/sources.json \
-                  site/data/category_learning.json \
-                  scraper/output/last_run.json scraper/output/source_cache.json \
-                  scraper/output/source_history.json sources/sources.yaml
+          DATA="site/data/events.json site/data/review_queue.json site/data/decisions.csv
+                site/data/event_history.json site/data/recurring_events.json
+                site/data/scrape_stats_history.json site/data/sources.json
+                site/data/category_learning.json
+                scraper/output/last_run.json scraper/output/source_cache.json
+                scraper/output/source_history.json"
+          git add $DATA sources/sources.yaml
           git diff --staged --quiet && { echo "no changes"; exit 0; }
-          git commit -m "data: refresh events $(date -u +%Y-%m-%d)"
-          # another push (a manual commit, or the review-queue edit) may have
-          # landed while this run was scraping — rebase our data commit on top
+          MSG="data: refresh events $(date -u +%Y-%m-%d)"
+          git commit -m "$MSG"
+          # keep this run's output to re-apply if the push is rejected
+          SAVE="$RUNNER_TEMP/scrape-out"; mkdir -p "$SAVE"; cp --parents $DATA "$SAVE"
+          # Another push (a code change, an admin-page decision, or another
+          # scrape run) may have landed while this run was scraping. Never merge
+          # generated JSON hunk by hunk: on 2026-12-05 a rebase with -X ours mixed
+          # two runs' events.json line by line. Start again from origin/main and
+          # put this run's files back whole. Owner-written files (sources.yaml
+          # from the admin page, moderation/) keep origin's copy; an
+          # auto-promotion this run made is simply redone on the next run.
           for attempt in 1 2 3 4 5; do
             git push && exit 0
-            echo "push $attempt rejected — rebasing on origin/main"
-            # in a rebase "ours" = origin: if an admin-page commit (tier change,
-            # decision) touched the same lines while we scraped, the owner wins
-            git pull --rebase --autostash --strategy-option=ours origin main
+            echo "push $attempt rejected — re-applying this run's data on origin/main"
+            git fetch origin main
+            git reset --hard origin/main
+            cp -r "$SAVE"/. .
+            git add $DATA
+            git diff --staged --quiet && { echo "nothing new after re-apply"; exit 0; }
+            git commit -m "$MSG"
           done
           echo "push failed after retries"; exit 1

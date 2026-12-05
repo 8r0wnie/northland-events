@@ -33,6 +33,12 @@ class Source:
                              # page); blank = derived (see effective_tier)
     autopromote: str = ""    # "yes" = a potential source that main.promote_sources may
                              # move to "source" once it produces events regularly
+    coverage: str = ""       # news sources: "local" = covers only the DMA (TV stations),
+                             # so a story naming no place is in `area`; blank = regional
+                             # (KAXE): an item must name a DMA town
+    inferred_ok: str = ""    # "yes" = owner opt-in (admin page, 2026-12-05): this
+                             # source's text-read events may publish alone when they
+                             # pass verify.inferred_quality_ok; tier must not be potential
 
     @property
     def target(self) -> str:
@@ -81,5 +87,7 @@ def load_sources(path: Path = REGISTRY_PATH) -> list[Source]:
             timefix=(row.get("timefix") or "").strip(),
             tier=(row.get("tier") or "").strip(),
             autopromote=(row.get("autopromote") or "").strip(),
+            coverage=(row.get("coverage") or "").strip(),
+            inferred_ok=str(row.get("inferred_ok") or "").strip().lower(),
         ))
     return out

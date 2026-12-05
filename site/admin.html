@@ -196,6 +196,7 @@
       <div><b>Trusted source</b>Publishes on its own. No extra check.</div>
       <div><b>Source</b>Needs a second, independent website listing the same event, or your approval.</div>
       <div><b>Potential source</b>Scraped, but every event comes to your review queue. It moves up to Source automatically after producing events on <span id="promote-rule">5 of its last 7</span> runs, unless you've set its tier yourself.</div>
+      <div><b>Text-read: publish</b>Only for sources whose events are read out of page or news text. Normally those always come to your review queue (or publish when a second website agrees). Switch this on for a prose source you've spot-checked, and its clean-looking events (a short name-like title, a town, a description) publish without review. Anything messier still comes to you. Never applies to a potential source.</div>
     </div>
 
     <details class="add">
@@ -338,6 +339,7 @@ async function loadSources() {
   S.sources = live.sources.map((s) => {
     const h = hist.get(s.id) || {};
     return { ...s, tier: deriveTier(s), tier_set: !!s.tier, autopromote: s.autopromote === "yes",
+             inferred_ok: String(s.inferred_ok || "").toLowerCase() === "yes" ? "yes" : "",
              runs: h.runs || [], last_events: h.last_events, last_queued: h.last_queued };
   });
   const statuses = [...new Set(S.sources.map((s) => s.status))].sort();
@@ -391,6 +393,7 @@ $("save").addEventListener("click", async () => {
         const s = S.sources.find((x) => x.id === c.id);
         if (c.tier) { s.tier = c.tier; s.tier_set = true; s.autopromote = false; }
         if (c.status) s.status = c.status;
+        if (c.inferred_ok !== undefined) s.inferred_ok = c.inferred_ok;
       }
       done.push(`${changes.length} source change${changes.length === 1 ? "" : "s"}`); P.sources.clear();
     }
@@ -766,7 +769,10 @@ function renderSources() {
       <td><a href="${esc(link)}" target="_blank" rel="noopener">${esc(s.name)}</a><div class="small">${esc(s.category)} · ${esc(s.platform || "auto")}${s.refresh === "local" ? " · refresh: local" : ""}</div></td>
       <td>${esc(s.area)}<div class="small">${esc(s.state)}</div></td>
       <td><select data-f="tier">${["trusted", "source", "potential"].map((x) => `<option value="${x}" ${x === t ? "selected" : ""}>${TIER_LABEL[x]}</option>`).join("")}</select>
-        <div class="small">${s.autopromote && t === "potential" ? "auto-promotes" : s.tier_set ? "set by you" : "default"}</div></td>
+        <div class="small">${s.autopromote && t === "potential" ? "auto-promotes" : s.tier_set ? "set by you" : "default"}</div>
+        ${/(^|,)posts(,|$)/.test(s.platform || "") ? `<select data-f="inferred_ok" title="Events this source's text reader finds. Publish = clean-looking ones go live without review (never for a potential source).">
+          <option value="" ${srcVal(s, "inferred_ok") ? "" : "selected"}>Text-read: review</option>
+          <option value="yes" ${srcVal(s, "inferred_ok") ? "selected" : ""}>Text-read: publish</option></select>` : ""}</td>
       <td><select data-f="status">${STATUS_OPTS.map((x) => `<option ${x === st ? "selected" : ""}>${x}</option>`).join("")}</select></td>
       <td>${s.last_events ?? "—"} events<div class="small">${s.last_queued || 0} in review</div></td>
       <td class="dots">${dots || '<span class="small">no runs yet</span>'}</td>

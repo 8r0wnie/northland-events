@@ -18,7 +18,9 @@
 //   GET  /api/annual                     -> annual-series decisions
 //   POST /api/annual      {items:[...]}  -> upsert {key, decision: confirm|reject|"", title}
 //   GET  /api/sources                    -> sources.yaml entries (fresh from the repo)
-//   POST /api/sources     {changes:[{id, tier?, status?}]}
+//   POST /api/sources     {changes:[{id, tier?, status?, inferred_ok?: "yes"|""}]}
+//        inferred_ok = owner opt-in: publish this prose source's clean text-read
+//        events without review (verify._opt_in_confirms, 2026-12-05)
 //   POST /api/sources/add {name, url, events_url?, area, state, category}
 //   POST /api/rescrape                   -> dispatch the scrape workflow now
 //   GET  /api/runs                       -> latest scrape workflow runs
@@ -61,7 +63,7 @@ const STATUSES = new Set(["active", "paused", "todo", "no-calendar", "blocked", 
                           "dead", "duplicate", "closed"]);
 const CATEGORIES = new Set(["gov", "chamber", "tourism", "venue", "news", "social", "aggregator"]);
 const FIELD_ORDER = ["id", "name", "url", "events_url", "category", "state", "area", "platform",
-                     "status", "tier", "autopromote", "trust", "refresh", "relay_hosts", "timefix", "notes"];
+                     "status", "tier", "autopromote", "coverage", "inferred_ok", "trust", "refresh", "relay_hosts", "timefix", "notes"];
 
 export default {
   async fetch(request, env) {
@@ -317,6 +319,7 @@ async function changeSources(env, payload) {
     if (!c || !/^[A-Za-z0-9_-]+$/.test(c.id || "")) throw httpError("bad source id", 400);
     if (c.tier !== undefined && !TIERS.has(c.tier)) throw httpError(`bad tier: ${c.tier}`, 400);
     if (c.status !== undefined && !STATUSES.has(c.status)) throw httpError(`bad status: ${c.status}`, 400);
+    if (c.inferred_ok !== undefined && !["", "yes"].includes(c.inferred_ok)) throw httpError(`bad inferred_ok: ${c.inferred_ok}`, 400);
   }
   const res = await updateFile(env, SOURCES, (text) => {
     let out = text;
@@ -325,6 +328,7 @@ async function changeSources(env, payload) {
       // a manual tier choice is final: switch off auto-promotion for it
       if (c.tier !== undefined) { f.tier = c.tier; f.autopromote = ""; }
       if (c.status !== undefined) f.status = c.status;
+      if (c.inferred_ok !== undefined) f.inferred_ok = c.inferred_ok;
       out = setFields(out, c.id, f);
     }
     return out;

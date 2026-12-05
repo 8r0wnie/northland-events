@@ -251,12 +251,22 @@ in adapters.
   structured data, so `MergedEvent.inferred_sources` tracks sources whose
   only contribution to a cluster was inferred.
 - **Confirmed (published):** a trusted source whose contribution was not
-  inferred, or 2+ distinct *websites* among trusted/source tiers. Two registry entries on one domain,
+  inferred, an **opted-in prose source** (below), or 2+ distinct *websites*
+  among trusted/source tiers. Two registry entries on one domain,
   such as a fair page and a festival page on hurleywi.com, count as one
   witness (`verify._site`).
 - **Held:** everything else, with a reason shown on the admin page: "potential
   source", "read from page text", or "single source, not yet corroborated". Written to `review_queue.json` and a blank row added to
   `moderation/decisions.csv`, keyed by fingerprint.
+- **Prose opt-in (owner decision 2026-12-05, Rule 11 exception).** The owner
+  can set a `posts` source to "Text-read: publish" on `/admin`
+  (`inferred_ok: "yes"` in `sources.yaml`). Its text-read events then publish
+  alone, but only if the source isn't *potential* and the event passes
+  `verify.inferred_quality_ok`: a capitalized title of 4–80 characters and at
+  most 12 words that doesn't read like a sentence (no is/are/will/returns
+  to/it's/you…), a town, and a description of 20+ characters. Everything else
+  still queues. `last_run.json` → `verification.text_only` counts published
+  events that rest on page text alone.
 - `decision=approve` → published with `verification: "reviewed"`;
   `reject` → dropped permanently; blank → stays queued.
 

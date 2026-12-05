@@ -139,6 +139,90 @@ def test_gcal_ids():
         "grandmarais.city_abc%40group.calendar.google.com"
 
 
+# ── TV news sites (WDIO, Northern News Now, FOX21), 2026-12-05 ──────────────
+NEWS_REF = date(2026, 12, 4)   # a Friday
+
+
+def news_src(sid="wdio-community-events"):
+    from registry import Source
+    return Source(id=sid, name=sid, url="https://www.wdio.com", events_url="", category="news",
+                  state="MN", area="Duluth", platform="posts", status="active", coverage="local")
+
+
+def test_wdio_community_page_ranges_and_week_headings():
+    from adapters.posts import _from_page
+    html = ("<p>Sunday, December 6 – Saturday, December 12</p>"
+            "<p>Friday, December 4 – Saturday, December 5 – Lights in the Pines, a drive through light "
+            "exhibit at the Itasca County Fairgrounds continues Fridays and Saturdays.</p>"
+            "<p>Sunday, December 6 – Chanukah at the Miller Hill Mall from 4:00 – 6:00 p.m. "
+            "Celebrate Chanukah with music and a menorah lighting.</p>"
+            "<p>Saturday, December 5 – The Friends of the Center Alliance Ltd. will be hosting an "
+            "annual Holiday Bazaar.</p>")
+    evs = _from_page(news_src(), html, "https://www.wdio.com/community-events/", NEWS_REF)
+    got = [(e.title, e.start.date().isoformat(), e.end.date().isoformat() if e.end else None,
+            (e.start.hour, e.start.minute)) for e in evs]
+    assert ("Lights in the Pines", "2026-12-04", "2026-12-05", (0, 0)) in got, got
+    assert ("Chanukah at the Miller Hill Mall", "2026-12-06", None, (16, 0)) in got, got
+    assert not any(t in ("Saturday", "Sunday") for t, *_ in got), got     # week headings
+    assert not any(t.endswith("Ltd") for t, *_ in got), got
+
+
+def test_news_titles_rejected():
+    for bad in ("and again at 7 p.m", "Saturday", "Now through", "It's",
+                "City by City: Hermantown, Superior"):
+        assert not _title_ok(bad), bad
+    from adapters.posts import _NEG_TEXT
+    assert _NEG_TEXT.search("WSAW reported that her next court appearance is on Dec. 10.")
+    assert _NEG_TEXT.search("The broadcast will air at 7 p.m. Saturday, Dec. 5")
+    assert not _NEG_TEXT.search("Birkie time trial, Saturday, Jan. 9")
+
+
+def test_news_datelines_and_segment_prefixes():
+    from adapters.posts import news_dateline, _mk_event
+    assert news_dateline("DULUTH, Minn. (Northern News Now) - The Hmong community will") == ("Duluth", True)
+    assert news_dateline("SUPERIOR, Wis. (KQDS-TV) -- Students at UWS") == ("Superior", True)
+    assert news_dateline("WASHINGTON (Gray DC) - The Good Side Holiday Special") == ("Washington", False)
+    assert news_dateline("The celebration is Saturday, December 5") is None
+    e = _mk_event(news_src(), 'Coffee Conversation: Lake Superior Zoo bringing holiday fun',
+                  date(2026, 12, 5), None, "", "https://x")
+    assert e.title == "Lake Superior Zoo bringing holiday fun", e.title
+
+
+def test_news_town_filter():
+    from adapters.posts import PostsAdapter
+    from models import Event
+    from datetime import datetime
+    def ev(title, desc):
+        return Event(source_id="x", title=title, start=datetime(2026, 12, 9), description=desc, inferred=True)
+    r = PostsAdapter()._finish(news_src(), [
+        ev("Zoo Trivia Night returns at the Lake Superior Zoo", "Wednesday, December 9 – Zoo Trivia Night"),
+        ev("Hmong New Year", "The celebration is Saturday at First United Methodist Church."),
+        ev("Family forest day", "Family forest day at the Sanford Center in Bemidji."),
+        ev("Old-Fashioned Christmas", "Old-Fashioned Christmas at Fairlawn Mansion in Superior.")], 1)
+    got = {e.title: e.city for e in r.events}
+    assert got == {"Zoo Trivia Night returns at the Lake Superior Zoo": "Duluth",   # not the city of Superior
+                   "Hmong New Year": "Duluth",                                      # no place named: home area
+                   "Old-Fashioned Christmas": "Superior"}, got
+    # regional media (KAXE, coverage blank) must name the town: Bemidji's
+    # spaghetti feed with no "in <Town>" is not assumed to be in Grand Rapids
+    from registry import Source
+    kaxe = Source(id="kaxe", name="kaxe", url="https://www.kaxe.org", events_url="", category="news",
+                  state="MN", area="Grand Rapids", platform="posts", status="active")
+    r = PostsAdapter()._finish(kaxe, [ev("Bemidji Jr. ROTC Battalion spaghetti feed", "5 p.m. at the armory.")], 1)
+    assert r.events == [], r.events
+
+
+def test_news_feed_urls_and_article_body():
+    from adapters.posts import _is_feed_url, _article_html, _html_text
+    assert _is_feed_url("https://www.fox21online.com/search/?f=rss&t=article&c%5B%5D=news/local*&l=50")
+    assert _is_feed_url("https://www.northernnewsnow.com/arc/outboundfeeds/rss/?outputType=xml&size=50")
+    page = ("<html><body><nav>Duluth Superior Hibbing Cloquet</nav><article><div class='entry-content'>"
+            + "<p>The celebration is Saturday, December 5, from 9 a.m. to 1:30 p.m.</p>" * 5
+            + "</div></article><footer>WDIO-DT FCC Public Inspection File</footer></body></html>")
+    body = _html_text(_article_html(page))
+    assert "December 5" in body and "Hibbing" not in body and "FCC" not in body, body
+
+
 if __name__ == "__main__":
     failed = 0
     for name, fn in sorted(globals().items()):

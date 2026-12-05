@@ -54,10 +54,12 @@ _MONTH_NUM = {m: i for i, m in enumerate(
 _WD = r"(?P<wd>mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)(?:day|nesday|rsday|urday|sday)?\.?,?\s+"
 _ORD = r"(?:st|nd|rd|th)?"
 _SEP = r"\s*(?:-|–|—|to|through|thru|&|and)\s*"
+# the second end of "Friday, December 4 – Saturday, December 5" (WDIO)
+_WD2 = r"(?:mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)(?:day|nesday|rsday|urday|sday)?\.?,?\s+"
 
 DATE_RE = re.compile(
     rf"(?:{_WD})?{_MON.format(n='mon')}\s+(?P<d1>\d{{1,2}}){_ORD}\b"
-    rf"(?:{_SEP}(?:{_MON.format(n='mon2')}\s+)?(?P<d2>\d{{1,2}}){_ORD}\b)?"
+    rf"(?:{_SEP}(?:{_WD2})?(?:{_MON.format(n='mon2')}\s+)?(?P<d2>\d{{1,2}}){_ORD}\b)?"
     rf"(?:,?\s+(?P<year>20\d\d))?",
     re.I,
 )
@@ -69,7 +71,7 @@ TIME_RE = re.compile(r"\b(?P<h>1[0-2]|0?[1-9])(?::(?P<mi>[0-5]\d))?"
                      r"(?:\s*(?P<ap>a\.?\s?m\.?|p\.?\s?m\.?)|(?P<ap2>[ap])(?![a-z]))", re.I)
 # sentence ends, but not abbreviations common in venue names ("Bayfield St.")
 _SENT_END = re.compile(r"(?<=[a-z0-9)])(?<!\bSt)(?<!\bMt)(?<!\bDr)(?<!\bAve)(?<!\bRd)"
-                       r"(?<!\bNo)(?<!\bCo)(?<!\bJr)(?<!\bSr)[.!?](?:\s|$)")
+                       r"(?<!\bNo)(?<!\bCo)(?<!\bJr)(?<!\bSr)(?<!\bLtd)(?<!\bInc)[.!?](?:\s|$)")
 
 # a date preceded by one of these is a publication/deadline date, not an event
 _NEG_BEFORE = re.compile(
@@ -82,7 +84,10 @@ _NEG_TEXT = re.compile(
     r"\b(agenda|minutes|meeting packet|closed for|office (?:will be )?closed|"
     r"holiday hours|bid|rfp|request for proposals?|ordinance|resolution|"
     r"public notice|legal notice|job|position|hiring|employment|tax|assessment|"
-    r"copyright|all rights reserved|privacy policy)\b", re.I)
+    r"copyright|all rights reserved|privacy policy|"
+    r"court appearance|court hearing|hearing date|sentenc\w*|arraign\w*|jury trial|"
+    r"stand trial|trial date|(?:was|were|is|been) charged|"                 # news: court dates
+    r"broadcast will air|will air|tune in)\b", re.I)
 _SIGNAL = re.compile(
     r"\b(event|festival|fest|fair|concert|celebrat\w*|parade|market|open house|"
     r"show|tournament|race|5k|10k|run|walk|ride|dance|party|fundraiser|benefit|"
@@ -100,7 +105,8 @@ _GENERIC_TITLES = re.compile(
     r"begins?|ends?|starts?|time|times|dates?|when|where|location|cost|price|"
     r"admission|contact|info|information|description|summary|amenities|hours)"
     r"|(?:(?:upcoming )?events? (?:in|for|during) )?" + _MONTH_WORD + r"(?: \d{1,2})?,? ?(?:\d{4})?"
-    r"|(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*,? .{0,25}"
+    r"|(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*(?:,? .{0,25})?"
+    r"|now(?: through| until| thru)?"
     r"|\d{1,2}(?:/\d{1,2})?(?:/\d{2,4})?)$", re.I)
 # calendar-grid / widget chrome that carries dates but no event
 _GRID_NOISE = re.compile(r"\b(no events|nothing scheduled|there are no|previous month|"
@@ -262,7 +268,9 @@ _MC_ISSUE = re.compile(
 def _is_feed_url(url: str) -> bool:
     low = url.lower()
     return ("campaign-archive.com/feed" in low or low.split("?")[0].endswith((".rss", ".xml", "/feed", "/feed/"))
-            or "format=rss" in low)
+            or "format=rss" in low
+            or "f=rss" in low                 # BLOX/TownNews search feeds (FOX21)
+            or "/outboundfeeds/" in low)      # Arc XP feeds (Northern News Now)
 
 
 def newsletter_feeds(html: str, follow: bool = True) -> list[str]:
@@ -383,6 +391,43 @@ def _follow_links(url: str, html: str) -> list[str]:
 
 # ── event extraction ─────────────────────────────────────────────────────────
 
+MAX_ARTICLES = 40          # full-article fetches per feed per run
+SHORT_BODY = 800           # a feed item shorter than this is an excerpt
+ARTICLE_MAX_AGE_DAYS = 21  # older news items aren't worth a fetch
+# where the story itself sits on station sites (WordPress, Arc XP, BLOX)
+_ARTICLE_SEL = ("[itemprop=articleBody]", ".article-body", ".asset-content", ".entry-content",
+                "article .content", "article", "main")
+
+
+def _article_html(page: str) -> str:
+    """The story's own markup, without site chrome (footers name every town)."""
+    tree = HTMLParser(page or "")
+    for sel in _ARTICLE_SEL:
+        nodes = [n for n in tree.css(sel) if len(n.text(strip=True)) > 200]
+        if nodes:
+            return max(nodes, key=lambda n: len(n.text(strip=True))).html or ""
+    return page or ""
+
+
+def _expand_excerpts(items: list[dict], today: date) -> None:
+    """News feeds (WDIO, FOX21, Northern News Now) carry a 200-character
+    teaser; the date and place are in the story. Fetch recent excerpt-only
+    items' pages (capped, crawl delay applies) and read those instead."""
+    fetched = 0
+    for it in items:
+        if fetched >= MAX_ARTICLES:
+            break
+        pub = it.get("published")
+        if pub and pub.date() < today - timedelta(days=ARTICLE_MAX_AGE_DAYS):
+            continue
+        if len(_html_text(it["html"])) >= SHORT_BODY or not it["url"].startswith("http"):
+            continue
+        page = fetch.get_text(it["url"])
+        fetched += 1
+        if page:
+            it["html"] = _article_html(page)
+
+
 def _html_text(html: str) -> str:
     tree = HTMLParser(html or "")
     for sel in ("script", "style", "noscript"):
@@ -468,6 +513,9 @@ def _title_from_line(text: str, ds: int, de: int, prev_end: int = 0) -> str:
     order = (after, before) if (after_sep or not before) else (before, after)
     for cand in order:
         cand = re.sub(r"^(?:(?:on|at|from|for|join us|the)\s+)+", "", cand, flags=re.I).strip()
+        # "Chanukah at the Miller Hill Mall from 4:00" (the range was split off)
+        cand = re.sub(r"\s+(?:from|at|@|starting at)\s+\d{1,2}(?::\d\d)?\s*(?:[ap]\.?\s?m\.?)?$", "",
+                      cand, flags=re.I)
         if 4 <= len(cand) <= 90 and re.search(r"[a-z]", cand, re.I) and not _JUNK_TITLE.search(cand):
             return cand[:90]
     return ""
@@ -482,7 +530,7 @@ _CHROME_TITLE = re.compile(r"follow us|up-to-date|for more (?:info|information)|
                            r"sign up|newsletter|subscribe|cookies?|privacy", re.I)
 
 
-_ROUNDUP_TITLE = re.compile(r"^(?:what[’']?s (?:happening|tappening|on|new|up)|"
+_ROUNDUP_TITLE = re.compile(r"^(?:what[’']?s (?:happening|tappening|on|new|up)|city by city|"
                             r"(?:this|next) (?:week|month|weekend)\b|"
                             r"(?:weekly|monthly) (?:roundup|update|events)|events? roundup)", re.I)
 _SENTENCE_VERB = re.compile(r"\b(?:is|are|was|were|will|can|may|should|must|available|"
@@ -492,6 +540,10 @@ _SENTENCE_VERB = re.compile(r"\b(?:is|are|was|were|will|can|may|should|must|avai
 def _title_ok(title: str) -> bool:
     if not title or len(title) < 4 or _GENERIC_TITLES.match(title) or _JUNK_TITLE.search(title):
         return False
+    if re.match(r"(?:and|or|but|again|also|then)\b", title, re.I):
+        return False  # "and again at 7 p.m": the tail of a sentence
+    if not re.search(r"[A-Za-z]{3,}", title):
+        return False  # "It's"
     if _CHROME_TITLE.search(title) or _ROUNDUP_TITLE.match(title):
         return False
     words = title.split()
@@ -505,19 +557,62 @@ def _title_ok(title: str) -> bool:
 def _time_slice(text: str, prev_end: int, ds: int, de: int) -> str:
     """The bit of a multi-event block that holds *this* event's time:
     a time right after the date ("Mon, 12 Oct 2026 4:30pm"), else the first
-    time within 40 chars after it ("Oct 25 - Parade, 5 pm"), else the last
-    time between the previous event and this date ("4:30p Council Mon, 12 Oct")."""
+    time within 40 chars after it ("Oct 25 - Parade, 5 pm"), else a range
+    within 160 chars and before the next date ("Dec 6 – Chanukah at the Miller
+    Hill Mall from 4:00 – 6:00 p.m."), else the last time between the previous
+    event and this date ("4:30p Council Mon, 12 Oct")."""
     after = text[de:min(len(text), de + 40)]
     m = TIME_RE.search(after)
     if m:
         return after[m.start():m.end()]
+    longer = text[de:min(len(text), de + 160)]
+    nxt = DATE_RE.search(longer)
+    longer = longer[:nxt.start()] if nxt else longer
+    r = _RANGE_RE.search(longer)
+    if r:
+        return longer[r.start():r.end()]
     before = list(TIME_RE.finditer(text[prev_end:ds]))
     return before[-1].group(0) if before else ""
 
 
+# TV morning-show segment names that head a story's title (FOX21, WDIO)
+_SEGMENT_PREFIX = re.compile(r"^(?:coffee conversation|what[’']?s brewing|the lift|good morning northland|"
+                             r"northern life|midweek moment|weekend wrap)\s*[:|–—-]\s*", re.I)
+# a wire dateline opening a story: "DULUTH, Minn. (Northern News Now) -",
+# "WASHINGTON (Gray DC) -", "SUPERIOR, Wis. (KQDS-TV) --"
+_DATELINE = re.compile(r"\b([A-Z][A-Z.'’ -]{2,30}?)(?:,\s*[A-Z][a-z]{1,5}\.?)?\s*\([^)]{2,40}\)\s*[-–—]{1,2}")
+
+
+def _dma_patterns() -> tuple[re.Pattern, re.Pattern]:
+    """(\"in <Town>\", bare <Town>) for every DMA town; built once."""
+    global _DMA_CACHE
+    if _DMA_CACHE is None:
+        from adapters.exploremn import DMA_TOWNS
+        from adapters.evvnt import _TOWN_STATE
+        towns = sorted(set(DMA_TOWNS) | set(_TOWN_STATE), key=len, reverse=True)
+        names = "|".join(re.escape(t) for t in towns)
+        # (?!-): "chili cook-off" is not the town of Cook; "Lake Superior Zoo"
+        # and "Lake Superior College" are in Duluth, not the city of Superior
+        _DMA_CACHE = (re.compile(r"\bin\s+(" + names + r")\b(?!-)", re.I),
+                      re.compile(r"(?<!lake )\b(" + names + r")\b(?!-)", re.I))
+    return _DMA_CACHE
+
+
+_DMA_CACHE = None
+
+
+def news_dateline(text: str) -> tuple[str, bool] | None:
+    """(Town, is_dma) for a story's opening dateline, or None if it has none."""
+    m = _DATELINE.search(text[:400])
+    if not m:
+        return None
+    town = m.group(1).strip(" .-").title()
+    return town, bool(_dma_patterns()[1].fullmatch(town))
+
+
 def _mk_event(source: Source, title: str, start: date, end: date | None,
               text: str, url: str, time_text: str | None = None) -> Event | None:
-    title = clean_text(title)
+    title = _SEGMENT_PREFIX.sub("", clean_text(title))
     if not _title_ok(title):
         return None
     t = find_time(text if time_text is None else time_text)
@@ -537,6 +632,19 @@ def _from_post(source: Source, post: dict, today: date) -> list[Event]:
     text = _html_text(post["html"])
     if not title or _NEG_TEXT.search(title):
         return []
+    if source.category == "news":
+        line = news_dateline(text)
+        if line and not line[1]:
+            return []      # "WASHINGTON (Gray DC) -": a wire story from elsewhere
+        if line:
+            evs = _from_post_inner(source, post, title, text, today)
+            for e in evs:
+                e.city = line[0]
+            return evs
+    return _from_post_inner(source, post, title, text, today)
+
+
+def _from_post_inner(source: Source, post: dict, title: str, text: str, today: date) -> list[Event]:
     pub = post.get("published")
     ref = pub.date() if pub else today
     dates = find_dates(text, ref)
@@ -617,6 +725,22 @@ def _from_page(source: Source, html: str, url: str, today: date) -> list[Event]:
     return events
 
 
+_NOT_PLACES = re.compile(r"^(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|mon|tue|wed|thu|"
+                         r"fri|sat|sun|the|a|an|this|that|addition|honor|memory|person|"
+                         r"order|support|partnership|celebration|town)", re.I)
+
+
+def _names_elsewhere(text: str, dma: re.Pattern) -> bool:
+    """Does "in <Place>" name somewhere outside the DMA? ("at the Sanford
+    Center in Bemidji" -> True; "in December", "in honor of" -> False)"""
+    for m in re.finditer(r"\bin ([A-Z][a-z]+(?: [A-Z][a-z]+)?)\b", text):
+        place = m.group(1)
+        if _NOT_PLACES.match(place) or dma.fullmatch(place):
+            continue
+        return True
+    return False
+
+
 class PostsAdapter:
     name = "posts"
 
@@ -632,6 +756,8 @@ class PostsAdapter:
                 return AdapterResult(self.name, detail="feed unreachable")
             found = []
             items = _parse_feed(xml)
+            if source.category == "news":
+                _expand_excerpts(items, today)
             for p in items:
                 found += _from_post(source, p, today)
             return self._finish(source, found, len(items))
@@ -675,13 +801,8 @@ class PostsAdapter:
             # Regional media (KAXE's "Events Up North") cover far beyond the
             # DMA (Bemidji, Brainerd). Keep an item only when it names a DMA
             # town, and use that town as the event's city.
-            from adapters.exploremn import DMA_TOWNS
             from adapters.evvnt import _TOWN_STATE
-            towns = sorted(set(DMA_TOWNS) | set(_TOWN_STATE), key=len, reverse=True)
-            names = "|".join(re.escape(t) for t in towns)
-            # (?!-): "chili cook-off" is not the town of Cook
-            in_town = re.compile(r"\bin\s+(" + names + r")\b(?!-)", re.I)
-            title_pat = re.compile(r"\b(" + names + r")\b(?!-)", re.I)
+            in_town, title_pat = _dma_patterns()
             kept = []
             for e in found:
                 # the item's own "... at Venue in Town" (first 160 chars) beats a
@@ -690,10 +811,17 @@ class PostsAdapter:
                 if named and not title_pat.fullmatch(named.group(1)):
                     continue   # "Family forest day in Bemidji": says where, and it's not here
                 m = in_town.search(e.description[:160]) or title_pat.search(e.title)
+                if not m and e.city and title_pat.fullmatch(e.city):
+                    m = title_pat.fullmatch(e.city)      # the story's own dateline (DULUTH, Minn.)
                 if m:
                     e.city = m.group(1).title()
                     e.state = _TOWN_STATE.get(m.group(1).lower(), "MN")
                     e.area = e.city
+                    kept.append(e)
+                elif source.coverage == "local" and not _names_elsewhere(e.description[:160], title_pat):
+                    # a local station's story that names no place at all ("at
+                    # First United Methodist Church"): the station's home area.
+                    # Regional media (KAXE) must name the town.
                     kept.append(e)
             found = kept
         # de-dup on (title, day); keep the richest copy

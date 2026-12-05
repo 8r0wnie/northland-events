@@ -82,6 +82,10 @@ findings go in that entry's `notes:` field, not in docs.
 11. **Inferred events are reviewed.** Events the `posts` adapter reads out of
     prose carry `inferred: true`. A lone inferred event goes to the review
     queue. Independence is counted by website, not registry entry.
+    **Exception, owner decision 2026-12-05:** a prose source the owner sets to
+    "Text-read: publish" on `/admin` (`inferred_ok: "yes"`) publishes its own
+    text-read events alone if it isn't *potential* and the event passes
+    `verify.inferred_quality_ok`. Only the owner sets `inferred_ok`; never in code.
 12. **Community reports change nothing until the owner resolves them.**
     Public reports go to the private KV inbox. Only owner verdicts
     (`moderation/corrections.csv`) change events or teach the categorizer.
@@ -235,6 +239,12 @@ The exception is a few `midnight` events that really start at 12 AM.
   check after adding one.
 - `posts` events are heuristic. Expect some noise in the review queue, and
   add regression cases when you fix one.
+- **TV news sources** (WDIO community page + WDIO, Northern News Now, FOX21
+  feeds, added 2026-12-05) are mostly there to corroborate. Each run fetches
+  up to ~40 recent articles per feed.
+- **CI push race, fixed 2026-12-05:** two scrape runs finishing close together
+  used to rebase with `-X ours` and mix their `events.json` line by line. The
+  retry now re-applies the run's files whole (`docs/DEPLOY.md` §2).
 - `allevents` listings have a date but no time, so those events are all-day.
 - Explore Minnesota answers one search call per page load. The adapter makes
   exactly one call per run. Don't loop it.

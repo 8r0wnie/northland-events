@@ -100,6 +100,29 @@ def test_annual_decisions():
     assert not v["likely"] and not v["confirmed"] and len(v["rejected"]) == 1
 
 
+def test_prose_opt_in():
+    # owner decision 2026-12-05: an opted-in prose source publishes its own
+    # clean-looking text-read events alone; everything else still queues
+    def prose(title="Holiday Bake Sale", desc="Holiday Bake Sale at the Gary New Duluth Rec Center."):
+        return Event(source_id="p", title=title, start=datetime(2026, 12, 12), city="Duluth",
+                     description=desc, inferred=True)
+    def opted(tier="trusted", ok="yes"):
+        s = src("p", tier=tier)
+        s.inferred_ok = ok
+        return s
+    assert verdict([prose()], [opted()])[0] == "confirmed"
+    assert verdict([prose()], [opted(tier="source")])[0] == "confirmed"
+    assert verdict([prose()], [opted(ok="")]) == ("needs-review", "read from page text")
+    assert verdict([prose()], [opted(tier="potential")])[0] == "needs-review"
+    # the quality gate: sentences, fragments and bare titles stay queued
+    for bad in ("It’s an Old-Fashioned Christmas at Fairlawn Mansion",
+                "annual Caring For The Kids Community Christmas Extravaganza",
+                "Treasures at Trinity returns to Trinity Lutheran Church",
+                "The broadcast will air at 7 p.m."):
+        assert verdict([prose(title=bad)], [opted()])[0] == "needs-review", bad
+    assert verdict([prose(desc="")], [opted()])[0] == "needs-review"
+
+
 if __name__ == "__main__":
     failed = 0
     for name, fn in sorted(globals().items()):

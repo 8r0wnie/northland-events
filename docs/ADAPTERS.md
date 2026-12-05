@@ -341,7 +341,26 @@ It rejects publication or deadline dates ("posted / due / by / until ..."),
 agenda, minutes and closure text, calendar-grid chrome ("no events",
 "Events in October 2026"), time-only titles, roundup titles ("What's
 Tappening"), social or newsletter boilerplate, and sentence-like prose
-titles. **Every event it emits has `inferred: true`, so a lone inferred event
+titles, titles that are only a weekday or "Now through", and sentence tails
+("and again at 7 p.m").
+
+**News sources** (`category: news`), added for the TV stations 2026-12-05:
+- Feed URLs it recognizes: `/feed/`, `.rss/.xml`, `format=rss`, BLOX `f=rss`,
+  Arc `/outboundfeeds/`.
+- Excerpt-only items (< 800 chars) younger than 21 days get their article page
+  fetched (`_expand_excerpts`, max 40 a run) and only the story body is read
+  (`_article_html`: articleBody/entry-content/article), not the footer.
+- A dateline outside the DMA ("WASHINGTON (Gray DC) -") drops the story; a
+  DMA dateline ("DULUTH, Minn. (KQDS-TV) --") sets the town.
+- Court dates, "will air" broadcasts and show-segment prefixes ("Coffee
+  Conversation:") are filtered; "Lake Superior Zoo/College" is not the city of
+  Superior.
+- Town: an item must name a DMA town, unless the source is `coverage: local`
+  (a station), where a story naming no place gets `area` and "in <elsewhere>"
+  still drops it.
+- Ranges with a weekday on both ends ("Friday, December 4 – Saturday,
+  December 5") and time ranges up to 160 chars after the date ("from 4:00 –
+  6:00 p.m.") are read. **Every event it emits has `inferred: true`, so a lone inferred event
 goes to the review queue** (`docs/ARCHITECTURE.md`). Tune it with the test
 strings in its module docstring before relying on a new site.
 

@@ -140,6 +140,37 @@ def _tier(sources: dict[str, Source], sid: str) -> str:
     return src.effective_tier if src else "potential"
 
 
+_PROSE_TITLE = re.compile(r"\b(?:is|are|was|were|will|has|have|returns? to|you|your|we|our|"
+                          r"it[’']s|there)\b", re.I)
+
+
+def inferred_quality_ok(e: Event) -> bool:
+    """Can a text-read event from an opted-in source publish without review?
+    Only when it reads like a calendar entry: a short name-like title (not a
+    sentence), a town, and some description. Anything looser stays queued."""
+    title = (e.title or "").strip()
+    words = title.split()
+    return bool(
+        4 <= len(title) <= 80 and 1 <= len(words) <= 12
+        and title[:1].isupper()                     # "annual Caring For..." is a fragment
+        and not _PROSE_TITLE.search(title)          # "It's an Old-Fashioned Christmas at..."
+        and not title.endswith((".", ",", ":", "-"))
+        and e.city and e.start and len(e.description or "") >= 20
+    )
+
+
+def _opt_in_confirms(m: MergedEvent, sources: dict[str, Source]) -> bool:
+    """Owner decision 2026-12-05 (Rule 11 exception): a source the owner opted
+    in on /admin (`inferred_ok: "yes"`) publishes its own text-read events
+    alone, if its tier isn't potential and the event passes the quality gate."""
+    for sid in set(m.source_ids):
+        src = sources.get(sid)
+        if (src and src.inferred_ok == "yes" and sid in m.inferred_sources
+                and _tier(sources, sid) != "potential" and inferred_quality_ok(m.event)):
+            return True
+    return False
+
+
 def classify(m: MergedEvent, sources: dict[str, Source]) -> str:
     """'confirmed' | 'needs-review'.
 
@@ -148,10 +179,14 @@ def classify(m: MergedEvent, sources: dict[str, Source]) -> str:
       (two registry entries on one domain - a fair page and a festival page on
       hurleywi.com - are one witness, not two);
     - *potential* sources never confirm and never count as a witness.
-    Text-inferred contributions (posts adapter) can witness but never confirm alone.
+    Text-inferred contributions (posts adapter) can witness but never confirm
+    alone, unless the owner opted the source in (`inferred_ok`, see
+    _opt_in_confirms) and the event passes `inferred_quality_ok`.
     """
     distinct = set(m.source_ids)
     if any(_tier(sources, sid) == "trusted" and sid not in m.inferred_sources for sid in distinct):
+        return "confirmed"
+    if _opt_in_confirms(m, sources):
         return "confirmed"
     witnesses = {_site(sources[sid].url) if sources.get(sid) else sid
                  for sid in distinct if _tier(sources, sid) in ("trusted", "source")}

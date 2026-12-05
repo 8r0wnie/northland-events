@@ -23,6 +23,12 @@ Already configured in [.github/workflows/scrape.yml](../.github/workflows/scrape
   events → Run workflow** button
 - installs deps, runs `python main.py scrape`, commits the refreshed
   `site/data/events.json` back to `main`
+- if the push is rejected (another commit landed meanwhile), it resets to
+  `origin/main` and puts this run's generated files back whole, then retries.
+  It never merges generated JSON hunk by hunk: on 2026-12-05 a `rebase -X ours`
+  mixed two runs' `events.json` line by line. Owner-written files
+  (`sources.yaml`, `moderation/`) keep the remote copy; an auto-promotion is
+  redone on the next run.
 
 Nothing to configure — `GITHUB_TOKEN` is provided automatically and the workflow
 has `contents: write`.
@@ -178,7 +184,8 @@ The same Cloudflare Worker that serves `site/` runs `worker/index.js` for
 it to:
 - approve or reject queued events (`moderation/decisions.csv`),
 - confirm or reject suspected annual events (`moderation/annual_decisions.csv`),
-- change a source's tier or status, and add potential sources
+- change a source's tier or status, switch a prose source's text-read events
+  between review and publish (`inferred_ok`), and add potential sources
   (`sources/sources.yaml`),
 - start a scrape now (`workflow_dispatch` on `scrape.yml`),
 - resolve community reports and switch learned category rules off or on

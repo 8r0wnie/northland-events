@@ -203,7 +203,7 @@ def cmd_scrape(args) -> None:
     queue: list[dict] = []
     stats = {"confirmed": 0, "multi_source": 0, "trusted_single": 0,
              "reviewed_in": 0, "reviewed_out": 0, "queued": 0,
-             "corrected": 0, "hidden": 0, "learned_category": 0}
+             "corrected": 0, "hidden": 0, "learned_category": 0, "text_only": 0}
 
     for m in sorted(merged, key=lambda x: x.event.start):
         verdict = classify(m, all_sources)
@@ -225,6 +225,8 @@ def cmd_scrape(args) -> None:
             d["verification"] = "confirmed"
             stats["confirmed"] += 1
             stats["multi_source" if d["source_count"] >= 2 else "trusted_single"] += 1
+            if m.inferred_sources and set(m.source_ids) <= m.inferred_sources:
+                stats["text_only"] += 1     # read from page text only (opt-in or 2+ text sites)
             published.append(d)
             continue
 

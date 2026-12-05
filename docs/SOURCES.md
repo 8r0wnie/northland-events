@@ -26,6 +26,8 @@ from `scraper/`.
 | `trust` | legacy `high`/`low` override, used only when `tier` is blank |
 | `refresh` | `relay` = the site refuses GitHub's datacenter IPs; CI fetches it through the site's Cloudflare Worker (`docs/DEPLOY.md` §10). `local` = legacy owner-PC refresh, unused |
 | `relay_hosts` | extra hosts to relay for a `refresh: relay` source, comma list (e.g. its ticketing API) |
+| `coverage` | news sources only. `local` = a TV station that covers only the DMA, so a story naming no place gets `area`. Blank = regional media (KAXE): an item must name a DMA town |
+| `inferred_ok` | `yes` = the owner opted this prose source in on `/admin` ("Text-read: publish"): its clean text-read events publish without review (`docs/ARCHITECTURE.md`, Verification). Owner-only; never set it in code |
 | `timefix` | per-site time correction an adapter applies. `utc-wall` = the site publishes local time as if it were UTC (jsonld) |
 | `notes` | triage findings, dated (e.g. "Triaged 2026-09: …") |
 
@@ -71,6 +73,17 @@ What usually works, in order of preference:
 4. `posts`, which infers events from text. Those events go to review.
 
 ## Cross-cutting findings
+
+**TV news sites (2026-12-05).** WDIO, Northern News Now (KBJR/KDLH) and FOX21
+(KQDS) have no usable calendar: Northern News Now's Tockify calendar is empty
+and FOX21 has none. WDIO's prose "Community Events" page and all three local
+news feeds are read by `posts` as `category: news`, `coverage: local`, `tier:
+source`. Their main value is **corroboration**: a station story about an event
+another site lists is a second witness, and most of the review queue waits
+only for one. Feeds: WordPress `/category/local-news/feed/`, Arc XP
+`/arc/outboundfeeds/rss/?outputType=xml`, BLOX `/search/?f=rss&t=article&c[]=news/local*`.
+BLOX search also takes `q=` and `d1`/`d2` date ranges (an archive search);
+WordPress `?s=…&feed=rss2` ignored the query on WDIO.
 
 **Government (62):** all triaged in 2026-09. 18 dead URLs from the original
 appendix were corrected in `sources.yaml` (e.g. hibbingmn.gov, koochiching.gov,
