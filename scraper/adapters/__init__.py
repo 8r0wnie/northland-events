@@ -44,6 +44,7 @@ from .microdata import MicrodataAdapter
 from .simplecalendar import SimpleCalendarAdapter
 from .evvnt import EvvntAdapter
 from .agile import AgileAdapter
+from .visitduluth import VisitDuluthAdapter
 
 GENERIC: list[Adapter] = [
     TribeEventsAdapter(),      # one API call, unambiguous when present
@@ -98,6 +99,7 @@ BY_PLATFORM: dict[str, Adapter] = {
     "simplecalendar": SimpleCalendarAdapter(),
     "evvnt": EvvntAdapter(),
     "agile": AgileAdapter(),
+    "visitduluth": VisitDuluthAdapter(),
 }
 
 __all__ = ["Adapter", "AdapterResult", "GENERIC", "BY_PLATFORM"]

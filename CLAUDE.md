@@ -102,7 +102,7 @@ python main.py scrape                    # all status: active sources -> ../site
 python main.py refresh-local             # `refresh: local` sources -> cache only (owner's PC)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -145,7 +145,7 @@ Generic chain, in order (first with events wins): `tribe`, `weblink`,
 Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
-`squarespace`, `nps`, `evvnt`, `agile`, `posts`. Adapters that drive a headless browser, and
+`squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -211,7 +211,8 @@ The exception is a few `midnight` events that really start at 12 AM.
   - The iCal adapter ignored RRULE, so recurring meetings vanished.
   - The rest is seasonal.
 - **CI runtime:** ~151 active sources, several of them browser-driven, plus
-  posts link-following and one detail page per Simpleview event. A full
+  posts link-following, one detail page per Simpleview event, and ~165
+  Visit Duluth requests (~5 min, since 2026-12-05). A full
   local run took 21 minutes on 2026-10-11, and the CI timeout is 90 minutes.
   Check run times; if they get close to the limit, parallelize across
   domains.

@@ -283,6 +283,31 @@ public, no key.
   showtimes (owner decision 2026-10-12). Its WordPress calendar is empty.
 - Category `arts`. TBD dates are skipped.
 
+### `visitduluth` — Visit Duluth's theme API (one site)
+Visit Duluth dropped The Events Calendar around 2026-12-02 (its Tribe REST
+route now 404s) for a custom WordPress theme widget. There are two public
+endpoints, and both return rendered HTML inside JSON:
+- **`/wp-json/visit/v1/events?pg=N`**: 12 cards a page, one per event,
+  soonest first (`pages` in the reply; `per_page` is ignored). A card has
+  `<time datetime="YYYY-MM-DD[THH:MM]">`, a time text ("9:00 am – 1:00 pm",
+  "2:00 – 4:30 pm", "All day"), title, link, venue, price, and a meta line:
+  "Through Sat, Dec 26" (a span) or "+ 12 more dates" (a series). A span
+  that already started shows today's date.
+- **`/wp-json/visit/v1/calendar?month=YYYY-MM`**: a month grid with every
+  date of every event, linked `/event/<slug>/<YYYY-MM-DD>/`. Series dates
+  come from here (one call per month to the 200-day horizon). Spans repeat
+  on every day of the grid, so they're taken from the card instead.
+- **Detail pages** carry schema.org Event JSON-LD: description, street
+  address, city (Knife River, Two Harbors, Superior…). It has the first date
+  only. That's one fetch per event, about 165 requests and 5 minutes a run.
+- **Spans:** ≤ 6 days with hours (Julebyen, Sat 9 am – Sun 3 pm) → one timed
+  span; longer (GLOW, 5–9 pm nightly for a month) → one all-day span with
+  "Hours: …" prepended to the description, never a weeks-long timed bar.
+- **Gotchas:** "12:00 am – 4:00 pm" is the site's placeholder for no start
+  time (expos), so it becomes all-day. Visit Duluth sometimes lists one event
+  under two slugs ("THE NUTCRACKER" / "The Nutcracker", two hockey cards);
+  `collapse.py` folds those. Tests: `tests/test_visitduluth.py`.
+
 ### `posts` — text inference from news posts and pages (fallback)
 For sites with no machine-readable calendar. Reads the events page (rendered
 if it's a JS shell, or if the plain page yields nothing), WordPress
