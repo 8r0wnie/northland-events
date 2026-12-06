@@ -1708,5 +1708,24 @@
    "education": 105,
    "food-drink": 260
   }
+ },
+ {
+  "date": "2026-12-06",
+  "raw": 5147,
+  "merged": 4416,
+  "published": 4406,
+  "queued": 10,
+  "active_sources": 155,
+  "categories": {
+   "holiday": 441,
+   "sports-rec": 641,
+   "arts": 298,
+   "community": 1684,
+   "education": 120,
+   "music": 279,
+   "other": 537,
+   "family": 129,
+   "food-drink": 277
+  }
  }
 ]

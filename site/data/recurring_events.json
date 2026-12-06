@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T19:51:18",
+  "generated": "2026-12-06T00:21:55",
   "confirmed": [
     {
       "key": "northshore inline marathon|duluth",
@@ -2085,7 +2085,7 @@
     },
     {
       "key": "a cane christmas|hayward",
-      "title": "15th Annual \"A Cane Christmas\"",
+      "title": "15th Annual A Cane Christmas",
       "venue": "10320 N Greenwood Ln, Hayward, WI 54843-7167, United States",
       "city": "Hayward",
       "area": "Hayward",
@@ -2099,7 +2099,27 @@
         "title says \"15th Annual\""
       ],
       "last_date": "2026-12-05",
-      "last_url": "https://allevents.in/hayward/15th-annual-a-cane-christmas/200031081793825",
+      "last_url": "mailto:spoplin@hayward.k12.wi.us",
+      "predicted_next": "2027-12-05",
+      "owner_decision": ""
+    },
+    {
+      "key": "camba meeting lumber exchange|hayward",
+      "title": "CAMBA Annual Meeting @ The Lumber Exchange",
+      "venue": "",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-05",
+      "last_url": "mailto:membership@cambatrails.org",
       "predicted_next": "2027-12-05",
       "owner_decision": ""
     },
@@ -2504,6 +2524,26 @@
       "owner_decision": ""
     },
     {
+      "key": "lpbg holiday party|duluth",
+      "title": "LPBG Annual Holiday Party",
+      "venue": "Bergey's",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-17",
+      "last_url": "https://allevents.in/duluth/lpbg-annual-holiday-party/200031209030032",
+      "predicted_next": "2027-12-17",
+      "owner_decision": ""
+    },
+    {
       "key": "cookie buffet|moose lake",
       "title": "3rd Annual Cookie Buffet",
       "venue": "The Lakehaus Gifts and Goods",
@@ -2661,6 +2701,26 @@
       "last_date": "2027-01-02",
       "last_url": "https://allevents.in/hayward/4th-annual-new-years-night-ride-2027/200031195812818",
       "predicted_next": "2028-01-02",
+      "owner_decision": ""
+    },
+    {
+      "key": "freeze yer gizzard blizzard runtm 5k 10k|iron range",
+      "title": "47th Annual Freeze Yer Gizzard Blizzard RunTM 5K & 10K",
+      "venue": "900 5th St",
+      "city": "International Falls",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 47,
+      "signal_reasons": [
+        "title says \"47th Annual\""
+      ],
+      "last_date": "2027-01-23",
+      "last_url": "https://www.mesabitribune.com/local-events",
+      "predicted_next": "2028-01-23",
       "owner_decision": ""
     },
     {

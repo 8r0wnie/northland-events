@@ -1,19 +1,20 @@
 {
-  "when": "2026-12-05T19:51:18Z",
-  "raw": 5128,
-  "merged": 4411,
-  "published": 4279,
-  "queued": 132,
+  "when": "2026-12-06T00:21:54Z",
+  "raw": 5147,
+  "merged": 4416,
+  "published": 4406,
+  "queued": 10,
   "verification": {
     "confirmed": 4200,
-    "multi_source": 360,
-    "trusted_single": 3840,
-    "reviewed_in": 79,
+    "multi_source": 365,
+    "trusted_single": 3835,
+    "reviewed_in": 206,
     "reviewed_out": 0,
-    "queued": 132,
+    "queued": 10,
     "corrected": 0,
     "hidden": 0,
-    "learned_category": 0
+    "learned_category": 0,
+    "text_only": 1
   },
   "sources": [
     {
@@ -23,8 +24,8 @@
     },
     {
       "source": "visit-duluth",
-      "detail": "no adapter produced events  [carried forward from 2026-12-01]",
-      "events": 235
+      "detail": "visitduluth: 139 events \u2192 392 dates (139 detail pages)",
+      "events": 283
     },
     {
       "source": "explore-minnesota",
@@ -58,8 +59,8 @@
     },
     {
       "source": "mesabi-tribune-events",
-      "detail": "evvnt: 409 events (publisher 7093, 417 listings)",
-      "events": 349
+      "detail": "evvnt: 405 events (publisher 7093, 413 listings)",
+      "events": 345
     },
     {
       "source": "apg-wisconsin-events",
@@ -70,6 +71,26 @@
       "source": "kaxe-events-up-north",
       "detail": "posts: 19 inferred events from 17 docs",
       "events": 16
+    },
+    {
+      "source": "wdio-community-events",
+      "detail": "posts: 22 inferred events from 31 docs",
+      "events": 21
+    },
+    {
+      "source": "wdio-news",
+      "detail": "posts: 2 inferred events from 24 docs",
+      "events": 2
+    },
+    {
+      "source": "northern-news-now",
+      "detail": "posts: 2 inferred events from 50 docs",
+      "events": 2
+    },
+    {
+      "source": "fox21-news",
+      "detail": "no adapter produced events",
+      "events": 0
     },
     {
       "source": "duluth-chamber",
@@ -103,8 +124,8 @@
     },
     {
       "source": "ely-chamber",
-      "detail": "ics: 337 events from https://ely.org/?mec-ical-feed=1",
-      "events": 337
+      "detail": "ics: 340 events from https://ely.org/?mec-ical-feed=1",
+      "events": 340
     },
     {
       "source": "elc-chamber",
@@ -133,18 +154,18 @@
     },
     {
       "source": "bayfield-chamber",
-      "detail": "simpleview: 140 events (3 pages, 49/49 event pages)",
-      "events": 138
+      "detail": "simpleview: 139 events (3 pages, 49/49 event pages)",
+      "events": 137
     },
     {
       "source": "visit-ashland",
-      "detail": "jsonld: 4 events (rendered)",
-      "events": 2
+      "detail": "jsonld: 3 events (rendered)",
+      "events": 1
     },
     {
       "source": "hayward-chamber",
       "detail": "simplecalendar: 142 events",
-      "events": 120
+      "events": 119
     },
     {
       "source": "spooner-chamber",
@@ -173,7 +194,7 @@
     },
     {
       "source": "proctor-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-12-03]",
+      "detail": "tribe: 14 events",
       "events": 8
     },
     {
@@ -198,8 +219,8 @@
     },
     {
       "source": "ely-mn",
-      "detail": "ics: 150 events from 1 Google calendar(s)",
-      "events": 144
+      "detail": "ics: 152 events from 1 Google calendar(s)",
+      "events": 146
     },
     {
       "source": "mountain-iron-mn",
@@ -218,8 +239,8 @@
     },
     {
       "source": "babbitt-mn",
-      "detail": "dpcalendar: 896 events from 10 calendar(s)",
-      "events": 486
+      "detail": "dpcalendar: 895 events from 10 calendar(s)",
+      "events": 483
     },
     {
       "source": "cook-mn",
@@ -288,7 +309,7 @@
     },
     {
       "source": "silver-bay-mn",
-      "detail": "revize: 81 events (webspace silverbaymn)",
+      "detail": "revize: 82 events (webspace silverbaymn)",
       "events": 73
     },
     {
@@ -353,7 +374,7 @@
     },
     {
       "source": "pine-county-mn",
-      "detail": "revize: 17 events (webspace pinecounty)",
+      "detail": "revize: 18 events (webspace pinecounty)",
       "events": 17
     },
     {
@@ -363,8 +384,8 @@
     },
     {
       "source": "pine-city-mn",
-      "detail": "ics: 41 events from 1 Google calendar(s)",
-      "events": 37
+      "detail": "ics: 43 events from 1 Google calendar(s)",
+      "events": 39
     },
     {
       "source": "douglas-county-wi",
@@ -383,13 +404,13 @@
     },
     {
       "source": "bayfield-county-wi",
-      "detail": "civicplus: 97 events",
-      "events": 96
+      "detail": "civicplus: 90 events",
+      "events": 89
     },
     {
       "source": "bayfield-city-wi",
-      "detail": "ics: 81 events from 1 Google calendar(s)",
-      "events": 81
+      "detail": "ics: 80 events from 1 Google calendar(s)",
+      "events": 80
     },
     {
       "source": "washburn-wi",
@@ -423,8 +444,8 @@
     },
     {
       "source": "washburn-county-wi",
-      "detail": "simpleview: 25 events (2 pages, 24/24 event pages)",
-      "events": 25
+      "detail": "simpleview: 20 events (2 pages, 24/24 event pages)",
+      "events": 20
     },
     {
       "source": "spooner-wi",
@@ -448,18 +469,18 @@
     },
     {
       "source": "ironwood-mi",
-      "detail": "posts: 6 inferred events from 28 docs",
-      "events": 6
+      "detail": "posts: 4 inferred events from 28 docs",
+      "events": 4
     },
     {
       "source": "allevents-duluth",
-      "detail": "allevents: 243 events",
-      "events": 243
+      "detail": "allevents: 245 events",
+      "events": 245
     },
     {
       "source": "allevents-superior",
-      "detail": "allevents: 163 events",
-      "events": 162
+      "detail": "allevents: 159 events",
+      "events": 158
     },
     {
       "source": "allevents-cloquet",
@@ -483,8 +504,8 @@
     },
     {
       "source": "allevents-ashland",
-      "detail": "allevents: 22 events",
-      "events": 22
+      "detail": "allevents: 14 events",
+      "events": 14
     },
     {
       "source": "allevents-intl-falls",
@@ -493,23 +514,23 @@
     },
     {
       "source": "allevents-virginia",
-      "detail": "allevents: 11 events",
-      "events": 11
+      "detail": "allevents: 9 events",
+      "events": 9
     },
     {
       "source": "allevents-ely",
-      "detail": "allevents: 71 events",
-      "events": 71
+      "detail": "allevents: 67 events",
+      "events": 67
     },
     {
       "source": "allevents-grand-marais",
-      "detail": "allevents: 3 events",
-      "events": 3
+      "detail": "allevents: 2 events",
+      "events": 2
     },
     {
       "source": "allevents-hayward",
-      "detail": "allevents: 32 events",
-      "events": 32
+      "detail": "allevents: 25 events",
+      "events": 25
     },
     {
       "source": "allevents-ironwood",
@@ -538,27 +559,27 @@
     },
     {
       "source": "allevents-hinckley",
-      "detail": "allevents: 13 events",
-      "events": 13
+      "detail": "allevents: 11 events",
+      "events": 11
     },
     {
       "source": "allevents-washburn",
-      "detail": "allevents: 19 events",
-      "events": 19
+      "detail": "allevents: 16 events",
+      "events": 16
     },
     {
       "source": "umd-bulldogs",
-      "detail": "sidearm: 52 home/neutral events",
+      "detail": "sidearm: 51 home/neutral events",
       "events": 51
     },
     {
       "source": "uws-yellowjackets",
       "detail": "sidearm: 100 home/neutral events",
-      "events": 99
+      "events": 100
     },
     {
       "source": "css-saints",
-      "detail": "sidearm: 83 home/neutral events",
+      "detail": "sidearm: 82 home/neutral events",
       "events": 82
     },
     {
@@ -568,8 +589,8 @@
     },
     {
       "source": "reif-center",
-      "detail": "tribe: 56 events",
-      "events": 56
+      "detail": "tribe: 55 events",
+      "events": 55
     },
     {
       "source": "sacred-heart",
@@ -603,8 +624,8 @@
     },
     {
       "source": "castle-danger",
-      "detail": "tribe: 230 events",
-      "events": 116
+      "detail": "tribe: 228 events",
+      "events": 114
     },
     {
       "source": "zeitgeist",
@@ -618,8 +639,8 @@
     },
     {
       "source": "decc",
-      "detail": "decc: 46 events",
-      "events": 46
+      "detail": "decc: 42 events",
+      "events": 42
     },
     {
       "source": "clyde-iron",
@@ -648,8 +669,8 @@
     },
     {
       "source": "earth-rider",
-      "detail": "eventbrite: 20 events (organizer 42879398303)",
-      "events": 20
+      "detail": "eventbrite: 19 events (organizer 42879398303)",
+      "events": 19
     },
     {
       "source": "arrowhead-arts",
