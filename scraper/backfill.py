@@ -30,11 +30,12 @@ from adapters import tribe
 from adapters.base import tag_from_source
 from registry import Source
 
-# News archives with a public dated search. WDIO's search ignores the query
-# and its REST API needs a login; Northern News Now's search is client-side.
-NEWS_SEARCH = {
-    "fox21-news": "https://www.fox21online.com/search/",
-}
+# News archives with a public dated search (BLOX/TownNews `search/?f=rss`
+# form) that the site's robots.txt allows. Currently none: FOX21's robots.txt
+# disallows the whole site (fox21-news is status: blocked, 2026-12-06); WDIO's
+# search ignores the query and its REST API needs a login; Northern News
+# Now's search is client-side. Add an entry only for a site that allows it.
+NEWS_SEARCH: dict[str, str] = {}
 TRIBE_MAX_PAGES = 40       # a busy community calendar has ~1,400 events a year
 MIN_CORE_CHARS = 8         # "fall fest" is too generic to search an archive for
 NEWS_DELAY = 6.0           # seconds between archive searches (gentler than CRAWL_DELAY)

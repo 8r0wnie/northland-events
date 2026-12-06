@@ -360,7 +360,26 @@ titles, titles that are only a weekday or "Now through", and sentence tails
   still drops it.
 - Ranges with a weekday on both ends ("Friday, December 4 – Saturday,
   December 5") and time ranges up to 160 chars after the date ("from 4:00 –
-  6:00 p.m.") are read. **Every event it emits has `inferred: true`, so a lone inferred event
+  6:00 p.m.") are read. For news sources the time comes from the event's own
+  stretch of text (up to the next date; 300 chars after the date in a story).
+- **Listing-style output (2026-12-06).** News events used to show headlines
+  and raw article text. Now:
+  - *Title* (`tidy_news_title`): headline tails go ("… returns to Trinity
+    Lutheran Church", "… moved to DECC ballroom", "… with good people"), as do
+    "It's the 10th anniversary of the …" and "Step into … at <Name>". A
+    venue or town tail ("at Yanmar Arena", "in Grand Rapids") goes only when
+    3+ words remain, so "Old-Fashioned Christmas at Fairlawn Mansion" keeps it.
+    A title that is only a venue takes the event the text says it holds
+    ("Zion Lutheran Church … will hold their Annual Holiday Bazaar").
+  - *Description*: a story gives its lead sentence plus the sentence holding
+    the date (`news_description`), without quotes, share buttons, byline or
+    dateline. A listing item gives its own text minus the date prefix
+    (`strip_date_prefix`).
+  - *Venue* (`find_venue`): "at/in <Name>" where the name has a venue word
+    (church, center, VFW, arena, ...).
+  - Town detection in `_finish` still reads the raw text (`Event._raw`).
+  Test cases: `test_news_titles_read_like_listings`,
+  `test_news_description_venue_time` in `tests/test_posts.py`. **Every event it emits has `inferred: true`, so a lone inferred event
 goes to the review queue** (`docs/ARCHITECTURE.md`). Tune it with the test
 strings in its module docstring before relying on a new site.
 

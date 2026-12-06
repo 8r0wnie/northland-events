@@ -85,6 +85,16 @@ only for one. Feeds: WordPress `/category/local-news/feed/`, Arc XP
 BLOX search also takes `q=` and `d1`/`d2` date ranges (an archive search);
 WordPress `?s=…&feed=rss2` ignored the query on WDIO.
 
+**FOX21 is `status: blocked` (2026-12-06).** Its robots.txt ends with
+`User-agent: *` / `Disallow: /`, which disallows the whole site for every
+crawler it doesn't name. Its only feed is the `/search/` endpoint, which
+answers GitHub's IPs with HTTP 429. It produced 0 events in CI. Under Rule 1
+there is no relay or other workaround. The way back is the station's
+permission: a feed, or an allow rule. WDIO's robots.txt blocks only named AI
+crawlers, and Northern News Now's allows `/news/` and doesn't disallow its
+`/arc/outboundfeeds/` feeds. **Check robots.txt by hand when adding a source:**
+`fetch.py` doesn't read it.
+
 **Government (62):** all triaged in 2026-09. 18 dead URLs from the original
 appendix were corrected in `sources.yaml` (e.g. hibbingmn.gov, koochiching.gov,
 ironwoodmi.gov, cityofmooselake.gov). Many small gov calendars legitimately

@@ -223,6 +223,83 @@ def test_news_feed_urls_and_article_body():
     assert "December 5" in body and "Hibbing" not in body and "FCC" not in body, body
 
 
+def test_news_titles_read_like_listings():
+    """2026-12-06: news events showed headlines and article prose."""
+    from adapters.posts import tidy_news_title as t
+    cases = {
+        "Treasures at Trinity returns to Trinity Lutheran Church": "Treasures at Trinity",
+        "Celebrate the Hmong New Year with good people and great food": "Hmong New Year",
+        "Hmong community to celebrate New Year at Duluth’s Coppertop Church": "Hmong New Year",
+        "Rend Collective concert moved to DECC ballroom from Denfeld auditorium": "Rend Collective concert",
+        "It’s the 10th anniversary of the Duluth Winter Village at the DECC and Harbor Drive":
+            "Duluth Winter Village",
+        "Step into the magic of a Nordic Christmas at Julebyen 2026": "Julebyen 2026",
+        "Julebyen 2026 in Knife River": "Julebyen 2026",
+        "Shutout Cancer Night at Yanmar Arena in Grand Rapids": "Shutout Cancer Night",
+        "Lake Superior College Art Show in the main concourse of the college’s main campus":
+            "Lake Superior College Art Show",
+        # names that only look like a tail keep it
+        "Lights in the Pines": "Lights in the Pines",
+        "Christmas at the Caboose": "Christmas at the Caboose",
+        "Chanukah at the Miller Hill Mall": "Chanukah at the Miller Hill Mall",      # 1 word left
+        "It’s an Old-Fashioned Christmas at Fairlawn Mansion": "Old-Fashioned Christmas at Fairlawn Mansion",
+    }
+    for raw, want in cases.items():
+        assert t(raw) == want, (raw, t(raw))
+    # a title that is only the venue takes the event the text names
+    assert t("Zion Lutheran Church", "", "Zion Lutheran Church, 1000 Washington Avenue in Cloquet will "
+             "hold their Annual Holiday Bazaar from 9:00 a.m – 1:00 p.m.") == "Annual Holiday Bazaar"
+    assert t("Borealis Art Guild celebrates its grand opening at 101 E Howard St. in Hibbing") \
+        == "Borealis Art Guild Grand Opening"
+
+
+def test_news_description_venue_time():
+    from adapters.posts import news_description, find_venue, strip_date_prefix, _from_page
+    nnn = ("Share Add Us On Google Add as a preferred source on Google DULUTH, Minn. (Northern News Now) "
+           "- Duluth’s Hmong community will celebrate the New Year on Saturday, Dec. 5, at Coppertop "
+           "Church. The free event begins with a social at 9 a.m.")
+    d = news_description(nnn, nnn.index("Saturday"))
+    assert d.startswith("Duluth’s Hmong community will celebrate the New Year on Saturday, Dec. 5, at "
+                        "Coppertop Church."), d
+    wdio = ("Celebrate the Hmong New Year with good people and great food By WDIO The local Hmong "
+            "community is getting ready to celebrate their New Year, and you’re invited. “Come and "
+            "try my cooking, give me feedback.” The celebration is Saturday, December 5, from 9 a.m. "
+            "to 1:30 p.m. at First United Methodist Church. Vang said they expected 1,000 eggrolls.")
+    d = news_description(wdio, wdio.index("Saturday"))
+    assert d == ("The local Hmong community is getting ready to celebrate their New Year, and you’re "
+                 "invited. The celebration is Saturday, December 5, from 9 a.m. to 1:30 p.m. at First "
+                 "United Methodist Church."), d
+    assert find_venue("from 9:00 a.m. – 7:00 p.m. at the Cloquet VFW. Start your shopping") == "Cloquet VFW"
+    assert find_venue("Performances at 2:00 p.m. and 7:00 p.m. in DECC Symphony Hall.") == "DECC Symphony Hall"
+    assert find_venue("at 7:00 p.m. in Hill City") == ""
+    assert strip_date_prefix("Monday, December 7 – Wednesday, December 9 – Lake Superior College Art "
+                             "Show opens.", NEWS_REF) == "Lake Superior College Art Show opens."
+    # the time later in the item (past 40 chars) is this event's
+    html = ("<p>Friday, December 18 – Strikepoint, Duluth’s internationally acclaimed handbell "
+            "ensemble, will present a holiday concert at 7:00 p.m. at First United Methodist Church, "
+            "230 E. Skyline Parkway in Duluth.</p>")
+    ev = _from_page(news_src(), html, "https://www.wdio.com/community-events/", NEWS_REF)[0]
+    assert (ev.title, ev.start.hour, ev.venue) == ("Strikepoint", 19, "First United Methodist Church"), ev
+    assert ev.description.startswith("Strikepoint, Duluth’s"), ev.description
+
+
+def test_closing_time_is_not_the_start():
+    """Spirit Mountain 2026-12-06: 'runs until 11:00 p.m.' read as an 11 PM start."""
+    from adapters.posts import find_time, _time_slice
+    assert find_time("This free, all-day event runs until 11:00 p.m. and brings") is None
+    assert find_time("Doors at 5 pm, lights out at 9:00 p.m.") == (17, 0)
+    assert find_time("from 9 a.m. to 1:30 p.m.") == (9, 0)
+    text = ("Sat 19 Celebrate the season at Spirit Mountain's Winter Solstice Celebration on "
+            "Saturday, December 19th! This free, all-day event runs until 11:00 p.m.")
+    i = text.index("Saturday")
+    assert find_time(_time_slice(text, 0, i, i + 22)) is None
+
+
+def test_month_words_are_whole_months():
+    assert _title_ok("Julebyen 2026") and _title_ok("Marquette Mardi Gras")
+    assert not _title_ok("October 2026") and not _title_ok("Dec. 12")
+
+
 if __name__ == "__main__":
     failed = 0
     for name, fn in sorted(globals().items()):

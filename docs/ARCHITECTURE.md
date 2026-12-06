@@ -305,14 +305,13 @@ days of each other count as one edition.
   in September 2026, so this looks back `--years` (default 2) calendar years:
   - Every active `tribe` source answers the same REST query for past dates,
     giving exact dates (`origin: backfill-tribe`).
-  - FOX21's public archive search is queried for each confirmed or likely
-    series. A headline carrying the whole series name (plus its town unless
+  - News archives in `backfill.NEWS_SEARCH` are searched for each confirmed
+    or likely series. **The list is empty**: FOX21's robots.txt disallows its
+    whole site (`docs/SOURCES.md`). A headline carrying the whole series name (plus its town unless
     the name already says it) adds that year, dated by the story
     (`origin: backfill-news`, `approx: true`). Searches are 6 s apart, and
-    the first refused search ends the pass for that run (Rule 1). On
-    2026-12-06 FOX21 answered GitHub's IPs with HTTP 429 on every search, so
-    from CI this part may add nothing. WDIO and Northern News Now have no
-    usable public archive search.
+    the first refused search ends the pass for that run (Rule 1). WDIO and
+    Northern News Now have no usable public archive search.
   - It only fills years a series lacks and only adds to the archive (Rule 5),
     via `recurrence.add_backfill`. A past year with two or more separate
     editions marks the series `too_frequent`, the same as a live snapshot.

@@ -97,7 +97,9 @@ _SIGNAL = re.compile(
     r"clean-?up|bingo|trivia|tour|hike|fishing derby|derby|rodeo|tractor|car show|"
     r"carnival|rummage|book club|lecture|talk|presentation|celebration|gathering|"
     r"join us|all are welcome|everyone is welcome|free admission|tickets?)\b", re.I)
-_MONTH_WORD = (r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?")
+# real month names only: "Julebyen 2026" and "Marquette" are not months
+_MONTH_WORD = (r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
+               r"sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?")
 _GENERIC_TITLES = re.compile(
     r"^(?:(upcoming )?(events?|calendar|news|announcements?|home|welcome|"
     r"community events|news (?:&|and) events|what'?s happening|latest news|"
@@ -210,9 +212,21 @@ _RANGE_RE = re.compile(r"\b(?P<h>1[0-2]|0?[1-9]|noon)(?::(?P<mi>[0-5]\d))?\s*[-�
 _NOON = re.compile(r"\bnoon\b", re.I)
 
 
+# "runs until 11:00 p.m.", "ends at 4 pm": a closing time, never the start
+_END_WORD = re.compile(r"(?:until|till|til|thru|through|to|ends?|closes?|lights out)\s*(?:at\s*)?$", re.I)
+
+
+def _start_time_match(text: str):
+    """The first TIME_RE match that isn't a closing time."""
+    for m in TIME_RE.finditer(text):
+        if not _END_WORD.search(text[max(0, m.start() - 16):m.start()]):
+            return m
+    return None
+
+
 def find_time(text: str):
     """(hour, minute) of the first time in text, or None."""
-    m = TIME_RE.search(text)
+    m = _start_time_match(text)
     r = _RANGE_RE.search(text)
     n = _NOON.search(text)
     starts = [(x.start(), k) for x, k in ((m, "t"), (r, "r"), (n, "n")) if x]
@@ -559,7 +573,8 @@ def _time_slice(text: str, prev_end: int, ds: int, de: int) -> str:
     a time right after the date ("Mon, 12 Oct 2026 4:30pm"), else the first
     time within 40 chars after it ("Oct 25 - Parade, 5 pm"), else a range
     within 160 chars and before the next date ("Dec 6 – Chanukah at the Miller
-    Hill Mall from 4:00 – 6:00 p.m."), else the last time between the previous
+    Hill Mall from 4:00 – 6:00 p.m."), else any time in that same stretch,
+    else the last time between the previous
     event and this date ("4:30p Council Mon, 12 Oct")."""
     after = text[de:min(len(text), de + 40)]
     m = TIME_RE.search(after)
@@ -571,6 +586,10 @@ def _time_slice(text: str, prev_end: int, ds: int, de: int) -> str:
     r = _RANGE_RE.search(longer)
     if r:
         return longer[r.start():r.end()]
+    # "from 9:00 a.m. – 2:00 p.m.", "... ensemble, will present ... at 7:00 p.m."
+    m = _start_time_match(longer)
+    if m:
+        return longer[m.start():m.end()]
     before = list(TIME_RE.finditer(text[prev_end:ds]))
     return before[-1].group(0) if before else ""
 
@@ -610,18 +629,208 @@ def news_dateline(text: str) -> tuple[str, bool] | None:
     return town, bool(_dma_patterns()[1].fullmatch(town))
 
 
+# ── news tidy-up: make a story read like a listing ───────────────────────────
+# Station sites wrap stories in share-button text and photo credits.
+_NEWS_CHROME = re.compile(r"\b(?:Share|Add Us On Google|Add as a preferred source on Google|"
+                          r"Copyright \d{4}[^.]*\.|All rights reserved\.?)\s*", re.I)
+_QUOTE_SENT = re.compile(r"[“”\"]|\b(?:said|says|told|explained|added)\b", re.I)
+# headline tails that describe news, not the event's name
+_HEADLINE_VERB_TAIL = re.compile(
+    r"\s+(?:returns?|is back|are back|comes? (?:back )?to|moved?|moves|moving|relocates?|"
+    r"set for|slated|scheduled|kicks? off|gets? underway|underway|reopens?|opens?|"
+    r"announced?|happening|coming|planned|to (?:be held|return|move))\b.*$", re.I)
+# "... in the main concourse", "... with good people": lower-case continuations
+# (but "Lights in the Pines" keeps its capitalised name)
+_LOWER_TAIL = re.compile(r"\s+(?:with|for|in|at|on|from|as|after|before|during)\s+"
+                         r"(?:(?:the|a|an|its|their)\s+)?(?!(?:the|a|an|its|their)\s)[a-z].*$")
+_IMPERATIVE_HEAD = re.compile(r"^(?:celebrate|join|enjoy|experience|check out|catch|see|"
+                              r"come (?:to|out (?:to|for)))\s+(?:the\s+)?", re.I)
+_VENUE_WORDS = re.compile(
+    r"\b(?:church|cathedral|chapel|center|centre|hall|library|park|school|college|university|"
+    r"campus|mansion|museum|theat(?:er|re)|arena|auditorium|ballroom|fairgrounds?|vfw|legion|"
+    r"lodge|club|brewery|brewing|taproom|winery|cidery|distillery|hotel|inn|resort|casino|decc|"
+    r"depot|zoo|gym|cafe|café|restaurant|pub|pavilion|mall|gallery|stadium|rink|beach|marina|"
+    r"plaza|commons|barn|farm|gardens?|armory|amphitheater|bandshell|bowl|lanes|clinic)\b", re.I)
+# a name word may hold an inner dot ("St.Paul") but never ends a sentence
+_NAME_WORD = r"(?:[Ss]t\.|[A-Z0-9][\w'’&-]*(?:\.[\w'’&-]+)*|of|the|and|&|on|county)"
+_VENUE_RE = re.compile(r"\b(?:at|in|held at|inside|returns to|moved to|moves to)\s+(?:the\s+)?"
+                       rf"({_NAME_WORD}(?:\s+{_NAME_WORD}){{0,7}})")
+
+
+_ITS_HEAD = re.compile(r"^(?:it[’']?s|it is|there[’']?s|there is)\s+(?:(?:the|an?)\s+)?", re.I)
+_INVITE_AT = re.compile(r"^(?:step into|join us for|discover)\b"
+                        r"[^.]*?\s+at\s+(?:the\s+)?([A-Z][^,.!]*?)\s*(?:[,.!]|$)", re.I)
+_ANNIV_HEAD = re.compile(r"^\d{1,3}(?:st|nd|rd|th)\s+anniversary\s+of\s+(?:the\s+)?", re.I)
+# "Zion Lutheran Church ... will hold their Annual Holiday Bazaar from 9"
+_HOSTS = re.compile(r"^(?P<who>.+?)\s+(?:will\s+|to\s+)?(?:celebrates?|hosts?|holds?|presents?|"
+                    r"(?:is|are)\s+(?:hosting|holding|presenting))\s+"
+                    r"(?:(?:its|their|his|her|an?|the)\s+)?(?P<what>[^.,;!?]+)")
+_PLAIN_WHAT = re.compile(r"^(?:grand (?:re)?opening|open house|\w+ anniversary|ribbon cutting)\b", re.I)
+_WHAT_TAIL = re.compile(r"\s+(?:from|at|on|in|starting|beginning|this|next|with)\b.*$|\s+\d.*$", re.I)
+
+
+def _hosted(text: str) -> str:
+    """'<Who> will hold their <Event Name> from ...' -> 'Event Name';
+    '<Who> celebrates its grand opening' -> 'Who Grand Opening'."""
+    m = _HOSTS.match(text)
+    if not m:
+        return ""
+    who, what = m.group("who").strip(" ,"), _WHAT_TAIL.sub("", m.group("what")).strip()
+    who = re.split(r",\s*\d", who)[0]              # "Zion Lutheran Church, 1000 Washington ..."
+    if _PLAIN_WHAT.match(what) and len(who.split()) <= 6:
+        return f"{who} {what.title()}"
+    if what[:1].isupper() and len(what.split()) <= 2:
+        # "Hmong community to celebrate New Year" -> "Hmong New Year"
+        who = re.sub(r"\s+(?:community|communities|group|residents|families|members)$", "", who, flags=re.I)
+        return f"{who} {what}" if len(who.split()) <= 3 else what
+    if what[:1].isupper() and len(what.split()) <= 8:
+        return what
+    return ""
+
+
+def tidy_news_title(title: str, venue: str = "", text: str = "") -> str:
+    """A headline or listing lead cut back to the event's name, or the
+    original unchanged when cutting would leave too little.
+
+    'It's the 10th anniversary of the Duluth Winter Village at the DECC and
+    Harbor Drive' -> 'Duluth Winter Village'. A venue or town tail goes only
+    when three or more words remain ('Old-Fashioned Christmas at Fairlawn
+    Mansion' keeps its venue; 'Shutout Cancer Night at Yanmar Arena' doesn't).
+    A title that is only the venue ('Zion Lutheran Church') takes the event
+    the text says the venue holds."""
+    # "Step into the magic of a Nordic Christmas at Julebyen 2026" -> "Julebyen 2026"
+    m = _INVITE_AT.match(title)
+    t = m.group(1) if m else _IMPERATIVE_HEAD.sub("", title).strip()
+    t = _ANNIV_HEAD.sub("", _ITS_HEAD.sub("", t))
+    t = _hosted(t) or t
+    t = _HEADLINE_VERB_TAIL.sub("", t)
+    t = _LOWER_TAIL.sub("", t).strip(" ,:;–—-")
+    m = re.search(r"\s+(?:at|in)\s+(?:the\s+)?([A-Z].*)$", t)
+    if m:
+        tail, head = m.group(1), t[:m.start()]
+        is_place = (_VENUE_WORDS.search(tail) or (venue and venue in tail)
+                    or _dma_patterns()[1].fullmatch(tail))
+        if is_place and len(head.split()) >= 3:
+            t = head
+        elif _dma_patterns()[1].fullmatch(tail) and len(head.split()) >= 1:
+            t = head                                   # "Julebyen 2026 in Knife River"
+    if _VENUE_WORDS.search(t) and len(t.split()) <= 5 and text:
+        t = _hosted(text) or t
+    if t and t[0].islower():
+        t = t[0].upper() + t[1:]
+    return t if _title_ok(t) and len(t) >= 4 else title
+
+
+# news prose: a sentence ends at . ! ? (optionally inside a closing quote)
+# before a capital, but not after an abbreviation or "a.m."/"p.m."
+_NEWS_SENT = re.compile(
+    r"(?<!\ba\.m)(?<!\bp\.m)(?<!\bSt)(?<!\bAve)(?<!\bDr)(?<!\bMt)(?<!\bJan)(?<!\bFeb)"
+    r"(?<!\bMar)(?<!\bApr)(?<!\bAug)(?<!\bSep)(?<!\bSept)(?<!\bOct)(?<!\bNov)(?<!\bDec)"
+    r"(?<!\bMinn)(?<!\bWis)(?<!\bMich)(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bJr)(?<!\bSr)"
+    r"(?<!\b[A-Z])[.!?][”\"’]?(?=\s+[A-Z“\"(])")
+
+
+def _sentences(text: str) -> list[str]:
+    out, last = [], 0
+    for m in _NEWS_SENT.finditer(text):
+        out.append(text[last:m.end()].strip())
+        last = m.end()
+    if text[last:].strip():
+        out.append(text[last:].strip())
+    return [s for s in out if s]
+
+
+_BYLINE = re.compile(r"^.{0,200}?\bBy (?:WDIO|KBJR|KQDS|FOX ?21|Northern News Now|"
+                     r"[A-Z][a-z]+ [A-Z][a-z]+(?:,? and [A-Z][a-z]+ [A-Z][a-z]+)?)\s+(?=[A-Z])")
+
+
+def _strip_news_chrome(text: str) -> str:
+    """Drop share buttons, the headline + byline and the dateline that open
+    a story's text, so it starts at the story's first sentence."""
+    text = _NEWS_CHROME.sub("", text).strip()
+    m = _DATELINE.search(text[:400])
+    if m:
+        text = text[m.end():]
+    text = _BYLINE.sub("", text)
+    text = re.sub(r"^\s*\([^)]{2,40}\)\s*[-–—]{1,2}\s*", "", text)   # "(Northern News Now) -"
+    return text.strip()
+
+
+def _sentence_at(text: str, pos: int) -> str:
+    """The whole sentence containing character `pos`."""
+    start = 0
+    for m in _NEWS_SENT.finditer(text):
+        if m.end() > pos:
+            return text[start:m.end()].strip()
+        start = m.end()
+    return text[start:].strip()
+
+
+def strip_date_prefix(text: str, today: date) -> str:
+    """'Monday, December 7 – Wednesday, December 9 – Lake Superior College Art
+    Show ...' -> 'Lake Superior College Art Show ...'."""
+    for _ in range(2):
+        ds = find_dates(text[:80], today)
+        if not ds or ds[0][2] > 2:
+            break
+        text = re.sub(r"^[\s,:;|–—-]+", "", text[ds[0][3]:])
+    return text.strip()
+
+
+def news_description(text: str, ds: int) -> str:
+    """A story's lead sentence plus the sentence holding the event's date,
+    without quotes, share buttons or the dateline: the who/what and the
+    when/where, the way a listing reads."""
+    date_sent = _strip_news_chrome(_sentence_at(text, ds))
+    if _QUOTE_SENT.search(date_sent) and "”" in date_sent:
+        date_sent = date_sent.split("”")[-1].strip()   # a quote ran into the date sentence
+    body = _strip_news_chrome(text)
+    lead = next((s for s in _sentences(body[:1500])
+                 if len(s) >= 40 and not _QUOTE_SENT.search(s)), "")
+    parts = [p for p in (lead, date_sent) if p]
+    if len(parts) == 2 and (parts[1] in parts[0] or parts[0] in parts[1]):
+        parts = [max(parts, key=len)]
+    return " ".join(parts)[:600]
+
+
+def find_venue(text: str) -> str:
+    """'... at First United Methodist Church, 230 E. Skyline' -> the venue,
+    when the name carries a venue word (church, center, VFW, ...)."""
+    for m in _VENUE_RE.finditer(text):
+        name = re.sub(r"(?:\s+(?:of|the|and|&|on|county))+$", "", m.group(1)).strip(" .,")
+        if _VENUE_WORDS.search(name) and 4 <= len(name) <= 70:
+            return name
+    return ""
+
+
 def _mk_event(source: Source, title: str, start: date, end: date | None,
-              text: str, url: str, time_text: str | None = None) -> Event | None:
+              text: str, url: str, time_text: str | None = None,
+              desc: str | None = None, venue_text: str | None = None) -> Event | None:
+    """`desc` and `venue_text` are set for news sources (tidied text); others
+    keep the raw text as the description, as before."""
     title = _SEGMENT_PREFIX.sub("", clean_text(title))
+    venue = find_venue(venue_text) if venue_text else ""
+    if desc is not None:
+        title = tidy_news_title(title, venue, desc)
+        hm = _HOSTS.match(desc)
+        if not venue and hm:      # "Zion Lutheran Church, 1000 Washington Ave ... will hold"
+            who = re.split(r",\s*\d", hm.group("who"))[0].strip()
+            if _VENUE_WORDS.search(who) and len(who.split()) <= 6:
+                venue = who
+        desc = desc[:1].upper() + desc[1:]
     if not _title_ok(title):
         return None
     t = find_time(text if time_text is None else time_text)
     all_day = t is None
     start_dt = datetime(start.year, start.month, start.day, *(t or (0, 0)))
     end_dt = datetime(end.year, end.month, end.day) if end else None
-    return Event(source_id=source.id, title=title, start=start_dt, end=end_dt,
-                 all_day=all_day or bool(end), url=url, description=text[:600],
-                 category="community", inferred=True)
+    ev = Event(source_id=source.id, title=title, start=start_dt, end=end_dt,
+               all_day=all_day or bool(end), url=url,
+               description=(desc if desc is not None else text)[:600],
+               category="community", inferred=True, venue=venue)
+    # the raw text, for _finish's town detection (not a field: never saved)
+    ev._raw = text
+    return ev
 
 
 def _from_post(source: Source, post: dict, today: date) -> list[Event]:
@@ -661,7 +870,11 @@ def _from_post_inner(source: Source, post: dict, title: str, text: str, today: d
             continue
         if not (today - timedelta(days=1) <= start <= today + timedelta(days=HORIZON_DAYS)):
             continue
-        ev = _mk_event(source, title, start, end, text[max(0, ds - 200):], post["url"] or source.target)
+        news = source.category == "news"
+        ev = _mk_event(source, title, start, end, text[max(0, ds - 200):], post["url"] or source.target,
+                       time_text=text[ds:ds + 300] if news else None,
+                       desc=news_description(text, ds) if news else None,
+                       venue_text=_sentence_at(text, ds) + " " + text[de:de + 200] if news else None)
         return [ev] if ev else []
     return []
 
@@ -679,6 +892,7 @@ def _date_only(text: str, today: date) -> date | None:
 
 
 def _from_page(source: Source, html: str, url: str, today: date) -> list[Event]:
+    news = source.category == "news"
     blocks = [(h, t) for h, t in _blocks(html)
               if not (t == h and len(t) > 120) and not _NEG_TEXT.search(t) and not _GRID_NOISE.search(t)]
     # a heading sitting over 3+ dated blocks is a section header ("Upcoming at
@@ -698,13 +912,18 @@ def _from_page(source: Source, html: str, url: str, today: date) -> list[Event]:
                 if " - " in text or " – " in text or " — " in text:
                     if today - timedelta(days=1) <= hd <= today + timedelta(days=HORIZON_DAYS):
                         ev = _mk_event(source, title, hd, None, text, url,
-                                       time_text=text[len(title):len(title) + 40])
+                                       time_text=text[len(title):len(title) + 40],
+                                       desc=text if news else None,
+                                       venue_text=text if news else None)
                         if ev:
                             events.append(ev)
             continue
         prev_end = 0
-        for start, end, ds, de in find_dates(text, today):
+        dated = find_dates(text, today)
+        for i, (start, end, ds, de) in enumerate(dated):
             line_prev, prev_end = prev_end, de
+            # this event's own slice of a multi-event block
+            item = text[ds:dated[i + 1][2]] if i + 1 < len(dated) else text[ds:]
             if not (today - timedelta(days=1) <= start <= today + timedelta(days=HORIZON_DAYS)):
                 continue
             line_title = _title_from_line(text, ds, de, line_prev)
@@ -719,7 +938,9 @@ def _from_page(source: Source, html: str, url: str, today: date) -> list[Event]:
             # the time belongs to this event's own slice of the block, not to
             # whichever event in a multi-event block happens to come first
             ev = _mk_event(source, title, start, end, text, url,
-                           time_text=_time_slice(text, line_prev, ds, de))
+                           time_text=item if news else _time_slice(text, line_prev, ds, de),
+                           desc=strip_date_prefix(item, today) if news else None,
+                           venue_text=item if news else None)
             if ev:
                 events.append(ev)
     return events
@@ -810,7 +1031,8 @@ class PostsAdapter:
                 named = re.search(r"\bin ([A-Z][a-z]+(?: [A-Z][a-z]+)?)\b", e.title)
                 if named and not title_pat.fullmatch(named.group(1)):
                     continue   # "Family forest day in Bemidji": says where, and it's not here
-                m = in_town.search(e.description[:160]) or title_pat.search(e.title)
+                raw = getattr(e, "_raw", e.description)
+                m = in_town.search(raw[:160]) or in_town.search(e.description[:160])                     or title_pat.search(e.title)
                 if not m and e.city and title_pat.fullmatch(e.city):
                     m = title_pat.fullmatch(e.city)      # the story's own dateline (DULUTH, Minn.)
                 if m:
@@ -818,7 +1040,7 @@ class PostsAdapter:
                     e.state = _TOWN_STATE.get(m.group(1).lower(), "MN")
                     e.area = e.city
                     kept.append(e)
-                elif source.coverage == "local" and not _names_elsewhere(e.description[:160], title_pat):
+                elif source.coverage == "local" and not _names_elsewhere(raw[:160], title_pat):
                     # a local station's story that names no place at all ("at
                     # First United Methodist Church"): the station's home area.
                     # Regional media (KAXE) must name the town.

@@ -240,9 +240,11 @@ The exception is a few `midnight` events that really start at 12 AM.
   check after adding one.
 - `posts` events are heuristic. Expect some noise in the review queue, and
   add regression cases when you fix one.
-- **TV news sources** (WDIO community page + WDIO, Northern News Now, FOX21
+- **TV news sources** (WDIO community page + WDIO and Northern News Now
   feeds, added 2026-12-05) are mostly there to corroborate. Each run fetches
-  up to ~40 recent articles per feed.
+  up to ~40 recent articles per feed. FOX21 is `status: blocked` (2026-12-06):
+  its robots.txt disallows the whole site (`docs/SOURCES.md`).
+  `fetch.py` doesn't read robots.txt, so check it by hand when adding a source.
 - **CI push race, fixed 2026-12-05:** two scrape runs finishing close together
   used to rebase with `-X ours` and mix their `events.json` line by line. The
   retry now re-applies the run's files whole (`docs/DEPLOY.md` §2).
