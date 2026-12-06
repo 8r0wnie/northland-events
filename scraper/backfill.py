@@ -19,6 +19,7 @@ and only ever adds to the archive (Rule 5). It never touches events.json.
 from __future__ import annotations
 
 import re
+import time
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from email.utils import parsedate_to_datetime
@@ -36,6 +37,10 @@ NEWS_SEARCH = {
 }
 TRIBE_MAX_PAGES = 40       # a busy community calendar has ~1,400 events a year
 MIN_CORE_CHARS = 8         # "fall fest" is too generic to search an archive for
+NEWS_DELAY = 6.0           # seconds between archive searches (gentler than CRAWL_DELAY)
+# On 2026-12-06 FOX21 answered every search from GitHub's IPs with HTTP 429.
+# A refused search ends that archive's pass for the run: no retry storm,
+# no workaround (Rule 1). The rest of the backfill still completes.
 
 
 def tribe_sources(sources: list[Source]) -> list[Source]:
@@ -127,18 +132,23 @@ def news_backfill(history: dict, decisions: dict[str, str], years: int,
     d2 = (today - timedelta(days=1)).isoformat()
     candidates = news_candidates(history, decisions, today)
     for name, base in NEWS_SEARCH.items():
-        hits = 0
+        hits = searched = 0
+        stopped = ""
         for key, entry in candidates:
+            if searched:
+                time.sleep(NEWS_DELAY)
+            searched += 1
             q = '"' + re.sub(r'"', "", recurrence.series_key(entry["title"]).split("|")[0]) + '"'
             r = fetch.get(base, params={"f": "rss", "t": "article", "q": q, "d1": d1, "d2": d2,
                                         "l": "50", "s": "start_time", "sd": "desc"})
             if r is None:
-                continue
+                stopped = " (stopped: the site refused a search; try again another day)"
+                break
             for headline, d, link, _desc in parse_search_rss(r.text):
                 if headline_matches(headline, entry):
                     out.append({"series_key": key, "title": entry["title"], "area": entry.get("area", ""),
                                 "city": entry.get("city", ""), "start": d.isoformat(),
                                 "url": link, "category": entry.get("category", "")})
                     hits += 1
-        report.append(f"{name}: {len(candidates)} searched, {hits} matching stories")
+        report.append(f"{name}: {searched} of {len(candidates)} searched, {hits} matching stories{stopped}")
     return out, report

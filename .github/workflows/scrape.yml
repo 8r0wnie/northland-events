@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # manual "Run workflow" button (admin "Rebuild now" sends no inputs)
     inputs:
       backfill:
-        description: "First fill past years into the recurring-events archive (main.py backfill)"
+        description: "Backfill past years into the recurring-events archive instead of scraping (main.py backfill)"
         type: boolean
         default: false
 
@@ -35,7 +35,9 @@ jobs:
           pip install -r scraper/requirements.txt
           python -m playwright install --with-deps chromium
 
-      - name: Backfill past years (manual runs only)
+      # A backfill run does only the backfill: on 2026-12-06 backfill + scrape
+      # together ran past the 90-minute limit and nothing was committed.
+      - name: Backfill past years (manual runs only, instead of the scrape)
         if: ${{ inputs.backfill }}
         env:
           PYTHONUNBUFFERED: "1"
@@ -43,6 +45,7 @@ jobs:
         run: python main.py backfill
 
       - name: Run scraper
+        if: ${{ !inputs.backfill }}
         env:
           PYTHONUNBUFFERED: "1"
           # refresh: relay sources (they refuse GitHub's IPs) are fetched through

@@ -140,8 +140,9 @@ date shows its pattern ("1st Friday of October").
 
 **Backfilling past years.** Actions → *Scrape events* → *Run workflow*, tick
 **backfill**. It runs `python main.py backfill` (past Tribe listings and FOX21's
-news archive, `docs/ARCHITECTURE.md` "Recurrence & trends") before the usual
-scrape, and the same commit step commits `event_history.json`. Running it
+news archive, `docs/ARCHITECTURE.md` "Recurrence & trends") *instead of* the
+scrape, and the same commit step commits `event_history.json` and
+`recurring_events.json`. It takes about 10 minutes. Running it
 again is harmless: it only fills years a series is missing. The schedule and
 the admin page's "Rebuild now" send no inputs, so they never backfill.
 

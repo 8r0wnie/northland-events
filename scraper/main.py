@@ -468,8 +468,9 @@ def cmd_refresh_local(args) -> None:
 
 def cmd_backfill(args) -> None:
     """Fill past years into event_history.json (backfill.py). Adds only;
-    never writes events.json. recurring_events.json is rebuilt by the next
-    scrape, which knows what is currently listed (for the watch list)."""
+    never writes events.json. Rebuilds recurring_events.json, taking the
+    watch list's "already listed" set from the published events and review
+    queue on disk. In CI this runs instead of the scrape (scrape.yml)."""
     from datetime import date
     import backfill
     today = date.today()
@@ -488,9 +489,18 @@ def cmd_backfill(args) -> None:
         st = recurrence.add_backfill(history, evs, "backfill-news", approx=True)
         print(f"news backfill: +{st['new_occurrences']} approximate occurrences")
     HISTORY_PATH.write_text(json.dumps(history, indent=1), encoding="utf-8")
-    view = recurrence.build_recurring_view(history, decisions, today=today)
+    listed = []
+    for path in (DATA_DIR / "events.json", DATA_DIR / "review_queue.json"):
+        try:
+            listed += json.loads(path.read_text(encoding="utf-8")).get("events", [])
+        except (FileNotFoundError, ValueError):
+            pass
+    current_keys = {recurrence.series_key(e.get("title", ""), e.get("area", "")) for e in listed}
+    view = recurrence.build_recurring_view(history, decisions, current_keys, today)
+    RECURRING_PATH.write_text(json.dumps(view, indent=2), encoding="utf-8")
     print(f"archive: {before} -> {len(history['series'])} series; "
-          f"{len(view['confirmed'])} confirmed, {len(view['likely'])} likely annual")
+          f"{len(view['confirmed'])} confirmed, {len(view['likely'])} likely annual, "
+          f"{len(view['watch'])} expected soon but not listed")
     fetch.shutdown()
 
 

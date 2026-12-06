@@ -308,13 +308,20 @@ days of each other count as one edition.
   - FOX21's public archive search is queried for each confirmed or likely
     series. A headline carrying the whole series name (plus its town unless
     the name already says it) adds that year, dated by the story
-    (`origin: backfill-news`, `approx: true`). WDIO and Northern News Now
-    have no usable public archive search.
+    (`origin: backfill-news`, `approx: true`). Searches are 6 s apart, and
+    the first refused search ends the pass for that run (Rule 1). On
+    2026-12-06 FOX21 answered GitHub's IPs with HTTP 429 on every search, so
+    from CI this part may add nothing. WDIO and Northern News Now have no
+    usable public archive search.
   - It only fills years a series lacks and only adds to the archive (Rule 5),
     via `recurrence.add_backfill`. A past year with two or more separate
     editions marks the series `too_frequent`, the same as a live snapshot.
   - Run it in CI: Actions → Scrape events → Run workflow → tick "backfill".
-    It runs before the scrape, and the normal commit step commits the archive.
+    That run does the backfill *instead of* the scrape: together they ran
+    past the 90-minute limit on 2026-12-06. It also rebuilds
+    `recurring_events.json`, with the watch list's "already listed" set taken
+    from `events.json` and `review_queue.json` on disk. The normal commit step
+    commits both.
     The daily schedule and the admin "Rebuild now" never backfill.
 - Occurrence fields: `date`, `title`, `source_count`, `url`, and for backfill
   `origin` and `approx`. Scraped occurrences have no `origin` and count as
