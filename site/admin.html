@@ -705,7 +705,7 @@ function annualCard(r) {
   const st = annualState(r.key);
   const cls = st === "confirm" ? "confirm-yes" : st === "reject" ? "confirm-no" : "";
   return `<div class="card ${cls}" data-key="${esc(r.key)}">
-    <div class="when">Next expected: ${esc(r.predicted_next || "unknown")}</div>
+    <div class="when">Next expected: ${esc(r.predicted_next || "unknown")}${r.predicted_rule ? ` (${esc(r.predicted_rule)})` : ""}</div>
     <h3>${esc(r.title)}</h3>
     <div class="where">${esc([r.venue, r.city || r.area].filter(Boolean).join(", "))}</div>
     <div>${(r.years_seen || []).map((y) => `<span class="tag">seen ${esc(y)}</span>`).join("")}${(r.signal_reasons || []).map((x) => `<span class="tag">${esc(x)}</span>`).join("")}${r.last_url ? ` <a class="tag" href="${esc(r.last_url)}" target="_blank" rel="noopener">last listing</a>` : ""}</div>

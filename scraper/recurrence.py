@@ -189,22 +189,112 @@ def update_history(published: list[dict], history_path: Path) -> dict:
     return {"series_total": len(series_map), "new_series": new_series, "new_occurrences": new_occurrences}
 
 
+# Holidays that keep a calendar date. An event ON one of these dates keeps
+# the date; a "Christmas Celebration" on December 7 does not.
+_FIXED_HOLIDAYS = {(1, 1), (2, 14), (3, 17), (6, 19), (7, 4), (10, 31), (11, 11),
+                   (12, 24), (12, 25), (12, 31)}
+# Not events: office closures and cancellations never make the annual lists.
+_NOT_AN_EVENT = re.compile(r"\b(closed|closure|cancel+ed|no school)\b", re.I)
+_WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+_ORD = {1: "1st", 2: "2nd", 3: "3rd", 4: "4th"}
+_MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+           "August", "September", "October", "November", "December"]
+
+
+def _days_in_month(y: int, m: int) -> int:
+    return ((date(y + (m == 12), m % 12 + 1, 1)) - date(y, m, 1)).days
+
+
+def _nth_weekday(y: int, m: int, weekday: int, n: int) -> date:
+    """n = 1..4, or -1 for the last such weekday of the month."""
+    if n == -1:
+        d = date(y, m, _days_in_month(y, m))
+        while d.weekday() != weekday:
+            d = d.fromordinal(d.toordinal() - 1)
+        return d
+    d = date(y, m, 1)
+    while d.weekday() != weekday:
+        d = d.fromordinal(d.toordinal() + 1)
+    return d.fromordinal(d.toordinal() + 7 * (n - 1))
+
+
+def _week_rules(d: date) -> list[int]:
+    """Which 'nth weekday' rules this date satisfies (e.g. Oct 28 is both
+    the 4th and the last Saturday)."""
+    rules = [(d.day - 1) // 7 + 1] if d.day <= 28 else []
+    if d.day + 7 > _days_in_month(d.year, d.month):
+        rules.append(-1)
+    return rules
+
+
+def _occ_dates(occurrences: dict, exact_only: bool) -> list[date]:
+    out = []
+    for o in occurrences.values():
+        if exact_only and o.get("approx"):
+            continue
+        try:
+            out.append(date.fromisoformat(o["date"]))
+        except (KeyError, ValueError):
+            pass
+    return sorted(out)
+
+
+def predict(occurrences: dict, title: str = "", today: date | None = None) -> tuple[str | None, str]:
+    """Next expected date, plus the rule behind it in words.
+
+    Most annual events here keep a weekday (the 2nd Saturday of October), not
+    a calendar date, so that's the default. A fixed calendar date is used for
+    holidays, or when two exact years already fell on the same month/day.
+    Approximate occurrences (dated by a news story, not a listing) are only
+    used when there is nothing better, and the rule then says "around".
+    The prediction is rolled forward to the first date on or after today."""
+    today = today or date.today()
+    exact = _occ_dates(occurrences, exact_only=True)
+    approx = not exact
+    dates = exact or _occ_dates(occurrences, exact_only=False)
+    if not dates:
+        return None, ""
+    latest = dates[-1]
+    same_md = len({(d.month, d.day) for d in dates}) == 1 and len(dates) >= 2
+    fixed = (latest.month, latest.day) in _FIXED_HOLIDAYS or same_md
+
+    if approx:
+        def on(y):
+            return date(y, latest.month, min(latest.day, _days_in_month(y, latest.month)))
+        rule = f"around mid-{_MONTHS[latest.month - 1]}" if latest.day > 10 and latest.day < 21 \
+            else f"around {_MONTHS[latest.month - 1]} {latest.day}"
+    elif fixed:
+        def on(y):
+            return date(y, latest.month, min(latest.day, _days_in_month(y, latest.month)))
+        rule = f"every {_MONTHS[latest.month - 1]} {latest.day}"
+    else:
+        # a rule every exact year agrees with; the latest year's own rule otherwise
+        common = set(_week_rules(latest))
+        for d in dates[:-1]:
+            if d.month == latest.month and d.weekday() == latest.weekday():
+                common &= set(_week_rules(d)) or common
+        # several years all in the month's final week read as "last"
+        # (Memorial Day); one year alone keeps its nth rule
+        if -1 in common and len(dates) >= 2:
+            n = -1
+        else:
+            n = sorted(common, key=lambda r: (r == -1, r))[0] if common else -1
+        wd = latest.weekday()
+
+        def on(y):
+            return _nth_weekday(y, latest.month, wd, n)
+        rule = f"{'last' if n == -1 else _ORD[n]} {_WEEKDAYS[wd]} of {_MONTHS[latest.month - 1]}"
+
+    y = latest.year + 1
+    nxt = on(y)
+    while nxt < today:
+        y += 1
+        nxt = on(y)
+    return nxt.isoformat(), rule
+
+
 def _predict_next(occurrences: dict) -> str | None:
-    """Naive next-occurrence estimate: same month/day as the most recent
-    occurrence, one year later. Good enough for "plan around roughly this
-    time" — not a real date until a second year confirms the pattern holds."""
-    if not occurrences:
-        return None
-    latest_year = max(occurrences)
-    latest = occurrences[latest_year]
-    try:
-        d = date.fromisoformat(latest["date"])
-    except ValueError:
-        return None
-    try:
-        return d.replace(year=d.year + 1).isoformat()
-    except ValueError:  # Feb 29 on a non-leap year+1
-        return d.replace(year=d.year + 1, day=28).isoformat()
+    return predict(occurrences)[0]
 
 
 _MIN_ANNUAL_GAP_DAYS = 300   # loose enough for an event that shifts a few weeks year to year
@@ -239,20 +329,35 @@ def load_annual_decisions(path: Path) -> dict[str, str]:
     return out
 
 
-def build_recurring_view(history: dict, decisions: dict[str, str] | None = None) -> dict:
+WATCH_DAYS = 45   # "expected soon": predicted within this many days
+
+
+def build_recurring_view(history: dict, decisions: dict[str, str] | None = None,
+                         current_keys: set[str] | None = None,
+                         today: date | None = None) -> dict:
     """Precompute the UI-ready recurring-events list from the raw history store.
 
     Owner decisions win: 'confirm' lists a series as confirmed annual even with
     one year seen; 'reject' hides it from both lists (kept in `rejected` so the
-    admin page can undo it)."""
+    admin page can undo it).
+
+    `watch` is the "expected soon, not listed yet" list: confirmed or likely
+    series predicted within WATCH_DAYS whose key isn't among `current_keys`
+    (the series keys of everything published or queued this run). Without
+    `current_keys` the watch list is left empty."""
     decisions = decisions or {}
+    today = today or date.today()
     confirmed, likely, rejected = [], [], []
     for key, entry in history.get("series", {}).items():
         if entry.get("too_frequent"):
             continue  # a meetup/class, however titled — never an annual-event candidate
+        if _NOT_AN_EVENT.search(entry.get("title", "")):
+            continue  # "City Hall Closed", "Cancelled: ..."
         occurrences = entry.get("occurrences", {})
         years = sorted(occurrences)
         signal = annual_signal(entry.get("title", ""))
+        nxt, rule = predict(occurrences, entry.get("title", ""), today)
+        origins = sorted({o.get("origin", "scrape") for o in occurrences.values()})
         row = {
             "key": key,
             "title": entry.get("title", ""),
@@ -266,7 +371,9 @@ def build_recurring_view(history: dict, decisions: dict[str, str] | None = None)
             "signal_reasons": signal["reasons"],
             "last_date": occurrences[years[-1]]["date"] if years else None,
             "last_url": occurrences[years[-1]]["url"] if years else None,
-            "predicted_next": _predict_next(occurrences),
+            "predicted_next": nxt,
+            "predicted_rule": rule,
+            "evidence": origins,   # scrape / backfill-tribe / backfill-news
         }
         decision = decisions.get(key)
         row["owner_decision"] = decision or ""
@@ -281,12 +388,74 @@ def build_recurring_view(history: dict, decisions: dict[str, str] | None = None)
 
     confirmed.sort(key=lambda r: r["predicted_next"] or "")
     likely.sort(key=lambda r: r["predicted_next"] or "")
+    watch = []
+    if current_keys is not None:
+        horizon = date.fromordinal(today.toordinal() + WATCH_DAYS).isoformat()
+        for status, rows in (("confirmed", confirmed), ("likely", likely)):
+            for r in rows:
+                if r["predicted_next"] and today.isoformat() <= r["predicted_next"] <= horizon \
+                        and r["key"] not in current_keys:
+                    watch.append({**r, "status": status})
+        watch.sort(key=lambda r: r["predicted_next"])
     return {
         "generated": datetime.now().isoformat(timespec="seconds"),
         "confirmed": confirmed,
         "likely": likely,
+        "watch": watch,
         "rejected": rejected,
     }
+
+
+def add_backfill(history: dict, events: list[dict], origin: str, approx: bool = False) -> dict:
+    """File past occurrences found by `main.py backfill` into the archive.
+
+    Only fills years a series doesn't already have, so a real scraped
+    occurrence is never overwritten. Each added occurrence carries `origin`
+    (backfill-tribe, backfill-news) and `approx` (True when the date is a
+    news story's publication date, not the event's own date).
+
+    The how-often guard runs per calendar year: a series showing two or more
+    separate editions inside one past year is a meetup or class and gets
+    `too_frequent`, exactly as a live snapshot would mark it."""
+    series_map: dict = history.setdefault("series", {})
+    by_key_year: dict[tuple[str, str], list[dict]] = {}
+    for e in events:
+        title, start = e.get("title") or "", e.get("start") or ""
+        if not title or len(start) < 10:
+            continue
+        key = e.get("series_key") or series_key(title, e.get("area", ""))
+        if not key or key.startswith("|"):
+            continue
+        by_key_year.setdefault((key, start[:4]), []).append(e)
+
+    added_series = added_occ = frequent = 0
+    for (key, year), evs in sorted(by_key_year.items()):
+        try:
+            ds = [date.fromisoformat(e["start"][:10]) for e in evs]
+        except ValueError:
+            continue
+        entry = series_map.get(key)
+        if entry is None:
+            first = evs[0]
+            entry = {"title": first["title"], "venue": first.get("venue", ""),
+                     "city": first.get("city", ""), "area": first.get("area", ""),
+                     "category": first.get("category", ""), "occurrences": {},
+                     "too_frequent": False}
+            series_map[key] = entry
+            added_series += 1
+        if not approx and _edition_cluster_count(ds) >= 2 and not entry.get("too_frequent"):
+            entry["too_frequent"] = True
+            frequent += 1
+        if year in entry["occurrences"]:
+            continue
+        e = min(evs, key=lambda x: x["start"])
+        entry["occurrences"][year] = {
+            "date": e["start"][:10], "title": e["title"],
+            "source_count": 1, "url": e.get("url", ""),
+            "origin": origin, "approx": approx,
+        }
+        added_occ += 1
+    return {"new_series": added_series, "new_occurrences": added_occ, "too_frequent": frequent}
 
 
 def append_stats_snapshot(stats_path: Path, snapshot: dict) -> None:

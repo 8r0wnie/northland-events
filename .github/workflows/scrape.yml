@@ -3,7 +3,12 @@ name: Scrape events
 on:
   schedule:
     - cron: "20 11 * * *"   # ~05:20 America/Chicago daily
-  workflow_dispatch: {}       # manual "Run workflow" button
+  workflow_dispatch:          # manual "Run workflow" button (admin "Rebuild now" sends no inputs)
+    inputs:
+      backfill:
+        description: "First fill past years into the recurring-events archive (main.py backfill)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,6 +34,13 @@ jobs:
         run: |
           pip install -r scraper/requirements.txt
           python -m playwright install --with-deps chromium
+
+      - name: Backfill past years (manual runs only)
+        if: ${{ inputs.backfill }}
+        env:
+          PYTHONUNBUFFERED: "1"
+        working-directory: scraper
+        run: python main.py backfill
 
       - name: Run scraper
         env:

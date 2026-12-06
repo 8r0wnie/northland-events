@@ -100,37 +100,45 @@ class TribeEventsAdapter:
     name = "tribe"
 
     def scrape(self, source: Source) -> AdapterResult:
-        api = _api_root(source.url)
         start = date.today()
         end = start + timedelta(days=30 * MONTHS_AHEAD)
-        events: list[Event] = []
-        page = 1
-        while page <= MAX_PAGES:
-            params = {
-                "start_date": start.isoformat(),
-                "end_date": end.isoformat(),
-                "per_page": PER_PAGE,
-                "page": page,
-            }
-            r = fetch.get(api, params=params)
-            if r is None:
-                break
-            try:
-                payload = r.json()
-            except ValueError:
-                return AdapterResult(self.name, ok=False, detail="not a Tribe site")
-            batch = payload.get("events", [])
-            if not batch:
-                break
-            for node in batch:
-                ev = _to_event(node)
-                if ev:
-                    events.append(ev)
-            if len(batch) < PER_PAGE:
-                break
-            page += 1
-
-        if page == 1 and not events:
+        events, ok = fetch_window(source.url, start, end)
+        if not ok:
+            return AdapterResult(self.name, ok=False, detail="not a Tribe site")
+        if not events:
             return AdapterResult(self.name, ok=False, detail="no Tribe API / no events")
         events = tag_from_source(events, source)
         return AdapterResult(self.name, events=events, ok=bool(events), detail=f"{len(events)} events")
+
+
+def fetch_window(url: str, start: date, end: date, max_pages: int = MAX_PAGES) -> tuple[list[Event], bool]:
+    """Every event between two dates from a site's Tribe REST API. Also used
+    by `main.py backfill` with past dates. Returns (events, looks_like_tribe)."""
+    api = _api_root(url)
+    events: list[Event] = []
+    page = 1
+    while page <= max_pages:
+        params = {
+            "start_date": start.isoformat(),
+            "end_date": end.isoformat(),
+            "per_page": PER_PAGE,
+            "page": page,
+        }
+        r = fetch.get(api, params=params)
+        if r is None:
+            break
+        try:
+            payload = r.json()
+        except ValueError:
+            return [], False
+        batch = payload.get("events", [])
+        if not batch:
+            break
+        for node in batch:
+            ev = _to_event(node)
+            if ev:
+                events.append(ev)
+        if len(batch) < PER_PAGE:
+            break
+        page += 1
+    return events, True

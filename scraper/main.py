@@ -4,6 +4,7 @@ Usage:
   python main.py triage [--only id,id]      probe every source, report what yields events
   python main.py scrape [--only id,id]      run active sources, write site/data/events.json
   python main.py refresh-local              scrape `refresh: local` sources into the cache only
+  python main.py backfill [--years N]       past years -> event_history.json (archive only)
   python main.py list                       print the registry
 
 Run from the scraper/ directory.
@@ -313,9 +314,12 @@ def cmd_scrape(args) -> None:
     # ── recurring-event tracking + trend stats (private dashboard feeds) ──────
     hist_stats = recurrence.update_history(published, HISTORY_PATH)
     history = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
+    # series already on the calendar or in review don't belong on the watch list
+    current_keys = {recurrence.series_key(e["title"], e.get("area", "")) for e in published + queue}
     RECURRING_PATH.write_text(
         json.dumps(recurrence.build_recurring_view(
-            history, recurrence.load_annual_decisions(ANNUAL_DECISIONS_PATH)), indent=2),
+            history, recurrence.load_annual_decisions(ANNUAL_DECISIONS_PATH),
+            current_keys), indent=2),
         encoding="utf-8")
 
     LEARNING_PATH.write_text(json.dumps({"generated": generated, **learning}, indent=2),
@@ -462,6 +466,34 @@ def cmd_refresh_local(args) -> None:
     cmd_scrape(args)
 
 
+def cmd_backfill(args) -> None:
+    """Fill past years into event_history.json (backfill.py). Adds only;
+    never writes events.json. recurring_events.json is rebuilt by the next
+    scrape, which knows what is currently listed (for the watch list)."""
+    from datetime import date
+    import backfill
+    today = date.today()
+    history = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
+    before = len(history.get("series", {}))
+    decisions = recurrence.load_annual_decisions(ANNUAL_DECISIONS_PATH)
+    if not args.skip_tribe:
+        evs, report = backfill.tribe_backfill(load_sources(), args.years, today)
+        print("tribe: " + ", ".join(report))
+        st = recurrence.add_backfill(history, evs, "backfill-tribe")
+        print(f"tribe backfill: {len(evs)} past events -> +{st['new_occurrences']} occurrences, "
+              f"+{st['new_series']} series, {st['too_frequent']} marked too frequent")
+    if not args.skip_news:
+        evs, report = backfill.news_backfill(history, decisions, args.years, today)
+        print("news: " + ", ".join(report))
+        st = recurrence.add_backfill(history, evs, "backfill-news", approx=True)
+        print(f"news backfill: +{st['new_occurrences']} approximate occurrences")
+    HISTORY_PATH.write_text(json.dumps(history, indent=1), encoding="utf-8")
+    view = recurrence.build_recurring_view(history, decisions, today=today)
+    print(f"archive: {before} -> {len(history['series'])} series; "
+          f"{len(view['confirmed'])} confirmed, {len(view['likely'])} likely annual")
+    fetch.shutdown()
+
+
 def cmd_list(args) -> None:
     for s in load_sources():
         print(f"{s.status:9} {s.category:8} {s.state:3} {s.id:28} {s.target}")
@@ -482,6 +514,12 @@ def main() -> None:
 
     rp = sub.add_parser("refresh-local", help="scrape refresh: local sources into the cache")
     rp.set_defaults(func=cmd_refresh_local)
+
+    bp = sub.add_parser("backfill", help="fill past years into the recurring-events archive")
+    bp.add_argument("--years", type=int, default=2, help="calendar years back (default 2)")
+    bp.add_argument("--skip-tribe", action="store_true")
+    bp.add_argument("--skip-news", action="store_true")
+    bp.set_defaults(func=cmd_backfill)
 
     lp = sub.add_parser("list")
     lp.set_defaults(func=cmd_list)

@@ -80,6 +80,15 @@
   <h2>Category mix (most recent run)</h2>
   <div class="panel" id="categories"></div>
 
+  <h2>Expected soon, not listed yet <span class="sub" style="display:inline">— annual events predicted in the next 45 days that no source lists</span></h2>
+  <div class="panel table-scroll">
+    <table id="tbl-watch">
+      <thead><tr><th>Event</th><th>Area</th><th>Expected</th><th>Pattern</th><th>Years seen</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="empty" id="empty-watch" hidden>Nothing missing: every annual event expected in the next 45 days is already on the calendar or in review.</p>
+  </div>
+
   <h2>Confirmed annual events <span class="sub" style="display:inline">— seen in 2+ years, ~a year apart</span></h2>
   <div class="panel table-scroll">
     <table id="tbl-confirmed">
@@ -141,7 +150,7 @@ async function start(){
   document.getElementById("app").hidden = false;
 
   const [rec, stats] = await Promise.all([
-    fetch(RECURRING_PATH).then(r=>r.json()).catch(()=>({confirmed:[],likely:[],generated:""})),
+    fetch(RECURRING_PATH).then(r=>r.json()).catch(()=>({confirmed:[],likely:[],watch:[],generated:""})),
     fetch(STATS_PATH).then(r=>r.json()).catch(()=>[]),
   ]);
 
@@ -153,6 +162,7 @@ async function start(){
   renderCards(rec, latest, stats);
   renderTrend(stats);
   renderCategories(latest);
+  renderWatch(rec.watch || []);
   renderTable("tbl-confirmed", "empty-confirmed", rec.confirmed, true);
   renderTable("tbl-likely", "empty-likely", rec.likely, false);
 }
@@ -161,6 +171,7 @@ function renderCards(rec, latest, stats){
   const cards = [
     { n: (rec.confirmed||[]).length, l: "Confirmed annual events" },
     { n: (rec.likely||[]).length, l: "Likely annual events (1st year)" },
+    { n: (rec.watch||[]).length, l: "Expected soon, not listed" },
     { n: latest ? latest.published : "—", l: "Events currently published" },
     { n: latest ? latest.active_sources : "—", l: "Active sources" },
     { n: stats.length, l: "Days of trend history" },
@@ -204,6 +215,29 @@ function renderCategories(latest){
     </div>`).join("");
 }
 
+function yearsText(r){
+  // years backed only by a news story's date are flagged
+  return (r.years_seen||[]).join(", ") + ((r.evidence||[]).includes("backfill-news") ? " (some from news)" : "");
+}
+
+function renderWatch(rows){
+  const tbody = document.querySelector("#tbl-watch tbody");
+  tbody.innerHTML = "";
+  document.getElementById("empty-watch").hidden = rows.length > 0;
+  for (const r of rows){
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td></td>
+      <td>${escapeHtml(r.area)}</td>
+      <td>${fmtDate(r.predicted_next)}</td>
+      <td><span class="reason">${escapeHtml(r.predicted_rule || "")}</span></td>
+      <td>${escapeHtml(yearsText(r))}${r.status === "likely" ? ' <span class="badge">1st year</span>' : ""}</td>
+      <td>${r.last_url ? `<a class="src" href="${escapeAttr(r.last_url)}" target="_blank" rel="noopener">last listing ↗</a>` : ""}</td>`;
+    tr.children[0].textContent = r.title;
+    tbody.appendChild(tr);
+  }
+}
+
 function renderTable(tableId, emptyId, rows, isConfirmed){
   const tbody = document.querySelector(`#${tableId} tbody`);
   tbody.innerHTML = "";
@@ -216,8 +250,8 @@ function renderTable(tableId, emptyId, rows, isConfirmed){
       <td></td>
       <td>${escapeHtml(r.area)}</td>
       <td>${CAT_LABELS[r.category] || r.category || "—"}</td>
-      <td>${isConfirmed ? escapeHtml((r.years_seen||[]).join(", ")) : claim}</td>
-      <td>${isConfirmed ? fmtDate(r.predicted_next) : fmtDate(r.last_date)}</td>
+      <td>${isConfirmed ? escapeHtml(yearsText(r)) : claim}</td>
+      <td>${isConfirmed ? fmtDate(r.predicted_next) + (r.predicted_rule ? `<div class="reason">${escapeHtml(r.predicted_rule)}</div>` : "") : fmtDate(r.last_date)}</td>
       <td>${r.last_url ? `<a class="src" href="${escapeAttr(r.last_url)}" target="_blank" rel="noopener">source ↗</a>` : ""}</td>`;
     tr.children[0].textContent = r.title;
     tbody.appendChild(tr);

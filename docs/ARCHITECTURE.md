@@ -121,8 +121,8 @@ before collapsing, so the trend stays comparable. Tests:
 | KV `REPORTS` (Cloudflare) | `POST /api/report` | `admin.html` via `/api/reports` | never in git | open reports `open:<id>`; resolved `done:<id>` expire after 180 days |
 | `scraper/output/source_history.json` | `scrape` | `scrape` (auto-promotion) | yes | per source, last 14 runs: events, queued, carried |
 | `site/data/decisions.csv` | `scrape` (copy of the above) | `review.html` | yes | read-only published copy |
-| `site/data/event_history.json` | `recurrence.update_history` | `recurrence` | yes | **never trimmed**, the only long-term memory |
-| `site/data/recurring_events.json` | `recurrence.build_recurring_view` | `recurring.html` | yes | `confirmed` / `likely` series, regenerated |
+| `site/data/event_history.json` | `recurrence.update_history`, `add_backfill` | `recurrence` | yes | **never trimmed**, the only long-term memory |
+| `site/data/recurring_events.json` | `recurrence.build_recurring_view` | `recurring.html` | yes | `confirmed` / `likely` / `watch` series, regenerated |
 | `site/data/scrape_stats_history.json` | `recurrence.append_stats_snapshot` | `recurring.html` | yes | one row per day, capped at 730 |
 | `scraper/output/source_cache.json` | `scrape`, `refresh-local` (owner's machine) | `scrape` | yes | last-good events per source; how `refresh: local` sources reach CI |
 | `scraper/output/last_run.json` | `scrape` | humans / health check | yes | counts + per-source detail |
@@ -284,7 +284,41 @@ days of each other count as one edition.
 - **Confirmed annual:** seen in 2+ editions spaced 300–400 days apart. Weekly
   or monthly meetups can't qualify regardless of title.
 - **Likely annual:** a single edition whose title says so ("45th Annual…").
-- `recurring_events.json` is the UI-ready view, with a predicted next date.
+- `recurring_events.json` is the UI-ready view: `confirmed`, `likely`,
+  `rejected`, and `watch`. Each row carries `predicted_next`,
+  `predicted_rule` ("2nd Saturday of October") and `evidence` (the
+  `origin`s behind its years).
+- **Predictions** (`recurrence.predict`) keep the weekday by default: the
+  nth (or last) weekday of the month, using a rule every exact year agrees
+  with. A fixed calendar date is used for an event on a fixed-date holiday
+  (July 4, Dec 25, ...), or when two exact
+  years fell on the same month/day. The result rolls forward to the first
+  date on or after today. Approximate years are used only when there are no
+  exact ones, and then the rule reads "around …".
+- **Watch list** (`watch`): confirmed or likely series predicted within 45
+  days whose series key matches nothing published or queued this run. It's
+  shown on `recurring.html` as "Expected soon, not listed yet". Titles
+  that are closures or cancellations ("City Hall Closed") never make any
+  annual list. That usually
+  means a source we lack, or a listing that hasn't gone up yet.
+- **Backfill** (`main.py backfill`, `backfill.py`). The archive only starts
+  in September 2026, so this looks back `--years` (default 2) calendar years:
+  - Every active `tribe` source answers the same REST query for past dates,
+    giving exact dates (`origin: backfill-tribe`).
+  - FOX21's public archive search is queried for each confirmed or likely
+    series. A headline carrying the whole series name (plus its town unless
+    the name already says it) adds that year, dated by the story
+    (`origin: backfill-news`, `approx: true`). WDIO and Northern News Now
+    have no usable public archive search.
+  - It only fills years a series lacks and only adds to the archive (Rule 5),
+    via `recurrence.add_backfill`. A past year with two or more separate
+    editions marks the series `too_frequent`, the same as a live snapshot.
+  - Run it in CI: Actions → Scrape events → Run workflow → tick "backfill".
+    It runs before the scrape, and the normal commit step commits the archive.
+    The daily schedule and the admin "Rebuild now" never backfill.
+- Occurrence fields: `date`, `title`, `source_count`, `url`, and for backfill
+  `origin` and `approx`. Scraped occurrences have no `origin` and count as
+  `scrape`.
 - `scrape_stats_history.json` holds one daily snapshot (raw, merged,
   published, queued, active sources, category mix) for the trend charts.
 

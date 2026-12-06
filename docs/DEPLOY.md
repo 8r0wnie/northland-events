@@ -134,6 +134,17 @@ is a capped daily snapshot (published count, category mix) feeding the
 trend line and category chart; both start accumulating from the day this
 shipped and get more useful over time, especially past the one-year mark.
 
+The top table, **Expected soon, not listed yet**, lists annual events
+predicted in the next 45 days that no source currently lists. Each predicted
+date shows its pattern ("1st Friday of October").
+
+**Backfilling past years.** Actions → *Scrape events* → *Run workflow*, tick
+**backfill**. It runs `python main.py backfill` (past Tribe listings and FOX21's
+news archive, `docs/ARCHITECTURE.md` "Recurrence & trends") before the usual
+scrape, and the same commit step commits `event_history.json`. Running it
+again is harmless: it only fills years a series is missing. The schedule and
+the admin page's "Rebuild now" send no inputs, so they never backfill.
+
 To change the passphrase: same recipe as above, swap `PASS_HASH` in
 [`site/recurring.html`](../site/recurring.html).
 
