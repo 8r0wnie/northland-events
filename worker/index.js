@@ -32,12 +32,20 @@
 //   POST /api/corrections {items:[{key, decision:""}]} -> undo applied fixes
 //   GET  /api/category-rules             -> moderation/category_rules.csv
 //   POST /api/category-rules {items:[{key, decision: off|""}]} -> switch a learned rule off/on
+//   GET  /api/tabling-feedback           -> PBS North team ratings of tabling picks
+//        {configured, open:[...], read:[...]} (KV inbox, same REPORTS namespace)
+//   POST /api/tabling-feedback/read {ids:[...]} -> mark read (kept 365 days)
 //
 // Public endpoints (no passphrase):
 //   POST /api/report {event, kind, value?, note?, contact?, website, elapsed_ms}
 //        -> stores a report in the REPORTS KV namespace (binding in
 //        wrangler.toml). `website` is a honeypot; reports are rate-limited
 //        per visitor and must name an event that is in data/events.json.
+//   POST /api/tabling-feedback {event, verdict: good|bad, reasons:[...], note?, name?,
+//        key, website, elapsed_ms} -> the PBS North team rating a tabling pick
+//        on tabling.html. `key` is that page's team passphrase (checked against
+//        TABLING_PASS_HASH, keep it in step with site/tabling.html); the event
+//        must be a current tabling candidate. Stored as tfb:open:<id> in KV.
 //   POST /api/relay  (scraper only; auth = an in-progress Actions run, not the
 //        passphrase) -> fetch one URL from Cloudflare for a `refresh: relay` host
 
@@ -56,6 +64,13 @@ const FIX_FIELDS = new Set(["category", "when", "venue", "city", "state", "title
 const EVENT_CATEGORIES = new Set(["music", "arts", "family", "food-drink", "sports-rec", "community",
                                   "education", "holiday", "other"]);
 const REPORTS_PER_HOUR = 8;          // per visitor
+// tabling.html's team passphrase, sha256 (same value as PASS_HASH there)
+const TABLING_PASS_HASH = "c4983dfac6aae24d8937bb1005e8be60ac4c8878b428989a8f46365cc3e0b5f3";
+const TABLING_REASONS = new Set(["right-audience", "mission", "has-tables", "tabled-before", "rank-too-low",
+                                 "no-tables", "wrong-audience", "too-small", "too-far", "cost",
+                                 "rank-too-high", "other"]);
+const TABLING_PER_HOUR = 40;         // per visitor: a team member may rate a whole page
+const TABLING_READ_TTL = 365 * 86400;
 const DONE_TTL = 180 * 86400;        // resolved reports stay in KV this long (seconds)
 const ANNUAL_COLS = ["key", "decision", "title", "decided_at"];
 const TIERS = new Set(["trusted", "source", "potential"]);
@@ -84,6 +99,8 @@ async function api(request, env, url) {
   if (url.pathname === "/api/relay" && request.method === "POST") return relay(request, env);
   // community "Report a problem": public, so it never touches GitHub
   if (url.pathname === "/api/report" && request.method === "POST") return report(request, env, url);
+  // PBS North team feedback on tabling picks: gated by the tabling page's passphrase
+  if (url.pathname === "/api/tabling-feedback" && request.method === "POST") return tablingFeedback(request, env, url);
   if (!env.ADMIN_PASSWORD || !env.GITHUB_TOKEN) {
     return json({ error: "admin API not configured (ADMIN_PASSWORD / GITHUB_TOKEN secrets)" }, 503);
   }
@@ -113,6 +130,8 @@ async function api(request, env, url) {
     case "GET /api/category-rules": return json({ items: await readCsv(env, CATEGORY_RULES) });
     case "POST /api/category-rules": return json(await upsertCsv(env, CATEGORY_RULES, RULE_COLS,
       await body(request), ["off", ""], "category-rule switch"));
+    case "GET /api/tabling-feedback": return json(await listTablingFeedback(env));
+    case "POST /api/tabling-feedback/read": return json(await readTablingFeedback(env, await body(request)));
     default: return json({ error: "not found" }, 404);
   }
 }
@@ -601,6 +620,75 @@ async function resolveReports(env, payload) {
     env.REPORTS.delete(`open:${rec.id}`),
   ])));
   return { ...res, count: resolved.length };
+}
+
+// ── PBS North tabling feedback (KV, binding REPORTS) ─────────────────────────
+// The team rates tabling picks on tabling.html. Nothing is committed to the
+// repo (names and notes stay private, like report notes); the owner reads it
+// on /admin and uses it to retune scraper/tabling.py. tfb:open:<id> until
+// marked read, then tfb:read:<id> for a year.
+async function tablingFeedback(request, env, url) {
+  if (!env.REPORTS) return json({ error: "Feedback isn't switched on yet. Please try again soon." }, 503);
+  const p = await body(request);
+  if (p.website || !(Number(p.elapsed_ms) >= 1500)) return json({ ok: true });
+  if ((await sha256(String(p.key || ""))) !== TABLING_PASS_HASH) throw httpError("Please reload the page and unlock it again.", 403);
+  const verdict = String(p.verdict || "");
+  if (!["good", "bad"].includes(verdict)) throw httpError("Pick 👍 or 👎.", 400);
+  const reasons = [...new Set((Array.isArray(p.reasons) ? p.reasons : []).map(String))].filter((r) => TABLING_REASONS.has(r)).slice(0, 8);
+  const note = clipNote(p.note, 800);
+  if (!reasons.length && !note) throw httpError("Tick a reason or add a note.", 400);
+  const ev = (await publishedEvents(env, url)).get(String(p.event || ""));
+  if (!ev || !ev.tabling) throw httpError("That event is no longer on the tabling list.", 404);
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const rl = `rl:tfb:${(await sha256(`${ip}|${new Date().toISOString().slice(0, 13)}`)).slice(0, 24)}`;
+  const n = Number(await env.REPORTS.get(rl)) || 0;
+  if (n >= TABLING_PER_HOUR) throw httpError("That's a lot of feedback from here. Please try again in an hour.", 429);
+  await env.REPORTS.put(rl, String(n + 1), { expirationTtl: 3600 });
+
+  const at = new Date().toISOString();
+  const id = `${at.replace(/[-:.TZ]/g, "").slice(0, 14)}-${crypto.randomUUID().slice(0, 8)}`;
+  const snapshot = {};   // the ranking as the team member saw it
+  for (const k of ["title", "start", "all_day", "venue", "city", "state", "url", "category", "source_id",
+                   "tabling_priority", "tabling_fit", "tabling_evidence", "tabling_initiatives",
+                   "tabling_reasons", "tabling_why", "tabling_summary"]) snapshot[k] = ev[k];
+  const rec = { id, at, verdict, reasons, note, name: clip(p.name, 80), event: ev.fingerprint, snapshot };
+  await env.REPORTS.put(`tfb:open:${id}`, JSON.stringify(rec), { metadata: { event: ev.fingerprint, verdict } });
+  return json({ ok: true });
+}
+
+async function kvJsonByPrefix(env, prefix, max) {
+  const keys = [];
+  let cursor;
+  do {
+    const page = await env.REPORTS.list({ prefix, cursor });
+    keys.push(...page.keys);
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor && keys.length < 2000);
+  // ids start with a timestamp, so the newest are last
+  const pick = keys.slice(-max);
+  return (await Promise.all(pick.map((k) => env.REPORTS.get(k.name, "json")))).filter(Boolean);
+}
+
+async function listTablingFeedback(env) {
+  if (!env.REPORTS) return { configured: false, open: [], read: [] };
+  const [open, read] = await Promise.all([kvJsonByPrefix(env, "tfb:open:", 400), kvJsonByPrefix(env, "tfb:read:", 200)]);
+  return { configured: true, open, read };
+}
+
+async function readTablingFeedback(env, payload) {
+  if (!env.REPORTS) throw httpError("the REPORTS KV namespace isn't bound yet (docs/DEPLOY.md §11)", 503);
+  const ids = (Array.isArray(payload.ids) ? payload.ids : []).slice(0, 400).map(String);
+  const now = new Date().toISOString();
+  let count = 0;
+  for (const id of ids) {
+    const rec = await env.REPORTS.get(`tfb:open:${id}`, "json");
+    if (!rec) continue;   // already read
+    await env.REPORTS.put(`tfb:read:${id}`, JSON.stringify({ ...rec, read_at: now }), { expirationTtl: TABLING_READ_TTL });
+    await env.REPORTS.delete(`tfb:open:${id}`);
+    count++;
+  }
+  return { ok: true, count };
 }
 
 // ── helpers ──────────────────────────────────────────────────────────────────

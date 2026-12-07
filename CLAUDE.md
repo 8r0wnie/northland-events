@@ -313,7 +313,9 @@ The exception is a few `midnight` events that really start at 12 AM.
   exactly one call per run. Don't loop it.
 - `tabling.html` and `recurring.html` use a client-side passphrase gate:
   casual-view privacy only, since the JSON is public. The `__dev__` bypass
-  was removed on 2026-10-12.
+  was removed on 2026-10-12. Since 2026-12-07 the tabling passphrase also
+  authorizes the team's 👍/👎 feedback (`POST /api/tabling-feedback`), so a
+  passphrase change must update `TABLING_PASS_HASH` in `worker/index.js` too.
 - Community reports live in the KV namespace `northland-reports`, bound as
   `REPORTS` in `wrangler.toml` since 2026-10-12 (`docs/DEPLOY.md` §11).
 - **Backups:** git history plus a weekly snapshot release (`backup.yml`, last 26

@@ -35,7 +35,11 @@ Three questions, answered separately (owner request 2026-12-07):
    ages, many vendors), minus a poor fit (alcohol-centred, 21+, trade-only).
    Every point has a reason a person can read and disagree with.
 
-`tabling_priority` combines 2 and 3: "top", "good" or "possible".
+`tabling_priority` combines 2 and 3: "top", "good" or "possible", and
+`tabling_summary` explains that rank for one event in plain English (owner
+request 2026-12-07: the list is shared with the PBS North team). The team
+rates each recommendation on tabling.html; that feedback goes to the private
+KV inbox and the owner reads it on /admin (docs/DEPLOY.md §6).
 """
 from __future__ import annotations
 
@@ -204,39 +208,41 @@ def assess(title: str, description: str = "", category: str = "", school: bool =
     else:
         evidence, quote = "type", ""
 
+    # every point carries the words behind it: "Kids & young people +3: kids, family"
     why: list[str] = []
     initiatives: list[str] = []
     fit = 0
     for name, rx in INITIATIVES.items():
         in_title, in_desc = _hits(rx, title), _hits(rx, desc)
         pts = min(3, 2 * len(in_title) + len(in_desc))
-        if category == "education" and name == "Curious adults":
-            pts = max(pts, 1)
-        if category == "family" and name == "Kids & young people":
-            pts = max(pts, 2)
+        words = list(dict.fromkeys(in_title + in_desc))[:3]
+        if category == "education" and name == "Curious adults" and pts < 1:
+            pts, words = 1, ["listed as a class or talk"]
+        if category == "family" and name == "Kids & young people" and pts < 2:
+            pts, words = 2, words or ["listed as a family event"]
         if name == "Community partnerships" and pts < 2 and (
                 _GATHERING_TYPES.intersection(types)
                 or ("Expo / show / resource day" in types and _PARTNER_EXPO.search(title))):
             pts = 2
-            in_title = in_title or ["a community gathering" if _GATHERING_TYPES.intersection(types)
-                                    else "partner organizations"]
+            words = words or ["a community gathering" if _GATHERING_TYPES.intersection(types)
+                              else "partner organizations"]
         if pts >= 2:
             initiatives.append(name)
         if pts:
             fit += pts
-            words = list(dict.fromkeys(in_title + in_desc))[:3]
-            why.append(f"{name}: " + ", ".join(words) if words else name)
+            why.append(f"{name} +{pts}: " + ", ".join(words))
     reach = _hits(_REACH, f"{title}\n{desc}")
     if reach:
-        fit += min(2, len(reach))
-        why.append("Reach: " + ", ".join(reach[:3]))
+        pts = min(2, len(reach))
+        fit += pts
+        why.append(f"Reach +{pts}: " + ", ".join(reach[:3]))
     poor = _hits(_POOR_FIT, f"{title}\n{desc}")
     if poor:
         fit -= 3
-        why.append("Weaker fit: " + ", ".join(poor[:3]))
+        why.append("Weaker fit −3: " + ", ".join(poor[:3]))
     fit = max(0, min(10, fit))
 
-    weight = {"signup": 3, "vendors": 2, "type": 0}[evidence]
+    weight = EVIDENCE_WEIGHT[evidence]
     if fit >= 7 or (fit >= 5 and evidence != "type"):
         priority = "top"
     elif fit + weight >= 4:
@@ -252,4 +258,56 @@ def assess(title: str, description: str = "", category: str = "", school: bool =
         "tabling_initiatives": initiatives,
         "tabling_why": why,
         "tabling_priority": priority,
+        "tabling_summary": summary(priority, fit, evidence, initiatives, poor),
     }
+
+
+EVIDENCE_WEIGHT = {"signup": 3, "vendors": 2, "type": 0}
+_EVIDENCE_TEXT = {
+    "signup": "the listing invites vendors or exhibitors to sign up",
+    "vendors": "the listing says vendors, booths or exhibitors will be there",
+    "type": "only the kind of event suggests tables (the listing doesn't mention any)",
+}
+_INITIATIVE_TEXT = {
+    "Kids & young people": "kids and young people",
+    "Curious adults": "curious adults",
+    "Community partnerships": "community partnerships",
+    "Technology": "technology",
+}
+
+
+def _fit_phrase(fit: int, initiatives: list[str]) -> str:
+    if fit == 0:
+        return "no clear link to the mission (0/10)"
+    strength = "strong" if fit >= 7 else "solid" if fit >= 5 else "modest" if fit >= 3 else "weak"
+    inits = [_INITIATIVE_TEXT[i] for i in initiatives]
+    about = (" for " + (", ".join(inits[:-1]) + " and " + inits[-1] if len(inits) > 1 else inits[0])
+             if inits else "")
+    return f"a {strength} mission fit{about} ({fit}/10)"
+
+
+def summary(priority: str, fit: int, evidence: str, initiatives: list[str], poor: list[str]) -> str:
+    """One plain-English paragraph: why this event got its rank, and what would change it.
+
+    Written for the PBS North team reading a card, not for the code: it
+    restates the rule in `assess` for this one event.
+    """
+    lead = {"top": "Top pick", "good": "Good", "possible": "Possible"}[priority]
+    out = f"{lead}: {_fit_phrase(fit, initiatives)}, and {_EVIDENCE_TEXT[evidence]}."
+    if poor:
+        out += f" Scored down for {', '.join(poor[:3])}."
+    if priority == "top":
+        if evidence == "type":
+            out += " Tables aren't confirmed: ask the organizer."
+    elif priority == "good":
+        if fit >= 5:   # only evidence held it back
+            out += " It would be a top pick if the listing mentioned vendors or booths."
+        else:
+            out += (" It would be a top pick with a clearer link to kids, learning, community partners"
+                    " or technology.")
+    elif evidence != "type":
+        out += " Tables are likely, but the event has little to do with PBS North's mission."
+    else:
+        out += (" Neither the fit nor the listing makes a strong case, so check with the organizer"
+                " before planning around it.")
+    return out

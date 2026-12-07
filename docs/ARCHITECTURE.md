@@ -121,6 +121,7 @@ before collapsing, so the trend stays comparable. Tests:
 | `moderation/category_rules.csv` | admin page (Worker API), owner only | `feedback.py` | no (Worker commits) | `key,decision(off),decided_at`: learned rules the owner switched off |
 | `site/data/category_learning.json` | `scrape` (`feedback.build_learning`) | `admin.html` | yes | learned rules, near-misses, most common mistakes; regenerated |
 | KV `REPORTS` (Cloudflare) | `POST /api/report` | `admin.html` via `/api/reports` | never in git | open reports `open:<id>`; resolved `done:<id>` expire after 180 days |
+| KV `REPORTS`, `tfb:*` keys | `POST /api/tabling-feedback` (`tabling.html`) | `admin.html` via `/api/tabling-feedback` | never in git | team ratings of tabling picks: `tfb:open:<id>`; marked read `tfb:read:<id>` expire after 365 days |
 | `scraper/output/source_history.json` | `scrape` | `scrape` (auto-promotion) | yes | per source, last 14 runs: events, queued, carried |
 | `site/data/decisions.csv` | `scrape` (copy of the above) | `review.html` | yes | read-only published copy |
 | `site/data/event_history.json` | `recurrence.update_history`, `add_backfill` | `recurrence` | yes | **never trimmed**, the only long-term memory |
@@ -151,7 +152,7 @@ From `models.Event.to_dict()` plus fields added downstream:
 | `sources`, `source_count` | `[{name,url}]` of every source in the merged group |
 | `tabling`, `tabling_reasons` | PBS North tabling candidate + event-type tags. Only `tabling.html` uses these |
 | `tabling_evidence`, `tabling_quote` | only on candidates: `signup` / `vendors` / `type`, and the sentence that showed it |
-| `tabling_fit`, `tabling_initiatives`, `tabling_why`, `tabling_priority` | only on candidates: mission fit 0-10, the core initiatives it hits, plain-language reasons, and `top` / `good` / `possible` |
+| `tabling_fit`, `tabling_initiatives`, `tabling_why`, `tabling_priority`, `tabling_summary` | only on candidates: mission fit 0-10, the core initiatives it hits, the scoring lines with points, `top` / `good` / `possible`, and a plain-English paragraph explaining the rank |
 | `inferred` | `true` when the `posts` adapter read the event out of prose; drives review (below) |
 | `times` | start times ("7:30 AM", …) when one source listed the event several times that day; empty otherwise (`collapse.py`). Also in `review_queue.json` |
 | `corrected` | `true` when an owner-approved community correction changed the event |
@@ -440,11 +441,23 @@ added 2026-12-07 (owner request):
      start at 2 for partnerships.
    - Reach adds up to 2: annual, free, all ages, "40+ vendors".
    - Alcohol-centred, 21+, B2B and wedding shows subtract 3.
-   - `tabling_why` lists the words behind each point.
+   - `tabling_why` lists each scoring line with its points and the words
+     behind it ("Kids & young people +3: kids, family", "Weaker fit −3: beer").
 4. **Priority** (`tabling_priority`):
    - `top`: fit 7+, or fit 5+ with sign-up or vendor evidence.
    - `good`: fit plus evidence weight (sign-up 3, vendors 2) is 4 or more.
    - `possible`: everything else.
+5. **Explanation** (`tabling_summary`, since 2026-12-07, for the PBS North
+   team): one plain-English paragraph per event built by `tabling.summary`.
+   It gives the rank, the fit in words, the evidence, and what would move it
+   up a tier.
+
+**Team feedback.** `tabling.html` has 👍 / 👎 on every card, with a short
+list of reasons and a note. It posts to `POST /api/tabling-feedback`, which
+checks the page's passphrase and stores the rating in KV `REPORTS` as
+`tfb:open:<id>`, with a snapshot of the rank the person saw. The owner reads
+it on `/admin` → Reports → "PBS North tabling feedback". Nothing is committed
+and nothing changes automatically. The feedback is for retuning the word lists.
 
 Tests: `tests/test_tabling.py`. To see the ranking of current data, compare
 it with `tabling.html` ("Best match first").

@@ -115,10 +115,25 @@ Since 2026-12-07 each event is ranked:
   - Evidence that there are tables: the listing invites vendors, says vendors
     are there, or only the event type suggests it.
   - Mission fit, 0-10: the mission plus the four core initiatives.
-- Each card shows the sentence that gave the evidence and the words behind the
-  fit score.
+- Each card explains its rank in a plain-English paragraph (`tabling_summary`)
+  and what would move it up. It also shows the sentence that gave the
+  evidence, and a "Score breakdown" with the points behind the fit score.
+  The page's "How events are ranked" panel explains the whole scheme for the
+  PBS North team (owner request 2026-12-07: the list is shared with the team).
 - The page sorts by best match or by date, and filters by priority, evidence,
-  initiative and event type. The CSV export includes every one of those fields.
+  initiative and event type. The CSV export includes every one of those fields,
+  plus the explanation.
+- **Team feedback (2026-12-07).** Every card has **👍 Good pick** / **👎 Not a
+  good pick**, with tick-box reasons, a note and an optional name.
+  - It goes to `POST /api/tabling-feedback` and lands in KV (`tfb:open:<id>`),
+    beside the community reports (§11). It's never committed to the repo.
+  - The owner reads it on `/admin` → **Reports** → "PBS North tabling
+    feedback", grouped by event with the rank the person saw. **Mark read**
+    files it (`tfb:read:<id>`, kept 365 days).
+  - Nothing changes automatically. Use the feedback to retune `tabling.py`.
+  - The Worker accepts feedback only with the page's passphrase
+    (`TABLING_PASS_HASH` in `worker/index.js`). It also needs a current tabling
+    event, a honeypot left empty, and at most 40 ratings per visitor per hour.
 
 The ranking is keyword rules, not AI (Rule 2: free, no API keys). It's
 computed once per scrape in `scraper/tabling.py` and stored on each event in
@@ -129,7 +144,10 @@ add a case to `tests/test_tabling.py`.
 
 To change the passphrase: compute `sha256("yournewpassphrase")` (browser
 console snippet is in a comment at the top of `tabling.html`'s script) and
-swap `PASS_HASH` in [`site/tabling.html`](../site/tabling.html).
+swap `PASS_HASH` in [`site/tabling.html`](../site/tabling.html) **and**
+`TABLING_PASS_HASH` in [`worker/index.js`](../worker/index.js). If the
+Worker's copy is stale, the team's feedback is refused with "reload the page
+and unlock it again".
 
 ## 7. Annual events & trends dashboard — DONE, private
 
@@ -217,7 +235,8 @@ it to:
   (`sources/sources.yaml`),
 - start a scrape now (`workflow_dispatch` on `scrape.yml`),
 - resolve community reports and switch learned category rules off or on
-  (`moderation/corrections.csv`, `moderation/category_rules.csv`, §11).
+  (`moderation/corrections.csv`, `moderation/category_rules.csv`, §11),
+- read the PBS North team's tabling feedback and mark it read (KV only, §6).
 
 Each save is one commit to `main`, made with a GitHub token held by the
 Worker. The repo stays the single source of truth and keeps a full history
@@ -285,7 +304,8 @@ Reports. Pipeline and learning: "Community reports" in `docs/ARCHITECTURE.md`.
 - The event must be on the published calendar.
 - Field lengths are capped.
 
-KV's free tier allows 1,000 writes a day, and each report uses 2. If spam
+KV's free tier allows 1,000 writes a day. Each report uses 2, and so does each
+tabling rating (§6). If spam
 gets through, add Cloudflare Turnstile, which is free and needs a site key
 and a secret.
 

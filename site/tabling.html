@@ -68,7 +68,34 @@
     margin:0 0 14px; font-size:13px; }
   .how summary { cursor:pointer; font-weight:600; color:var(--accent); }
   .how ul { padding-left:18px; margin:6px 0; } .how li { margin:4px 0; }
-  .how .ev { margin-right:6px; }
+  .how .ev, .how .prio { margin-right:6px; }
+  .how h3 { font-size:14px; margin:14px 0 4px; }
+  .how table.pts { border-collapse:collapse; width:100%; font-size:13px; margin:6px 0; }
+  .how table.pts td { padding:4px 8px 4px 0; border-top:1px solid var(--line); vertical-align:top; }
+  .how table.pts td:nth-child(2) { white-space:nowrap; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .card .summary { margin:8px 0 0; font-size:13.5px; }
+  .card details.score { margin-top:6px; font-size:12px; color:var(--muted); }
+  .card details.score summary { cursor:pointer; }
+  .card details.score ul { margin:4px 0; padding-left:18px; }
+  .card .foot { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; margin-top:10px; font-size:13px; }
+  .card .foot a { color:var(--accent); font-weight:600; text-decoration:none; }
+  .card .foot a:hover { text-decoration:underline; }
+  .card .foot .spacer { flex:1; }
+  .fb-btn { font:inherit; font-size:12.5px; cursor:pointer; border:1px solid var(--line); border-radius:999px;
+    padding:3px 11px; background:var(--bg); color:var(--ink); }
+  .fb-btn.on { border-color:var(--accent); background:var(--accent-soft); color:var(--accent); font-weight:600; }
+  .fb-done { font-size:12px; color:var(--ok); }
+  .fb { margin-top:10px; background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:13px; }
+  .fb .q { font-weight:600; margin-bottom:4px; }
+  .fb .opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:2px 12px; }
+  .fb label { display:flex; gap:6px; align-items:flex-start; }
+  .fb textarea, .fb input[type=text] { width:100%; font:inherit; font-size:13px; padding:6px 8px; margin-top:6px;
+    border:1px solid var(--line); border-radius:8px; background:var(--panel); color:var(--ink); }
+  .fb textarea { min-height:56px; resize:vertical; }
+  .fb .row { display:flex; gap:8px; align-items:center; margin-top:8px; flex-wrap:wrap; }
+  .fb .msg { font-size:12.5px; }
+  .fb .msg.bad { color:var(--no); }
+  .fb .hp { position:absolute; left:-9999px; }
   [hidden] { display:none !important; }
 </style>
 </head>
@@ -89,20 +116,53 @@
     any listing that mentions vendors or booths. Farmers markets, school music festivals, book fairs and
     worship services are left off on purpose. This list is not part of the public calendar.</p>
   <details class="how">
-    <summary>How events are ranked</summary>
-    <p><b>Are there tables?</b> Only the organizer can confirm, but the listing gives a clue:</p>
+    <summary>How events are ranked (and how to tell us we got it wrong)</summary>
+    <p>Every event on this list was picked and ranked automatically from its public calendar
+      listing, by a fixed set of rules. Nobody has called the organizers yet. Each event is judged on two
+      separate questions, and each card says in plain words how it scored on both.</p>
+
+    <h3>1. Will there be tables?</h3>
+    <p>Only the organizer can say for sure. The listing gives a clue, from strongest to weakest:</p>
     <ul>
-      <li><span class="ev signup">Vendor sign-up mentioned</span> the listing invites vendors or exhibitors. Contact the organizer.</li>
-      <li><span class="ev vendors">Vendors listed</span> the listing says vendors, booths or exhibitors will be there.</li>
-      <li><span class="ev type">Likely, by event type</span> only the kind of event suggests tables (a fair, an expo).</li>
+      <li><span class="ev signup">Vendor sign-up mentioned</span> The listing invites vendors or
+        exhibitors (“vendor applications”, “reserve a booth”). The best sign that a table is possible.</li>
+      <li><span class="ev vendors">Vendors listed</span> The listing says vendors, booths or exhibitors
+        will be there, but doesn't say how to join.</li>
+      <li><span class="ev type">Likely, by event type</span> The listing doesn't mention tables. Events
+        of this kind (fairs, festivals, expos, parades) usually have them.</li>
     </ul>
-    <p><b>Mission fit</b> scores how well the event matches “inspire and enrich lives for a more vibrant
-      and connected community” and the four core initiatives: <i>kids &amp; young people</i>,
-      <i>curious adults</i>, <i>community partnerships</i> and <i>technology</i>. Large, free, annual or
-      all-ages events score higher, and alcohol-centred, 21+ or trade-only events score lower.
-      Each card lists the words behind its score, so you can judge it yourself.</p>
-    <p><b>Top pick</b>: strong fit (7+ of 10), or a good fit (5+) with tables mentioned.
-      <b>Good</b>: fit plus evidence add up to 4 or more. Everything else is <b>Possible</b>.</p>
+    <p>When a listing mentions tables, the card quotes the sentence, so you can check it.</p>
+
+    <h3>2. How well does it fit PBS North? (mission fit, 0–10)</h3>
+    <p>We measure it against our mission, <i>“inspire and enrich lives for a more vibrant and connected
+      community”</i>, and the four core initiatives. Points come from words in the event's title and
+      description:</p>
+    <table class="pts">
+      <tr><td><b>Kids &amp; young people</b></td><td>up to +3</td><td>kids, families, students, youth, STEM, camps, story time</td></tr>
+      <tr><td><b>Curious adults</b></td><td>up to +3</td><td>talks, history, science, nature, art, culture, Ojibwe/Native heritage, film</td></tr>
+      <tr><td><b>Community partnerships</b></td><td>up to +3</td><td>nonprofits, libraries, health, resources, volunteers. Every fair, festival, celebration and parade starts with +2.</td></tr>
+      <tr><td><b>Technology</b></td><td>up to +3</td><td>tech, STEM, robotics, coding, makers, media</td></tr>
+      <tr><td><b>Reach</b></td><td>up to +2</td><td>annual, free admission, all ages, family-friendly, “largest”, many vendors</td></tr>
+      <tr><td><b>Weaker fit</b></td><td>−3</td><td>alcohol-centred, 21+, trade-only, wedding shows</td></tr>
+    </table>
+    <p>A word in the title counts double. An initiative shows as a green tag on the card when it earns 2 or
+      more points.</p>
+
+    <h3>3. The rank puts the two answers together</h3>
+    <ul>
+      <li><span class="prio top">Top pick</span> A strong fit (7 or more), or a solid fit (5 or more) and
+        the listing mentions tables.</li>
+      <li><span class="prio good">Good</span> The fit plus the table evidence add up to 4 or more.
+        Sign-up mentioned adds 3, vendors listed adds 2, and event type alone adds 0.</li>
+      <li><span class="prio possible">Possible</span> Everything else: it's a tabling-type event, but the
+        case is thin.</li>
+    </ul>
+
+    <h3>Tell us when we're wrong</h3>
+    <p>The rules only read words, so they will miss things you know: that an organizer never takes tables,
+      that the crowd isn't ours, or that an event is a hidden gem. Use <b>👍 Good pick</b> or
+      <b>👎 Not a good pick</b> on any card. Your feedback goes privately to the list's maintainer and is
+      used to improve the rules.</p>
   </details>
 
   <div class="bar">
@@ -147,15 +207,24 @@ async function sha256(s){
 }
 
 let SHOWN = [];
+let PASS = "", UNLOCKED_AT = 0;   // the passphrase also authorizes team feedback (worker TABLING_PASS_HASH)
 
 document.getElementById("unlock").onclick = tryUnlock;
 document.getElementById("pass").addEventListener("keydown", e => { if (e.key === "Enter") tryUnlock(); });
 
 async function tryUnlock(){
   const v = document.getElementById("pass").value;
-  if (await sha256(v) === PASS_HASH) { start(); }
+  if (await sha256(v) === PASS_HASH) {
+    PASS = v; UNLOCKED_AT = Date.now();
+    try { sessionStorage.setItem("nl-tabling", v); } catch {}
+    start();
+  }
   else document.getElementById("lockerr").textContent = "Nope.";
 }
+(async () => {   // stay unlocked for this browser tab
+  let v = ""; try { v = sessionStorage.getItem("nl-tabling") || ""; } catch {}
+  if (v && await sha256(v) === PASS_HASH) { PASS = v; UNLOCKED_AT = Date.now(); start(); }
+})();
 
 async function start(){
   document.getElementById("lock").hidden = true;
@@ -245,27 +314,117 @@ function render(all){
           ${(ev.tabling_initiatives || []).map(t => `<span class="tag init">${escapeHtml(t)}</span>`).join("")}
           ${(ev.tabling_reasons || []).map(t => `<span class="tag reason">${escapeHtml(t)}</span>`).join("")}
         </div>
+        <div class="summary" hidden></div>
         <div class="quote" hidden></div>
-        <div class="why" hidden></div>
-        <div class="src"></div>
+        <details class="score" hidden><summary>Score breakdown</summary><ul></ul></details>
+        <div class="foot">
+          <span class="src"></span>
+          <span class="spacer"></span>
+          <span class="fb-done" hidden></span>
+          <button class="fb-btn" data-v="good" type="button">👍 Good pick</button>
+          <button class="fb-btn" data-v="bad" type="button">👎 Not a good pick</button>
+        </div>
+        <div class="fb-slot"></div>
       </div>`;
+    card.dataset.fp = ev.fingerprint || "";
     card.querySelector("h2").textContent = ev.title;
     card.querySelector(".where").textContent =
       (ev.all_day ? "" : d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) + " · ") + where;
+    if (ev.tabling_summary) {
+      const s = card.querySelector(".summary");
+      s.textContent = ev.tabling_summary; s.hidden = false;
+    }
     if (ev.tabling_quote) {
       const q = card.querySelector(".quote");
       q.textContent = "“" + ev.tabling_quote + "”"; q.hidden = false;
     }
-    if ((ev.tabling_why || []).length) {
-      const w = card.querySelector(".why");
-      w.textContent = "Why: " + ev.tabling_why.join(" · "); w.hidden = false;
+    const why = ev.tabling_why || [];
+    if (why.length) {
+      const sc = card.querySelector(".score");
+      for (const w of why) { const li = document.createElement("li"); li.textContent = w; sc.querySelector("ul").appendChild(li); }
+      const li = document.createElement("li");
+      li.textContent = `Mission fit: ${ev.tabling_fit}/10 (capped at 0–10)`;
+      sc.querySelector("ul").appendChild(li);
+      sc.hidden = false;
     }
     const src = card.querySelector(".src");
     if (ev.url) src.innerHTML = `<a href="${escapeAttr(ev.url)}" target="_blank" rel="noopener">Event details ↗</a>`;
+    markRated(card);
     list.appendChild(card);
   }
 
   document.getElementById("empty").hidden = SHOWN.length > 0;
+}
+
+// ── team feedback on a pick (POST /api/tabling-feedback; read on /admin) ──────
+const FB_REASONS = {
+  good: [["right-audience", "Right audience for us"], ["mission", "Fits our mission"],
+         ["has-tables", "I know they take tables or vendors"], ["tabled-before", "We've tabled here before and it went well"],
+         ["rank-too-low", "Should be ranked higher"], ["other", "Something else (say below)"]],
+  bad:  [["no-tables", "They don't take tables or vendors"], ["wrong-audience", "Wrong audience for us"],
+         ["too-small", "Too small to be worth it"], ["too-far", "Too far away"],
+         ["cost", "Too expensive to table"], ["rank-too-high", "Ranked too high"],
+         ["other", "Something else (say below)"]],
+};
+const RATED_KEY = "nl-tabling-rated";
+const rated = () => { try { return JSON.parse(localStorage.getItem(RATED_KEY) || "{}"); } catch { return {}; } };
+function markRated(card){
+  const v = rated()[card.dataset.fp];
+  const done = card.querySelector(".fb-done");
+  done.hidden = !v;
+  done.textContent = v ? `You said ${v === "good" ? "👍" : "👎"}. Thanks!` : "";
+}
+
+document.getElementById("list").addEventListener("click", e => {
+  const b = e.target.closest(".fb-btn"); if (!b) return;
+  const card = b.closest(".card"), slot = card.querySelector(".fb-slot");
+  const open = slot.dataset.v === b.dataset.v;
+  card.querySelectorAll(".fb-btn").forEach(x => x.classList.toggle("on", !open && x === b));
+  slot.innerHTML = ""; slot.dataset.v = "";
+  if (open) return;
+  slot.dataset.v = b.dataset.v;
+  slot.appendChild(feedbackForm(card, b.dataset.v));
+});
+
+function feedbackForm(card, verdict){
+  const ev = SHOWN.find(x => x.fingerprint === card.dataset.fp) || {};
+  const f = document.createElement("form");
+  f.className = "fb";
+  f.innerHTML = `
+    <div class="q">${verdict === "good" ? "What makes it a good pick?" : "Why isn't it a good pick?"} <span style="font-weight:400;color:var(--muted)">Tick any that apply.</span></div>
+    <div class="opts">${FB_REASONS[verdict].map(([k, l]) =>
+      `<label><input type="checkbox" value="${k}"> ${escapeHtml(l)}</label>`).join("")}</div>
+    <textarea maxlength="800" placeholder="Anything we should know? (e.g. “They charge $200 a booth” or “Great crowd of families last year”)"></textarea>
+    <input type="text" class="who" maxlength="80" placeholder="Your name (optional)">
+    <input type="text" class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row"><button class="btn" type="submit">Send feedback</button><span class="msg"></span></div>`;
+  try { f.querySelector(".who").value = localStorage.getItem("nl-tabling-name") || ""; } catch {}
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const msg = f.querySelector(".msg"), btn = f.querySelector("button");
+    const reasons = [...f.querySelectorAll(".opts input:checked")].map(x => x.value);
+    const note = f.querySelector("textarea").value.trim(), name = f.querySelector(".who").value.trim();
+    if (!reasons.length && !note) { msg.className = "msg bad"; msg.textContent = "Tick a reason or add a note."; return; }
+    btn.disabled = true; msg.className = "msg"; msg.textContent = "Sending…";
+    try {
+      const res = await fetch("/api/tabling-feedback", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ event: ev.fingerprint, verdict, reasons, note, name, key: PASS,
+                               website: f.querySelector(".hp").value, elapsed_ms: Date.now() - UNLOCKED_AT }) });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      try {
+        if (name) localStorage.setItem("nl-tabling-name", name);
+        const r = rated(); r[ev.fingerprint] = verdict; localStorage.setItem(RATED_KEY, JSON.stringify(r));
+      } catch {}
+      const slot = card.querySelector(".fb-slot");
+      slot.innerHTML = ""; slot.dataset.v = "";
+      card.querySelectorAll(".fb-btn").forEach(x => x.classList.remove("on"));
+      markRated(card);
+    } catch (err) {
+      btn.disabled = false; msg.className = "msg bad"; msg.textContent = "Not sent: " + err.message;
+    }
+  });
+  return f;
 }
 
 function escapeHtml(s){ return (s||"").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
@@ -273,7 +432,7 @@ function escapeAttr(s){ return (s||"").replace(/"/g,"&quot;"); }
 
 document.getElementById("export-csv").onclick = () => {
   const cols = ["date", "title", "venue", "city", "priority", "mission_fit", "evidence",
-                "evidence_quote", "initiatives", "types", "why", "url"];
+                "evidence_quote", "initiatives", "types", "explanation", "score_breakdown", "url"];
   const cell = v => { v = (v ?? "").toString(); return /[",\n]/.test(v) ? '"' + v.replace(/"/g,'""') + '"' : v; };
   const lines = [cols.join(",")];
   for (const ev of SHOWN){
@@ -283,7 +442,7 @@ document.getElementById("export-csv").onclick = () => {
       PRIO_LABEL[ev.tabling_priority] || "", ev.tabling_fit ?? "",
       EV_LABEL[ev.tabling_evidence] || "", ev.tabling_quote || "",
       (ev.tabling_initiatives || []).join("; "), (ev.tabling_reasons || []).join("; "),
-      (ev.tabling_why || []).join("; "), ev.url || "",
+      ev.tabling_summary || "", (ev.tabling_why || []).join("; "), ev.url || "",
     ].map(cell).join(","));
   }
   const blob = new Blob([lines.join("\n") + "\n"], { type: "text/csv" });

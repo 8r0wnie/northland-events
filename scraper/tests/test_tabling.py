@@ -84,6 +84,24 @@ def test_technology_initiative():
     assert "Technology" in a["tabling_initiatives"] and a["tabling_priority"] == "top", a
 
 
+def test_every_rank_is_explained():
+    dark_sky = assess("Dark Sky Festival",
+                      "A family festival for all ages: planetarium shows, talks on astronomy. Free and open.")
+    s = dark_sky["tabling_summary"]
+    assert s.startswith("Top pick: a strong mission fit for kids and young people") and "ask the organizer" in s, s
+    # each scoring line shows its points
+    assert all(("+" in w or "−" in w) for w in dark_sky["tabling_why"]), dark_sky["tabling_why"]
+    good = assess("Duluth Sport Show")       # fit from partnership/gathering only, no tables mentioned
+    assert good["tabling_summary"].startswith(("Good:", "Possible:")), good
+    assert "doesn't mention" in good["tabling_summary"], good
+    bar = assess("🎄 Jingle & Mingle Holiday Vendor Event @ Silver Bay Lounge",
+                 "Shop your local vendors while enjoying a Bloody Mary Bar.")
+    assert bar["tabling_summary"].startswith("Possible:") and "Scored down for bloody mary" in bar["tabling_summary"], bar
+    # the education category's bump says where it came from
+    e = assess("Resource Fair", "", category="education")
+    assert any(w.startswith("Curious adults +1: listed as a class or talk") for w in e["tabling_why"]), e
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

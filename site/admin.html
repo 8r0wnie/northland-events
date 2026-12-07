@@ -170,6 +170,17 @@
     </div>
     <div id="rep-list"></div>
 
+    <h2 class="sec">PBS North tabling feedback <span class="n" id="n-tfb"></span></h2>
+    <p class="note">The team's 👍 / 👎 on picks from the <a href="tabling.html" target="_blank" rel="noopener">tabling list</a>, grouped by event, with the rank they were looking at. Nothing here changes the list by itself: use it to retune the word lists in <code>scraper/tabling.py</code>. <b>Mark read</b> files it away (kept a year).</p>
+    <div class="filters">
+      <label>Rating <select id="tfb-verdict"><option value="">All</option><option value="good">👍 Good pick</option><option value="bad">👎 Not a good pick</option></select></label>
+      <label><input type="checkbox" id="tfb-show-read"> Show read</label>
+      <span class="spacer"></span>
+      <button class="btn" id="tfb-all-read">Mark all shown read</button>
+    </div>
+    <div class="note" id="tfb-summary"></div>
+    <div id="tfb-list"></div>
+
     <h2 class="sec">What the categorizer has learned</h2>
     <div id="learn"></div>
 
@@ -244,9 +255,10 @@ const S = {
   sources: [],                            // merged registry + run history
   promote: { window: 7, min_runs: 5 },
   reports: [], reportsConfigured: true, learning: null, corrections: [], rulesOff: new Set(),
+  tfb: { open: [], read: [] },            // PBS North tabling feedback
 };
 const P = { review: new Map(), annual: new Map(), sources: new Map(),     // pending
-            reports: new Map(), rules: new Map() };
+            reports: new Map(), rules: new Map(), tfb: new Set() };
 const DRAFT = new Map();   // report group -> editable fixes [{field, value}]
 let TAB = "review";
 
@@ -298,7 +310,7 @@ $("lockform").addEventListener("submit", async (e) => {
 
 async function start() {
   $("lock").hidden = true; $("app").hidden = false;
-  await Promise.all([loadReview(), loadAnnual(), loadSources(), loadRuns(), loadReports()]);
+  await Promise.all([loadReview(), loadAnnual(), loadSources(), loadRuns(), loadReports(), loadTablingFeedback()]);
   renderAll();
 }
 
@@ -359,7 +371,7 @@ async function loadRuns() {
 }
 
 // ── pending changes / save ───────────────────────────────────────────────────
-function pendingCount() { return P.review.size + P.annual.size + P.sources.size + P.reports.size + P.rules.size; }
+function pendingCount() { return P.review.size + P.annual.size + P.sources.size + P.reports.size + P.rules.size + P.tfb.size; }
 function updateSavebar() {
   const n = pendingCount();
   $("pending").textContent = n ? `${n} unsaved change${n === 1 ? "" : "s"}` : "No unsaved changes";
@@ -368,7 +380,7 @@ function updateSavebar() {
 window.addEventListener("beforeunload", (e) => { if (pendingCount()) { e.preventDefault(); e.returnValue = ""; } });
 
 $("discard").addEventListener("click", () => {
-  P.review.clear(); P.annual.clear(); P.sources.clear(); P.reports.clear(); P.rules.clear(); DRAFT.clear(); renderAll();
+  P.review.clear(); P.annual.clear(); P.sources.clear(); P.reports.clear(); P.rules.clear(); P.tfb.clear(); DRAFT.clear(); renderAll();
 });
 $("save").addEventListener("click", async () => {
   $("save").disabled = true;
@@ -417,7 +429,16 @@ $("save").addEventListener("click", async () => {
       for (const it of items) it.decision ? S.rulesOff.add(it.key) : S.rulesOff.delete(it.key);
       done.push(`${items.length} learned-rule switch${items.length === 1 ? "" : "es"}`); P.rules.clear();
     }
-    flash(`Saved ${done.join(", ")}. They apply at the next scrape.`);
+    if (P.tfb.size) {
+      const ids = [...P.tfb];
+      await api("/api/tabling-feedback/read", { method: "POST", body: JSON.stringify({ ids }) });
+      const now = new Date().toISOString(), gone = new Set(ids);
+      S.tfb.read = [...S.tfb.open.filter((r) => gone.has(r.id)).map((r) => ({ ...r, read_at: now })), ...S.tfb.read];
+      S.tfb.open = S.tfb.open.filter((r) => !gone.has(r.id));
+      done.push(`${ids.length} tabling feedback read`); P.tfb.clear();
+    }
+    const onlyFeedback = done.length === 1 && done[0].endsWith("tabling feedback read");
+    flash(`Saved ${done.join(", ")}.${onlyFeedback ? "" : " They apply at the next scrape."}`);
   } catch (err) {
     flash(`Not saved: ${err.message}. Your unsaved changes are kept; try Save again.`, false);
   }
@@ -617,8 +638,9 @@ function renderReports() {
   const q = $("rep-q").value.trim().toLowerCase(), kind = $("rep-kind").value;
   const groups = reportGroups().filter((g) => (!kind || g.kind === kind)
     && (!q || `${g.title} ${g.reports.map((r) => r.note).join(" ")}`.toLowerCase().includes(q)));
-  $("n-reports").textContent = reportGroups().length || "";
+  $("n-reports").textContent = (reportGroups().length + S.tfb.open.length) || "";
   $("rep-list").innerHTML = groups.length ? groups.map(reportCard).join("") : `<div class="empty">No open reports.</div>`;
+  renderTablingFeedback();
   renderLearning();
   renderFixes();
 }
@@ -649,6 +671,84 @@ $("rep-list").addEventListener("change", (ev) => {
   }
 });
 for (const id of ["rep-q", "rep-kind"]) $(id).addEventListener("input", renderReports);
+
+// ── PBS North tabling feedback (team 👍 / 👎 from tabling.html) ───────────────
+const TFB_REASON = { "right-audience": "Right audience", mission: "Fits our mission",
+  "has-tables": "They take tables", "tabled-before": "Tabled here before, went well", "rank-too-low": "Should rank higher",
+  "no-tables": "No tables / vendors", "wrong-audience": "Wrong audience", "too-small": "Too small",
+  "too-far": "Too far", cost: "Too expensive", "rank-too-high": "Ranked too high", other: "Other" };
+const PRIO_TXT = { top: "Top pick", good: "Good", possible: "Possible" };
+const EV_TXT = { signup: "vendor sign-up mentioned", vendors: "vendors listed", type: "tables likely by event type" };
+
+async function loadTablingFeedback() {
+  try {
+    const r = await api("/api/tabling-feedback");
+    S.tfb = { open: r.open || [], read: r.read || [] };
+  } catch (err) { S.tfb = { open: [], read: [] }; flash(`Couldn't load tabling feedback: ${err.message}`, false); }
+}
+function tfbGroups() {
+  const v = $("tfb-verdict").value, showRead = $("tfb-show-read").checked;
+  const rows = [...S.tfb.open, ...(showRead ? S.tfb.read : [])].filter((r) => !v || r.verdict === v);
+  const by = new Map();
+  for (const r of rows.sort((a, b) => a.at.localeCompare(b.at))) {
+    if (!by.has(r.event)) by.set(r.event, { event: r.event, snap: r.snapshot || {}, items: [] });
+    by.get(r.event).items.push(r);
+  }
+  // events with the most open feedback first, then the soonest
+  return [...by.values()].sort((a, b) =>
+    b.items.filter((r) => !r.read_at).length - a.items.filter((r) => !r.read_at).length
+    || String(a.snap.start || "").localeCompare(String(b.snap.start || "")));
+}
+function tfbCard(g) {
+  const s = g.snap, openIds = g.items.filter((r) => !r.read_at).map((r) => r.id);
+  const marked = openIds.length && openIds.every((id) => P.tfb.has(id));
+  const up = g.items.filter((r) => r.verdict === "good").length, down = g.items.length - up;
+  const items = g.items.map((r) => `<div class="rep">
+      <div><b>${r.verdict === "good" ? "👍 Good pick" : "👎 Not a good pick"}</b>${(r.reasons || []).map((k) => ` <span class="tag">${esc(TFB_REASON[k] || k)}</span>`).join("")}</div>
+      ${r.note ? `<div>“${esc(r.note)}”</div>` : ""}
+      <div class="who">${esc(r.name || "anonymous")} · ${esc(new Date(r.at).toLocaleString())}${r.read_at ? " · read" : ""}</div></div>`).join("");
+  return `<div class="card ${marked ? "ignore" : ""}" data-ev="${esc(g.event)}">
+    <div class="when">${esc(fmtWhen(s.start, s.all_day))}</div>
+    <h3>${esc(s.title)}</h3>
+    <div class="where">${esc([s.venue, s.city, s.state].filter(Boolean).join(", "))}</div>
+    <div><span class="tag reason">${up ? `👍 ${up}` : ""}${up && down ? " · " : ""}${down ? `👎 ${down}` : ""}</span>
+      <span class="tag">Ranked ${esc(PRIO_TXT[s.tabling_priority] || s.tabling_priority || "?")} · fit ${esc(s.tabling_fit ?? "?")}/10 · ${esc(EV_TXT[s.tabling_evidence] || "")}</span>
+      ${s.url ? `<a class="tag" href="${esc(s.url)}" target="_blank" rel="noopener">event page</a>` : ""}
+      ${s.source_id ? `<span class="tag">${esc(s.source_id)}</span>` : ""}</div>
+    ${s.tabling_summary ? `<div class="desc">${esc(s.tabling_summary)}</div>` : ""}
+    ${(s.tabling_why || []).length ? `<div class="note">Score: ${esc(s.tabling_why.join(" · "))}</div>` : ""}
+    <div style="margin-top:6px">${items}</div>
+    ${openIds.length ? `<div class="acts" style="margin-top:8px"><button data-tfb-read class="${marked ? "on-skip" : ""}">${marked ? "Marked read (save to file it)" : "Mark read"}</button></div>` : ""}
+  </div>`;
+}
+function renderTablingFeedback() {
+  const groups = tfbGroups();
+  $("n-tfb").textContent = S.tfb.open.length ? `(${S.tfb.open.length} new)` : "";
+  const all = [...S.tfb.open, ...S.tfb.read];
+  const up = all.filter((r) => r.verdict === "good").length;
+  const counts = {};
+  for (const r of all) for (const k of r.reasons || []) counts[k] = (counts[k] || 0) + 1;
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 4)
+    .map(([k, n]) => `${TFB_REASON[k] || k} (${n})`).join(", ");
+  $("tfb-summary").textContent = all.length
+    ? `${all.length} rating${all.length === 1 ? "" : "s"} in the last year: ${up} 👍, ${all.length - up} 👎.${top ? ` Most common reasons: ${top}.` : ""}`
+    : "";
+  $("tfb-list").innerHTML = groups.length ? groups.map(tfbCard).join("")
+    : `<div class="empty">${S.tfb.open.length || $("tfb-show-read").checked ? "Nothing matches." : "No new tabling feedback."}</div>`;
+}
+$("tfb-list").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button[data-tfb-read]"); if (!b) return;
+  const g = tfbGroups().find((x) => x.event === b.closest(".card").dataset.ev); if (!g) return;
+  const ids = g.items.filter((r) => !r.read_at).map((r) => r.id);
+  const on = ids.every((id) => P.tfb.has(id));
+  for (const id of ids) on ? P.tfb.delete(id) : P.tfb.add(id);
+  renderReports(); updateSavebar();
+});
+$("tfb-all-read").addEventListener("click", () => {
+  for (const g of tfbGroups()) for (const r of g.items) if (!r.read_at) P.tfb.add(r.id);
+  renderReports(); updateSavebar();
+});
+for (const id of ["tfb-verdict", "tfb-show-read"]) $(id).addEventListener("input", renderReports);
 
 function renderLearning() {
   const L = S.learning;
