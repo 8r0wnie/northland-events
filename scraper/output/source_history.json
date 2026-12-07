@@ -1284,7 +1284,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 20,
+   "events": 21,
    "queued": 0,
    "carried": false
   }
@@ -2748,7 +2748,7 @@
    "date": "2026-12-07",
    "events": 8,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "virginia-mn": [
@@ -3520,7 +3520,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 493,
+   "events": 495,
    "queued": 0,
    "carried": false
   }
@@ -4294,7 +4294,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 36,
+   "events": 37,
    "queued": 0,
    "carried": false
   }
@@ -5156,7 +5156,7 @@
    "date": "2026-12-07",
    "events": 65,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "itasca-county-mn": [
@@ -7562,7 +7562,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 238,
+   "events": 234,
    "queued": 0,
    "carried": false
   }
@@ -7648,7 +7648,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 160,
+   "events": 157,
    "queued": 0,
    "carried": false
   }
@@ -8078,7 +8078,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 18,
+   "events": 19,
    "queued": 0,
    "carried": false
   }
@@ -8336,7 +8336,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 67,
+   "events": 68,
    "queued": 0,
    "carried": false
   }
@@ -8508,7 +8508,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 29,
+   "events": 31,
    "queued": 0,
    "carried": false
   }
@@ -8680,7 +8680,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 33,
+   "events": 34,
    "queued": 0,
    "carried": false
   }
@@ -9196,7 +9196,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 47,
+   "events": 69,
    "queued": 0,
    "carried": false
   }
@@ -9886,7 +9886,7 @@
    "date": "2026-12-07",
    "events": 7,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "mn-discovery-center": [
@@ -10744,7 +10744,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 53,
+   "events": 55,
    "queued": 0,
    "carried": false
   }
@@ -12466,7 +12466,7 @@
    "date": "2026-12-07",
    "events": 8,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "north-house-folk-school": [
@@ -13054,7 +13054,7 @@
  "spooner-schools-wi": [
   {
    "date": "2026-12-07",
-   "events": 160,
+   "events": 161,
    "queued": 0,
    "carried": false
   }
@@ -13166,7 +13166,7 @@
  "mib-isd712": [
   {
    "date": "2026-12-07",
-   "events": 48,
+   "events": 47,
    "queued": 0,
    "carried": false
   }
@@ -13174,7 +13174,7 @@
  "hinckley-finlayson-isd2165": [
   {
    "date": "2026-12-07",
-   "events": 36,
+   "events": 35,
    "queued": 0,
    "carried": false
   }
@@ -13254,7 +13254,7 @@
  "ely-isd696": [
   {
    "date": "2026-12-07",
-   "events": 37,
+   "events": 36,
    "queued": 0,
    "carried": false
   }
@@ -13262,7 +13262,7 @@
  "stella-maris-academy": [
   {
    "date": "2026-12-07",
-   "events": 61,
+   "events": 62,
    "queued": 0,
    "carried": false
   }
@@ -13438,7 +13438,7 @@
  "mercer-schools-wi": [
   {
    "date": "2026-12-07",
-   "events": 35,
+   "events": 36,
    "queued": 0,
    "carried": false
   }
@@ -13558,7 +13558,7 @@
  "hurley-schools-wi": [
   {
    "date": "2026-12-07",
-   "events": 84,
+   "events": 85,
    "queued": 0,
    "carried": false
   }
@@ -13638,7 +13638,7 @@
  "littlefork-isd362-athletics": [
   {
    "date": "2026-12-07",
-   "events": 29,
+   "events": 28,
    "queued": 0,
    "carried": false
   }
@@ -13654,7 +13654,7 @@
  "hermantown-isd700-athletics": [
   {
    "date": "2026-12-07",
-   "events": 23,
+   "events": 24,
    "queued": 0,
    "carried": false
   }
@@ -13670,7 +13670,7 @@
  "cloquet-isd94-athletics": [
   {
    "date": "2026-12-07",
-   "events": 27,
+   "events": 28,
    "queued": 0,
    "carried": false
   }
@@ -13814,7 +13814,7 @@
  "stlouis-county-southridge-athletics": [
   {
    "date": "2026-12-07",
-   "events": 36,
+   "events": 37,
    "queued": 0,
    "carried": false
   }

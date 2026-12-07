@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:29:24Z",
+ "generated": "2026-12-07T19:57:32Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -1086,7 +1086,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 20,
+   "last_events": 21,
    "last_queued": 0,
    "runs": [
     {
@@ -1127,7 +1127,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 20,
+     "events": 21,
      "queued": 0,
      "carried": false
     }
@@ -2259,7 +2259,7 @@
      "date": "2026-12-07",
      "events": 8,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -2774,7 +2774,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Joomla DPCalendar (10 Google-backed calendars).",
-   "last_events": 493,
+   "last_events": 495,
    "last_queued": 0,
    "runs": [
     {
@@ -2815,7 +2815,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 493,
+     "events": 495,
      "queued": 0,
      "carried": false
     }
@@ -3351,7 +3351,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 36,
+   "last_events": 37,
    "last_queued": 0,
    "runs": [
     {
@@ -3392,7 +3392,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 36,
+     "events": 37,
      "queued": 0,
      "carried": false
     }
@@ -4033,7 +4033,7 @@
      "date": "2026-12-07",
      "events": 65,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -5764,7 +5764,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 238,
+   "last_events": 234,
    "last_queued": 0,
    "runs": [
     {
@@ -5805,7 +5805,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 238,
+     "events": 234,
      "queued": 0,
      "carried": false
     }
@@ -5826,7 +5826,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 160,
+   "last_events": 157,
    "last_queued": 0,
    "runs": [
     {
@@ -5867,7 +5867,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 160,
+     "events": 157,
      "queued": 0,
      "carried": false
     }
@@ -6136,7 +6136,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 18,
+   "last_events": 19,
    "last_queued": 0,
    "runs": [
     {
@@ -6177,7 +6177,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 18,
+     "events": 19,
      "queued": 0,
      "carried": false
     }
@@ -6322,7 +6322,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 67,
+   "last_events": 68,
    "last_queued": 0,
    "runs": [
     {
@@ -6363,7 +6363,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 67,
+     "events": 68,
      "queued": 0,
      "carried": false
     }
@@ -6446,7 +6446,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 29,
+   "last_events": 31,
    "last_queued": 0,
    "runs": [
     {
@@ -6487,7 +6487,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 29,
+     "events": 31,
      "queued": 0,
      "carried": false
     }
@@ -6570,7 +6570,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 33,
+   "last_events": 34,
    "last_queued": 0,
    "runs": [
     {
@@ -6611,7 +6611,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 33,
+     "events": 34,
      "queued": 0,
      "carried": false
     }
@@ -6942,7 +6942,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "D-I hockey; iCal at /calendar.ashx/calendar.ics, home+neutral only.",
-   "last_events": 47,
+   "last_events": 69,
    "last_queued": 0,
    "runs": [
     {
@@ -6983,7 +6983,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 47,
+     "events": 69,
      "queued": 0,
      "carried": false
     }
@@ -7481,7 +7481,7 @@
      "date": "2026-12-07",
      "events": 7,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -8096,7 +8096,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: WP Simple Calendar renders events server-side (earlier note 'renders nothing' was wrong - there was no adapter).",
-   "last_events": 53,
+   "last_events": 55,
    "last_queued": 0,
    "runs": [
     {
@@ -8137,7 +8137,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 53,
+     "events": 55,
      "queued": 0,
      "carried": false
     }
@@ -9512,7 +9512,7 @@
      "date": "2026-12-07",
      "events": 8,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -9993,12 +9993,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. rSchoolToday iCal feed (~950 entries; most are practices/sub-varsity, dropped by schools.py).",
-   "last_events": 160,
+   "last_events": 161,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 160,
+     "events": 161,
      "queued": 0,
      "carried": false
     }
@@ -10357,12 +10357,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: the district embeds this public Google Calendar, 'ArbiterSports' (Google's import of its Arbiter athletics feed; arbiterlive.com itself disallows crawling). Used as the school's own published calendar under the owner's school exception (Rule 13). Games read 'Boys Varsity Basketball @ Barnum High School'. District events calendar not found yet.",
-   "last_events": 48,
+   "last_events": 47,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 48,
+     "events": 47,
      "queued": 0,
      "carried": false
     }
@@ -10402,12 +10402,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/hinckleyfinlayson. District events: deer-river-isd317-calendar.",
-   "last_events": 36,
+   "last_events": 35,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 36,
+     "events": 35,
      "queued": 0,
      "carried": false
     }
@@ -10662,12 +10662,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/ely. District events calendar: none usable found (2026-12-06).",
-   "last_events": 37,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 37,
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -10688,12 +10688,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/stellamaris. District events calendar: none usable found (2026-12-06).",
-   "last_events": 61,
+   "last_events": 62,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 61,
+     "events": 62,
      "queued": 0,
      "carried": false
     }
@@ -11393,12 +11393,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 23846) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 35,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 35,
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -11783,12 +11783,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Edlio subscription feed /apps/events/ical/?id=0 (~1,500 entries incl. games).",
-   "last_events": 84,
+   "last_events": 85,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 84,
+     "events": 85,
      "queued": 0,
      "carried": false
     }
@@ -12043,12 +12043,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/littleforkbigfalls. The district calendar (littlefork-isd362) has no games.",
-   "last_events": 29,
+   "last_events": 28,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 29,
+     "events": 28,
      "queued": 0,
      "carried": false
     }
@@ -12095,12 +12095,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/hermantown. The district calendar (hermantown-isd700) has no games.",
-   "last_events": 23,
+   "last_events": 24,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 23,
+     "events": 24,
      "queued": 0,
      "carried": false
     }
@@ -12147,12 +12147,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/cloquet. The district calendar (cloquet-isd94) has no games.",
-   "last_events": 27,
+   "last_events": 28,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 27,
+     "events": 28,
      "queued": 0,
      "carried": false
     }
@@ -12615,12 +12615,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/southridge.",
-   "last_events": 36,
+   "last_events": 37,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 36,
+     "events": 37,
      "queued": 0,
      "carried": false
     }
