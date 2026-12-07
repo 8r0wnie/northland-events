@@ -1,0 +1,4 @@
+{
+  "_help": "Seasonal highlight on the public calendar (docs/ARCHITECTURE.md, 'Site pages'). Empty items = no highlight, and the list gets the full width. Each item needs title and image (an approved photo, e.g. img/bentleyville.jpg); fingerprint links it to a calendar event (find it in site/data/events.json) and hides it once that event is gone; from/until (YYYY-MM-DD) limit the dates; url is used when there's no fingerprint. The first item that applies today is shown.",
+  "items": []
+}

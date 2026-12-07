@@ -25,7 +25,7 @@ from pathlib import Path
 # fields events_public.json keeps; anything else (description, link, price,
 # address, image, tabling fields) comes from the event's shard on click
 PUBLIC_FIELDS = ("fingerprint", "title", "start", "end", "all_day", "times", "venue", "city",
-                 "area", "category")
+                 "state", "area", "category")   # state: the list shows "City, ST" (2026-12-07 redesign)
 SHARD_DIR = "ev"
 
 

@@ -110,6 +110,17 @@ run, so a rollback needs no data rebuild:
 The pages also degrade on their own: if the views are missing, they load
 `events.json`. That path was tested by deleting the views.
 
+### Rolling back the calendar redesign (2026-12-07)
+
+The redesign only touched the page and the views. `site/index.html` changed;
+`site/featured.json` is new; `views.PUBLIC_FIELDS` gained `state`. The tag
+`pre-redesign` marks the commit before it.
+- **Quick rollback, page only:**
+  `git checkout pre-redesign -- site/index.html`, commit, push. The old page
+  reads the same data files, so nothing else needs to change.
+- **Full rollback:** `git revert <the redesign merge commit>` and push. The
+  extra `state` field in `events_public.json` is harmless either way.
+
 ## 4. Google Site (the stable public address) — DONE, live at
 **https://sites.google.com/view/northland-regional-events/home**
 
@@ -128,6 +139,29 @@ This is the address to hand out publicly. It just iframes the Cloudflare Worker
 URL above, so every daily data refresh and every UI change (color-coding,
 search bar, etc.) shows up here automatically — nothing to re-publish on this
 end unless the embedded URL itself changes.
+
+### Single-header layout (for the 2026-12-07 redesign)
+
+The calendar draws its own "Northland Events" masthead, so the Google Site
+should add nothing above it. In the Sites editor:
+1. **Remove the banner.** Hover over the big header at the top of the page.
+   Click **Remove header** (the trash icon at its lower left). If you want to
+   keep a strip, use **Header type → Title only** instead, but two titles stack.
+2. **Hide the site name and logo.** Clear the site-name box at the top left.
+   In **Settings (gear) → Brand images**, remove any logo. With one page, the
+   navigation bar then has nothing in it.
+3. **Make the page plain white.** Use **Themes → Simple**, with the white
+   background.
+4. **Embed at full width, one screen tall.** Select the embed and drag its
+   side handles to the section's full width. Drag the bottom handle until the
+   embed fills a laptop screen, about 900–1000 px.
+   - The calendar scrolls inside its frame, so there's one scrollbar.
+   - Don't make the embed taller than the window: the details pop-up centers
+     in the frame, so in a very tall frame it can open off-screen.
+5. **Remove the site footer** if it has one: hover over it and delete it.
+   Google's own small "Report abuse / info" button can't be removed.
+6. **Publish.** Then check **Preview → phone** and a real phone. If the
+   embed is cut short on phones, make it taller in the editor.
 
 If you ever want a page for the review queue too, repeat with
 `https://northland-events.cbrown21.workers.dev/admin` as a second page

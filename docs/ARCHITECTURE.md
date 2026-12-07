@@ -113,7 +113,7 @@ before collapsing, so the trend stays comparable. Tests:
 |------|-----------|---------|-----------------|-------|
 | `sources/sources.yaml` | hand, `srcedit.py`, `triage --write` (both line-level, keep comments) | scraper | no (hand commits) | source of truth for sources |
 | `site/data/events.json` | `scrape` | fallback for `index.html`, `tabling.html` and the Worker; `quality.py`, `recurrence` | yes | the full record: rolling window, overwritten each run |
-| `site/data/events_public.json` | `scrape` (`views.py`) | `index.html` | yes | compact calendar view: title, times, place, area, category, source names (no description, link or tabling fields) |
+| `site/data/events_public.json` | `scrape` (`views.py`) | `index.html` | yes | compact calendar view: title, times, place (venue, city, state), area, category, source names (no description, link or tabling fields) |
 | `site/data/ev/<xx>.json` | `scrape` (`views.py`) | `index.html` (on click), Worker (`findEvent`) | yes | 256 shards of full event records, keyed by the fingerprint's first 2 hex characters; all 256 rewritten each run |
 | `site/data/tabling.json` | `scrape` (`views.py`) | `tabling.html` | yes | full records of the tabling candidates only |
 | `site/data/review_queue.json` | `scrape` | `review.html` | yes | pending low-trust items |
@@ -472,7 +472,7 @@ it with `tabling.html` ("Best match first").
 
 | page | audience | data | gate |
 |------|----------|------|------|
-| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event (fallback `events.json`) | none — FullCalendar 6.1.15 (jsDelivr), month/week/list, area + category filters, search |
+| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event (fallback `events.json`), `featured.json` | none — own date-grouped list (default) + FullCalendar 6.1.15 (jsDelivr, loaded on first Week/Month click), area + category filters, search |
 | `admin.html` | owner | `review_queue.json`, `recurring_events.json`, `sources.json` + `/api/*` | server-side passphrase (Worker secret) |
 | `review.html` | — | redirect to `admin` | — |
 | `tabling.html` | PBS North | `tabling.json` (fallback `events.json`) | passphrase, `noindex` |
@@ -498,6 +498,39 @@ with no PBS logo or name. `site/theme.css` holds all of it:
 Pages link `theme.css` and keep only layout CSS, using `var(--…)` tokens and
 never hard-coded colours. The exception is the calendar's category colours
 (`CAT_COLORS` in `index.html`), a colour-blind-safe set kept for legibility.
+
+**Public calendar layout (redesign 2026-12-07, rollback tag `pre-redesign`).**
+- Always light (white page, navy titles, blue controls), whatever the
+  visitor's dark-mode setting, because it sits inside white host pages.
+  `html:root` in `index.html` overrides `theme.css`'s dark values.
+- Masthead: navy band with soft hill shapes. An approved photo can go behind
+  it: put it in `site/img/` and set `--mast-photo` in `index.html`. No logo
+  (Rule 3); the host page (Google Sites, later PBS North) supplies its own header.
+- **List** (default) is "Upcoming events" from today in America/Chicago,
+  grouped by day. Dates are read from the wall-time strings as text, never
+  through the browser's time zone. A run that started earlier shows once,
+  on the first day in view, as "Ongoing · through …". An all-day end at
+  midnight is iCal's exclusive end, so the day before is the last day. A
+  late show ending before 5 AM stays on its start day. Single-day all-day
+  events say "Time not listed". Days with more than 25 events show 20, then
+  "Show all N". The list renders about 60 events at a time ("Show more").
+- **Today / This weekend / Choose dates** set the list's range. This
+  weekend is Friday to Sunday, or the days left if it's already the weekend.
+  A date button is shown as selected only while the list is using it. In
+  Week or Month none is, and pressing one switches back to the list.
+- **Week / Month** are FullCalendar views, loaded the first time they're
+  opened. On phones Week is `listWeek`. Search, area and category carry
+  across all three views. An empty result anywhere shows "Clear search and
+  filters".
+- Phones: area and category sit behind a "Filters" button, and the date
+  buttons and view switch stay visible.
+- **Seasonal highlight:** `site/featured.json`, edited by hand, `items: []`
+  by default. The first item that applies today and has a `title` and an
+  `image` is shown. `fingerprint` ties it to an event and hides it when the
+  event is gone; `from` and `until` limit the dates. Desktop shows it in a
+  right column, and phones show it after the first day's events. With no
+  item, a missing photo, or a photo that fails to load, there's no
+  highlight and the list takes the full width.
 
 ## Time handling (project rule)
 
