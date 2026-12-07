@@ -125,6 +125,7 @@ before collapsing, so the trend stays comparable. Tests:
 | `site/data/events_public.json` | `scrape` (`views.py`) | `index.html` | yes | compact calendar view: title, times, place (venue, city, state), area, category, source names (no description, link or tabling fields); `highlights`: the slideshow's picks (fingerprint + image) |
 | `site/data/ev/<xx>.json` | `scrape` (`views.py`) | `index.html` (on click), Worker (`findEvent`) | yes | 256 shards of full event records, keyed by the fingerprint's first 2 hex characters; all 256 rewritten each run |
 | `site/data/tabling.json` | `scrape` (`views.py`) | `tabling.html` | yes | full records of the tabling candidates only |
+| `site/data/highlights_seen.json` | `scrape` (`views.py`) | `scrape` (next run) | yes | Regional highlights rotation memory: normalized title → last day shown, kept 14 days. Deleting it only resets the rotation |
 | `site/data/review_queue.json` | `scrape` | `review.html` | yes | pending low-trust items |
 | `moderation/decisions.csv` | admin page (Worker API), owner only | `verify.py` | no (Worker commits) | `key,decision,title,date,source,note,decided_at` |
 | `moderation/annual_decisions.csv` | admin page (Worker API), owner only | `recurrence.py` | no (Worker commits) | `key,decision(confirm/reject),title,decided_at` |
@@ -585,6 +586,12 @@ in alphabetical order of the labels:
       category, then whether it has a description, then how soon it is;
     - at most one per source, two per area and one per title, so nightly
       copies count once.
+  - **Daily rotation (owner, 2026-12-07):** an event shown on any of the 3
+    days before today sits out (`REST_DAYS`), so each day brings a new set.
+    - The rested ones fill in only if fewer than 6 others qualify.
+    - A second run on the same day keeps that day's picks.
+    - Pinned events are always shown.
+    - The memory is `site/data/highlights_seen.json`.
   - **Owner overrides:** `site/featured.json`. `pin` entries go first (with
     an optional `image` override, `https://` or `img/`). Fingerprints in
     `hide`, and titles containing a `hide_titles` word, are never shown.

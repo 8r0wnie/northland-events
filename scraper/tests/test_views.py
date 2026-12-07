@@ -82,6 +82,31 @@ def test_highlights_are_neutral_and_overridable():
     assert not {"b1", "a1", "a2"} & {h["fingerprint"] for h in got}, got
 
 
+def test_highlights_rotate_daily():
+    from datetime import date, timedelta
+    from views import write_views
+    # 12 eligible events in 12 areas from 12 sources: room for two full days
+    events = [_event(f"{i:02x}" + "0" * 14, f"Show {i}", start="2026-12-10T19:00:00", area=f"Town {i}",
+                     source_id=f"src{i}", source_count=1 + (i % 3)) for i in range(12)]
+    with tempfile.TemporaryDirectory() as tmp:
+        d = Path(tmp)
+        picks = lambda: [h["fingerprint"] for h in
+                         json.loads((d / "events_public.json").read_text(encoding="utf-8"))["highlights"]]
+        day1 = date(2026, 12, 7)
+        write_views(d, events, "g", today=day1)
+        first = picks()
+        write_views(d, events, "g", today=day1)                 # a second run the same day
+        assert picks() == first, "same day, same picks"
+        write_views(d, events, "g", today=day1 + timedelta(days=1))
+        second = picks()
+        assert len(second) == 6 and not set(first) & set(second), (first, second)
+        # day 3: everything has been shown within 3 days, so the best ones fill in again
+        write_views(d, events, "g", today=day1 + timedelta(days=2))
+        assert len(picks()) == 6
+        seen = json.loads((d / "highlights_seen.json").read_text(encoding="utf-8"))["shown"]
+        assert len(seen) == 12 and all(v.startswith("2026-12-0") for v in seen.values()), seen
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

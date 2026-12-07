@@ -64,8 +64,10 @@ jobs:
           # moderation/*.csv is owner-written (admin page); CI never commits it.
           # sources/sources.yaml changes only when a potential source auto-promotes.
           # events_public.json, tabling.json and ev/ are smaller views of
-          # events.json (scraper/views.py); events.json stays the full record
+          # events.json (scraper/views.py); events.json stays the full record.
+          # highlights_seen.json is the slideshow's rotation memory (views.py)
           DATA="site/data/events.json site/data/events_public.json site/data/tabling.json site/data/ev
+                site/data/highlights_seen.json
                 site/data/review_queue.json site/data/decisions.csv
                 site/data/event_history.json site/data/recurring_events.json
                 site/data/scrape_stats_history.json site/data/sources.json

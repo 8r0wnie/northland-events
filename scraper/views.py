@@ -64,14 +64,23 @@ def _days(e: dict) -> tuple[date, date]:
     return first, max(first, last)
 
 
-def pick_highlights(published: list[dict], featured: dict | None = None, today: date | None = None) -> list[dict]:
+REST_DAYS = 3                               # a shown event sits out the next 3 days
+SEEN_KEEP_DAYS = 14                         # how long the "shown on" memory is kept
+
+
+def pick_highlights(published: list[dict], featured: dict | None = None, today: date | None = None,
+                    seen: dict | None = None) -> list[dict]:
     """Up to HIGHLIGHTS events for the slideshow, neutral by rule (Rule 3):
     happening in the next two weeks, with an https image from the posting,
     not a meeting, ranked by how many independent sites list it, then by
     browsable category, a description, and soonness. One per source, two per
     area and one per title (Bentleyville's nightly copies count once).
     `featured` (site/featured.json): "pin" [{fingerprint, image?}] go first;
-    "hide" fingerprints and "hide_titles" substrings are left out."""
+    "hide" fingerprints and "hide_titles" substrings are left out.
+    `seen` ({normalized title: "YYYY-MM-DD" last shown}) makes it rotate
+    (owner, 2026-12-07): a title shown on any of the REST_DAYS days before
+    today sits out, unless there aren't enough others to fill the slideshow.
+    A second run on the same day picks the same events again."""
     featured = featured or {}
     today = today or datetime.now(ZoneInfo("America/Chicago")).date()
     horizon = today + timedelta(days=HIGHLIGHT_DAYS - 1)
@@ -100,8 +109,16 @@ def pick_highlights(published: list[dict], featured: dict | None = None, today: 
     pool = [e for e in published
             if usable(e) and (e.get("image") or "").startswith("https://") and not e.get("inferred")
             and e.get("category") != "other" and not _NOT_HIGHLIGHT.search(e["title"])]
+    rest_from = today - timedelta(days=REST_DAYS)
+
+    def resting(e: dict) -> bool:
+        shown = (seen or {}).get(_norm_title(e["title"]))
+        return bool(shown and rest_from.isoformat() <= shown < today.isoformat())
+
     per_source, per_area = {}, {}
-    for e in sorted(pool, key=lambda e: (-score(e), e["start"])):
+    ranked = sorted(pool, key=lambda e: (-score(e), e["start"]))
+    # first the events that haven't been shown lately, then (if short) the rest
+    for e in [e for e in ranked if not resting(e)] + [e for e in ranked if resting(e)]:
         if len(out) >= HIGHLIGHTS:
             break
         t, src, area = _norm_title(e["title"]), e.get("source_id"), e.get("area") or ""
@@ -114,8 +131,24 @@ def pick_highlights(published: list[dict], featured: dict | None = None, today: 
     return out
 
 
-def write_views(data_dir: Path, published: list[dict], generated: str) -> None:
+def update_seen(seen: dict | None, picks: list[dict], published: list[dict], today: date) -> dict:
+    """The "last shown" memory after today's picks, trimmed to SEEN_KEEP_DAYS."""
+    by_fp = {e.get("fingerprint"): e for e in published}
+    keep_from = (today - timedelta(days=SEEN_KEEP_DAYS)).isoformat()
+    out = {t: d for t, d in (seen or {}).items() if d >= keep_from}
+    for h in picks:
+        e = by_fp.get(h["fingerprint"])
+        if e:
+            out[_norm_title(e["title"])] = today.isoformat()
+    return dict(sorted(out.items()))
+
+
+SEEN_FILE = "highlights_seen.json"          # rotation memory; committed by CI, never read by pages
+
+
+def write_views(data_dir: Path, published: list[dict], generated: str, today: date | None = None) -> None:
     compact = {"separators": (",", ":"), "ensure_ascii": False}
+    today = today or datetime.now(ZoneInfo("America/Chicago")).date()
     meta = {
         "generated": generated,
         "count": len(published),
@@ -127,7 +160,16 @@ def write_views(data_dir: Path, published: list[dict], generated: str) -> None:
         featured = json.loads(featured_file.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         featured = {}
-    highlights = pick_highlights(published, featured)
+    seen_path = data_dir / SEEN_FILE
+    try:
+        seen = json.loads(seen_path.read_text(encoding="utf-8")).get("shown", {})
+    except (OSError, ValueError, AttributeError):
+        seen = {}
+    highlights = pick_highlights(published, featured, today, seen)
+    seen_path.write_text(json.dumps({"_help": "Regional highlights rotation: normalized title -> last day shown "
+                                     "(scraper/views.py). Safe to delete; it only resets the rotation.",
+                                     "shown": update_seen(seen, highlights, published, today)},
+                                    indent=1, ensure_ascii=False), encoding="utf-8")
     (data_dir / "events_public.json").write_text(
         json.dumps({**meta, "shards": SHARD_DIR, "highlights": highlights,
                     "events": [public_event(e) for e in published]}, **compact),
