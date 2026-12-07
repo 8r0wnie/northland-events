@@ -1,14 +1,14 @@
 {
-  "when": "2026-12-07T22:10:10Z",
-  "raw": 8384,
-  "merged": 7379,
-  "published": 7375,
+  "when": "2026-12-07T23:05:06Z",
+  "raw": 8395,
+  "merged": 7389,
+  "published": 7385,
   "queued": 4,
   "verification": {
-    "confirmed": 7179,
-    "multi_source": 518,
-    "trusted_single": 6661,
-    "reviewed_in": 196,
+    "confirmed": 7190,
+    "multi_source": 519,
+    "trusted_single": 6671,
+    "reviewed_in": 195,
     "reviewed_out": 0,
     "queued": 4,
     "corrected": 0,
@@ -469,13 +469,13 @@
     },
     {
       "source": "allevents-duluth",
-      "detail": "allevents: 238 events (199 timed, 238 with descriptions)",
-      "events": 238
+      "detail": "allevents: 245 events (205 timed, 245 with descriptions)",
+      "events": 245
     },
     {
       "source": "allevents-superior",
-      "detail": "allevents: 160 events (124 timed, 160 with descriptions)",
-      "events": 159
+      "detail": "allevents: 161 events (126 timed, 161 with descriptions)",
+      "events": 160
     },
     {
       "source": "allevents-cloquet",
@@ -514,8 +514,8 @@
     },
     {
       "source": "allevents-ely",
-      "detail": "allevents: 69 events (61 timed, 69 with descriptions)",
-      "events": 69
+      "detail": "allevents: 68 events (60 timed, 68 with descriptions)",
+      "events": 68
     },
     {
       "source": "allevents-grand-marais",
@@ -524,8 +524,8 @@
     },
     {
       "source": "allevents-hayward",
-      "detail": "allevents: 31 events (23 timed, 31 with descriptions)",
-      "events": 31
+      "detail": "allevents: 32 events (24 timed, 32 with descriptions)",
+      "events": 32
     },
     {
       "source": "allevents-ironwood",
@@ -644,8 +644,8 @@
     },
     {
       "source": "bent-paddle",
-      "detail": "simplecalendar: 56 events",
-      "events": 56
+      "detail": "simplecalendar: 57 events",
+      "events": 57
     },
     {
       "source": "ursa-minor",
@@ -739,8 +739,8 @@
     },
     {
       "source": "hurley-area-chamber",
-      "detail": "jsonld: 69 events",
-      "events": 69
+      "detail": "jsonld: 68 events",
+      "events": 68
     },
     {
       "source": "spirit-mountain",
@@ -799,8 +799,8 @@
     },
     {
       "source": "spooner-schools-wi",
-      "detail": "ics: 696 events from https://www.spooner.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=905153&categoryids=all&categoryids2=all&facultyflag=0  [school filter dropped 477]",
-      "events": 161
+      "detail": "ics: 698 events from https://www.spooner.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=905153&categoryids=all&categoryids2=all&facultyflag=0  [school filter dropped 477]",
+      "events": 163
     },
     {
       "source": "shell-lake-schools-wi",
@@ -1069,8 +1069,8 @@
     },
     {
       "source": "duluth-isd709",
-      "detail": "ics: 45 events from https://www.isd709.org/calendar/calendar_349.ics",
-      "events": 45
+      "detail": "ics: 46 events from https://www.isd709.org/calendar/calendar_349.ics",
+      "events": 46
     },
     {
       "source": "hibbing-isd701",
@@ -1274,7 +1274,7 @@
     },
     {
       "source": "stlouis-county-southridge-athletics",
-      "detail": "bound: 36 home varsity events of 272 contests (browser)",
+      "detail": "bound: 36 home varsity events of 276 contests (browser)",
       "events": 36
     },
     {

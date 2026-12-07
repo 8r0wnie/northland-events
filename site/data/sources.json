@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:10:10Z",
+ "generated": "2026-12-07T23:05:07Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -5764,7 +5764,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 238,
+   "last_events": 245,
    "last_queued": 0,
    "runs": [
     {
@@ -5805,7 +5805,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 238,
+     "events": 245,
      "queued": 0,
      "carried": false
     }
@@ -5826,7 +5826,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 159,
+   "last_events": 160,
    "last_queued": 0,
    "runs": [
     {
@@ -5867,7 +5867,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 159,
+     "events": 160,
      "queued": 0,
      "carried": false
     }
@@ -6322,7 +6322,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 69,
+   "last_events": 68,
    "last_queued": 0,
    "runs": [
     {
@@ -6363,7 +6363,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 69,
+     "events": 68,
      "queued": 0,
      "carried": false
     }
@@ -6446,7 +6446,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 31,
+   "last_events": 32,
    "last_queued": 0,
    "runs": [
     {
@@ -6487,7 +6487,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 31,
+     "events": 32,
      "queued": 0,
      "carried": false
     }
@@ -7953,7 +7953,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: WP Simple Calendar renders events server-side.",
-   "last_events": 56,
+   "last_events": 57,
    "last_queued": 0,
    "runs": [
     {
@@ -7994,7 +7994,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 56,
+     "events": 57,
      "queued": 0,
      "carried": false
     }
@@ -9226,7 +9226,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-11: community calendar for Iron County WI (WordPress Modern Events Calendar; its iCal feed is disabled). JSON-LD times are stored as UTC then offset (10 am shows as 05:00-05:00), corrected by timefix utc-wall. Covers the Iron County Fair and Heritage Days.",
-   "last_events": 69,
+   "last_events": 68,
    "last_queued": 0,
    "runs": [
     {
@@ -9267,7 +9267,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 69,
+     "events": 68,
      "queued": 0,
      "carried": false
     }
@@ -9993,12 +9993,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. rSchoolToday iCal feed (~950 entries; most are practices/sub-varsity, dropped by schools.py).",
-   "last_events": 161,
+   "last_events": 163,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 161,
+     "events": 163,
      "queued": 0,
      "carried": false
     }
@@ -11549,12 +11549,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Finalsite. robots.txt disallows /fs/ (and pages 403'd once), but Finalsite's per-calendar subscription feed /calendar/calendar_<id>.ics is outside /fs/ and fetches plainly. Calendar id found once with the plain shared Chromium. 349 = District (board/committee meetings, district events). 382 = academic calendar (no-school days only), 379 = open houses (empty). Athletics: Bound (pending).",
-   "last_events": 45,
+   "last_events": 46,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 45,
+     "events": 46,
      "queued": 0,
      "carried": false
     }
