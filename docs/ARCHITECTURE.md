@@ -539,8 +539,10 @@ never hard-coded colours. The exception is the calendar's category colours
   The calendar is given only the dates on screen (`calSource`), and refetches
   only when the filters change. That takes about 0.3 s for Week and 1 s for
   Month on a desktop.
-- **Filters always visible:** search, area and category sit in a sticky
-  bar at the top at every width, in every view and date range. Phones get a
+- **Filters always visible:** search, area, category and the colour key of
+  categories (clicking one filters to it) sit in a sticky bar at the top.
+  This holds at every width, in every view and date range. On phones the
+  key is one row that scrolls sideways. Phones get a
   second "Don't see your event?" link below the controls, since the bar has
   no room for it. The bar's height is published as `--stick`, so the
   list's date blocks, the slideshow and FullCalendar's sticky header sit

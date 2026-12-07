@@ -150,7 +150,8 @@
   aside.hl-side { position: sticky; top: calc(var(--stick, 0px) + 16px); align-self: start; padding-top: 22px; }
 
   /* ── week / month (FullCalendar) ──────────────────────────── */
-  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+  .legend { display: flex; flex-wrap: wrap; flex: 1 1 100%; gap: 4px 16px; margin: -4px 0 0; font-size: 14px; color: var(--muted); }
+  .legend:empty { display: none; }
   .legend button { display: inline-flex; align-items: center; gap: 7px; padding: 2px 4px; border: none; border-radius: 4px;
                    background: none; color: inherit; font-size: inherit; cursor: pointer; }
   .legend button[aria-pressed="false"].dim { opacity: .4; }
@@ -222,6 +223,9 @@
     .more-filters { display: flex; gap: 8px; width: 100%; }
     .more-filters select { flex: 1 1 0; min-width: 0; padding: 9px 30px 9px 10px; background-position: right 10px center; }
     .sep, .toolbar .linkbtn { display: none; }
+    /* one swipeable row, so the pinned bar stays short */
+    .legend { flex-wrap: nowrap; overflow-x: auto; margin: 0 -14px; padding: 0 14px 2px; font-size: 13px; scrollbar-width: none; }
+    .legend button { flex: none; white-space: nowrap; }
     .submit-alt { display: block; margin-top: 10px; }
     h2.page { margin: 16px 0 12px; }
     .controls { gap: 10px; }
@@ -273,6 +277,8 @@
     </div>
     <span class="sep" aria-hidden="true"></span>
     <button type="button" class="linkbtn open-submit" id="open-submit">Don't see your event?</button>
+    <!-- category key: always on screen, in every view; a click filters to that category -->
+    <div class="legend" id="legend" role="group" aria-label="Categories"></div>
   </div>
 
   <h2 class="page" id="page-h">Upcoming events</h2>
@@ -304,7 +310,6 @@
     <div id="main-col">
       <div id="list"></div>
       <div id="cal-wrap" hidden>
-        <div class="legend" id="legend" role="group" aria-label="Categories"></div>
         <div id="calendar"></div>
       </div>
     </div>
@@ -980,8 +985,8 @@ function refresh() {
   } else {
     note.textContent = filtersActive() ? `${FILTERED.length.toLocaleString()} of ${ALL.length.toLocaleString()} events match` : '';
     if (cal) { fillCalendar(); calEmpty(); }
-    renderLegend();
   }
+  renderLegend();
   placeHighlight();
   $('stamp').textContent = `${ALL.length.toLocaleString()} events · updated ${LAST_UPDATED}`;
 }
