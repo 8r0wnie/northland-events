@@ -1,70 +1,255 @@
-"""Heuristic flag: is this a good tabling opportunity for PBS North?
+"""PBS North tabling opportunities: which events, how sure, how good a fit.
 
-Scope was set directly by PBS North: fairs/festivals/community celebrations,
-expos/health fairs/community resource days, and parades/large outdoor public
-gatherings. Farmers markets are explicitly excluded — recurring, small-footprint,
-not worth a standing table.
+Scope was set by PBS North: fairs, festivals and community celebrations;
+expos, health fairs and resource days; parades and large outdoor gatherings.
+Farmers markets are excluded on purpose (recurring, small footprint).
 
-This only tags events; it never filters the public calendar. The tag rides
-along in site/data/events.json and is read by the private, passphrase-gated
-site/tabling.html view.
+This only annotates events. It never filters the public calendar. The fields
+ride along in site/data/events.json and only the private, passphrase-gated
+site/tabling.html reads them.
 
-Matching is against the **title only**, not the description. Descriptions
-routinely mention "festival" in passing — a venue's proper name ("Bayfront
-Festival Park", "Barker's Island Festival Pavilion"), an artist's tour bio, a
-workshop about producing festival stages — none of which mean the event
-itself is one. An event that actually is a fair, festival, expo, or parade
-says so in its own title; that's a much cleaner signal for a list a human
-will act on by literally showing up with a table.
+Three questions, answered separately (owner request 2026-12-07):
+
+1. **Is it a candidate?** The event's *title* names a fair, festival, expo,
+   show, parade or community celebration (descriptions mention "Bayfront
+   Festival Park" or a band's festival tour in passing), or its description
+   says vendors / exhibitors / booths are part of it. Event types that never
+   take outside tables are dropped: school music festivals (WSMA solo &
+   ensemble, choir and band festivals), Scholastic book fairs, touring film
+   screenings, worship services, meetings.
+
+2. **How sure are we there are tables?** (`tabling_evidence`)
+   - `signup`: the listing invites vendors or exhibitors ("interested in
+     being a vendor", "vendor applications", "reserve a booth").
+   - `vendors`: the listing says vendors, exhibitors or booths are there
+     ("40+ vendors", "130 wedding vendors").
+   - `type`: only the kind of event suggests it (a fair, an expo).
+   Only the organizer can truly confirm. `tabling_quote` carries the sentence
+   that gave the evidence, so it can be checked at a glance.
+
+3. **How well does it fit PBS North?** (`tabling_fit`, `tabling_initiatives`,
+   `tabling_why`) Scored against the mission ("inspire and enrich lives for a
+   more vibrant and connected community") and the four core initiatives:
+   learning for children and young people, informing the curious adult,
+   community partnerships, and technology. Plus reach (annual, free, all
+   ages, many vendors), minus a poor fit (alcohol-centred, 21+, trade-only).
+   Every point has a reason a person can read and disagree with.
+
+`tabling_priority` combines 2 and 3: "top", "good" or "possible".
 """
 from __future__ import annotations
 
 import re
 
+# ── 1. candidates ────────────────────────────────────────────────────────
+
 _EXCLUDE = re.compile(
     r"farmers?.?s?\s*market"
-    # Fairgrounds sources bring their own governance calendars along with them
-    # (e.g. "Fair Board Meeting-September") — an administrative meeting *about*
-    # a fair/parade is never itself a place to set up a table.
-    r"|\bmeeting\b",
+    # an administrative meeting *about* a fair/parade is never a place for a table
+    r"|\bmeeting\b"
+    # in-school Scholastic sales ("Book Fair Begins", "Book Fair Ends")
+    r"|\bbook\s+fair\b|\bscholastic\b"
+    # touring film screenings (Banff Mountain Film Festival World Tour)
+    r"|\bworld\s+tour\b|\bbanff\b"
+    r"|\bworship\b|\bmass\b"
+    # a school calendar's day-off marker, not an event ("Juneteenth Observed")
+    r"|\bobserved\b|^\s*holiday\s*:",
     re.I)
 
-# "fest"/"festival" is matched as a bare substring (not \bfest\b) because it
-# routinely appears fused into a compound name with no word boundary in
-# between: Oktoberfest, Oktoberfestival, MuralFest. manifest/infest are the
-# only common English words that would false-positive on that substring.
-_FEST_SUBSTRING = re.compile(r"fest", re.I)
-_FEST_FALSE_POSITIVE = re.compile(r"manifest|infest", re.I)
+# Student music adjudications and school concerts called "festival": WSMA
+# Solo & Ensemble, Choral Concert Festival, "Festival Concert", ISD 318 Jazz
+# Festival. Choir and adjudicated festivals are never tabled; band, jazz and
+# orchestra festivals only when a school runs them (a public blues or jazz
+# festival is a real festival).
+_ADJUDICATED = re.compile(
+    r"\b(?:wsma|nwma|solo\s*(?:&|and)\s*ensemble|large\s+group|honors?\s+choir|choral|choir|"
+    r"concert\s+festival|festival\s+concert)\b", re.I)
+_SCHOOL_MUSIC = re.compile(r"\b(?:band|orchestra|concert|jazz)\b", re.I)
+_SCHOOL_MARK = re.compile(r"\bisd\s*\d+|\bschool\b|\bhigh\b|\bms\b|\bhs\b|\bhsd\b", re.I)
 
-_FAIR_ETC = re.compile(r"\b(fair|jubilee|community\s+days?|founders'?\s+day)\b", re.I)
-
+# "fest" is matched as a substring: it's fused into names (Oktoberfest,
+# MuralFest). manifest/infest are false positives, and so is "festive"
+# ("Festive Family worship").
+_FEST = re.compile(r"fest(?!ive)", re.I)
+_FEST_FALSE = re.compile(r"manifest|infest", re.I)
+_FAIR_ETC = re.compile(r"\b(?:fair|jubilee|carnival|community\s+days?|founders'?\s+day|heritage\s+days?)\b", re.I)
 _EXPO = re.compile(
-    r"\b(expo|health\s+fair|resource\s+(day|fair)|job\s+fair|"
-    r"community\s+(resource|info(rmation)?)\s+day)\b", re.I)
+    r"\b(?:expo|health\s+fair|resource\s+(?:day|fair)|job\s+fair|career\s+fair|"
+    r"community\s+(?:resource|info(?:rmation)?)\s+day|"
+    r"(?:home|sports?|outdoors?|boat|garden|business|wedding|bridal|women'?s|health|"
+    r"wellness|senior|kids|family|vendor|trade)\s+(?:&\s+\w+\s+)?show)\b", re.I)
+_CELEBRATION = re.compile(
+    r"\b(?:community\s+celebration|pow\s?wow|wacipi|earth\s+day|juneteenth|rendezvous|"
+    r"winter\s+carnival|block\s+party|national\s+night\s+out)\b", re.I)
+_PARADE = re.compile(r"\bparade\b", re.I)
+_EXCLUDE_PARADE = re.compile(r"\btribute\b", re.I)   # "Black Parade" tribute shows
 
-# A "Black Parade" tribute show, or any concert billed around an album/song of
-# that name, isn't a street parade — exclude the parade match when the title
-# reads as a concert.
-_PARADE = re.compile(r"\b(parade|block\s+party)\b", re.I)
-_EXCLUDE_PARADE = re.compile(r"\btribute\b", re.I)
+# ── 2. evidence of tables ────────────────────────────────────────────────
+
+_SIGNUP = re.compile(
+    r"(?:become|be|being|interested\s+in\s+being)\s+(?:an?\s+)?(?:vendor|exhibitor)"
+    r"|(?:vendor|exhibitor|booth)\s+(?:applications?|registration|sign[- ]?ups?|spots?|space|inquir\w+|info\w*|fees?)"
+    r"|call\s+for\s+(?:vendors|exhibitors|artists)"
+    r"|(?:reserve|rent|register\s+for|book)\s+(?:a|your)\s+(?:booth|table|vendor\s+space)"
+    r"|if\s+you\s+are\s+a\s+vendor|vendors?\s+wanted|looking\s+for\s+(?:vendors|exhibitors)"
+    r"|accepting\s+(?:vendors|exhibitors|vendor\s+applications)"
+    r"|(?:vendors?|exhibitors?)\s+(?:can|should|may|interested\s+\w+)\s+(?:contact|call|email|apply|register)"
+    r"|(?:sponsor|vendor)\s+or\s+(?:vendor|sponsor)",
+    re.I)
+_VENDORS = re.compile(
+    r"\b(?:vendors?|exhibitors?|exhibit\s+hall|(?<!photo\s)booths?|information\s+tables?|"
+    r"resource\s+tables?|community\s+(?:organizations|partners)\s+(?:will|on\s+hand))\b", re.I)
+
+# ── 3. mission fit ───────────────────────────────────────────────────────
+
+INITIATIVES = {
+    "Kids & young people": re.compile(
+        r"\b(?:kids?|children'?s?|child|youth|teens?|students?|famil(?:y|ies)|kindergarten|preschool\w*|"
+        r"toddlers?|junior|scouts?|4-h|story\s?time|literacy|reading|all\s+ages|school|stem|steam|"
+        r"science\s+fair|camp)\b", re.I),
+    "Curious adults": re.compile(
+        r"\b(?:lectures?|talks?|authors?|history|historic(?:al)?|heritage|museum|science|nature|naturalist|"
+        r"wildlife|astronomy|dark\s+sky|planetarium|films?|documentar\w+|cultur(?:e|al)|workshops?|"
+        r"discussions?|panel|books?|conservation|environment(?:al)?|indigenous|ojibwe|anishinaabe|"
+        r"native|tribal|exhibits?|exhibition|learn(?:ing)?|art\s+show|arts?)\b", re.I),
+    "Community partnerships": re.compile(
+        r"\b(?:non-?profits?|community|resources?|coalition|partners?|partnerships?|volunteers?|"
+        r"librar(?:y|ies)|health|foundation|organizations?|civic|neighbou?rs?|neighbou?rhood|"
+        r"tradition|local\s+(?:groups|organizations|businesses)|free\s+(?:and\s+)?open\s+to\s+the\s+public)\b", re.I),
+    "Technology": re.compile(
+        r"\b(?:technolog\w+|tech|stem|steam|robot\w*|coding|maker\s?space|makers?|digital|innovation|"
+        r"olympiad|engineer\w*|computers?|drones?|broadband|media|electronics)\b", re.I),
+}
+_REACH = re.compile(
+    r"\b(?:\d+(?:st|nd|rd|th)\s+annual|annual|thousands|hundreds|largest|regional|all\s+ages|"
+    r"free\s+(?:admission|event|entry|to\s+attend)|free\s+and\s+open|family[- ]friendly|"
+    r"\d{2,}\+?\s+(?:\w+\s+)?(?:vendors|exhibitors|booths|artisans|organizations))\b", re.I)
+_POOR_FIT = re.compile(
+    r"\b(?:21\+|adults?\s+only|bar\s+crawl|pub\s+crawl|beer|brew(?:ery|ing|s)?|wine|cocktails?|"
+    r"bloody\s+mary|whiske?y|boozy|b2b|wedding|bridal|no\s+gimmicks)\b", re.I)
+
+# Gatherings the mission names directly ("a more vibrant and connected
+# community"): every one of these starts with community-partnership points,
+# and so do expos built around partners (health, resource, career fairs).
+_GATHERING_TYPES = {"Fair / festival", "Community celebration", "Parade / large public gathering"}
+_PARTNER_EXPO = re.compile(r"\b(?:health|wellness|resource|career|college|job|kindergarten|family|"
+                           r"kids|senior|women'?s|community)\b", re.I)
+
+DESC_WINDOW = 800      # descriptions past this are boilerplate more often than not
 
 
-def _is_fair_or_festival(title: str) -> bool:
-    if _FAIR_ETC.search(title):
-        return True
-    return bool(_FEST_SUBSTRING.search(title)) and not _FEST_FALSE_POSITIVE.search(title)
+def _hits(rx: re.Pattern, text: str) -> list[str]:
+    seen: list[str] = []
+    for m in rx.finditer(text or ""):
+        w = m.group(0).lower()
+        if w not in seen:
+            seen.append(w)
+    return seen
 
 
-def classify_tabling(title: str, description: str = "") -> list[str]:
-    """Return matched reason tags (possibly several); [] if not a fit."""
+def _quote(text: str, m: re.Match) -> str:
+    """The sentence around a match, trimmed for one line on a card."""
+    a = max(text.rfind(".", 0, m.start()), text.rfind("!", 0, m.start()),
+            text.rfind("\n", 0, m.start())) + 1
+    ends = [i for i in (text.find(".", m.end()), text.find("!", m.end()), text.find("\n", m.end())) if i != -1]
+    b = min(ends) + 1 if ends else len(text)
+    q = " ".join(text[a:b].split())
+    if len(q) > 180:
+        mid = m.start() - a
+        lo = max(0, mid - 80)
+        q = ("…" if lo else "") + q[lo:lo + 170].strip() + "…"
+    return q
+
+
+def event_types(title: str, school: bool = False) -> list[str]:
+    """The tabling kinds the title names ([] = none, or an excluded kind)."""
     title = title or ""
     if _EXCLUDE.search(title):
         return []
-    reasons = []
-    if _is_fair_or_festival(title):
-        reasons.append("Fair / festival")
+    fest = bool(_FEST.search(title)) and not _FEST_FALSE.search(title)
+    if fest and (_ADJUDICATED.search(title)
+                 or (_SCHOOL_MUSIC.search(title) and (school or _SCHOOL_MARK.search(title)))):
+        return []
+    out = []
+    if fest or _FAIR_ETC.search(title):
+        out.append("Fair / festival")
     if _EXPO.search(title):
-        reasons.append("Expo / health fair / resource day")
+        out.append("Expo / show / resource day")
+    if _CELEBRATION.search(title):
+        out.append("Community celebration")
     if _PARADE.search(title) and not _EXCLUDE_PARADE.search(title):
-        reasons.append("Parade / large public gathering")
-    return reasons
+        out.append("Parade / large public gathering")
+    return out
+
+
+def assess(title: str, description: str = "", category: str = "", school: bool = False) -> dict:
+    """Every tabling field for one event. {"tabling": False} when it isn't a candidate."""
+    title = title or ""
+    desc = (description or "")[:DESC_WINDOW]
+    if _EXCLUDE.search(title):
+        return {"tabling": False, "tabling_reasons": []}
+    types = event_types(title, school)
+    signup = _SIGNUP.search(desc) or _SIGNUP.search(title)
+    vendors = _VENDORS.search(desc) or _VENDORS.search(title)
+    if not types:
+        # no tabling kind in the title: only a listing that itself talks about
+        # vendors/booths qualifies, and a school's internal list never does
+        if school or not (signup or vendors):
+            return {"tabling": False, "tabling_reasons": []}
+        types = ["Vendors / booths listed"]
+    if signup:
+        evidence, quote = "signup", _quote(desc or title, signup)
+    elif vendors:
+        evidence, quote = "vendors", _quote(desc or title, vendors)
+    else:
+        evidence, quote = "type", ""
+
+    why: list[str] = []
+    initiatives: list[str] = []
+    fit = 0
+    for name, rx in INITIATIVES.items():
+        in_title, in_desc = _hits(rx, title), _hits(rx, desc)
+        pts = min(3, 2 * len(in_title) + len(in_desc))
+        if category == "education" and name == "Curious adults":
+            pts = max(pts, 1)
+        if category == "family" and name == "Kids & young people":
+            pts = max(pts, 2)
+        if name == "Community partnerships" and pts < 2 and (
+                _GATHERING_TYPES.intersection(types)
+                or ("Expo / show / resource day" in types and _PARTNER_EXPO.search(title))):
+            pts = 2
+            in_title = in_title or ["a community gathering" if _GATHERING_TYPES.intersection(types)
+                                    else "partner organizations"]
+        if pts >= 2:
+            initiatives.append(name)
+        if pts:
+            fit += pts
+            words = list(dict.fromkeys(in_title + in_desc))[:3]
+            why.append(f"{name}: " + ", ".join(words) if words else name)
+    reach = _hits(_REACH, f"{title}\n{desc}")
+    if reach:
+        fit += min(2, len(reach))
+        why.append("Reach: " + ", ".join(reach[:3]))
+    poor = _hits(_POOR_FIT, f"{title}\n{desc}")
+    if poor:
+        fit -= 3
+        why.append("Weaker fit: " + ", ".join(poor[:3]))
+    fit = max(0, min(10, fit))
+
+    weight = {"signup": 3, "vendors": 2, "type": 0}[evidence]
+    if fit >= 7 or (fit >= 5 and evidence != "type"):
+        priority = "top"
+    elif fit + weight >= 4:
+        priority = "good"
+    else:
+        priority = "possible"
+    return {
+        "tabling": True,
+        "tabling_reasons": types,
+        "tabling_evidence": evidence,
+        "tabling_quote": quote,
+        "tabling_fit": fit,
+        "tabling_initiatives": initiatives,
+        "tabling_why": why,
+        "tabling_priority": priority,
+    }

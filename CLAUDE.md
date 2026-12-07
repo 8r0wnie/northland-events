@@ -145,7 +145,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 

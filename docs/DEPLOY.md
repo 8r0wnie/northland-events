@@ -104,12 +104,28 @@ passphrase-gated).
 (client-side passphrase gate), passphrase **`pbsnorth-tabling`**. Not linked
 from anywhere public and marked `noindex, nofollow`.
 
-Lists only upcoming events flagged as a good tabling opportunity for PBS North —
-fairs/festivals, expos/health fairs/resource days, and parades/large public
-gatherings (farmers markets excluded on purpose). The flag is computed once
-per scrape in `scraper/tabling.py` from the event *title* and stored on each
-event in `site/data/events.json` as `tabling` / `tabling_reasons`. It never
-appears on the public calendar or its filters — this page is the only consumer.
+Lists upcoming events that could take a PBS North table. The candidates are fairs
+and festivals, expos and health/resource fairs, community celebrations,
+parades, and any listing that mentions vendors or booths. Farmers markets,
+school music festivals, book fairs and worship services are excluded on purpose.
+
+Since 2026-12-07 each event is ranked:
+
+- **Top pick / Good / Possible**, from two scores:
+  - Evidence that there are tables: the listing invites vendors, says vendors
+    are there, or only the event type suggests it.
+  - Mission fit, 0-10: the mission plus the four core initiatives.
+- Each card shows the sentence that gave the evidence and the words behind the
+  fit score.
+- The page sorts by best match or by date, and filters by priority, evidence,
+  initiative and event type. The CSV export includes every one of those fields.
+
+The ranking is keyword rules, not AI (Rule 2: free, no API keys). It's
+computed once per scrape in `scraper/tabling.py` and stored on each event in
+`site/data/events.json`; `docs/ARCHITECTURE.md` "Tabling" lists the fields.
+It never appears on the public calendar or its filters, and this page is the
+only consumer. To retune it, edit the word lists at the top of `tabling.py` and
+add a case to `tests/test_tabling.py`.
 
 To change the passphrase: compute `sha256("yournewpassphrase")` (browser
 console snippet is in a comment at the top of `tabling.html`'s script) and

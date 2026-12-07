@@ -149,7 +149,9 @@ From `models.Event.to_dict()` plus fields added downstream:
 | `fingerprint` | sha1 of normalized title + start date + city, 16 hex chars |
 | `verification` | `multi-source`, `trusted-single`, or `reviewed` |
 | `sources`, `source_count` | `[{name,url}]` of every source in the merged group |
-| `tabling`, `tabling_reasons` | PBS North flag — only `tabling.html` uses it |
+| `tabling`, `tabling_reasons` | PBS North tabling candidate + event-type tags. Only `tabling.html` uses these |
+| `tabling_evidence`, `tabling_quote` | only on candidates: `signup` / `vendors` / `type`, and the sentence that showed it |
+| `tabling_fit`, `tabling_initiatives`, `tabling_why`, `tabling_priority` | only on candidates: mission fit 0-10, the core initiatives it hits, plain-language reasons, and `top` / `good` / `possible` |
 | `inferred` | `true` when the `posts` adapter read the event out of prose; drives review (below) |
 | `times` | start times ("7:30 AM", …) when one source listed the event several times that day; empty otherwise (`collapse.py`). Also in `review_queue.json` |
 | `corrected` | `true` when an owner-approved community correction changed the event |
@@ -397,13 +399,55 @@ skips the title-based home/away guess.
 
 Tests: `tests/test_schools.py` (real titles from the 2026-12-06 feeds).
 
-## Tabling flag (`tabling.py`)
+## Tabling (`tabling.py`)
 
 Scope set by PBS North: fairs/festivals/community celebrations,
 expos/health fairs/resource days, parades/large public gatherings. Farmers
-markets are excluded on purpose. Matching uses the **title only**, because
-descriptions mention venue names like "Bayfront Festival Park". It only tags
-events. It never filters or changes the public calendar.
+markets are excluded on purpose. It only annotates events. It never filters
+or changes the public calendar. `main.py` calls `tabling.assess` for every
+published event, and only candidates get the full set of fields. Ranking
+added 2026-12-07 (owner request):
+
+1. **Candidate.** One of these:
+   - The *title* names a fair, festival, expo or show, a community
+     celebration (powwow, carnival, Juneteenth) or a parade. The title is
+     what counts, because descriptions mention "Bayfront Festival Park" in
+     passing.
+   - The *description* says vendors, exhibitors or booths are part of the
+     event. This never applies to school-calendar sources.
+
+   Never candidates:
+   - school music festivals (WSMA, choir festivals, and band or jazz
+     festivals when a school runs them)
+   - book fairs
+   - touring film screenings (Banff)
+   - worship services and meetings
+   - "Observed" holiday markers
+2. **Evidence** (`tabling_evidence`):
+   - `signup`: the listing invites vendors ("if you are a vendor… contact
+     us", "vendor applications").
+   - `vendors`: the listing says vendors or booths are there ("20+ vendors").
+   - `type`: only the event type suggests tables.
+
+   Only the organizer can confirm. `tabling_quote` keeps the sentence, so the
+   owner can check it.
+3. **Mission fit** (`tabling_fit`, 0-10):
+   - Scores the four core initiatives ("Kids & young people", "Curious
+     adults", "Community partnerships", "Technology"). A title word counts 2,
+     a description word 1, capped at 3 per initiative. Only the first 800
+     characters of the description are read.
+   - Community gatherings, and partner-type expos (health, resource, career),
+     start at 2 for partnerships.
+   - Reach adds up to 2: annual, free, all ages, "40+ vendors".
+   - Alcohol-centred, 21+, B2B and wedding shows subtract 3.
+   - `tabling_why` lists the words behind each point.
+4. **Priority** (`tabling_priority`):
+   - `top`: fit 7+, or fit 5+ with sign-up or vendor evidence.
+   - `good`: fit plus evidence weight (sign-up 3, vendors 2) is 4 or more.
+   - `possible`: everything else.
+
+Tests: `tests/test_tabling.py`. To see the ranking of current data, compare
+it with `tabling.html` ("Best match first").
 
 ## Site (`site/`, static, no build)
 

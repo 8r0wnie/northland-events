@@ -50,6 +50,25 @@
   .card .src { font-size:13px; margin-top:8px; }
   .card .src a { color:var(--accent); font-weight:600; text-decoration:none; }
   .card .src a:hover { text-decoration:underline; }
+  .card .date .mon { font-size:11px; color:var(--muted); text-transform:uppercase; }
+  .card .head { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 6px; }
+  .prio, .ev { display:inline-block; border-radius:999px; padding:2px 9px; font-size:12px; font-weight:600; }
+  .prio.top { background:var(--pbs-yellow); color:#0A145A; }
+  .prio.good { background:var(--accent); color:var(--accent-ink); }
+  .prio.possible { background:var(--bg); color:var(--muted); border:1px solid var(--line); }
+  .ev.signup { background:var(--ok-bg); color:var(--ok); }
+  .ev.vendors { background:var(--accent-soft); color:var(--accent); }
+  .ev.type { background:var(--bg); color:var(--muted); border:1px solid var(--line); }
+  .card .tag.init { background:var(--ok-bg); border-color:transparent; color:var(--ok); }
+  .card .fit { font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .card .quote { margin:8px 0 0; padding:4px 10px; border-left:3px solid var(--ok); font-size:13px;
+    color:var(--ink); font-style:italic; }
+  .card .why { margin-top:6px; font-size:12px; color:var(--muted); }
+  .how { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:8px 14px;
+    margin:0 0 14px; font-size:13px; }
+  .how summary { cursor:pointer; font-weight:600; color:var(--accent); }
+  .how ul { padding-left:18px; margin:6px 0; } .how li { margin:4px 0; }
+  .how .ev { margin-right:6px; }
   [hidden] { display:none !important; }
 </style>
 </head>
@@ -65,13 +84,45 @@
 
 <div class="wrap" id="app" hidden>
   <h1>PBS North Tabling List</h1>
-  <p class="sub">Upcoming events across the Northland calendar that look like a good fit for a PBS North table —
-    fairs &amp; festivals, expos &amp; health/resource fairs, and parades or large public gatherings.
-    Farmers markets are left off on purpose. This list is not part of the public calendar.</p>
+  <p class="sub">Upcoming events across the Northland calendar that could take a PBS North table:
+    fairs &amp; festivals, expos &amp; health/resource fairs, community celebrations, parades, and
+    any listing that mentions vendors or booths. Farmers markets, school music festivals, book fairs and
+    worship services are left off on purpose. This list is not part of the public calendar.</p>
+  <details class="how">
+    <summary>How events are ranked</summary>
+    <p><b>Are there tables?</b> Only the organizer can confirm, but the listing gives a clue:</p>
+    <ul>
+      <li><span class="ev signup">Vendor sign-up mentioned</span> the listing invites vendors or exhibitors. Contact the organizer.</li>
+      <li><span class="ev vendors">Vendors listed</span> the listing says vendors, booths or exhibitors will be there.</li>
+      <li><span class="ev type">Likely, by event type</span> only the kind of event suggests tables (a fair, an expo).</li>
+    </ul>
+    <p><b>Mission fit</b> scores how well the event matches “inspire and enrich lives for a more vibrant
+      and connected community” and the four core initiatives: <i>kids &amp; young people</i>,
+      <i>curious adults</i>, <i>community partnerships</i> and <i>technology</i>. Large, free, annual or
+      all-ages events score higher, and alcohol-centred, 21+ or trade-only events score lower.
+      Each card lists the words behind its score, so you can judge it yourself.</p>
+    <p><b>Top pick</b>: strong fit (7+ of 10), or a good fit (5+) with tables mentioned.
+      <b>Good</b>: fit plus evidence add up to 4 or more. Everything else is <b>Possible</b>.</p>
+  </details>
 
   <div class="bar">
     <span class="count"><b id="n-shown">0</b> of <b id="n-total">0</b> upcoming</span>
-    <select id="reason"><option value="">All types</option></select>
+    <select id="sort" aria-label="Sort">
+      <option value="best">Best match first</option>
+      <option value="date">By date</option>
+    </select>
+    <select id="prio" aria-label="Priority">
+      <option value="">All priorities</option>
+      <option value="top">Top picks</option>
+      <option value="good">Top + good</option>
+    </select>
+    <select id="evidence" aria-label="Evidence">
+      <option value="">Any evidence</option>
+      <option value="signup">Vendor sign-up mentioned</option>
+      <option value="vendors">Vendors listed or sign-up</option>
+    </select>
+    <select id="initiative" aria-label="Initiative"><option value="">All initiatives</option></select>
+    <select id="reason" aria-label="Event type"><option value="">All types</option></select>
     <span class="spacer"></span>
     <button class="btn secondary" id="export-csv">Export CSV</button>
   </div>
@@ -118,27 +169,54 @@ async function start(){
 
   document.getElementById("n-total").textContent = all.length;
 
-  const reasonSel = document.getElementById("reason");
-  const reasons = Array.from(new Set(all.flatMap(e => e.tabling_reasons || []))).sort();
-  for (const r of reasons) reasonSel.add(new Option(r, r));
-  reasonSel.onchange = () => render(all);
+  const fill = (id, values) => {
+    const sel = document.getElementById(id);
+    for (const v of Array.from(new Set(values)).sort()) sel.add(new Option(v, v));
+  };
+  fill("reason", all.flatMap(e => e.tabling_reasons || []));
+  fill("initiative", all.flatMap(e => e.tabling_initiatives || []));
+  for (const id of ["sort", "prio", "evidence", "initiative", "reason"])
+    document.getElementById(id).onchange = () => render(all);
 
   render(all);
 }
 
+const PRIO_RANK = { top: 0, good: 1, possible: 2 };
+const PRIO_LABEL = { top: "Top pick", good: "Good", possible: "Possible" };
+const EV_RANK = { signup: 0, vendors: 1, type: 2 };
+const EV_LABEL = { signup: "Vendor sign-up mentioned", vendors: "Vendors listed", type: "Likely, by event type" };
+
 function render(all){
-  const r = document.getElementById("reason").value;
-  SHOWN = r ? all.filter(e => (e.tabling_reasons || []).includes(r)) : all;
+  const v = id => document.getElementById(id).value;
+  const r = v("reason"), ini = v("initiative"), prio = v("prio"), evd = v("evidence");
+  const byBest = v("sort") === "best";
+  SHOWN = all.filter(e =>
+    (!r || (e.tabling_reasons || []).includes(r)) &&
+    (!ini || (e.tabling_initiatives || []).includes(ini)) &&
+    (!prio || (prio === "top" ? e.tabling_priority === "top" : e.tabling_priority !== "possible")) &&
+    (!evd || (evd === "signup" ? e.tabling_evidence === "signup" : e.tabling_evidence !== "type")));
+  if (byBest) SHOWN = SHOWN.slice().sort((a, b) =>
+    (PRIO_RANK[a.tabling_priority] ?? 3) - (PRIO_RANK[b.tabling_priority] ?? 3) ||
+    (b.tabling_fit || 0) - (a.tabling_fit || 0) ||
+    (EV_RANK[a.tabling_evidence] ?? 3) - (EV_RANK[b.tabling_evidence] ?? 3) ||
+    a.start.localeCompare(b.start));
   document.getElementById("n-shown").textContent = SHOWN.length;
 
   const list = document.getElementById("list");
   list.innerHTML = "";
-  let lastMonth = "";
+  let lastMonth = "", lastPrio = "";
 
   for (const ev of SHOWN){
     const d = new Date(ev.start);
     const monthKey = d.toLocaleDateString(undefined, { month: "long", year: "numeric" });
-    if (monthKey !== lastMonth){
+    if (byBest && ev.tabling_priority !== lastPrio){
+      const h = document.createElement("div");
+      h.className = "month";
+      h.textContent = { top: "Top picks", good: "Good opportunities", possible: "Possible" }[ev.tabling_priority] || "Other";
+      list.appendChild(h);
+      lastPrio = ev.tabling_priority;
+    }
+    if (!byBest && monthKey !== lastMonth){
       const h = document.createElement("div");
       h.className = "month";
       h.textContent = monthKey;
@@ -151,20 +229,37 @@ function render(all){
     card.className = "card";
     card.innerHTML = `
       <div class="date">
-        <div class="dow">${d.toLocaleDateString(undefined, { weekday: "short" })}</div>
+        <div class="mon">${d.toLocaleDateString(undefined, { month: "short" })}</div>
         <div class="num">${d.getDate()}</div>
+        <div class="dow">${d.toLocaleDateString(undefined, { weekday: "short" })}</div>
       </div>
       <div class="body">
+        <div class="head">
+          ${ev.tabling_priority ? `<span class="prio ${escapeAttr(ev.tabling_priority)}">${escapeHtml(PRIO_LABEL[ev.tabling_priority] || ev.tabling_priority)}</span>` : ""}
+          ${ev.tabling_evidence ? `<span class="ev ${escapeAttr(ev.tabling_evidence)}">${escapeHtml(EV_LABEL[ev.tabling_evidence] || ev.tabling_evidence)}</span>` : ""}
+          ${ev.tabling_fit != null ? `<span class="fit">Mission fit ${ev.tabling_fit}/10</span>` : ""}
+        </div>
         <h2></h2>
         <div class="where"></div>
         <div class="tags">
+          ${(ev.tabling_initiatives || []).map(t => `<span class="tag init">${escapeHtml(t)}</span>`).join("")}
           ${(ev.tabling_reasons || []).map(t => `<span class="tag reason">${escapeHtml(t)}</span>`).join("")}
         </div>
+        <div class="quote" hidden></div>
+        <div class="why" hidden></div>
         <div class="src"></div>
       </div>`;
     card.querySelector("h2").textContent = ev.title;
     card.querySelector(".where").textContent =
       (ev.all_day ? "" : d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) + " · ") + where;
+    if (ev.tabling_quote) {
+      const q = card.querySelector(".quote");
+      q.textContent = "“" + ev.tabling_quote + "”"; q.hidden = false;
+    }
+    if ((ev.tabling_why || []).length) {
+      const w = card.querySelector(".why");
+      w.textContent = "Why: " + ev.tabling_why.join(" · "); w.hidden = false;
+    }
     const src = card.querySelector(".src");
     if (ev.url) src.innerHTML = `<a href="${escapeAttr(ev.url)}" target="_blank" rel="noopener">Event details ↗</a>`;
     list.appendChild(card);
@@ -177,14 +272,18 @@ function escapeHtml(s){ return (s||"").replace(/[&<>]/g, c => ({"&":"&amp;","<":
 function escapeAttr(s){ return (s||"").replace(/"/g,"&quot;"); }
 
 document.getElementById("export-csv").onclick = () => {
-  const cols = ["date", "title", "venue", "city", "reasons", "url"];
+  const cols = ["date", "title", "venue", "city", "priority", "mission_fit", "evidence",
+                "evidence_quote", "initiatives", "types", "why", "url"];
   const cell = v => { v = (v ?? "").toString(); return /[",\n]/.test(v) ? '"' + v.replace(/"/g,'""') + '"' : v; };
   const lines = [cols.join(",")];
   for (const ev of SHOWN){
     lines.push([
       (ev.start || "").slice(0, 10),
       ev.title, ev.venue || "", ev.city || ev.area || "",
-      (ev.tabling_reasons || []).join("; "), ev.url || "",
+      PRIO_LABEL[ev.tabling_priority] || "", ev.tabling_fit ?? "",
+      EV_LABEL[ev.tabling_evidence] || "", ev.tabling_quote || "",
+      (ev.tabling_initiatives || []).join("; "), (ev.tabling_reasons || []).join("; "),
+      (ev.tabling_why || []).join("; "), ev.url || "",
     ].map(cell).join(","));
   }
   const blob = new Blob([lines.join("\n") + "\n"], { type: "text/csv" });

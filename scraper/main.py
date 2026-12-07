@@ -31,7 +31,7 @@ from adapters import GENERIC, BY_PLATFORM
 from models import Event, truncate_desc, is_court_case
 from verify import group_events, classify, review_reason, load_decisions
 from collapse import collapse_repeats
-from tabling import classify_tabling
+from tabling import assess as assess_tabling
 import schools
 import recurrence
 import feedback
@@ -231,8 +231,9 @@ def cmd_scrape(args) -> None:
                 stats["hidden"] += 1
                 continue
             stats["corrected"] += 1
-        d["tabling_reasons"] = classify_tabling(d["title"], d.get("description", ""))
-        d["tabling"] = bool(d["tabling_reasons"])
+        src = all_sources.get(d["source_id"])
+        d.update(assess_tabling(d["title"], d.get("description", ""), d.get("category", ""),
+                                school=bool(src and src.category == "school")))
 
         if verdict == "confirmed":
             d["verification"] = "confirmed"
