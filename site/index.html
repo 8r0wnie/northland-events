@@ -156,6 +156,8 @@
                    background: none; color: inherit; font-size: inherit; cursor: pointer; }
   .legend button[aria-pressed="false"].dim { opacity: .4; }
   .legend i { width: 11px; height: 11px; border-radius: 3px; }
+  /* a thin outline so the light swatches (yellow, violet) show on white */
+  .legend i, .cat i, .card .tag i { box-shadow: inset 0 0 0 1px rgba(10, 20, 90, .35); }
   #calendar { border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
   .fc .fc-toolbar-title { font-size: 1.4em; font-weight: 800; }
   .fc-event { cursor: pointer; border-width: 0 !important; }
@@ -334,15 +336,20 @@ const CAT_LABELS = {
   "sports-rec":"Sports & Rec","community":"Community","education":"Classes & Talks",
   "holiday":"Holiday","other":"Other"
 };
-// The five categories people actually browse by get their own distinct color;
-// everything more procedural (meetings, classes, seasonal notices, catch-all)
-// shares one neutral so it recedes instead of adding a sixth-through-ninth hue.
+// Every category has its own colour (owner, 2026-12-07): Paul Tol's
+// colour-blind-safe rainbow, red to violet, handed out in alphabetical order
+// of the labels. Text colour gives at least 4.5:1 contrast on each.
+// The category name is always shown next to the colour.
 const CAT_COLORS = {
-  "music":      { bg: "#E69F00", text: "#1a1206" },
-  "sports-rec": { bg: "#009E73", text: "#04150f" },
-  "arts":       { bg: "#CC79A7", text: "#1f0e18" },
-  "family":     { bg: "#56B4E9", text: "#071b26" },
-  "food-drink": { bg: "#D55E00", text: "#1a0c00" },
+  "arts":       { bg: "#DC050C", text: "#FFFFFF" },   // Arts & Theater   red
+  "education":  { bg: "#E8601C", text: "#000000" },   // Classes & Talks  orange
+  "community":  { bg: "#F6C141", text: "#000000" },   // Community        amber
+  "family":     { bg: "#F7F056", text: "#000000" },   // Family           yellow
+  "food-drink": { bg: "#4EB265", text: "#000000" },   // Food & Drink     green
+  "holiday":    { bg: "#7BAFDE", text: "#000000" },   // Holiday          light blue
+  "music":      { bg: "#1965B0", text: "#FFFFFF" },   // Music            blue
+  "other":      { bg: "#882E72", text: "#FFFFFF" },   // Other            purple
+  "sports-rec": { bg: "#D1BBD7", text: "#000000" },   // Sports & Rec     violet
 };
 const CAT_OTHER = { bg: "#64748b", text: "#ffffff" };
 function catColor(cat) { return CAT_COLORS[cat] || CAT_OTHER; }
@@ -948,7 +955,7 @@ function calEmpty() {
 
 function renderLegend() {
   const legend = $('legend');
-  const cats = Array.from(catSel.options).slice(1).map(o => o.value);
+  const cats = Array.from(catSel.options).slice(1).map(o => o.value);   // alphabetical by label
   legend.innerHTML = cats.map(cat => `<button type="button" data-cat="${escHtml(cat)}" aria-pressed="${catSel.value === cat}"
       class="${catSel.value && catSel.value !== cat ? 'dim' : ''}"><i style="background:${catColor(cat).bg}" aria-hidden="true"></i>${escHtml(catLabel(cat))}</button>`).join('');
 }
@@ -1071,7 +1078,8 @@ loadJson('data/events_public.json')
   BY_FP = new Map(ALL.map(e => [e.fingerprint, e]));
   LAST_UPDATED = new Date(data.generated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });
   for (const area of data.areas || []) areaSel.add(new Option(area, area));
-  for (const cat of data.categories || []) catSel.add(new Option(catLabel(cat), cat));
+  for (const cat of [...(data.categories || [])].sort((a, b) => catLabel(a).localeCompare(catLabel(b))))
+    catSel.add(new Option(catLabel(cat), cat));
   initHighlights(data.highlights);
   refresh();
 }).catch(err => {

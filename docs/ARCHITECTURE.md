@@ -506,7 +506,26 @@ with no PBS logo or name. `site/theme.css` holds all of it:
 
 Pages link `theme.css` and keep only layout CSS, using `var(--…)` tokens and
 never hard-coded colours. The exception is the calendar's category colours
-(`CAT_COLORS` in `index.html`), a colour-blind-safe set kept for legibility.
+(`CAT_COLORS` in `index.html`). Since 2026-12-07 every category has its own
+colour, from Paul Tol's colour-blind-safe rainbow. They run red to violet
+in alphabetical order of the labels:
+
+| category | colour | hex |
+|----------|--------|-----|
+| Arts & Theater | red | #DC050C |
+| Classes & Talks | orange | #E8601C |
+| Community | amber | #F6C141 |
+| Family | yellow | #F7F056 |
+| Food & Drink | green | #4EB265 |
+| Holiday | light blue | #7BAFDE |
+| Music | blue | #1965B0 |
+| Other | purple | #882E72 |
+| Sports & Rec | violet | #D1BBD7 |
+
+- Text on each colour is white or black, chosen for at least 4.5:1 contrast.
+- Swatches have a thin outline so yellow and violet show on white.
+- The category name always appears next to its colour.
+- The legend and the category menu list categories alphabetically.
 
 **Public calendar layout (redesign 2026-12-07, rollback tag `pre-redesign`).**
 - Always light (white page, navy titles, blue controls), whatever the
