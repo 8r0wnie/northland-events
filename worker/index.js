@@ -44,7 +44,8 @@
 //   POST /api/report {event, kind, value?, note?, contact?, website, elapsed_ms}
 //        -> stores a report in the REPORTS KV namespace (binding in
 //        wrangler.toml). `website` is a honeypot; reports are rate-limited
-//        per visitor and must name an event that is in data/events.json.
+//        per visitor and must name a published event (looked up in its
+//        data/ev/<xx>.json shard; events.json only if the shards are missing).
 //   POST /api/tabling-feedback {event, verdict: good|bad, reasons:[...], note?, name?,
 //        key, website, elapsed_ms} -> the PBS North team rating a tabling pick
 //        on tabling.html. `key` is that page's team passphrase (checked against
@@ -515,14 +516,37 @@ async function relay(request, env) {
 // A report lives in KV as open:<id> until the owner resolves it on /admin;
 // then its outcome is committed to moderation/corrections.csv (no note or
 // contact — those stay private in KV) and it moves to done:<id> for 180 days.
-let EVENTS_CACHE = { at: 0, byKey: null };
-async function publishedEvents(env, url) {
-  if (EVENTS_CACHE.byKey && Date.now() - EVENTS_CACHE.at < 10 * 60 * 1000) return EVENTS_CACHE.byKey;
-  const res = await env.ASSETS.fetch(new Request(new URL("/data/events.json", url)));
-  if (!res.ok) throw httpError("calendar data unavailable", 503);
-  const data = await res.json();
-  EVENTS_CACHE = { at: Date.now(), byKey: new Map((data.events || []).map((e) => [e.fingerprint, e])) };
-  return EVENTS_CACHE.byKey;
+// One published event by fingerprint. Reads its shard, data/ev/<first 2 hex>.json
+// (~30 events, written by scraper/views.py), so a report costs a few KB of
+// JSON instead of parsing all of events.json (~8 MB, far past the free plan's
+// ~10 ms CPU per request). Falls back to events.json if the shards are missing,
+// e.g. after rolling the data split back.
+const SHARD_CACHE = new Map();   // shard key -> {at, byKey}
+const SHARD_TTL = 10 * 60 * 1000;
+let FULL_CACHE = { at: 0, byKey: null };
+async function findEvent(env, url, fingerprint) {
+  const fp = String(fingerprint || "").toLowerCase();
+  if (!/^[0-9a-f]{16}$/.test(fp)) return null;
+  const key = fp.slice(0, 2);
+  let hit = SHARD_CACHE.get(key);
+  if (!hit || Date.now() - hit.at > SHARD_TTL) {
+    const res = await env.ASSETS.fetch(new Request(new URL(`/data/ev/${key}.json`, url)));
+    if (res.ok) {
+      const data = await res.json();
+      hit = { at: Date.now(), byKey: new Map((data.events || []).map((e) => [e.fingerprint, e])) };
+      SHARD_CACHE.set(key, hit);
+    } else {
+      hit = null;
+    }
+  }
+  if (hit) return hit.byKey.get(fp) || null;
+  if (!FULL_CACHE.byKey || Date.now() - FULL_CACHE.at > SHARD_TTL) {
+    const res = await env.ASSETS.fetch(new Request(new URL("/data/events.json", url)));
+    if (!res.ok) throw httpError("calendar data unavailable", 503);
+    const data = await res.json();
+    FULL_CACHE = { at: Date.now(), byKey: new Map((data.events || []).map((e) => [e.fingerprint, e])) };
+  }
+  return FULL_CACHE.byKey.get(fp) || null;
 }
 
 const clip = (v, n) => String(v ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, n);
@@ -535,7 +559,7 @@ async function report(request, env, url) {
   if (p.website || !(Number(p.elapsed_ms) >= 2500)) return json({ ok: true });
   const kind = String(p.kind || "");
   if (!REPORT_KINDS.has(kind)) throw httpError("Please pick what's wrong.", 400);
-  const ev = (await publishedEvents(env, url)).get(String(p.event || ""));
+  const ev = await findEvent(env, url, p.event);
   if (!ev) throw httpError("That event is no longer on the calendar.", 404);
 
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
@@ -652,7 +676,7 @@ async function tablingFeedback(request, env, url) {
   const reasons = [...new Set((Array.isArray(p.reasons) ? p.reasons : []).map(String))].filter((r) => TABLING_REASONS.has(r)).slice(0, 8);
   const note = clipNote(p.note, 800);
   if (!reasons.length && !note) throw httpError("Tick a reason or say why.", 400);
-  const ev = (await publishedEvents(env, url)).get(String(p.event || ""));
+  const ev = await findEvent(env, url, p.event);
   if (!ev || !ev.tabling) throw httpError("That event is no longer on the tabling list.", 404);
 
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";

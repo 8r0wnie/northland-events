@@ -67,6 +67,49 @@ Cloudflare's static-asset server auto-redirects `/review.html` → `/review`
 in the footer stamp. Open `/admin`, unlock with the admin passphrase, confirm
 the queue loads. (Confirmed working 2026-09-04.)
 
+### Traffic and the data split (2026-12-07)
+
+**What scales.** Static files, which is every page and every `site/data/` file,
+are served from Cloudflare's network without running the Worker. They're free
+and unlimited on the free plan. Only `/api/*` runs the Worker, and that's limited
+to 100,000 requests and 1,000 KV writes a day. A flood of form spam can stop
+the forms until midnight UTC. The calendar keeps working.
+
+**The split.** `events.json` (8.4 MB, 1.3 MB compressed) was too heavy:
+- every visitor downloaded and parsed all of it, slow on old phones and weak
+  rural signal;
+- the Worker parsed it (~24 ms of CPU, more than the free plan's ~10 ms) to
+  check each report.
+
+The scrape now also writes three smaller views (`scraper/views.py`):
+
+| file | what | size |
+|------|------|------|
+| `events_public.json` | what the calendar needs to draw, filter and search | 1.9 MB, 315 KB compressed |
+| `ev/<xx>.json` | 256 shards with the full record of each event, by fingerprint prefix | ~24 KB each |
+| `tabling.json` | full records of the tabling candidates | ~80 KB |
+
+How the pages and the Worker use them:
+- `index.html` loads the slim file and fetches one shard when an event is
+  opened, for its description, link, price and sources.
+- `tabling.html` loads `tabling.json`.
+- The Worker checks reports and ratings against one shard (0.08 ms).
+- Each one falls back to `events.json` by itself if its view is missing.
+
+One trade-off: the calendar's search covers titles, venues, towns and source
+names, but no longer descriptions.
+
+**Rolling the data split back.** `events.json` is still written in full every
+run, so a rollback needs no data rebuild:
+1. `git revert <the data-split commit>` (find it with `git log --oneline -- scraper/views.py`),
+   then push. The tag `pre-data-split` marks the commit before it.
+2. Pages and the Worker go back to `events.json` on the next deploy (a minute
+   or two). The leftover `events_public.json`, `tabling.json` and `ev/` files
+   are harmless. Delete them in a later commit, if you want.
+
+The pages also degrade on their own: if the views are missing, they load
+`events.json`. That path was tested by deleting the views.
+
 ## 4. Google Site (the stable public address) — DONE, live at
 **https://sites.google.com/view/northland-regional-events/home**
 

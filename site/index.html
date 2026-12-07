@@ -142,8 +142,11 @@ const detail = document.getElementById('detail');
 
 function matchesSearch(e, q) {
   if (!q) return true;
+  // events_public.json lists source names as strings; events.json as {name, url}.
+  // Descriptions are only in the full file, so the slim calendar searches
+  // titles, places and sources.
   const hay = [e.title, e.description, e.venue, e.city, e.area,
-               ...(e.sources || []).map(s => s.name)]
+               ...(e.sources || []).map(s => typeof s === 'string' ? s : s.name)]
     .filter(Boolean).join(' \n ').toLowerCase();
   return q.split(/\s+/).filter(Boolean).every(term => hay.includes(term));
 }
@@ -163,7 +166,37 @@ function fmtRange(startISO, endISO, allDay) {
   return out;
 }
 
+// The calendar loads events_public.json (no descriptions, links or prices) and
+// fetches the full record from the event's shard, data/ev/<xx>.json, when it's
+// opened (scraper/views.py). If the slim file is missing it loads events.json,
+// whose records are already full, and SHARDS stays empty.
+let SHARDS = '';
+const SHARD_CACHE = new Map();
+async function fullEvent(ev) {
+  if (!SHARDS || ev._full) return ev;
+  const key = (ev.fingerprint || '').slice(0, 2);
+  if (!SHARD_CACHE.has(key)) {
+    SHARD_CACHE.set(key, fetch(`data/${SHARDS}/${key}.json`).then(r => {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(d => new Map((d.events || []).map(e => [e.fingerprint, { ...e, _full: true }]))
+    ).catch(err => { SHARD_CACHE.delete(key); throw err; }));
+  }
+  return (await SHARD_CACHE.get(key)).get(ev.fingerprint) || ev;
+}
+
+let OPEN_FP = '';
 function openDetail(ev) {
+  OPEN_FP = ev.fingerprint;
+  renderDetail(ev, !SHARDS || ev._full ? 'full' : 'loading');
+  detail.showModal();
+  if (SHARDS && !ev._full) {
+    fullEvent(ev).then(full => { if (OPEN_FP === ev.fingerprint && detail.open) renderDetail(full, full._full ? 'full' : 'failed'); })
+      .catch(() => { if (OPEN_FP === ev.fingerprint && detail.open) renderDetail(ev, 'failed'); });
+  }
+}
+
+function renderDetail(ev, state) {
   const b = document.getElementById('detail-body');
   b.innerHTML = '';
   const h = document.createElement('h2'); h.textContent = ev.title; b.appendChild(h);
@@ -197,12 +230,17 @@ function openDetail(ev) {
   } else if (list.length === 1) {
     src.textContent = 'Source: ' + list[0];
   }
+  if (state === 'loading' || state === 'failed') {
+    const m = document.createElement('div'); m.className = 'meta';
+    m.textContent = state === 'loading' ? 'Loading details…' : "Couldn't load the full details. Please try again in a moment.";
+    b.appendChild(m);
+    if (state === 'loading') return;   // the report form needs the full record
+  }
   if (src.textContent) b.appendChild(src);
   const rep = document.createElement('button'); rep.type = 'button'; rep.className = 'report-link';
   rep.textContent = 'Report a problem with this event';
   rep.onclick = () => { rep.replaceWith(reportForm(ev)); };
   b.appendChild(rep);
-  detail.showModal();
 }
 
 // ── "Report a problem": goes to the editor's review queue (/api/report) ──────
@@ -428,7 +466,11 @@ function renderLegend(categories) {
   }
 }
 
-fetch('data/events.json').then(r => r.json()).then(data => {
+const loadJson = path => fetch(path).then(r => { if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); });
+loadJson('data/events_public.json')
+  .catch(() => loadJson('data/events.json'))   // fallback: the full file (also the rollback path)
+  .then(data => {
+  SHARDS = data.shards || '';
   ALL = data.events || [];
   LAST_UPDATED = new Date(data.generated).toLocaleString();
   for (const area of data.areas || []) areaSel.add(new Option(area, area));

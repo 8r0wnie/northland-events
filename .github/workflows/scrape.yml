@@ -63,7 +63,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           # moderation/*.csv is owner-written (admin page); CI never commits it.
           # sources/sources.yaml changes only when a potential source auto-promotes.
-          DATA="site/data/events.json site/data/review_queue.json site/data/decisions.csv
+          # events_public.json, tabling.json and ev/ are smaller views of
+          # events.json (scraper/views.py); events.json stays the full record
+          DATA="site/data/events.json site/data/events_public.json site/data/tabling.json site/data/ev
+                site/data/review_queue.json site/data/decisions.csv
                 site/data/event_history.json site/data/recurring_events.json
                 site/data/scrape_stats_history.json site/data/sources.json
                 site/data/category_learning.json
@@ -74,7 +77,7 @@ jobs:
           MSG="data: refresh events $(date -u +%Y-%m-%d)"
           git commit -m "$MSG"
           # keep this run's output to re-apply if the push is rejected
-          SAVE="$RUNNER_TEMP/scrape-out"; mkdir -p "$SAVE"; cp --parents $DATA "$SAVE"
+          SAVE="$RUNNER_TEMP/scrape-out"; mkdir -p "$SAVE"; cp -r --parents $DATA "$SAVE"
           # Another push (a code change, an admin-page decision, or another
           # scrape run) may have landed while this run was scraping. Never merge
           # generated JSON hunk by hunk: on 2026-12-05 a rebase with -X ours mixed

@@ -145,7 +145,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -313,6 +313,12 @@ The exception is a few `midnight` events that really start at 12 AM.
   `docs/SOURCES.md`.
 - Explore Minnesota answers one search call per page load. The adapter makes
   exactly one call per run. Don't loop it.
+- **Data split (2026-12-07):** the calendar loads `events_public.json` and one
+  `ev/<xx>.json` shard per opened event, and the Worker reads one shard per
+  report (`scraper/views.py`). `events.json` is still the full record and the
+  fallback. Every page and the Worker drop back to it when a view is missing.
+  Rollback steps and the `pre-data-split` tag: `docs/DEPLOY.md` §3. If you add
+  a field the calendar grid needs, add it to `views.PUBLIC_FIELDS`.
 - `tabling.html` and `recurring.html` use a client-side passphrase gate:
   casual-view privacy only, since the JSON is public. The `__dev__` bypass
   was removed on 2026-10-12. Since 2026-12-07 the tabling passphrase also

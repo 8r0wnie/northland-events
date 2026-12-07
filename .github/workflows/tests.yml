@@ -21,4 +21,4 @@ jobs:
         run: pip install -r scraper/requirements.txt
       - name: Run regression tests (no network)
         working-directory: scraper
-        run: python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py
+        run: python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py

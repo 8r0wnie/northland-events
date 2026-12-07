@@ -112,7 +112,10 @@ before collapsing, so the trend stays comparable. Tests:
 | file | written by | read by | committed by CI | notes |
 |------|-----------|---------|-----------------|-------|
 | `sources/sources.yaml` | hand, `srcedit.py`, `triage --write` (both line-level, keep comments) | scraper | no (hand commits) | source of truth for sources |
-| `site/data/events.json` | `scrape` | `index.html`, `tabling.html` | yes | rolling window, overwritten each run |
+| `site/data/events.json` | `scrape` | fallback for `index.html`, `tabling.html` and the Worker; `quality.py`, `recurrence` | yes | the full record: rolling window, overwritten each run |
+| `site/data/events_public.json` | `scrape` (`views.py`) | `index.html` | yes | compact calendar view: title, times, place, area, category, source names (no description, link or tabling fields) |
+| `site/data/ev/<xx>.json` | `scrape` (`views.py`) | `index.html` (on click), Worker (`findEvent`) | yes | 256 shards of full event records, keyed by the fingerprint's first 2 hex characters; all 256 rewritten each run |
+| `site/data/tabling.json` | `scrape` (`views.py`) | `tabling.html` | yes | full records of the tabling candidates only |
 | `site/data/review_queue.json` | `scrape` | `review.html` | yes | pending low-trust items |
 | `moderation/decisions.csv` | admin page (Worker API), owner only | `verify.py` | no (Worker commits) | `key,decision,title,date,source,note,decided_at` |
 | `moderation/annual_decisions.csv` | admin page (Worker API), owner only | `recurrence.py` | no (Worker commits) | `key,decision(confirm/reject),title,decided_at` |
@@ -467,10 +470,10 @@ it with `tabling.html` ("Best match first").
 
 | page | audience | data | gate |
 |------|----------|------|------|
-| `index.html` | public | `events.json` | none — FullCalendar 6.1.15 (jsDelivr), month/week/list, area + category filters, search |
+| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event (fallback `events.json`) | none — FullCalendar 6.1.15 (jsDelivr), month/week/list, area + category filters, search |
 | `admin.html` | owner | `review_queue.json`, `recurring_events.json`, `sources.json` + `/api/*` | server-side passphrase (Worker secret) |
 | `review.html` | — | redirect to `admin` | — |
-| `tabling.html` | PBS North | `events.json` (`tabling`) | passphrase, `noindex` |
+| `tabling.html` | PBS North | `tabling.json` (fallback `events.json`) | passphrase, `noindex` |
 | `recurring.html` | owner | `recurring_events.json`, `scrape_stats_history.json` | passphrase, `noindex` |
 
 `tabling.html` and `recurring.html` gate on a client-side SHA-256 (`PASS_HASH`

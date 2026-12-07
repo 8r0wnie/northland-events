@@ -294,6 +294,9 @@ def cmd_scrape(args) -> None:
         "categories": sorted({e["category"] for e in published}),
         "events": published,
     }, indent=2), encoding="utf-8")
+    # smaller views for the calendar, the tabling page and the Worker (views.py)
+    from views import write_views
+    write_views(DATA_DIR, published, generated)
     (DATA_DIR / "review_queue.json").write_text(json.dumps({
         "generated": generated,
         "count": len(queue),

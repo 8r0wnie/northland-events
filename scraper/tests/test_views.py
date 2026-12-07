@@ -1,0 +1,59 @@
+"""Slim calendar file, per-event shards and the tabling file (views.py).
+
+    cd scraper && python tests/test_views.py
+"""
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from views import PUBLIC_FIELDS, shard_key, write_views  # noqa: E402
+
+
+def _event(fp, title, **kw):
+    e = {"fingerprint": fp, "title": title, "start": "2026-12-20T10:00:00-06:00", "end": None,
+         "all_day": False, "venue": "Park", "city": "Ely", "area": "Ely", "state": "MN",
+         "category": "family", "description": "A long description " * 20, "url": "https://x.org/e",
+         "price": "Free", "image": "https://x.org/i.jpg", "address": "1 Main St",
+         "sources": [{"name": "Ely Chamber", "url": "https://ely.org"}], "source_id": "ely",
+         "verification": "trusted", "tabling": False}
+    e.update(kw)
+    return e
+
+
+def test_views_round_trip():
+    events = [_event("aefa9d48871f4214", "Harvest Fest", tabling=True, tabling_priority="top"),
+              _event("ae00000000000001", "Story Time"),
+              _event("0b12345678901234", "Ski Race", times=["9:00 AM", "1:00 PM"])]
+    with tempfile.TemporaryDirectory() as tmp:
+        d = Path(tmp)
+        write_views(d, events, "2026-12-07T12:00:00Z")
+        pub = json.loads((d / "events_public.json").read_text(encoding="utf-8"))
+        assert pub["count"] == 3 and pub["shards"] == "ev" and pub["areas"] == ["Ely"], pub
+        for e in pub["events"]:
+            assert set(e) <= set(PUBLIC_FIELDS) | {"sources"}, e
+            assert "description" not in e and "url" not in e and "tabling" not in e
+            assert e["sources"] == ["Ely Chamber"]
+        assert pub["events"][2]["times"] == ["9:00 AM", "1:00 PM"]
+        # every one of the 256 shards exists, and each event is whole in its own
+        assert len(list((d / "ev").glob("*.json"))) == 256
+        for e in events:
+            shard = json.loads((d / "ev" / f"{shard_key(e['fingerprint'])}.json").read_text(encoding="utf-8"))
+            assert e in shard["events"], e["title"]
+        assert len(json.loads((d / "ev" / "ae.json").read_text(encoding="utf-8"))["events"]) == 2
+        tab = json.loads((d / "tabling.json").read_text(encoding="utf-8"))
+        assert [e["title"] for e in tab["events"]] == ["Harvest Fest"] and "tabling_priority" in tab["events"][0]
+        # a rerun with fewer events leaves no stale event behind
+        write_views(d, events[2:], "2026-12-08T12:00:00Z")
+        assert json.loads((d / "ev" / "ae.json").read_text(encoding="utf-8"))["events"] == []
+
+
+if __name__ == "__main__":
+    for name, fn in list(globals().items()):
+        if name.startswith("test_"):
+            fn()
+            print("ok", name)

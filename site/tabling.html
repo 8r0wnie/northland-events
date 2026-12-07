@@ -200,7 +200,9 @@
 //   crypto.subtle.digest('SHA-256', new TextEncoder().encode('YOURPASS')).then(b => console.log([...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')))
 const PASS_HASH = "c4983dfac6aae24d8937bb1005e8be60ac4c8878b428989a8f46365cc3e0b5f3"; // sha256("pbsnorth-tabling")
 
-const EVENTS_PATH = "data/events.json";
+// tabling.json holds only the candidates (scraper/views.py); events.json is
+// the fallback (and the rollback path)
+const EVENTS_PATH = "data/tabling.json", EVENTS_FALLBACK = "data/events.json";
 
 async function sha256(s){
   const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
@@ -231,7 +233,8 @@ async function start(){
   document.getElementById("lock").hidden = true;
   document.getElementById("app").hidden = false;
 
-  const data = await fetch(EVENTS_PATH).then(r => r.json()).catch(() => ({ events: [] }));
+  const get = p => fetch(p).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const data = await get(EVENTS_PATH).catch(() => get(EVENTS_FALLBACK)).catch(() => ({ events: [] }));
   const today = new Date(); today.setHours(0,0,0,0);
   const all = (data.events || [])
     .filter(e => e.tabling && new Date(e.start) >= today)
