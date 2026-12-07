@@ -113,7 +113,8 @@ The pages also degrade on their own: if the views are missing, they load
 ### Rolling back the calendar redesign (2026-12-07)
 
 The redesign only touched the page and the views. `site/index.html` changed;
-`site/featured.json` is new; `views.PUBLIC_FIELDS` gained `state`. The tag
+`site/featured.json` is new; `views.PUBLIC_FIELDS` gained `state`, and
+`events_public.json` gained `highlights` (the slideshow; old pages ignore it). The tag
 `pre-redesign` marks the commit before it.
 - **Quick rollback, page only:**
   `git checkout pre-redesign -- site/index.html`, commit, push. The old page

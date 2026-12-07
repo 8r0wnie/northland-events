@@ -1,4 +1,6 @@
 {
-  "_help": "Seasonal highlight on the public calendar (docs/ARCHITECTURE.md, 'Site pages'). Empty items = no highlight, and the list gets the full width. Each item needs title and image (an approved photo, e.g. img/bentleyville.jpg); fingerprint links it to a calendar event (find it in site/data/events.json) and hides it once that event is gone; from/until (YYYY-MM-DD) limit the dates; url is used when there's no fingerprint. The first item that applies today is shown.",
-  "items": []
+  "_help": "Regional highlights slideshow on the public calendar. The scrape picks up to 6 events automatically (scraper/views.py pick_highlights: next two weeks, image from the posting, most widely listed first). pin: [{\"fingerprint\": \"...\", \"image\": \"optional https:// or img/ override\"}] go first. hide: [fingerprints] and hide_titles: [\"words in the title\"] are never shown. Fingerprints are in site/data/events.json. Changes apply at the next scrape.",
+  "pin": [],
+  "hide": [],
+  "hide_titles": []
 }

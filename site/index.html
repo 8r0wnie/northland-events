@@ -43,7 +43,12 @@
   .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px 48px; }
 
   /* ── search, filters, submit ──────────────────────────────── */
-  .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 22px 0 6px; }
+  /* the search and filter bar stays on screen while the page scrolls (owner, 2026-12-07);
+     --stick (its height, set by script) keeps other sticky parts below it */
+  .toolbar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px;
+             margin: 8px -20px 0; padding: 14px 20px; background: #fff; border-bottom: 1px solid transparent; }
+  .toolbar.stuck { border-bottom-color: var(--line); box-shadow: 0 6px 14px -10px rgba(10,20,90,.35); }
+  .submit-alt { display: none; }
   .search { position: relative; flex: 1 1 300px; min-width: 0; }
   .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px;
                 color: var(--ink); pointer-events: none; }
@@ -59,7 +64,6 @@
   .linkbtn { padding: 8px 2px; border: none; background: none; color: var(--accent); font-size: 16px; font-weight: 600;
              text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .linkbtn:hover { color: var(--accent-strong); }
-  .btn.filters-toggle { display: none; }
 
   /* ── heading, dates, views ────────────────────────────────── */
   h2.page { margin: 22px 0 14px; font-size: clamp(26px, 3.6vw, 42px); line-height: 1.1; font-weight: 800; letter-spacing: -.02em; }
@@ -90,7 +94,7 @@
   .layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; margin-top: 10px; }
   .day { display: grid; grid-template-columns: 112px minmax(0, 1fr); border-top: 1px solid var(--line); }
   .day:first-child { border-top: none; }
-  .date { position: sticky; top: 8px; align-self: start; margin: 0; padding: 22px 0 18px; text-align: center;
+  .date { position: sticky; top: calc(var(--stick, 0px) + 8px); align-self: start; margin: 0; padding: 22px 0 18px; text-align: center;
           font-weight: 700; line-height: 1.05; text-transform: uppercase; }
   .date .mon, .date .wd { display: block; font-size: 19px; letter-spacing: .03em; }
   .date .num { display: block; font-size: 54px; font-weight: 800; letter-spacing: -.03em; margin: 2px 0; }
@@ -120,17 +124,30 @@
   .empty { padding: 36px 20px; border: 1px solid var(--line); border-radius: 8px; text-align: center; }
   .empty p { margin: 0 0 14px; font-size: 18px; }
 
-  /* ── seasonal highlight (site/featured.json) ──────────────── */
+  /* ── Regional highlights slideshow (events_public.json "highlights") ── */
   .hl { margin: 0; }
-  .hl img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; background: var(--line); }
+  .hl .slide[hidden] { display: none; }
+  .hl .pic { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; padding: 0; border: none; border-radius: 4px;
+             overflow: hidden; background: var(--line); cursor: pointer; }
+  .hl .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .hl .label { margin: 14px 0 4px; color: var(--accent); font-size: 14px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
-  .hl h3 { margin: 0; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.1; font-weight: 800; letter-spacing: -.01em; }
-  .hl h3 button, .hl h3 a { padding: 0; border: none; background: none; color: var(--ink); text-align: left; cursor: pointer;
-                            font: inherit; letter-spacing: inherit; text-decoration: none; }
-  .hl h3 button:hover, .hl h3 a:hover { text-decoration: underline; }
+  .hl h3 { margin: 0; font-size: clamp(22px, 2.4vw, 32px); line-height: 1.12; font-weight: 800; letter-spacing: -.01em;
+           overflow-wrap: anywhere; }
+  .hl h3 button { padding: 0; border: none; background: none; color: var(--ink); text-align: left; cursor: pointer;
+                  font: inherit; letter-spacing: inherit; }
+  .hl h3 button:hover { text-decoration: underline; }
   .hl p { margin: 6px 0 0; color: var(--muted); }
+  .hl-nav { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+  .hl-nav .arrow, .hl-nav .pause { width: 38px; height: 38px; padding: 0; border: 1.5px solid var(--accent); border-radius: 50%;
+             background: #fff; color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; display: inline-grid; place-items: center; }
+  .hl-nav .arrow:hover, .hl-nav .pause:hover { background: var(--accent-soft); }
+  .hl-nav .dots { display: flex; gap: 2px; margin: 0 4px; }
+  .hl-nav .dots button { width: 22px; height: 22px; padding: 0; border: none; background: none; cursor: pointer; display: grid; place-items: center; }
+  .hl-nav .dots button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--accent); }
+  .hl-nav .dots button[aria-current="true"]::before { background: var(--accent); }
+  .hl-nav .pause { margin-left: auto; font-size: 13px; }
   .hl-inline { padding: 22px 0; border-top: 1px solid var(--line); }
-  aside.hl-side { position: sticky; top: 16px; align-self: start; padding-top: 22px; }
+  aside.hl-side { position: sticky; top: calc(var(--stick, 0px) + 16px); align-self: start; padding-top: 22px; }
 
   /* ── week / month (FullCalendar) ──────────────────────────── */
   .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 12px; font-size: 14px; color: var(--muted); }
@@ -142,6 +159,13 @@
   .fc .fc-toolbar-title { font-size: 1.4em; font-weight: 800; }
   .fc-event { cursor: pointer; border-width: 0 !important; }
   .fc-daygrid-event, .fc-timegrid-event, .fc-list-event-dot { border: none !important; }
+  /* every event shows in Week and Month (no "+ more"), with its whole title */
+  .fc .fc-daygrid-event { white-space: normal; margin-bottom: 2px; }
+  .fc .fc-daygrid-event .fc-event-main-frame { display: block; }
+  .fc .fc-daygrid-event .fc-event-time, .fc .fc-daygrid-event .fc-event-title { display: inline; white-space: normal;
+             overflow: visible; overflow-wrap: anywhere; font-size: 12.5px; line-height: 1.25; }
+  .fc .fc-daygrid-event .fc-event-time { font-weight: 700; margin-right: 3px; }
+  .fc .fc-scrollgrid-section-sticky > * { top: var(--stick, 0px); }
   .meta { color: var(--muted); font-size: 13px; margin-top: 6px; }
   #stamp { margin-top: 28px; }
 
@@ -192,14 +216,13 @@
   @media (max-width: 719px) {
     .wrap { padding: 0 14px 40px; }
     .mast-inner { padding: 22px 16px 20px; }
-    .toolbar { gap: 10px; margin-top: 16px; }
+    .toolbar { gap: 8px; margin: 4px -14px 0; padding: 10px 14px; }
     .search { flex: 1 1 100%; }
-    .btn.filters-toggle { display: inline-flex; }
-    .more-filters { display: none; }
-    .more-filters.open { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; order: 3; }
-    .more-filters select { flex: 1 1 100%; }
-    .sep { display: none; }
-    #open-submit { margin-left: auto; }
+    .search input { padding-top: 9px; padding-bottom: 9px; }
+    .more-filters { display: flex; gap: 8px; width: 100%; }
+    .more-filters select { flex: 1 1 0; min-width: 0; padding: 9px 30px 9px 10px; background-position: right 10px center; }
+    .sep, .toolbar .linkbtn { display: none; }
+    .submit-alt { display: block; margin-top: 10px; }
     h2.page { margin: 16px 0 12px; }
     .controls { gap: 10px; }
     .dates { gap: 8px; width: 100%; }
@@ -244,16 +267,12 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg>
       <input type="search" id="search" placeholder="Search events" autocomplete="off">
     </label>
-    <button type="button" class="btn filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="more-filters">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
-      <span>Filters</span><span id="filter-count"></span>
-    </button>
     <div class="more-filters" id="more-filters">
       <select id="area" aria-label="Area"><option value="">All areas</option></select>
       <select id="category" aria-label="Category"><option value="">All categories</option></select>
     </div>
     <span class="sep" aria-hidden="true"></span>
-    <button type="button" class="linkbtn" id="open-submit">Don't see your event?</button>
+    <button type="button" class="linkbtn open-submit" id="open-submit">Don't see your event?</button>
   </div>
 
   <h2 class="page" id="page-h">Upcoming events</h2>
@@ -272,6 +291,7 @@
       <button type="button" data-view="month" aria-pressed="false">Month</button>
     </div>
   </div>
+  <button type="button" class="linkbtn open-submit submit-alt">Don't see your event?</button>
   <form class="date-panel" id="date-panel" hidden>
     <label>From <input type="date" id="from" required></label>
     <label>To <input type="date" id="to"></label>
@@ -288,7 +308,7 @@
         <div id="calendar"></div>
       </div>
     </div>
-    <aside class="hl-side" id="hl-side" hidden aria-label="Seasonal highlight"></aside>
+    <aside class="hl-side" id="hl-side" hidden aria-label="Regional highlights"></aside>
   </div>
   <p class="meta" id="stamp"></p>
 </main>
@@ -594,11 +614,7 @@ function reportForm(ev) {
 }
 
 // ── "Don't see your event?": goes to the editor's inbox (/api/submit) ────────
-const submitDlg = $('submit');
-$('open-submit').onclick = () => {
-  const body = $('submit-body');
-  body.innerHTML = ''; body.appendChild(submitForm()); submitDlg.showModal();
-};
+const submitDlg = $('submit');   // opened by any .open-submit button (click handler below)
 
 function submitForm() {
   const opened = Date.now();
@@ -762,44 +778,99 @@ function renderList() {
   return n;
 }
 
-// ── seasonal highlight: site/featured.json, owner-edited (docs/ARCHITECTURE.md)
-let HL = null;
-function pickHighlight(cfg) {
+// ── Regional highlights: a slideshow of events picked by the scrape
+// (views.pick_highlights; owner pins/hides in site/featured.json), each with
+// the image from its own posting. A slide whose image fails is dropped; with
+// none left there's no slideshow and the list takes the full width.
+let HLS = [], HL_AT = 0, HL_TIMER = null, HL_PAUSED = false, HL_EL = null;
+const HL_EVERY = 7000;
+const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)');
+function initHighlights(list) {
   const t = todayISO();
-  for (const it of (cfg && cfg.items) || []) {
-    if (!it || !it.image || !it.title) continue;                    // needs an actual photo
-    if ((it.from && t < it.from) || (it.until && t > it.until)) continue;
-    const ev = it.fingerprint ? BY_FP.get(it.fingerprint) : null;
-    if (it.fingerprint && !ev) continue;                            // the event is gone
-    return { ...it, ev };
-  }
-  return null;
+  HLS = (list || []).map(h => ({ ...h, ev: BY_FP.get(h.fingerprint) }))
+    .filter(h => h.ev && h.image && lastDay(h.ev) >= t);
+  HL_PAUSED = REDUCED.matches;            // no automatic movement for people who ask for less
 }
-function highlightEl(inline) {
-  const box = document.createElement(inline ? 'section' : 'div');
+function slideWhen(ev) {
+  const sd = startDay(ev), ld = lastDay(ev);
+  if (ld !== sd) return fmtSpan(sd < todayISO() ? todayISO() : sd, ld);
+  return ev.all_day ? fmtDay(sd) : `${fmtDay(sd)} · ${fmtTime(ev.start)}`;
+}
+function buildSlideshow(inline) {
+  const box = document.createElement('section');
   box.className = 'hl' + (inline ? ' hl-inline' : '');
-  if (inline) box.setAttribute('aria-label', 'Seasonal highlight');
-  const sub = HL.ev ? [fmtSpan(startDay(HL.ev), lastDay(HL.ev)), placeOf(HL.ev)].filter(Boolean).join(' · ') : (HL.text || '');
-  box.innerHTML = `<img src="${escHtml(HL.image)}" alt="${escHtml(HL.alt || '')}" loading="lazy">
-    <p class="label">${escHtml(HL.label || 'Seasonal highlight')}</p>
-    <h3>${HL.ev ? `<button type="button" data-fp="${escHtml(HL.ev.fingerprint)}">${escHtml(HL.title)}</button>`
-      : HL.url ? `<a href="${escHtml(HL.url)}" target="_blank" rel="noopener">${escHtml(HL.title)}</a>` : escHtml(HL.title)}</h3>
-    ${sub ? `<p>${escHtml(sub)}</p>` : ''}`;
-  box.querySelector('img').onerror = () => { HL = null; placeHighlight(); };   // no photo, no highlight
+  box.setAttribute('aria-roledescription', 'carousel');
+  box.setAttribute('aria-label', 'Regional highlights');
+  const n = HLS.length;
+  box.innerHTML = HLS.map((h, i) => `
+    <div class="slide" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${n}" ${i === HL_AT ? '' : 'hidden'}>
+      <button type="button" class="pic" data-fp="${escHtml(h.ev.fingerprint)}" tabindex="-1" aria-hidden="true">
+        <img src="${escHtml(h.image)}" alt="" loading="${i === HL_AT ? 'eager' : 'lazy'}" referrerpolicy="no-referrer" data-i="${i}"></button>
+      <p class="label">Regional highlight</p>
+      <h3><button type="button" data-fp="${escHtml(h.ev.fingerprint)}">${escHtml(h.ev.title)}</button></h3>
+      <p>${escHtml([slideWhen(h.ev), placeOf(h.ev)].filter(Boolean).join(' · '))}</p>
+    </div>`).join('') + (n > 1 ? `
+    <div class="hl-nav">
+      <button type="button" class="arrow" data-hl="prev" aria-label="Previous highlight">‹</button>
+      <div class="dots">${HLS.map((h, i) => `<button type="button" data-hl="${i}" aria-label="Highlight ${i + 1}: ${escHtml(h.ev.title)}" aria-current="${i === HL_AT}"></button>`).join('')}</div>
+      <button type="button" class="arrow" data-hl="next" aria-label="Next highlight">›</button>
+      <button type="button" class="pause" data-hl="pause" aria-label="${HL_PAUSED ? 'Play slideshow' : 'Pause slideshow'}">${HL_PAUSED ? '▶' : '❚❚'}</button>
+    </div>` : '');
+  box.querySelectorAll('img').forEach(img => img.onerror = () => {
+    HLS.splice(HLS.findIndex(h => h.image === img.getAttribute('src')), 1);   // no photo, no slide
+    HL_AT = Math.min(HL_AT, Math.max(0, HLS.length - 1));
+    placeHighlight();
+  });
+  // hovering or focusing the slideshow holds the current slide
+  box.addEventListener('mouseenter', () => { box.dataset.hold = '1'; });
+  box.addEventListener('mouseleave', () => { delete box.dataset.hold; });
+  box.addEventListener('focusin', () => { box.dataset.hold = '1'; });
+  box.addEventListener('focusout', () => { delete box.dataset.hold; });
   return box;
+}
+function showSlide(i) {
+  if (!HL_EL || !HLS.length) return;
+  HL_AT = (i + HLS.length) % HLS.length;
+  HL_EL.querySelectorAll('.slide').forEach((s, k) => {
+    s.hidden = k !== HL_AT;
+    if (k === HL_AT) s.querySelector('img').loading = 'eager';
+  });
+  HL_EL.querySelectorAll('.dots button').forEach((d, k) => d.setAttribute('aria-current', String(k === HL_AT)));
+}
+function hlTick() {
+  clearInterval(HL_TIMER);
+  if (HL_PAUSED || HLS.length < 2) return;
+  HL_TIMER = setInterval(() => { if (HL_EL && !HL_EL.dataset.hold && !document.hidden) showSlide(HL_AT + 1); }, HL_EVERY);
 }
 function placeHighlight() {
   const side = $('hl-side'), layout = $('layout');
   document.querySelectorAll('.hl-inline').forEach(n => n.remove());
   side.innerHTML = ''; side.hidden = true; layout.classList.remove('has-hl');
-  if (!HL || VIEW !== 'list') return;
+  HL_EL = null;
+  if (!HLS.length || VIEW !== 'list') { clearInterval(HL_TIMER); return; }
   if (SIDE_HL.matches) {
-    side.appendChild(highlightEl(false)); side.hidden = false; layout.classList.add('has-hl');
+    HL_EL = buildSlideshow(false); side.appendChild(HL_EL); side.hidden = false; layout.classList.add('has-hl');
   } else {
     // phones: the first day's events come first
     const first = $('list').querySelector('.day');
-    if (first) first.after(highlightEl(true));
+    if (first) { HL_EL = buildSlideshow(true); first.after(HL_EL); }
   }
+  hlTick();
+}
+function hlControl(what) {
+  if (what === 'pause') {
+    HL_PAUSED = !HL_PAUSED;
+    const b = HL_EL.querySelector('.pause');
+    b.textContent = HL_PAUSED ? '▶' : '❚❚';
+    b.setAttribute('aria-label', HL_PAUSED ? 'Play slideshow' : 'Pause slideshow');
+    hlTick();
+    return;
+  }
+  HL_PAUSED = true;                       // a visitor who steers the slideshow stops it moving on its own
+  const b = HL_EL.querySelector('.pause');
+  if (b) { b.textContent = '▶'; b.setAttribute('aria-label', 'Play slideshow'); }
+  hlTick();
+  showSlide(what === 'prev' ? HL_AT - 1 : what === 'next' ? HL_AT + 1 : +what);
 }
 
 // ── week / month: FullCalendar, loaded the first time it's needed ─────────
@@ -813,20 +884,29 @@ function loadFC() {
     document.head.appendChild(s);
   });
 }
-const fcView = v => v === 'week' ? (NARROW.matches ? 'listWeek' : 'timeGridWeek') : 'dayGridMonth';
+// Week is the month grid cut to one week (owner: no hour-by-hour grid); on
+// phones seven columns are too narrow for titles, so Week is a list there.
+const fcView = v => v === 'week' ? (NARROW.matches ? 'listWeek' : 'dayGridWeek') : 'dayGridMonth';
+// FullCalendar asks for the dates on screen only, so a month draws ~3,000
+// events instead of parsing all 7,000+; it asks again on prev/next.
+function calSource(info, ok) {
+  const from = info.startStr.slice(0, 10), to = info.endStr.slice(0, 10);
+  ok(FILTERED.filter(e => startDay(e) < to && lastDay(e) >= from).map(e => {
+    const col = catColor(e.category);
+    return {
+      title: (e.times && e.times.length > 1) ? `${e.title} (${e.times.length} times)` : e.title,
+      start: e.start, end: e.end, allDay: e.all_day, extendedProps: e,
+      backgroundColor: col.bg, borderColor: col.bg, textColor: col.text,
+    };
+  }));
+}
+let CAL_KEY = null;                      // the filters the calendar last drew with
+const filterKey = () => [areaSel.value, catSel.value, searchBox.value.trim().toLowerCase()].join('|');
 function fillCalendar() {
   if (!cal) return;
-  cal.batchRendering(() => {
-    cal.removeAllEvents();
-    cal.addEventSource(FILTERED.map(e => {
-      const col = catColor(e.category);
-      return {
-        title: (e.times && e.times.length > 1) ? `${e.title} (${e.times.length} times)` : e.title,
-        start: e.start, end: e.end, allDay: e.all_day, extendedProps: e,
-        backgroundColor: col.bg, borderColor: col.bg, textColor: col.text,
-      };
-    }));
-  });
+  if (CAL_KEY === null) cal.addEventSource(calSource);
+  else if (CAL_KEY !== filterKey()) cal.refetchEvents();
+  CAL_KEY = filterKey();
   calDirty = false;
 }
 async function showCalendar() {
@@ -841,8 +921,7 @@ async function showCalendar() {
       headerToolbar: { left: 'prev,next today', center: 'title', right: '' },
       height: 'auto',
       eventDisplay: 'block',
-      dayMaxEvents: NARROW.matches ? 2 : 4,
-      eventMaxStack: 3,
+      dayMaxEvents: false,                // every event shows; filters narrow it down (owner, 2026-12-07)
       eventClick: info => { info.jsEvent.preventDefault(); openDetail(info.event.extendedProps); },
     });
     cal.render();
@@ -882,8 +961,6 @@ function syncControls() {
   for (const b of document.querySelectorAll('[data-view]')) b.setAttribute('aria-pressed', String(b.dataset.view === VIEW));
   $('page-h').textContent = !inList ? 'Events calendar'
     : { upcoming: 'Upcoming events', today: 'Today', weekend: 'This weekend', custom: 'Selected dates' }[RANGE.kind];
-  const nf = (areaSel.value ? 1 : 0) + (catSel.value ? 1 : 0);
-  $('filter-count').textContent = nf ? ` (${nf})` : '';
   areaSel.classList.toggle('set', !!areaSel.value);
   catSel.classList.toggle('set', !!catSel.value);
 }
@@ -930,9 +1007,14 @@ function resetAll() {
 
 // clicks: the list, the highlight, the empty-state reset and "Show all upcoming"
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-fp], [data-reset], [data-range], [data-view], [data-cat], [data-day]');
+  const t = e.target.closest('[data-fp], [data-reset], [data-range], [data-view], [data-cat], [data-day], [data-hl], .open-submit');
   if (!t) return;
-  if (t.dataset.day) {
+  if (t.classList.contains('open-submit')) {
+    const body = $('submit-body');
+    body.innerHTML = ''; body.appendChild(submitForm()); submitDlg.showModal();
+  }
+  else if (t.dataset.hl) hlControl(t.dataset.hl);
+  else if (t.dataset.day) {
     const g = GROUPS.find(x => x.day === t.dataset.day), sec = t.closest('.day');
     const tmp = document.createElement('div'); tmp.innerHTML = dayHtml(g, todayISO(), true);
     const full = tmp.firstElementChild; sec.replaceWith(full);
@@ -962,11 +1044,12 @@ $('date-panel').onsubmit = e => {
   if (t < f) [f, t] = [t, f];
   setRange('custom', f, t);
 };
-$('filters-toggle').onclick = () => {
-  const box = $('more-filters'), open = !box.classList.contains('open');
-  box.classList.toggle('open', open); $('filters-toggle').setAttribute('aria-expanded', String(open));
-  if (open) areaSel.focus();
-};
+// the sticky search/filter bar: publish its height for the other sticky parts
+const toolbar = document.querySelector('.toolbar');
+const setStick = () => document.documentElement.style.setProperty('--stick', toolbar.offsetHeight + 'px');
+new ResizeObserver(setStick).observe(toolbar); setStick();
+const markStuck = () => toolbar.classList.toggle('stuck', toolbar.getBoundingClientRect().top <= 0 && window.scrollY > 0);
+window.addEventListener('scroll', markStuck, { passive: true }); markStuck();
 areaSel.onchange = refresh;
 catSel.onchange = refresh;
 let searchTimer;
@@ -975,18 +1058,16 @@ SIDE_HL.addEventListener('change', placeHighlight);
 NARROW.addEventListener('change', () => { if (cal && VIEW === 'week') cal.changeView(fcView('week')); });
 
 const loadJson = path => fetch(path).then(r => { if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); });
-Promise.all([
-  loadJson('data/events_public.json')
-    .catch(() => loadJson('data/events.json')),   // fallback: the full file (also the rollback path)
-  loadJson('featured.json').catch(() => null),
-]).then(([data, featured]) => {
+loadJson('data/events_public.json')
+  .catch(() => loadJson('data/events.json'))   // fallback: the full file (also the rollback path); no highlights
+  .then(data => {
   SHARDS = data.shards || '';
   ALL = data.events || [];
   BY_FP = new Map(ALL.map(e => [e.fingerprint, e]));
   LAST_UPDATED = new Date(data.generated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });
   for (const area of data.areas || []) areaSel.add(new Option(area, area));
   for (const cat of data.categories || []) catSel.add(new Option(catLabel(cat), cat));
-  HL = pickHighlight(featured);
+  initHighlights(data.highlights);
   refresh();
 }).catch(err => {
   $('list').textContent = 'Could not load events. ' + err;
