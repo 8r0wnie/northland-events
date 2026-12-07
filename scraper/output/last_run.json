@@ -1,13 +1,13 @@
 {
-  "when": "2026-12-07T01:00:13Z",
-  "raw": 6989,
-  "merged": 6199,
-  "published": 6185,
+  "when": "2026-12-07T02:46:56Z",
+  "raw": 8331,
+  "merged": 7330,
+  "published": 7316,
   "queued": 14,
   "verification": {
-    "confirmed": 5992,
-    "multi_source": 384,
-    "trusted_single": 5608,
+    "confirmed": 7123,
+    "multi_source": 508,
+    "trusted_single": 6615,
     "reviewed_in": 193,
     "reviewed_out": 0,
     "queued": 14,
@@ -29,7 +29,7 @@
     },
     {
       "source": "explore-minnesota",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (exploremn: no search results)",
       "events": 0
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "source": "grand-marais-mn",
-      "detail": "simpleview: 55 events (2 pages, 14/14 event pages)",
+      "detail": "no adapter produced events (simpleview: 0 events (0 pages, 0/0 event pages))  [carried forward from 2026-12-07]",
       "events": 53
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "source": "wdio-news",
-      "detail": "no adapter produced events  [carried forward from 2026-12-05]",
+      "detail": "no adapter produced events (posts: 0 inferred events from 24 docs)  [carried forward from 2026-12-05]",
       "events": 1
     },
     {
@@ -94,7 +94,7 @@
     },
     {
       "source": "hermantown-chamber",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (microdata: no microdata; posts: 0 inferred events from 1 docs)",
       "events": 0
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "source": "laurentian-chamber",
-      "detail": "no adapter produced events  [carried forward from 2026-12-02]",
+      "detail": "no adapter produced events (chambermaster: no ChamberMaster MIC found; posts: 0 inferred events from 1 docs)  [carried forward from 2026-12-02]",
       "events": 3
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "source": "elc-chamber",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (microdata: no microdata; posts: 0 inferred events from 1 docs)",
       "events": 0
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "source": "ifalls-chamber",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (chambermaster: no ChamberMaster MIC found; posts: 0 inferred events from 8 docs)",
       "events": 0
     },
     {
@@ -144,12 +144,12 @@
     },
     {
       "source": "pine-city-chamber",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 26 docs)",
       "events": 0
     },
     {
       "source": "bayfield-chamber",
-      "detail": "simpleview: 132 events (2 pages, 46/46 event pages)",
+      "detail": "no adapter produced events (simpleview: 0 events (0 pages, 0/0 event pages))  [carried forward from 2026-12-07]",
       "events": 130
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "source": "spooner-chamber",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (tribe: no Tribe API / no events; ics: fetch failed; jsonld: 0 events (rendered))",
       "events": 0
     },
     {
@@ -174,12 +174,12 @@
     },
     {
       "source": "stlouis-county-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
       "source": "duluth-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (webcalendar: no WebCalendar endpoint)",
       "events": 0
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "source": "proctor-mn",
-      "detail": "no adapter produced events  [carried forward from 2026-12-06]",
+      "detail": "tribe: 14 events",
       "events": 8
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "source": "chisholm-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (govoffice: no GovOffice events page)",
       "events": 0
     },
     {
@@ -239,17 +239,17 @@
     },
     {
       "source": "cook-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 1 docs)",
       "events": 0
     },
     {
       "source": "floodwood-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (govoffice: no GovOffice events page; posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
       "source": "tower-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 2 docs)",
       "events": 0
     },
     {
@@ -269,12 +269,12 @@
     },
     {
       "source": "carlton-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 5 docs)",
       "events": 0
     },
     {
       "source": "barnum-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (govoffice: no GovOffice events page; posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
@@ -284,7 +284,7 @@
     },
     {
       "source": "wrenshall-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 2 docs)",
       "events": 0
     },
     {
@@ -294,7 +294,7 @@
     },
     {
       "source": "lake-county-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (jsonld: 0 events (rendered))",
       "events": 0
     },
     {
@@ -319,12 +319,12 @@
     },
     {
       "source": "grand-portage-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 2 docs)",
       "events": 0
     },
     {
       "source": "koochiching-county-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (civicplus: 0 events)",
       "events": 0
     },
     {
@@ -334,7 +334,7 @@
     },
     {
       "source": "itasca-county-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (civicplus: 0 events; posts: 0 inferred events from 2 docs)",
       "events": 0
     },
     {
@@ -349,12 +349,12 @@
     },
     {
       "source": "bovey-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
       "source": "aitkin-county-mn",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
@@ -409,17 +409,17 @@
     },
     {
       "source": "washburn-wi",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 1 docs)",
       "events": 0
     },
     {
       "source": "cable-wi",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (heygov: 0 events; posts: 0 inferred events from 1 docs)",
       "events": 0
     },
     {
       "source": "ashland-county-wi",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 4 docs)",
       "events": 0
     },
     {
@@ -439,12 +439,12 @@
     },
     {
       "source": "washburn-county-wi",
-      "detail": "simpleview: 46 events (2 pages, 24/24 event pages)",
+      "detail": "no adapter produced events (simpleview: 0 events (0 pages, 0/0 event pages))  [carried forward from 2026-12-07]",
       "events": 46
     },
     {
       "source": "spooner-wi",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (ics: fetch failed)",
       "events": 0
     },
     {
@@ -454,7 +454,7 @@
     },
     {
       "source": "hayward-wi",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 1 docs)",
       "events": 0
     },
     {
@@ -469,8 +469,8 @@
     },
     {
       "source": "allevents-duluth",
-      "detail": "allevents: 245 events",
-      "events": 245
+      "detail": "allevents: 243 events",
+      "events": 243
     },
     {
       "source": "allevents-superior",
@@ -479,8 +479,8 @@
     },
     {
       "source": "allevents-cloquet",
-      "detail": "allevents: 33 events",
-      "events": 30
+      "detail": "allevents: 34 events",
+      "events": 31
     },
     {
       "source": "allevents-hibbing",
@@ -499,8 +499,8 @@
     },
     {
       "source": "allevents-ashland",
-      "detail": "allevents: 15 events",
-      "events": 15
+      "detail": "allevents: 16 events",
+      "events": 16
     },
     {
       "source": "allevents-intl-falls",
@@ -515,7 +515,7 @@
     {
       "source": "allevents-ely",
       "detail": "allevents: 67 events",
-      "events": 66
+      "events": 67
     },
     {
       "source": "allevents-grand-marais",
@@ -539,8 +539,8 @@
     },
     {
       "source": "allevents-silver-bay",
-      "detail": "allevents: 14 events",
-      "events": 14
+      "detail": "allevents: 15 events",
+      "events": 15
     },
     {
       "source": "allevents-moose-lake",
@@ -599,12 +599,12 @@
     },
     {
       "source": "duluth-art-institute",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (tribe: no Tribe API / no events)",
       "events": 0
     },
     {
       "source": "ls-railroad-museum",
-      "detail": "no adapter produced events  [carried forward from 2026-12-06]",
+      "detail": "tribe: 7 events",
       "events": 7
     },
     {
@@ -629,7 +629,7 @@
     },
     {
       "source": "voyageur-brewing",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 41 docs)",
       "events": 0
     },
     {
@@ -639,7 +639,7 @@
     },
     {
       "source": "clyde-iron",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 25 docs)",
       "events": 0
     },
     {
@@ -659,7 +659,7 @@
     },
     {
       "source": "bayfront-park",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
@@ -669,7 +669,7 @@
     },
     {
       "source": "arrowhead-arts",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (squarespace: 0 upcoming events; posts: 0 inferred events from 2 docs)",
       "events": 0
     },
     {
@@ -684,32 +684,32 @@
     },
     {
       "source": "blacklist-brewing",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 2 docs)",
       "events": 0
     },
     {
       "source": "ironwood-theatre",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 28 docs)",
       "events": 0
     },
     {
       "source": "big-top",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (spektrix: 0 performances (client ashwabayalliance))",
       "events": 0
     },
     {
       "source": "carlton-county-fair",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
       "source": "aitkin-county-fair",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
       "source": "pine-county-fair",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 1 docs)",
       "events": 0
     },
     {
@@ -719,17 +719,17 @@
     },
     {
       "source": "lake-county-fair",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
       "source": "koochiching-county-fair",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (civicplus: 0 events)",
       "events": 0
     },
     {
       "source": "head-of-the-lakes-fair",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 7 docs)",
       "events": 0
     },
     {
@@ -749,7 +749,7 @@
     },
     {
       "source": "mt-ashwabay",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (posts: 0 inferred events from 2 docs)",
       "events": 0
     },
     {
@@ -769,17 +769,17 @@
     },
     {
       "source": "grand-portage-nps",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (nps: 0 events (park grpo, 0 records))",
       "events": 0
     },
     {
       "source": "apostle-islands-nps",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (nps: 0 events (park apis, 0 records))",
       "events": 0
     },
     {
       "source": "voyageurs-nps",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (nps: 0 events (park voya, 0 records))",
       "events": 0
     },
     {
@@ -834,7 +834,7 @@
     },
     {
       "source": "rock-ridge-isd2909",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (ics: 0 events from https://rrps.org/events/?ical=1)",
       "events": 0
     },
     {
@@ -844,7 +844,7 @@
     },
     {
       "source": "birch-grove-school",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (tribe: no Tribe API / no events)",
       "events": 0
     },
     {
@@ -874,12 +874,12 @@
     },
     {
       "source": "hinckley-finlayson-isd2165",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 36 home varsity events of 425 contests",
+      "events": 36
     },
     {
       "source": "greenway-isd316",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (ics: 0 events from https://calendar.google.com/calendar/ical/webmaster%40isd316.org/public/basic.ics)",
       "events": 0
     },
     {
@@ -889,8 +889,8 @@
     },
     {
       "source": "hill-city-isd2",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 13 home varsity events of 296 contests",
+      "events": 13
     },
     {
       "source": "deer-river-isd317-calendar",
@@ -899,18 +899,18 @@
     },
     {
       "source": "deer-river-isd317",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 43 home varsity events of 131 contests",
+      "events": 43
     },
     {
       "source": "mesabi-east-isd2711",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 34 home varsity events of 132 contests",
+      "events": 34
     },
     {
       "source": "lake-superior-isd381",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 44 home varsity events of 191 contests",
+      "events": 44
     },
     {
       "source": "esko-isd99",
@@ -919,28 +919,28 @@
     },
     {
       "source": "aitkin-isd1",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 46 home varsity events of 214 contests",
+      "events": 46
     },
     {
       "source": "ely-isd696",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 37 home varsity events of 104 contests",
+      "events": 37
     },
     {
       "source": "stella-maris-academy",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 62 home varsity events of 200 contests  [school filter dropped 1]",
+      "events": 61
     },
     {
       "source": "lakeview-christian-academy",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (bound: 0 home varsity events of 12 contests)",
       "events": 0
     },
     {
       "source": "lco-ojibwe-school",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 19 home varsity events of 80 contests",
+      "events": 19
     },
     {
       "source": "our-lady-of-the-lake-ashland",
@@ -974,7 +974,7 @@
     },
     {
       "source": "proctor-isd704",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (ics: 0 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/32632/cms/events/generate_ical?filter_ids&section_ids)",
       "events": 0
     },
     {
@@ -1004,7 +1004,7 @@
     },
     {
       "source": "floodwood-isd698",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (ics: 0 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/575/cms/events/generate_ical?filter_ids&section_ids)",
       "events": 0
     },
     {
@@ -1079,8 +1079,8 @@
     },
     {
       "source": "grand-rapids-isd318",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 37 home varsity events of 132 contests",
+      "events": 37
     },
     {
       "source": "northland-isd118",
@@ -1099,13 +1099,13 @@
     },
     {
       "source": "ashland-schools-wi",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 74 home varsity events of 469 contests  [school filter dropped 2]",
+      "events": 72
     },
     {
       "source": "washburn-schools-wi",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 18 home varsity events of 379 contests",
+      "events": 18
     },
     {
       "source": "harbor-city-intl",
@@ -1124,163 +1124,163 @@
     },
     {
       "source": "st-thomas-aquinas-falls",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (ics: 0 events from https://56nlka.sites.ecatholic.com/icalendar.ics)",
       "events": 0
     },
     {
       "source": "queen-of-peace-cloquet",
-      "detail": "no adapter produced events",
+      "detail": "no adapter produced events (ics: 0 events from https://queenofpeaceschool.org/icalendar.ics)",
       "events": 0
     },
     {
       "source": "superior-schools-wi-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 53 home varsity events of 157 contests",
+      "events": 53
     },
     {
       "source": "east-central-isd2580-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 26 home varsity events of 297 contests",
+      "events": 26
     },
     {
       "source": "rock-ridge-isd2909-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 43 home varsity events of 138 contests",
+      "events": 43
     },
     {
       "source": "drummond-schools-wi-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 24 home varsity events of 68 contests",
+      "events": 24
     },
     {
       "source": "butternut-schools-wi-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 20 home varsity events of 81 contests",
+      "events": 20
     },
     {
       "source": "greenway-isd316-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 36 home varsity events of 172 contests",
+      "events": 36
     },
     {
       "source": "littlefork-isd362-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 29 home varsity events of 58 contests",
+      "events": 29
     },
     {
       "source": "esko-isd99-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 37 home varsity events of 186 contests",
+      "events": 37
     },
     {
       "source": "hermantown-isd700-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 21 home varsity events of 107 contests",
+      "events": 21
     },
     {
       "source": "proctor-isd704-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 28 home varsity events of 127 contests",
+      "events": 28
     },
     {
       "source": "cloquet-isd94-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 27 home varsity events of 134 contests",
+      "events": 27
     },
     {
       "source": "moose-lake-isd97-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 30 home varsity events of 130 contests",
+      "events": 30
     },
     {
       "source": "floodwood-isd698-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 28 home varsity events of 98 contests",
+      "events": 28
     },
     {
       "source": "cook-county-isd166-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 20 home varsity events of 153 contests",
+      "events": 20
     },
     {
       "source": "nashwauk-keewatin-isd319-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 12 home varsity events of 134 contests",
+      "events": 12
     },
     {
       "source": "intl-falls-isd361-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 58 home varsity events of 532 contests",
+      "events": 58
     },
     {
       "source": "mcgregor-isd4-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 39 home varsity events of 141 contests",
+      "events": 39
     },
     {
       "source": "pine-city-isd578-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 59 home varsity events of 636 contests",
+      "events": 59
     },
     {
       "source": "mercer-schools-wi-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 18 home varsity events of 41 contests",
+      "events": 18
     },
     {
       "source": "hibbing-isd701-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 21 home varsity events of 109 contests",
+      "events": 21
     },
     {
       "source": "northland-isd118-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 12 home varsity events of 148 contests",
+      "events": 12
     },
     {
       "source": "rush-city-isd139-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 24 home varsity events of 306 contests",
+      "events": 24
     },
     {
       "source": "lake-superior-silverbay",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 35 home varsity events of 138 contests",
+      "events": 35
     },
     {
       "source": "grand-rapids-bigfork",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 9 home varsity events of 43 contests",
+      "events": 9
     },
     {
       "source": "duluth-denfeld-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 15 home varsity events of 80 contests",
+      "events": 15
     },
     {
       "source": "duluth-east-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 32 home varsity events of 89 contests",
+      "events": 32
     },
     {
       "source": "stlouis-county-cherry-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 43 home varsity events of 250 contests",
+      "events": 43
     },
     {
       "source": "stlouis-county-northwoods-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 30 home varsity events of 104 contests",
+      "events": 30
     },
     {
       "source": "stlouis-county-southridge-athletics",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 36 home varsity events of 271 contests",
+      "events": 36
     },
     {
       "source": "birchwood-schools-wi",
-      "detail": "no adapter produced events",
-      "events": 0
+      "detail": "bound: 15 home varsity events of 71 contests",
+      "events": 15
     }
   ]
 }

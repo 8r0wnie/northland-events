@@ -684,7 +684,7 @@
    "date": "2026-12-07",
    "events": 53,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "mesabi-tribune-events": [
@@ -2060,7 +2060,7 @@
    "date": "2026-12-07",
    "events": 130,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "visit-ashland": [
@@ -2748,7 +2748,7 @@
    "date": "2026-12-07",
    "events": 8,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "virginia-mn": [
@@ -7048,7 +7048,7 @@
    "date": "2026-12-07",
    "events": 46,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "spooner-wi": [
@@ -7562,7 +7562,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 245,
+   "events": 243,
    "queued": 0,
    "carried": false
   }
@@ -7734,7 +7734,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 30,
+   "events": 31,
    "queued": 0,
    "carried": false
   }
@@ -8078,7 +8078,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 15,
+   "events": 16,
    "queued": 0,
    "carried": false
   }
@@ -8336,7 +8336,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 66,
+   "events": 67,
    "queued": 0,
    "carried": false
   }
@@ -8766,7 +8766,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 14,
+   "events": 15,
    "queued": 0,
    "carried": false
   }
@@ -9886,7 +9886,7 @@
    "date": "2026-12-07",
    "events": 7,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "mn-discovery-center": [
@@ -13174,7 +13174,7 @@
  "hinckley-finlayson-isd2165": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 36,
    "queued": 0,
    "carried": false
   }
@@ -13198,7 +13198,7 @@
  "hill-city-isd2": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 13,
    "queued": 0,
    "carried": false
   }
@@ -13214,7 +13214,7 @@
  "deer-river-isd317": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 43,
    "queued": 0,
    "carried": false
   }
@@ -13222,7 +13222,7 @@
  "mesabi-east-isd2711": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 34,
    "queued": 0,
    "carried": false
   }
@@ -13230,7 +13230,7 @@
  "lake-superior-isd381": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 44,
    "queued": 0,
    "carried": false
   }
@@ -13246,7 +13246,7 @@
  "aitkin-isd1": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 46,
    "queued": 0,
    "carried": false
   }
@@ -13254,7 +13254,7 @@
  "ely-isd696": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 37,
    "queued": 0,
    "carried": false
   }
@@ -13262,7 +13262,7 @@
  "stella-maris-academy": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 61,
    "queued": 0,
    "carried": false
   }
@@ -13278,7 +13278,7 @@
  "lco-ojibwe-school": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 19,
    "queued": 0,
    "carried": false
   }
@@ -13502,7 +13502,7 @@
  "grand-rapids-isd318": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 37,
    "queued": 0,
    "carried": false
   }
@@ -13534,7 +13534,7 @@
  "ashland-schools-wi": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 72,
    "queued": 0,
    "carried": false
   }
@@ -13542,7 +13542,7 @@
  "washburn-schools-wi": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -13590,7 +13590,7 @@
  "superior-schools-wi-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 53,
    "queued": 0,
    "carried": false
   }
@@ -13598,7 +13598,7 @@
  "east-central-isd2580-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 26,
    "queued": 0,
    "carried": false
   }
@@ -13606,7 +13606,7 @@
  "rock-ridge-isd2909-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 43,
    "queued": 0,
    "carried": false
   }
@@ -13614,7 +13614,7 @@
  "drummond-schools-wi-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 24,
    "queued": 0,
    "carried": false
   }
@@ -13622,7 +13622,7 @@
  "butternut-schools-wi-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 20,
    "queued": 0,
    "carried": false
   }
@@ -13630,7 +13630,7 @@
  "greenway-isd316-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 36,
    "queued": 0,
    "carried": false
   }
@@ -13638,7 +13638,7 @@
  "littlefork-isd362-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 29,
    "queued": 0,
    "carried": false
   }
@@ -13646,7 +13646,7 @@
  "esko-isd99-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 37,
    "queued": 0,
    "carried": false
   }
@@ -13654,7 +13654,7 @@
  "hermantown-isd700-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 21,
    "queued": 0,
    "carried": false
   }
@@ -13662,7 +13662,7 @@
  "proctor-isd704-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 28,
    "queued": 0,
    "carried": false
   }
@@ -13670,7 +13670,7 @@
  "cloquet-isd94-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 27,
    "queued": 0,
    "carried": false
   }
@@ -13678,7 +13678,7 @@
  "moose-lake-isd97-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 30,
    "queued": 0,
    "carried": false
   }
@@ -13686,7 +13686,7 @@
  "floodwood-isd698-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 28,
    "queued": 0,
    "carried": false
   }
@@ -13694,7 +13694,7 @@
  "cook-county-isd166-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 20,
    "queued": 0,
    "carried": false
   }
@@ -13702,7 +13702,7 @@
  "nashwauk-keewatin-isd319-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 12,
    "queued": 0,
    "carried": false
   }
@@ -13710,7 +13710,7 @@
  "intl-falls-isd361-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 58,
    "queued": 0,
    "carried": false
   }
@@ -13718,7 +13718,7 @@
  "mcgregor-isd4-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 39,
    "queued": 0,
    "carried": false
   }
@@ -13726,7 +13726,7 @@
  "pine-city-isd578-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 59,
    "queued": 0,
    "carried": false
   }
@@ -13734,7 +13734,7 @@
  "mercer-schools-wi-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -13742,7 +13742,7 @@
  "hibbing-isd701-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 21,
    "queued": 0,
    "carried": false
   }
@@ -13750,7 +13750,7 @@
  "northland-isd118-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 12,
    "queued": 0,
    "carried": false
   }
@@ -13758,7 +13758,7 @@
  "rush-city-isd139-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 24,
    "queued": 0,
    "carried": false
   }
@@ -13766,7 +13766,7 @@
  "lake-superior-silverbay": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 35,
    "queued": 0,
    "carried": false
   }
@@ -13774,7 +13774,7 @@
  "grand-rapids-bigfork": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 9,
    "queued": 0,
    "carried": false
   }
@@ -13782,7 +13782,7 @@
  "duluth-denfeld-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 15,
    "queued": 0,
    "carried": false
   }
@@ -13790,7 +13790,7 @@
  "duluth-east-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 32,
    "queued": 0,
    "carried": false
   }
@@ -13798,7 +13798,7 @@
  "stlouis-county-cherry-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 43,
    "queued": 0,
    "carried": false
   }
@@ -13806,7 +13806,7 @@
  "stlouis-county-northwoods-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 30,
    "queued": 0,
    "carried": false
   }
@@ -13814,7 +13814,7 @@
  "stlouis-county-southridge-athletics": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 36,
    "queued": 0,
    "carried": false
   }
@@ -13822,7 +13822,7 @@
  "birchwood-schools-wi": [
   {
    "date": "2026-12-07",
-   "events": 0,
+   "events": 15,
    "queued": 0,
    "carried": false
   }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:00:14Z",
+ "generated": "2026-12-07T02:46:56Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -554,7 +554,7 @@
      "date": "2026-12-07",
      "events": 53,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -1763,7 +1763,7 @@
      "date": "2026-12-07",
      "events": 130,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -2259,7 +2259,7 @@
      "date": "2026-12-07",
      "events": 8,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -5416,7 +5416,7 @@
      "date": "2026-12-07",
      "events": 46,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -5764,7 +5764,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 245,
+   "last_events": 243,
    "last_queued": 0,
    "runs": [
     {
@@ -5805,7 +5805,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 245,
+     "events": 243,
      "queued": 0,
      "carried": false
     }
@@ -5888,7 +5888,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 30,
+   "last_events": 31,
    "last_queued": 0,
    "runs": [
     {
@@ -5929,7 +5929,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 30,
+     "events": 31,
      "queued": 0,
      "carried": false
     }
@@ -6136,7 +6136,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 15,
+   "last_events": 16,
    "last_queued": 0,
    "runs": [
     {
@@ -6177,7 +6177,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 15,
+     "events": 16,
      "queued": 0,
      "carried": false
     }
@@ -6322,7 +6322,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 66,
+   "last_events": 67,
    "last_queued": 0,
    "runs": [
     {
@@ -6363,7 +6363,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 66,
+     "events": 67,
      "queued": 0,
      "carried": false
     }
@@ -6632,7 +6632,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 14,
+   "last_events": 15,
    "last_queued": 0,
    "runs": [
     {
@@ -6673,7 +6673,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 14,
+     "events": 15,
      "queued": 0,
      "carried": false
     }
@@ -7481,7 +7481,7 @@
      "date": "2026-12-07",
      "events": 7,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -10402,12 +10402,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/hinckleyfinlayson. District events: deer-river-isd317-calendar.",
-   "last_events": 0,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -10480,12 +10480,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/hillcity. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 13,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 13,
      "queued": 0,
      "carried": false
     }
@@ -10532,12 +10532,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/deerriver. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 43,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 43,
      "queued": 0,
      "carried": false
     }
@@ -10558,12 +10558,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/mesabieast. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 34,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 34,
      "queued": 0,
      "carried": false
     }
@@ -10584,12 +10584,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/twoharbors. Silver Bay (William Kelley) has its own entry. The district's WordPress 'Simple Calendar' plugin hides its Google calendar ids.",
-   "last_events": 0,
+   "last_events": 44,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 44,
      "queued": 0,
      "carried": false
     }
@@ -10636,12 +10636,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/aitkin. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 46,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 46,
      "queued": 0,
      "carried": false
     }
@@ -10662,12 +10662,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/ely. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 37,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 37,
      "queued": 0,
      "carried": false
     }
@@ -10688,12 +10688,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/stellamaris. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 61,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 61,
      "queued": 0,
      "carried": false
     }
@@ -10740,12 +10740,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: the school site (lcoosk12.org; lcoos.org is a church) answers 403 Forbidden; it links its Bound page wi/schools/laccourteo, used for home varsity games (owner's school exception, Rule 13).",
-   "last_events": 0,
+   "last_events": 19,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 19,
      "queued": 0,
      "carried": false
     }
@@ -11601,12 +11601,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/grandrapids. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 37,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 37,
      "queued": 0,
      "carried": false
     }
@@ -11705,12 +11705,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/ashland. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 72,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 72,
      "queued": 0,
      "carried": false
     }
@@ -11731,12 +11731,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/washburn. District events calendar: none usable found (2026-12-06).",
-   "last_events": 0,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -11887,12 +11887,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/superior. The district calendar (superior-schools-wi) has no games.",
-   "last_events": 0,
+   "last_events": 53,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 53,
      "queued": 0,
      "carried": false
     }
@@ -11913,12 +11913,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/eastcentral. The district calendar (east-central-isd2580) has no games.",
-   "last_events": 0,
+   "last_events": 26,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 26,
      "queued": 0,
      "carried": false
     }
@@ -11939,12 +11939,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/rockridge. The district calendar (rock-ridge-isd2909) has no games.",
-   "last_events": 0,
+   "last_events": 43,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 43,
      "queued": 0,
      "carried": false
     }
@@ -11965,12 +11965,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/drummond. The district calendar (drummond-schools-wi) has no games.",
-   "last_events": 0,
+   "last_events": 24,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 24,
      "queued": 0,
      "carried": false
     }
@@ -11991,12 +11991,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/butternut. The district calendar (butternut-schools-wi) has no games.",
-   "last_events": 0,
+   "last_events": 20,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 20,
      "queued": 0,
      "carried": false
     }
@@ -12017,12 +12017,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/greenway. The district calendar (greenway-isd316) has no games.",
-   "last_events": 0,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -12043,12 +12043,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/littleforkbigfalls. The district calendar (littlefork-isd362) has no games.",
-   "last_events": 0,
+   "last_events": 29,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 29,
      "queued": 0,
      "carried": false
     }
@@ -12069,12 +12069,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/esko. The district calendar (esko-isd99) has no games.",
-   "last_events": 0,
+   "last_events": 37,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 37,
      "queued": 0,
      "carried": false
     }
@@ -12095,12 +12095,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/hermantown. The district calendar (hermantown-isd700) has no games.",
-   "last_events": 0,
+   "last_events": 21,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 21,
      "queued": 0,
      "carried": false
     }
@@ -12121,12 +12121,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/proctor. The district calendar (proctor-isd704) has no games.",
-   "last_events": 0,
+   "last_events": 28,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 28,
      "queued": 0,
      "carried": false
     }
@@ -12147,12 +12147,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/cloquet. The district calendar (cloquet-isd94) has no games.",
-   "last_events": 0,
+   "last_events": 27,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 27,
      "queued": 0,
      "carried": false
     }
@@ -12173,12 +12173,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/mooselake. The district calendar (moose-lake-isd97) has no games.",
-   "last_events": 0,
+   "last_events": 30,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 30,
      "queued": 0,
      "carried": false
     }
@@ -12199,12 +12199,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/floodwood. The district calendar (floodwood-isd698) has no games.",
-   "last_events": 0,
+   "last_events": 28,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 28,
      "queued": 0,
      "carried": false
     }
@@ -12225,12 +12225,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/cookcountyschools. The district calendar (cook-county-isd166) has no games.",
-   "last_events": 0,
+   "last_events": 20,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 20,
      "queued": 0,
      "carried": false
     }
@@ -12251,12 +12251,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/nashwaukkeewatin. The district calendar (nashwauk-keewatin-isd319) has no games.",
-   "last_events": 0,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 12,
      "queued": 0,
      "carried": false
     }
@@ -12277,12 +12277,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/internationalfalls. The district calendar (intl-falls-isd361) has no games.",
-   "last_events": 0,
+   "last_events": 58,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 58,
      "queued": 0,
      "carried": false
     }
@@ -12303,12 +12303,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/mcgregor. The district calendar (mcgregor-isd4) has no games.",
-   "last_events": 0,
+   "last_events": 39,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 39,
      "queued": 0,
      "carried": false
     }
@@ -12329,12 +12329,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/pinecity. The district calendar (pine-city-isd578) has no games.",
-   "last_events": 0,
+   "last_events": 59,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 59,
      "queued": 0,
      "carried": false
     }
@@ -12355,12 +12355,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/mercer. The district calendar (mercer-schools-wi) has no games.",
-   "last_events": 0,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -12381,12 +12381,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/hibbing. The district calendar (hibbing-isd701) has no games.",
-   "last_events": 0,
+   "last_events": 21,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 21,
      "queued": 0,
      "carried": false
     }
@@ -12407,12 +12407,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/northland. The district calendar (northland-isd118) has no games.",
-   "last_events": 0,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 12,
      "queued": 0,
      "carried": false
     }
@@ -12433,12 +12433,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/rushcity. The district calendar (rush-city-isd139) has no games.",
-   "last_events": 0,
+   "last_events": 24,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 24,
      "queued": 0,
      "carried": false
     }
@@ -12459,12 +12459,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/silverbay.",
-   "last_events": 0,
+   "last_events": 35,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 35,
      "queued": 0,
      "carried": false
     }
@@ -12485,12 +12485,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/bigfork.",
-   "last_events": 0,
+   "last_events": 9,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 9,
      "queued": 0,
      "carried": false
     }
@@ -12511,12 +12511,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/duluthdenfeld.",
-   "last_events": 0,
+   "last_events": 15,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 15,
      "queued": 0,
      "carried": false
     }
@@ -12537,12 +12537,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/dulutheast.",
-   "last_events": 0,
+   "last_events": 32,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 32,
      "queued": 0,
      "carried": false
     }
@@ -12563,12 +12563,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/cherry.",
-   "last_events": 0,
+   "last_events": 43,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 43,
      "queued": 0,
      "carried": false
     }
@@ -12589,12 +12589,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/northwoods.",
-   "last_events": 0,
+   "last_events": 30,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 30,
      "queued": 0,
      "carried": false
     }
@@ -12615,12 +12615,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/southridge.",
-   "last_events": 0,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -12641,12 +12641,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/birchwood. Added 2026-12-06 with the school sources.",
-   "last_events": 0,
+   "last_events": 15,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 0,
+     "events": 15,
      "queued": 0,
      "carried": false
     }

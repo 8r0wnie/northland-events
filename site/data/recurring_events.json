@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T01:00:14",
+  "generated": "2026-12-07T02:46:57",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -7487,6 +7487,30 @@
       "last_url": "https://tickets.zeitgeistarts.com/websales/pages/info.aspx?evtinfo=978567~0ed0cf19-bf04-4da7-a1c7-b4f88121587d&",
       "predicted_next": "2027-12-28",
       "predicted_rule": "4th Tuesday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "basketball girls hf holiday tournament varsity|hinckley",
+      "title": "Basketball, Girls: 1st Annual HF Holiday Tournament (Varsity)",
+      "venue": "Hinckley-Finlayson High School",
+      "city": "Hinckley",
+      "area": "Hinckley",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 1,
+      "signal_reasons": [
+        "title says \"1st Annual\""
+      ],
+      "last_date": "2026-12-30",
+      "last_url": "https://www.hf.k12.mn.us",
+      "predicted_next": "2027-12-29",
+      "predicted_rule": "last Wednesday of December",
       "evidence": [
         "scrape"
       ],
