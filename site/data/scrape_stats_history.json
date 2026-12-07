@@ -1731,20 +1731,20 @@
  {
   "date": "2026-12-07",
   "raw": 8333,
-  "merged": 7333,
-  "published": 7333,
-  "queued": 0,
+  "merged": 7338,
+  "published": 7336,
+  "queued": 2,
   "active_sources": 253,
   "categories": {
-   "food-drink": 284,
-   "holiday": 359,
-   "other": 995,
-   "community": 1936,
-   "family": 179,
-   "education": 167,
-   "music": 602,
+   "education": 168,
+   "music": 601,
+   "community": 1940,
    "arts": 368,
-   "sports-rec": 2443
+   "food-drink": 282,
+   "holiday": 358,
+   "family": 176,
+   "sports-rec": 2449,
+   "other": 994
   }
  }
 ]

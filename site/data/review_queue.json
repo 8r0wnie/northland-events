@@ -1,5 +1,64 @@
 {
-  "generated": "2026-12-07T05:06:29Z",
-  "count": 0,
-  "events": []
+  "generated": "2026-12-07T12:44:39Z",
+  "count": 2,
+  "events": [
+    {
+      "key": "d1fcb8f1b3968850",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-community-events"
+      ],
+      "sources": [
+        {
+          "name": "WDIO Northland Community Events",
+          "url": "https://www.wdio.com/community-events/"
+        }
+      ],
+      "title": "Chanukah at the Miller Hill Mall",
+      "start": "2026-12-06T16:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Miller Hill Mall",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Chanukah at the Miller Hill Mall from 4:00 \u2013 6:00 p.m. Celebrate Chanukah with Chabad of Duluth. Giant menorah lighting, doughnuts, festive music, a ventriloquist show by Jeremy Lepak, and family raffle prizes. All are welcome and it is free.",
+      "image": "",
+      "source": {
+        "name": "WDIO Northland Community Events",
+        "url": "https://www.wdio.com/community-events/"
+      }
+    },
+    {
+      "key": "3b667160ea740209",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "BINGO Night at VFW Post 3673",
+      "start": "2026-12-07T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "December 7 @ 6:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    }
+  ]
 }

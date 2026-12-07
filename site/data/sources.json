@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:06:29Z",
+ "generated": "2026-12-07T12:44:40Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -82,7 +82,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "CVB. Custom WP theme since ~2026-12-02 (Tribe REST now 404s): visitduluth adapter reads /wp-json/visit/v1/events (cards) + /wp-json/visit/v1/calendar (series dates) + detail JSON-LD. ~145 events, ~165 requests a run.",
-   "last_events": 261,
+   "last_events": 258,
    "last_queued": 0,
    "runs": [
     {
@@ -123,7 +123,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 261,
+     "events": 258,
      "queued": 0,
      "carried": false
     }
@@ -511,7 +511,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: grandmaraismn.com is now a parked domain (redirects to a domain-sale page); Visit Grand Marais became Visit Cook County, Simpleview.",
-   "last_events": 53,
+   "last_events": 55,
    "last_queued": 0,
    "runs": [
     {
@@ -552,7 +552,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 53,
+     "events": 55,
      "queued": 0,
      "carried": false
     }
@@ -778,8 +778,8 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-05 (owner OK): weekly prose list of viewer-submitted events, 'Weekday, Month D - Title. Details', ranges as 'Friday, December 4 - Saturday, December 5 - Title'. ~20 events/week. Text-read, so reviewed unless a second site agrees.",
-   "last_events": 13,
-   "last_queued": 0,
+   "last_events": 10,
+   "last_queued": 1,
    "runs": [
     {
      "date": "2026-12-06",
@@ -789,8 +789,8 @@
     },
     {
      "date": "2026-12-07",
-     "events": 13,
-     "queued": 0,
+     "events": 10,
+     "queued": 1,
      "carried": false
     }
    ]
@@ -855,7 +855,7 @@
      "date": "2026-12-07",
      "events": 1,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -1086,7 +1086,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 21,
+   "last_events": 20,
    "last_queued": 0,
    "runs": [
     {
@@ -1127,7 +1127,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 21,
+     "events": 20,
      "queued": 0,
      "carried": false
     }
@@ -1844,7 +1844,7 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Triaged 2026-10-11: WP Simple Calendar (Google-backed) on /calendar-of-events/. 2026-10-12: CI gets HTTP 401, locally 123 events; relay candidate (needs owner OK).",
-   "last_events": 98,
+   "last_events": 97,
    "last_queued": 0,
    "runs": [
     {
@@ -1885,7 +1885,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 98,
+     "events": 97,
      "queued": 0,
      "carried": false
     }
@@ -1968,8 +1968,8 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: no machine-readable calendar; events inferred from page/news text (go to review).",
-   "last_events": 5,
-   "last_queued": 0,
+   "last_events": 2,
+   "last_queued": 1,
    "runs": [
     {
      "date": "2026-12-01",
@@ -2009,8 +2009,8 @@
     },
     {
      "date": "2026-12-07",
-     "events": 5,
-     "queued": 0,
+     "events": 2,
+     "queued": 1,
      "carried": false
     }
    ]
@@ -2774,7 +2774,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Joomla DPCalendar (10 Google-backed calendars).",
-   "last_events": 489,
+   "last_events": 491,
    "last_queued": 0,
    "runs": [
     {
@@ -2815,7 +2815,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 489,
+     "events": 491,
      "queued": 0,
      "carried": false
     }
@@ -3084,7 +3084,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 3,
+   "last_events": 5,
    "last_queued": 0,
    "runs": [
     {
@@ -3125,7 +3125,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 3,
+     "events": 5,
      "queued": 0,
      "carried": false
     }
@@ -4753,7 +4753,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 1,
+   "last_events": 2,
    "last_queued": 0,
    "runs": [
     {
@@ -4794,7 +4794,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 1,
+     "events": 2,
      "queued": 0,
      "carried": false
     }
@@ -5373,7 +5373,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: washburncounty.org is the county TOURISM site (Simpleview), not the county government.",
-   "last_events": 46,
+   "last_events": 47,
    "last_queued": 0,
    "runs": [
     {
@@ -5414,7 +5414,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 46,
+     "events": 47,
      "queued": 0,
      "carried": false
     }
@@ -5764,7 +5764,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 243,
+   "last_events": 246,
    "last_queued": 0,
    "runs": [
     {
@@ -5805,7 +5805,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 243,
+     "events": 246,
      "queued": 0,
      "carried": false
     }
@@ -5826,7 +5826,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 160,
+   "last_events": 157,
    "last_queued": 0,
    "runs": [
     {
@@ -5867,7 +5867,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 160,
+     "events": 157,
      "queued": 0,
      "carried": false
     }
@@ -5888,7 +5888,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 34,
+   "last_events": 33,
    "last_queued": 0,
    "runs": [
     {
@@ -5929,7 +5929,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 34,
+     "events": 33,
      "queued": 0,
      "carried": false
     }
@@ -6260,7 +6260,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: slug is virginia-mn (virginia-minnesota redirects away). Social/low-trust: events go to review.",
-   "last_events": 10,
+   "last_events": 13,
    "last_queued": 0,
    "runs": [
     {
@@ -6301,7 +6301,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 10,
+     "events": 13,
      "queued": 0,
      "carried": false
     }
@@ -6322,7 +6322,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 66,
+   "last_events": 67,
    "last_queued": 0,
    "runs": [
     {
@@ -6363,7 +6363,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 66,
+     "events": 67,
      "queued": 0,
      "carried": false
     }
@@ -6446,7 +6446,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 26,
+   "last_events": 29,
    "last_queued": 0,
    "runs": [
     {
@@ -6487,7 +6487,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 26,
+     "events": 29,
      "queued": 0,
      "carried": false
     }
@@ -6508,7 +6508,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 16,
+   "last_events": 15,
    "last_queued": 0,
    "runs": [
     {
@@ -6549,7 +6549,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 16,
+     "events": 15,
      "queued": 0,
      "carried": false
     }
@@ -6570,7 +6570,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 33,
+   "last_events": 32,
    "last_queued": 0,
    "runs": [
     {
@@ -6611,7 +6611,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 33,
+     "events": 32,
      "queued": 0,
      "carried": false
     }
@@ -7128,7 +7128,7 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "OvationTix client 35679 = Duluth Playhouse; covers NorShor + Playhouse productions.",
-   "last_events": 33,
+   "last_events": 32,
    "last_queued": 0,
    "runs": [
     {
@@ -7169,7 +7169,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 33,
+     "events": 32,
      "queued": 0,
      "carried": false
     }
@@ -9344,7 +9344,7 @@
    "tier_set": false,
    "autopromote": false,
    "refresh": "",
-   "notes": "Triaged 2026-10-11: calendar moved to /events/; Tribe REST closed, JSON-LD on page; quiet off-season. 2026-10-12: CI 403 on /events/ but the rendered JSON-LD path works; its 3 events are past (off-season).",
+   "notes": "Triaged 2026-10-11: calendar moved to /events/; Tribe REST closed, JSON-LD on page; quiet off-season. 2026-10-12: CI 403 on /events/ but the rendered JSON-LD path works; its 3 events are past (off-season). 2026-12-07: JSON-LD publishes wall time labelled +00:00 (Holiday Camp 9 am showed as 3 AM) -> timefix: utc-wall.",
    "last_events": 5,
    "last_queued": 0,
    "runs": [
