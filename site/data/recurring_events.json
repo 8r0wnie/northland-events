@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T19:57:02",
+  "generated": "2026-12-07T01:00:14",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2643,30 +2643,6 @@
     }
   ],
   "likely": [
-    {
-      "key": "ironwood church children s christmas|ironwood",
-      "title": "Ironwood Church 2nd Annual Children\u2019s Christmas Celebration",
-      "venue": "Ironwood Church",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "holiday",
-      "years_seen": [
-        "2025"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": 2,
-      "signal_reasons": [
-        "title says \"2nd Annual\""
-      ],
-      "last_date": "2025-12-07",
-      "last_url": "https://felivelife.org/event/ironwood-church-2nd-annual-childrens-christmas-celebration/",
-      "predicted_next": "2026-12-06",
-      "predicted_rule": "1st Sunday of December",
-      "evidence": [
-        "backfill-tribe"
-      ],
-      "owner_decision": ""
-    },
     {
       "key": "aspirus ironwood s tree of love ceremony|ironwood",
       "title": "Aspirus Ironwood\u2019s Annual Tree of Love Ceremony",
@@ -6941,6 +6917,30 @@
       "owner_decision": ""
     },
     {
+      "key": "ironwood church children s christmas|ironwood",
+      "title": "Ironwood Church 2nd Annual Children\u2019s Christmas Celebration",
+      "venue": "Ironwood Church",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
+      "years_seen": [
+        "2025"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 2,
+      "signal_reasons": [
+        "title says \"2nd Annual\""
+      ],
+      "last_date": "2025-12-07",
+      "last_url": "https://felivelife.org/event/ironwood-church-2nd-annual-childrens-christmas-celebration/",
+      "predicted_next": "2027-12-05",
+      "predicted_rule": "1st Sunday of December",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "toy drive|cloquet",
       "title": "Annual Toy Drive",
       "venue": "FDL Gas & Grocery",
@@ -7541,6 +7541,30 @@
       "owner_decision": ""
     },
     {
+      "key": "installation of officers|duluth",
+      "title": "112th Annual Installation of Officers",
+      "venue": "2118 W First St, Duluth, MN",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 112,
+      "signal_reasons": [
+        "title says \"112th Annual\""
+      ],
+      "last_date": "2027-01-09",
+      "last_url": "https://allevents.in/duluth/112th-annual-installation-of-officers/200031223127517",
+      "predicted_next": "2028-01-08",
+      "predicted_rule": "2nd Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "freeze yer gizzard blizzard runtm 5k 10k|iron range",
       "title": "47th Annual Freeze Yer Gizzard Blizzard RunTM 5K & 10K",
       "venue": "900 5th St",
@@ -7781,6 +7805,54 @@
       "owner_decision": ""
     },
     {
+      "key": "spring fine arts festival art show concert|butternut",
+      "title": "14th Annual Spring Fine Arts Festival/Art Show/Concert",
+      "venue": "",
+      "city": "Butternut",
+      "area": "Butternut",
+      "category": "music",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 14,
+      "signal_reasons": [
+        "title says \"14th Annual\""
+      ],
+      "last_date": "2027-04-27",
+      "last_url": "https://calendar.google.com/calendar/ical/lightatorch.info_8jsj5j6pvafh9a9hv8jn39ls20%40group.calendar.google.com/public/basic.ics",
+      "predicted_next": "2028-04-25",
+      "predicted_rule": "4th Tuesday of April",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "spooner school of dance recital|spooner",
+      "title": "Spooner School of Dance 25th Annual Recital",
+      "venue": "",
+      "city": "Spooner",
+      "area": "Spooner",
+      "category": "music",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 25,
+      "signal_reasons": [
+        "title says \"25th Annual\""
+      ],
+      "last_date": "2027-05-22",
+      "last_url": "https://www.spooner.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=905153&categoryids=all&categoryids2=all&facultyflag=0",
+      "predicted_next": "2028-05-27",
+      "predicted_rule": "4th Saturday of May",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "golf outing|cloquet",
       "title": "Annual Golf Outing",
       "venue": "Cloquet Country Club",
@@ -7830,31 +7902,6 @@
     }
   ],
   "watch": [
-    {
-      "key": "ironwood church children s christmas|ironwood",
-      "title": "Ironwood Church 2nd Annual Children\u2019s Christmas Celebration",
-      "venue": "Ironwood Church",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "holiday",
-      "years_seen": [
-        "2025"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": 2,
-      "signal_reasons": [
-        "title says \"2nd Annual\""
-      ],
-      "last_date": "2025-12-07",
-      "last_url": "https://felivelife.org/event/ironwood-church-2nd-annual-childrens-christmas-celebration/",
-      "predicted_next": "2026-12-06",
-      "predicted_rule": "1st Sunday of December",
-      "evidence": [
-        "backfill-tribe"
-      ],
-      "owner_decision": "",
-      "status": "likely"
-    },
     {
       "key": "aspirus ironwood s tree of love ceremony|ironwood",
       "title": "Aspirus Ironwood\u2019s Annual Tree of Love Ceremony",

@@ -1,36 +1,7 @@
 {
-  "generated": "2026-12-06T19:57:01Z",
-  "count": 10,
+  "generated": "2026-12-07T01:00:13Z",
+  "count": 14,
   "events": [
-    {
-      "key": "2e3c924e2b721fde",
-      "reason": "read from page text",
-      "source_ids": [
-        "wdio-community-events"
-      ],
-      "sources": [
-        {
-          "name": "WDIO Northland Community Events",
-          "url": "https://www.wdio.com/community-events/"
-        }
-      ],
-      "title": "annual Caring For The Kids Community Christmas Extravaganza",
-      "start": "2026-12-06T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "holiday",
-      "price": "",
-      "description": "Sunday, December 6 \u2013 4th annual Caring For The Kids Community Christmas Extravaganza from 11:00 a.m \u2013 2:00 p.m. at the Aurora Community Center. This is a free event, and all ages are welcome. Food, games, gifts, and photos with Santa!",
-      "image": "",
-      "source": {
-        "name": "WDIO Northland Community Events",
-        "url": "https://www.wdio.com/community-events/"
-      }
-    },
     {
       "key": "4b861ee44368750e",
       "reason": "read from page text",
@@ -61,6 +32,64 @@
       }
     },
     {
+      "key": "1afb4d4c2eb0b001",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-community-events"
+      ],
+      "sources": [
+        {
+          "name": "WDIO Northland Community Events",
+          "url": "https://www.wdio.com/community-events/"
+        }
+      ],
+      "title": "Duluth Winter Village continues",
+      "start": "2026-12-06T10:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "DECC and Harbor Drive",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "The 10th anniversary of the Duluth Winter Village continues at the DECC and Harbor Drive. Explore cabin to cabin through 55+ Duluth-area shops and the Maker\u2019s Market. Warm up with cocoa and cocktails in the Tinsel Tavern. There will be live animals. Start crossing gifts off your list at the Duluth Winter Village from 10:00 a.m. \u2013 4:00 p.m. On-site parking is $10.",
+      "image": "",
+      "source": {
+        "name": "WDIO Northland Community Events",
+        "url": "https://www.wdio.com/community-events/"
+      }
+    },
+    {
+      "key": "2e3c924e2b721fde",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-community-events"
+      ],
+      "sources": [
+        {
+          "name": "WDIO Northland Community Events",
+          "url": "https://www.wdio.com/community-events/"
+        }
+      ],
+      "title": "Annual Caring For The Kids Community Christmas Extravaganza",
+      "start": "2026-12-06T11:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Aurora Community Center",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "holiday",
+      "price": "",
+      "description": "Annual Caring For The Kids Community Christmas Extravaganza from 11:00 a.m \u2013 2:00 p.m. at the Aurora Community Center. This is a free event, and all ages are welcome. Food, games, gifts, and photos with Santa!",
+      "image": "",
+      "source": {
+        "name": "WDIO Northland Community Events",
+        "url": "https://www.wdio.com/community-events/"
+      }
+    },
+    {
       "key": "5b77f029af4bf698",
       "reason": "read from page text",
       "source_ids": [
@@ -83,6 +112,64 @@
       "category": "holiday",
       "price": "",
       "description": "December 6 @ 12:30 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "3bbefbd656459c2c",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Kids Christmas Open House",
+      "start": "2026-12-06T14:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
+      "price": "",
+      "description": "December 6 @ 2:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "aa6adfc2800f0656",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "The Chamber Singers Christmas Concert",
+      "start": "2026-12-06T16:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
+      "price": "",
+      "description": "December 6 @ 4:00 pm",
       "image": "",
       "source": {
         "name": "Ironwood Area Chamber",
@@ -119,7 +206,7 @@
       }
     },
     {
-      "key": "8618b7cf5d87d6e1",
+      "key": "72db081e1e6953c0",
       "reason": "read from page text",
       "source_ids": [
         "wdio-community-events"
@@ -130,8 +217,8 @@
           "url": "https://www.wdio.com/community-events/"
         }
       ],
-      "title": "Lake Superior College Art Show in the main concourse of the college\u2019s main campus",
-      "start": "2026-12-07T00:00:00",
+      "title": "Lake Superior College Art Show",
+      "start": "2026-12-07T12:00:00",
       "end": "2026-12-09T00:00:00",
       "all_day": true,
       "times": [],
@@ -140,11 +227,69 @@
       "area": "Duluth",
       "category": "arts",
       "price": "",
-      "description": "Monday, December 7 \u2013 Wednesday, December 9 \u2013 Lake Superior College Art Show in the main concourse of the college\u2019s main campus. Come walk through a showcase of diverse array of works from approximately 275 art students. The event is free and open to the public. There will be work in the areas of drawing, painting, watercolor, sculpture, ceramics, photography and metal art. The art show opens on Monday at noon and is open to the public until 8 p.m. On Tuesday and Wednesday, the show will be open from 8 a.m. to 8 p.m.",
+      "description": "Lake Superior College Art Show in the main concourse of the college\u2019s main campus. Come walk through a showcase of diverse array of works from approximately 275 art students. The event is free and open to the public. There will be work in the areas of drawing, painting, watercolor, sculpture, ceramics, photography and metal art. The art show opens on Monday at noon and is open to the public until 8 p.m. On Tuesday and Wednesday, the show will be open from 8 a.m. to 8 p.m.",
       "image": "",
       "source": {
         "name": "WDIO Northland Community Events",
         "url": "https://www.wdio.com/community-events/"
+      }
+    },
+    {
+      "key": "0330e534792db97f",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-community-events"
+      ],
+      "sources": [
+        {
+          "name": "WDIO Northland Community Events",
+          "url": "https://www.wdio.com/community-events/"
+        }
+      ],
+      "title": "Old-Fashioned Christmas at Fairlawn Mansion",
+      "start": "2026-12-08T15:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Fairlawn Mansion",
+      "city": "Superior",
+      "area": "Superior",
+      "category": "holiday",
+      "price": "",
+      "description": "It\u2019s an Old-Fashioned Christmas at Fairlawn Mansion. 906 East 2nd Street in Superior. Come enjoy a quiet, self-guided tour of Fairlawn in all her holiday splendor from 3:30 \u2013 7:30 p.m. Enjoy complimentary treats, crafts, and holiday music as you make your way through the mansion and our new holiday exhibit \u2013 Decorating through the Decades. Cost is $12, children 5 & under are free. Tickets may be purchased online at: www.superiorhistoricproperties.org .",
+      "image": "",
+      "source": {
+        "name": "WDIO Northland Community Events",
+        "url": "https://www.wdio.com/community-events/"
+      }
+    },
+    {
+      "key": "8cf93f27301c797a",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Community conversation",
+      "start": "2026-12-08T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Johnson Hall on the Itasca",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "community",
+      "price": "",
+      "description": "Community conversation on threats to free expression - 6 p.m. in Johnson Hall on the Itasca campus of Minnesota North College in Grand Rapids",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
       }
     },
     {
@@ -160,16 +305,16 @@
         }
       ],
       "title": "Lights in the Pines",
-      "start": "2026-12-11T00:00:00",
+      "start": "2026-12-11T17:00:00",
       "end": "2026-12-12T00:00:00",
       "all_day": true,
       "times": [],
-      "venue": "",
+      "venue": "Itasca county Fairgrounds",
       "city": "Duluth",
       "area": "Duluth",
       "category": "holiday",
       "price": "",
-      "description": "Friday, December 11 \u2013 Saturday, December 12 \u2013 Lights in the Pines, a drive through light exhibit at the Itasca county Fairgrounds continues Fridays and Saturdays until Christmas. Gates open at 5:00 \u2013 8:00 p.m., with lights out at 9:00 p.m. $10.00 per car, $25 for small transportation buses/vans. The North Pole Junction\u2019s walk-in theme this year is Gingerbread. Over 75 trees are decorated, chick races, model trains, the Grinch, Santa and much more.",
+      "description": "Lights in the Pines, a drive through light exhibit at the Itasca county Fairgrounds continues Fridays and Saturdays until Christmas. Gates open at 5:00 \u2013 8:00 p.m., with lights out at 9:00 p.m. $10.00 per car, $25 for small transportation buses/vans. The North Pole Junction\u2019s walk-in theme this year is Gingerbread. Over 75 trees are decorated, chick races, model trains, the Grinch, Santa and much more.",
       "image": "",
       "source": {
         "name": "WDIO Northland Community Events",
@@ -206,36 +351,7 @@
       }
     },
     {
-      "key": "3c46b738bbcc04aa",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/05/rend-collective-concert-moved-decc-ballroom-denfeld-auditorium/"
-        }
-      ],
-      "title": "Rend Collective concert moved to DECC ballroom from Denfeld auditorium",
-      "start": "2026-12-13T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "music",
-      "price": "",
-      "description": "Share Add Us On Google Add as a preferred source on Google DULUTH, Minn. (Northern News Now) - Rend Collective\u2019s concert on Sunday, Dec. 13, has moved from Denfeld auditorium to the DECC\u2019s Lake Superior Ballroom. The Christian band from Northern Ireland was set to perform at Denfeld auditorium in Duluth. After the show was booked, the school district learned that safety repairs were needed to the stage rigging system, which manages cables, lines and overhead lights. The district said the rigging system is locked while a comprehensive new inspection takes place.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/05/rend-collective-concert-moved-decc-ballroom-denfeld-auditorium/"
-      }
-    },
-    {
-      "key": "2ec29686cdd86b95",
+      "key": "3ee2739a6dd6dd3b",
       "reason": "read from page text",
       "source_ids": [
         "wdio-community-events"
@@ -246,17 +362,17 @@
           "url": "https://www.wdio.com/community-events/"
         }
       ],
-      "title": "It\u2019s an Old-Fashioned Christmas at Fairlawn Mansion",
-      "start": "2026-12-15T00:00:00",
+      "title": "Old-Fashioned Christmas at Fairlawn Mansion",
+      "start": "2026-12-15T15:30:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "times": [],
-      "venue": "",
+      "venue": "Fairlawn Mansion",
       "city": "Superior",
       "area": "Superior",
       "category": "holiday",
       "price": "",
-      "description": "Tuesday, December 15 \u2013 It\u2019s an Old-Fashioned Christmas at Fairlawn Mansion. 906 East 2nd Street in Superior. Come enjoy a quiet, self-guided tour of Fairlawn in all her holiday splendor from 3:30 \u2013 7:30 p.m. Enjoy complimentary treats, crafts, and holiday music as you make your way through the mansion and our new holiday exhibit \u2013 Decorating through the Decades. Cost is $12, children 5 & under are free. Tickets may be purchased online at: www.superiorhistoricproperties.org .",
+      "description": "It\u2019s an Old-Fashioned Christmas at Fairlawn Mansion. 906 East 2nd Street in Superior. Come enjoy a quiet, self-guided tour of Fairlawn in all her holiday splendor from 3:30 \u2013 7:30 p.m. Enjoy complimentary treats, crafts, and holiday music as you make your way through the mansion and our new holiday exhibit \u2013 Decorating through the Decades. Cost is $12, children 5 & under are free. Tickets may be purchased online at: www.superiorhistoricproperties.org .",
       "image": "",
       "source": {
         "name": "WDIO Northland Community Events",
@@ -276,16 +392,16 @@
         }
       ],
       "title": "Strikepoint",
-      "start": "2026-12-18T00:00:00",
+      "start": "2026-12-18T19:00:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "times": [],
-      "venue": "",
+      "venue": "First United Methodist Church",
       "city": "Duluth",
       "area": "Duluth",
       "category": "holiday",
       "price": "",
-      "description": "Friday, December 18 \u2013 Strikepoint, Duluth\u2019s internationally acclaimed handbell ensemble, will present a holiday concert, A Bell No\u00ebl: Ringing in the holidays! at 7:00 p.m. at First United Methodist Church, 230 E. Skyline Parkway in Duluth. Joining Strikepoint will be organist Velda Graham Bell, horn player Michael Alexander, pianist Laila Seidakhmetova, and soprano Tasha Kapp. Tickets available at the door; the cost is $25 for adults and $10 for students and children.",
+      "description": "Strikepoint, Duluth\u2019s internationally acclaimed handbell ensemble, will present a holiday concert, A Bell No\u00ebl: Ringing in the holidays! at 7:00 p.m. at First United Methodist Church, 230 E. Skyline Parkway in Duluth. Joining Strikepoint will be organist Velda Graham Bell, horn player Michael Alexander, pianist Laila Seidakhmetova, and soprano Tasha Kapp. Tickets available at the door; the cost is $25 for adults and $10 for students and children.",
       "image": "",
       "source": {
         "name": "WDIO Northland Community Events",
