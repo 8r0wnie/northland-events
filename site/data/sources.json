@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:44:40Z",
+ "generated": "2026-12-07T15:04:49Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -82,7 +82,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "CVB. Custom WP theme since ~2026-12-02 (Tribe REST now 404s): visitduluth adapter reads /wp-json/visit/v1/events (cards) + /wp-json/visit/v1/calendar (series dates) + detail JSON-LD. ~145 events, ~165 requests a run.",
-   "last_events": 258,
+   "last_events": 255,
    "last_queued": 0,
    "runs": [
     {
@@ -123,7 +123,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 258,
+     "events": 255,
      "queued": 0,
      "carried": false
     }
@@ -716,7 +716,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: Northern Community Radio weekly roundup (day headings over Title - time at Venue items). Covers far beyond the DMA, so category news makes posts keep only items naming a DMA town. Inferred: goes to review.",
-   "last_events": 14,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
     {
@@ -757,7 +757,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 14,
+     "events": 12,
      "queued": 0,
      "carried": false
     }
@@ -778,7 +778,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-05 (owner OK): weekly prose list of viewer-submitted events, 'Weekday, Month D - Title. Details', ranges as 'Friday, December 4 - Saturday, December 5 - Title'. ~20 events/week. Text-read, so reviewed unless a second site agrees.",
-   "last_events": 10,
+   "last_events": 9,
    "last_queued": 1,
    "runs": [
     {
@@ -789,7 +789,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 10,
+     "events": 9,
      "queued": 1,
      "carried": false
     }
@@ -855,7 +855,7 @@
      "date": "2026-12-07",
      "events": 1,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -1844,7 +1844,7 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Triaged 2026-10-11: WP Simple Calendar (Google-backed) on /calendar-of-events/. 2026-10-12: CI gets HTTP 401, locally 123 events; relay candidate (needs owner OK).",
-   "last_events": 97,
+   "last_events": 96,
    "last_queued": 0,
    "runs": [
     {
@@ -1885,7 +1885,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 97,
+     "events": 96,
      "queued": 0,
      "carried": false
     }
@@ -2774,7 +2774,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Joomla DPCalendar (10 Google-backed calendars).",
-   "last_events": 491,
+   "last_events": 492,
    "last_queued": 0,
    "runs": [
     {
@@ -2815,7 +2815,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 491,
+     "events": 492,
      "queued": 0,
      "carried": false
     }
@@ -4877,7 +4877,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 81,
+   "last_events": 82,
    "last_queued": 0,
    "runs": [
     {
@@ -4918,7 +4918,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 81,
+     "events": 82,
      "queued": 0,
      "carried": false
     }
@@ -5764,7 +5764,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 246,
+   "last_events": 238,
    "last_queued": 0,
    "runs": [
     {
@@ -5805,7 +5805,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 246,
+     "events": 238,
      "queued": 0,
      "carried": false
     }
@@ -5826,7 +5826,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 157,
+   "last_events": 161,
    "last_queued": 0,
    "runs": [
     {
@@ -5867,7 +5867,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 157,
+     "events": 161,
      "queued": 0,
      "carried": false
     }
@@ -5888,7 +5888,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 33,
+   "last_events": 38,
    "last_queued": 0,
    "runs": [
     {
@@ -5929,7 +5929,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 33,
+     "events": 38,
      "queued": 0,
      "carried": false
     }
@@ -6074,7 +6074,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 33,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
@@ -6115,7 +6115,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 33,
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -6136,7 +6136,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 17,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
@@ -6177,7 +6177,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 17,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -6260,7 +6260,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: slug is virginia-mn (virginia-minnesota redirects away). Social/low-trust: events go to review.",
-   "last_events": 13,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
     {
@@ -6301,7 +6301,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 13,
+     "events": 12,
      "queued": 0,
      "carried": false
     }
@@ -6384,7 +6384,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 4,
+   "last_events": 3,
    "last_queued": 0,
    "runs": [
     {
@@ -6425,7 +6425,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 4,
+     "events": 3,
      "queued": 0,
      "carried": false
     }
@@ -6446,7 +6446,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 29,
+   "last_events": 31,
    "last_queued": 0,
    "runs": [
     {
@@ -6487,7 +6487,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 29,
+     "events": 31,
      "queued": 0,
      "carried": false
     }
@@ -6570,7 +6570,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 32,
+   "last_events": 33,
    "last_queued": 0,
    "runs": [
     {
@@ -6611,7 +6611,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 32,
+     "events": 33,
      "queued": 0,
      "carried": false
     }
@@ -7624,7 +7624,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 114,
+   "last_events": 115,
    "last_queued": 0,
    "runs": [
     {
@@ -7665,7 +7665,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 114,
+     "events": 115,
      "queued": 0,
      "carried": false
     }
@@ -11081,12 +11081,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 20049) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 4,
+   "last_events": 6,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 4,
+     "events": 6,
      "queued": 0,
      "carried": false
     }

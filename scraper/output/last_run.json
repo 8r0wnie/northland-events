@@ -1,20 +1,20 @@
 {
-  "when": "2026-12-07T12:44:39Z",
-  "raw": 8333,
-  "merged": 7338,
-  "published": 7336,
+  "when": "2026-12-07T15:04:48Z",
+  "raw": 8337,
+  "merged": 7340,
+  "published": 7338,
   "queued": 2,
   "verification": {
-    "confirmed": 7141,
-    "multi_source": 515,
-    "trusted_single": 6626,
+    "confirmed": 7143,
+    "multi_source": 516,
+    "trusted_single": 6627,
     "reviewed_in": 195,
     "reviewed_out": 0,
     "queued": 2,
     "corrected": 0,
     "hidden": 0,
     "learned_category": 0,
-    "text_only": 2
+    "text_only": 1
   },
   "sources": [
     {
@@ -25,7 +25,7 @@
     {
       "source": "visit-duluth",
       "detail": "visitduluth: 121 events \u2192 364 dates (121 detail pages)",
-      "events": 258
+      "events": 255
     },
     {
       "source": "explore-minnesota",
@@ -70,12 +70,12 @@
     {
       "source": "kaxe-events-up-north",
       "detail": "posts: 14 inferred events from 17 docs",
-      "events": 14
+      "events": 12
     },
     {
       "source": "wdio-community-events",
       "detail": "posts: 13 inferred events from 31 docs",
-      "events": 10
+      "events": 9
     },
     {
       "source": "wdio-news",
@@ -84,7 +84,7 @@
     },
     {
       "source": "northern-news-now",
-      "detail": "no adapter produced events (posts: 0 inferred events from 50 docs)  [carried forward from 2026-12-07]",
+      "detail": "posts: 1 inferred events from 50 docs",
       "events": 1
     },
     {
@@ -160,7 +160,7 @@
     {
       "source": "hayward-chamber",
       "detail": "simplecalendar: 142 events",
-      "events": 97
+      "events": 96
     },
     {
       "source": "spooner-chamber",
@@ -235,7 +235,7 @@
     {
       "source": "babbitt-mn",
       "detail": "dpcalendar: 896 events from 10 calendar(s)",
-      "events": 491
+      "events": 492
     },
     {
       "source": "cook-mn",
@@ -399,8 +399,8 @@
     },
     {
       "source": "bayfield-county-wi",
-      "detail": "civicplus: 81 events",
-      "events": 81
+      "detail": "civicplus: 82 events",
+      "events": 82
     },
     {
       "source": "bayfield-city-wi",
@@ -469,18 +469,18 @@
     },
     {
       "source": "allevents-duluth",
-      "detail": "allevents: 246 events (208 timed, 245 with descriptions)",
-      "events": 246
+      "detail": "allevents: 238 events (203 timed, 238 with descriptions)",
+      "events": 238
     },
     {
       "source": "allevents-superior",
-      "detail": "allevents: 158 events (123 timed, 158 with descriptions)",
-      "events": 157
+      "detail": "allevents: 162 events (125 timed, 162 with descriptions)",
+      "events": 161
     },
     {
       "source": "allevents-cloquet",
-      "detail": "allevents: 33 events (30 timed, 33 with descriptions)",
-      "events": 33
+      "detail": "allevents: 38 events (30 timed, 38 with descriptions)",
+      "events": 38
     },
     {
       "source": "allevents-hibbing",
@@ -494,13 +494,13 @@
     },
     {
       "source": "allevents-two-harbors",
-      "detail": "allevents: 33 events (28 timed, 33 with descriptions)",
-      "events": 33
+      "detail": "allevents: 36 events (28 timed, 36 with descriptions)",
+      "events": 36
     },
     {
       "source": "allevents-ashland",
-      "detail": "allevents: 17 events (16 timed, 17 with descriptions)",
-      "events": 17
+      "detail": "allevents: 18 events (17 timed, 18 with descriptions)",
+      "events": 18
     },
     {
       "source": "allevents-intl-falls",
@@ -509,8 +509,8 @@
     },
     {
       "source": "allevents-virginia",
-      "detail": "allevents: 13 events (12 timed, 13 with descriptions)",
-      "events": 13
+      "detail": "allevents: 12 events (12 timed, 12 with descriptions)",
+      "events": 12
     },
     {
       "source": "allevents-ely",
@@ -519,13 +519,13 @@
     },
     {
       "source": "allevents-grand-marais",
-      "detail": "allevents: 4 events (4 timed, 4 with descriptions)",
-      "events": 4
+      "detail": "allevents: 3 events (3 timed, 3 with descriptions)",
+      "events": 3
     },
     {
       "source": "allevents-hayward",
-      "detail": "allevents: 29 events (23 timed, 29 with descriptions)",
-      "events": 29
+      "detail": "allevents: 31 events (23 timed, 31 with descriptions)",
+      "events": 31
     },
     {
       "source": "allevents-ironwood",
@@ -534,8 +534,8 @@
     },
     {
       "source": "allevents-spooner",
-      "detail": "allevents: 32 events (27 timed, 32 with descriptions)",
-      "events": 32
+      "detail": "allevents: 33 events (27 timed, 33 with descriptions)",
+      "events": 33
     },
     {
       "source": "allevents-silver-bay",
@@ -620,7 +620,7 @@
     {
       "source": "castle-danger",
       "detail": "tribe: 226 events",
-      "events": 114
+      "events": 115
     },
     {
       "source": "zeitgeist",
@@ -929,7 +929,7 @@
     },
     {
       "source": "stella-maris-academy",
-      "detail": "bound: 62 home varsity events of 200 contests (browser)  [school filter dropped 1]",
+      "detail": "bound: 62 home varsity events of 199 contests (browser)  [school filter dropped 1]",
       "events": 61
     },
     {
@@ -979,8 +979,8 @@
     },
     {
       "source": "cloquet-isd94",
-      "detail": "ics: 24 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20049/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 20]",
-      "events": 4
+      "detail": "ics: 26 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20049/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 20]",
+      "events": 6
     },
     {
       "source": "carlton-isd93",
@@ -1139,7 +1139,7 @@
     },
     {
       "source": "east-central-isd2580-athletics",
-      "detail": "bound: 26 home varsity events of 297 contests (browser)",
+      "detail": "bound: 26 home varsity events of 304 contests (browser)",
       "events": 26
     },
     {
@@ -1169,7 +1169,7 @@
     },
     {
       "source": "esko-isd99-athletics",
-      "detail": "bound: 37 home varsity events of 186 contests (browser)",
+      "detail": "bound: 37 home varsity events of 187 contests (browser)",
       "events": 37
     },
     {
@@ -1179,7 +1179,7 @@
     },
     {
       "source": "proctor-isd704-athletics",
-      "detail": "bound: 28 home varsity events of 127 contests (browser)",
+      "detail": "bound: 28 home varsity events of 126 contests (browser)",
       "events": 28
     },
     {
@@ -1209,7 +1209,7 @@
     },
     {
       "source": "intl-falls-isd361-athletics",
-      "detail": "bound: 58 home varsity events of 532 contests (browser)",
+      "detail": "bound: 58 home varsity events of 548 contests (browser)",
       "events": 58
     },
     {
@@ -1264,7 +1264,7 @@
     },
     {
       "source": "stlouis-county-cherry-athletics",
-      "detail": "bound: 43 home varsity events of 250 contests (browser)",
+      "detail": "bound: 43 home varsity events of 253 contests (browser)",
       "events": 43
     },
     {

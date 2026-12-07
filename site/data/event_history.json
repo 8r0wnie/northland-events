@@ -5613,10 +5613,10 @@
    "venue": "1023 University Dr, Duluth, MN, United States, Minnesota 55812",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
-     "date": "2026-12-04",
+     "date": "2026-12-11",
      "title": "Cosmic Tour: Expedition: Moons",
      "source_count": 2,
      "url": "https://allevents.in/duluth/cosmic-tour-expedition-moons/200031141804739"
@@ -37894,16 +37894,16 @@
   },
   "banner making with lauren faherty|duluth": {
    "title": "Banner Making with Lauren Faherty",
-   "venue": "Duluth Art Institute (Lincoln Park Building)",
+   "venue": "Duluth Art Institute",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
      "title": "Banner Making with Lauren Faherty",
-     "source_count": 2,
-     "url": "https://visitduluth.com/event/banner-making-with-lauren-faherty/"
+     "source_count": 3,
+     "url": "https://allevents.in/duluth/banner-making-with-lauren-faherty/200031145888958"
     }
    },
    "too_frequent": false
@@ -39100,7 +39100,7 @@
     "2026": {
      "date": "2026-12-13",
      "title": "An Irish Christmas with Rend Collective (Duluth, MN)",
-     "source_count": 4,
+     "source_count": 3,
      "url": "https://allevents.in/duluth/an-irish-christmas-with-rend-collective-duluth-mn/200030751530443"
     }
    },
@@ -40499,7 +40499,7 @@
    "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -40515,7 +40515,7 @@
    "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -44981,10 +44981,16 @@
    "venue": "925 N 16th St, Superior, WI 54880-2915, United States",
    "city": "Superior",
    "area": "Superior",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-06",
+     "title": "Pizza & Game Night for College Students & Young Adults",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/pizza-and-game-night-for-college-students-and-young-adults/200030957932408"
+    },
+    "2027": {
+     "date": "2027-01-03",
      "title": "Pizza & Game Night for College Students & Young Adults",
      "source_count": 1,
      "url": "https://allevents.in/superior/pizza-and-game-night-for-college-students-and-young-adults/200030957932408"
@@ -45383,10 +45389,16 @@
    "venue": "Harbor Theater",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-03",
+     "title": "Monthly Coffee Break - Every First Thursday!",
+     "source_count": 1,
+     "url": "https://allevents.in/two-harbors/monthly-coffee-break-every-first-thursday/200030654965629"
+    },
+    "2027": {
+     "date": "2027-01-07",
      "title": "Monthly Coffee Break - Every First Thursday!",
      "source_count": 1,
      "url": "https://allevents.in/two-harbors/monthly-coffee-break-every-first-thursday/200030654965629"
@@ -57212,8 +57224,8 @@
     "2026": {
      "date": "2026-12-13",
      "title": "Charlotte and the Charlatans",
-     "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/charlotte-and-the-charlatans/"
+     "source_count": 2,
+     "url": "https://allevents.in/duluth/charlotte-and-the-charlatans/200031047673157"
     }
    },
    "too_frequent": false
@@ -75296,7 +75308,7 @@
    "category": "holiday",
    "occurrences": {
     "2026": {
-     "date": "2026-12-05",
+     "date": "2026-12-12",
      "title": "Christmas at Burlington - Snow Globe Wonderland",
      "source_count": 1,
      "url": "https://allevents.in/two-harbors/christmas-at-burlington-snow-globe-wonderland/200031044746605"
@@ -77747,7 +77759,7 @@
    "venue": "209 East Sheridan Street, Ely, MN, United States, Minnesota 55731",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-01-14",
@@ -79752,10 +79764,10 @@
      "url": "https://castledangerbrewery.com/event/the-rainy-rose-food-trailer-pop-up/2026-12-29/"
     },
     "2027": {
-     "date": "2027-02-02",
+     "date": "2027-02-05",
      "title": "The Rainy Rose Food Trailer (Pop Up)",
      "source_count": 1,
-     "url": "https://castledangerbrewery.com/event/the-rainy-rose-food-trailer-pop-up/2027-02-02/"
+     "url": "https://castledangerbrewery.com/event/the-rainy-rose-food-trailer-pop-up-2/2027-02-05/"
     }
    },
    "too_frequent": false
@@ -81545,10 +81557,16 @@
    "venue": "2125 West Superior Street, Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-04",
+     "title": "Member Stay Late Play Date",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/member-stay-late-play-date/200030927885659"
+    },
+    "2027": {
+     "date": "2027-01-08",
      "title": "Member Stay Late Play Date",
      "source_count": 1,
      "url": "https://allevents.in/duluth/member-stay-late-play-date/200030927885659"
@@ -85772,7 +85790,7 @@
    "category": "arts",
    "occurrences": {
     "2026": {
-     "date": "2026-12-06",
+     "date": "2026-12-09",
      "title": "The County Seat Theater presents Bell, Book & Candle",
      "source_count": 1,
      "url": "https://allevents.in/cloquet/the-county-seat-theater-presents-bell-book-and-candle/200031227509816"
@@ -92208,6 +92226,12 @@
      "title": "Chess Club Tournament Practice",
      "source_count": 1,
      "url": "https://allevents.in/silver-bay/chess-club-tournament-practice/200031047018614"
+    },
+    "2027": {
+     "date": "2027-01-09",
+     "title": "Chess Club Tournament Practice",
+     "source_count": 1,
+     "url": "https://allevents.in/silver-bay/chess-club-tournament-practice/200031047018614"
     }
    },
    "too_frequent": false
@@ -93068,6 +93092,12 @@
      "title": "District PAC Meetings",
      "source_count": 1,
      "url": "https://allevents.in/hayward/district-pac-meetings/200031048738531"
+    },
+    "2027": {
+     "date": "2027-01-06",
+     "title": "District PAC Meetings",
+     "source_count": 1,
+     "url": "https://allevents.in/hayward/district-pac-meetings/200031048738531"
     }
    },
    "too_frequent": false
@@ -93081,6 +93111,12 @@
    "occurrences": {
     "2026": {
      "date": "2026-12-03",
+     "title": "Youth Art Club",
+     "source_count": 1,
+     "url": "https://allevents.in/cloquet/youth-art-club/200031048848635"
+    },
+    "2027": {
+     "date": "2027-01-07",
      "title": "Youth Art Club",
      "source_count": 1,
      "url": "https://allevents.in/cloquet/youth-art-club/200031048848635"
@@ -93113,6 +93149,12 @@
    "occurrences": {
     "2026": {
      "date": "2026-12-03",
+     "title": "Primary School PAC Meetings",
+     "source_count": 1,
+     "url": "https://allevents.in/hayward/primary-school-pac-meetings/200031048738129"
+    },
+    "2027": {
+     "date": "2027-01-07",
      "title": "Primary School PAC Meetings",
      "source_count": 1,
      "url": "https://allevents.in/hayward/primary-school-pac-meetings/200031048738129"
@@ -101072,7 +101114,7 @@
   },
   "noon year s eve|duluth": {
    "title": "Noon Year\u2019s Eve",
-   "venue": "Wild State Cider",
+   "venue": "30 N 58th Ave W, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
    "category": "holiday",
@@ -107382,7 +107424,7 @@
    "category": "holiday",
    "occurrences": {
     "2026": {
-     "date": "2026-12-06",
+     "date": "2026-12-07",
      "title": "Northern Connection \u201cWe\u2019re Coming Home For Christmas\u201d",
      "source_count": 1,
      "url": "https://allevents.in/two-harbors/northern-connection-were-coming-home-for-christmas/200031180792400"
@@ -110468,10 +110510,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1nfvt8147o1t9k58rh75vdgra8_202612311500?calid=g-13"
     },
     "2027": {
-     "date": "2027-02-04",
+     "date": "2027-02-05",
      "title": "Open Skating",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1nfvt8147o1t9k58rh75vdgra8_202702041500?calid=g-13"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-519ghe7jl6se0k0b15fljfu3d5_202702051830?calid=g-13"
     }
    },
    "too_frequent": false
@@ -162952,7 +162994,7 @@
   },
   "girls varsity basketball vs barnum high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Barnum High School",
-   "venue": "5720 Marble Ave",
+   "venue": "5529 EMERALD AVE.",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -171873,7 +171915,7 @@
      "date": "2027-04-15",
      "title": "Boys Golf: Northwestern vs Ashland (Varsity)",
      "source_count": 2,
-     "url": "https://gobound.com/direct/comps/h20260926014249630ad494b601be64a/show"
+     "url": "https://gobound.com/direct/comps/h20260925125518796b959b0efb48b46/show"
     }
    },
    "too_frequent": false
@@ -186648,9 +186690,15 @@
      "title": "Basketball, Boys: Event (Varsity)",
      "source_count": 1,
      "url": "https://www.gobound.com/mn/schools/mooselake"
+    },
+    "2026": {
+     "date": "2026-12-18",
+     "title": "Basketball, Boys: Event (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/mn/schools/mooselake"
     }
    },
-   "too_frequent": false
+   "too_frequent": true
   },
   "basketball girls sebeka vs hill city northland varsity|remer": {
    "title": "Basketball, Girls: Sebeka vs Hill City/Northland (Varsity)",
@@ -195544,6 +195592,102 @@
      "title": "UW-Superior Men's Tennis vs Northwestern (Minn.)",
      "source_count": 1,
      "url": "https://uwsyellowjackets.com/calendar.aspx?game_id=11982&sport_id=18"
+    }
+   },
+   "too_frequent": false
+  },
+  "board of health meeting december 8 at 5 00 p m|bayfield county": {
+   "title": "Board of Health meeting December 8, 2026 at 5:00 p.m.",
+   "venue": "",
+   "city": "Washburn",
+   "area": "Bayfield County",
+   "category": "community",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-08",
+     "title": "Board of Health meeting December 8, 2026 at 5:00 p.m.",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12813"
+    }
+   },
+   "too_frequent": false
+  },
+  "basketball girls mcgregor vs silver bay varsity|silver bay": {
+   "title": "Basketball, Girls: McGregor vs Silver Bay (Varsity)",
+   "venue": "Silver Bay (William Kelley) High School",
+   "city": "Silver Bay",
+   "area": "Silver Bay",
+   "category": "sports-rec",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-08",
+     "title": "Basketball, Girls: McGregor vs Silver Bay (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/mn/schools/silverbay"
+    }
+   },
+   "too_frequent": false
+  },
+  "basketball boys chisholm vs stella maris academy varsity|duluth": {
+   "title": "Basketball, Boys: Chisholm vs Stella Maris Academy (Varsity)",
+   "venue": "Burns Wellness Commons - College of St. Scholastica",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-11",
+     "title": "Basketball, Boys: Chisholm vs Stella Maris Academy (Varsity)",
+     "source_count": 1,
+     "url": "https://www.stellamaris.academy"
+    }
+   },
+   "too_frequent": false
+  },
+  "sankta lucia saturday|duluth": {
+   "title": "Sankta Lucia celebration Saturday",
+   "venue": "Holiday Inn & Suites Duluth",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-12",
+     "title": "Sankta Lucia celebration Saturday",
+     "source_count": 2,
+     "url": "https://www.northernnewsnow.com/2026/12/07/swedish-cultural-society-duluth-host-sankta-lucia-celebration-saturday/"
+    }
+   },
+   "too_frequent": false
+  },
+  "school board working session|cloquet": {
+   "title": "School Board Working Session",
+   "venue": "",
+   "city": "Cloquet",
+   "area": "Cloquet",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-11",
+     "title": "School Board Working Session",
+     "source_count": 1,
+     "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20049/cms/events/generate_ical?filter_ids\u00a7ion_ids"
+    }
+   },
+   "too_frequent": false
+  },
+  "school board organizational and regular meeting|cloquet": {
+   "title": "School Board Organizational and Regular Meeting",
+   "venue": "",
+   "city": "Cloquet",
+   "area": "Cloquet",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-11",
+     "title": "School Board Organizational and Regular Meeting",
+     "source_count": 1,
+     "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20049/cms/events/generate_ical?filter_ids\u00a7ion_ids"
     }
    },
    "too_frequent": false

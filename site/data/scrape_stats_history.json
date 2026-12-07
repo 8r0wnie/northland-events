@@ -1730,21 +1730,21 @@
  },
  {
   "date": "2026-12-07",
-  "raw": 8333,
-  "merged": 7338,
-  "published": 7336,
+  "raw": 8337,
+  "merged": 7340,
+  "published": 7338,
   "queued": 2,
   "active_sources": 253,
   "categories": {
-   "education": 168,
-   "music": 601,
-   "community": 1940,
-   "arts": 368,
    "food-drink": 282,
-   "holiday": 358,
-   "family": 176,
-   "sports-rec": 2449,
-   "other": 994
+   "holiday": 363,
+   "family": 180,
+   "community": 1946,
+   "sports-rec": 2448,
+   "other": 993,
+   "music": 595,
+   "arts": 364,
+   "education": 167
   }
  }
 ]
