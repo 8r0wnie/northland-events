@@ -1,36 +1,7 @@
 {
-  "generated": "2026-12-07T15:04:48Z",
+  "generated": "2026-12-07T17:29:23Z",
   "count": 2,
   "events": [
-    {
-      "key": "d1fcb8f1b3968850",
-      "reason": "read from page text",
-      "source_ids": [
-        "wdio-community-events"
-      ],
-      "sources": [
-        {
-          "name": "WDIO Northland Community Events",
-          "url": "https://www.wdio.com/community-events/"
-        }
-      ],
-      "title": "Chanukah at the Miller Hill Mall",
-      "start": "2026-12-06T16:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Miller Hill Mall",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Chanukah at the Miller Hill Mall from 4:00 \u2013 6:00 p.m. Celebrate Chanukah with Chabad of Duluth. Giant menorah lighting, doughnuts, festive music, a ventriloquist show by Jeremy Lepak, and family raffle prizes. All are welcome and it is free.",
-      "image": "",
-      "source": {
-        "name": "WDIO Northland Community Events",
-        "url": "https://www.wdio.com/community-events/"
-      }
-    },
     {
       "key": "3b667160ea740209",
       "reason": "read from page text",
@@ -58,6 +29,35 @@
       "source": {
         "name": "Ironwood Area Chamber",
         "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "354423588afab989",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov"
+        }
+      ],
+      "title": "Tree Lighting Event City Hall",
+      "start": "2026-12-07T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "holiday",
+      "price": "",
+      "description": "December 7 6 PM Tree Lighting Event City Hall",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov"
       }
     }
   ]

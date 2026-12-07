@@ -6426,7 +6426,7 @@
     "2027": {
      "date": "2027-06-14",
      "title": "Committee of the Whole/Agenda",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://us02web.zoom.us/j/82477635407?pwd=Y3fkR8YkhT5VPftbA9w0WWMNJENfuq.1"
     }
    },
@@ -9708,7 +9708,7 @@
    "category": "community",
    "occurrences": {
     "2026": {
-     "date": "2026-09-22",
+     "date": "2026-12-15",
      "title": "Grief Ceremony - Opening",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
@@ -10390,7 +10390,7 @@
    "category": "community",
    "occurrences": {
     "2026": {
-     "date": "2026-09-25",
+     "date": "2026-12-18",
      "title": "Grief Ceremony - Closing",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
@@ -78516,7 +78516,7 @@
     "2027": {
      "date": "2027-01-08",
      "title": "Banff Centre Mountain Film Festival World Tour",
-     "source_count": 3,
+     "source_count": 2,
      "url": "https://visitduluth.com/event/banff-centre-mountain-film-festival-world-tour/"
     }
    },
@@ -79745,7 +79745,7 @@
      "date": "2026-12-19",
      "title": "Readings with Robbie",
      "source_count": 1,
-     "url": "https://allevents.in/superior/readings-with-robbie/200031161929051"
+     "url": "https://allevents.in/superior/readings-with-robbie/200031161929452"
     }
    },
    "too_frequent": false
@@ -110532,10 +110532,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1mrrslq4vuaj22ocsnkjlmjhdi_202612312215?calid=g-13"
     },
     "2027": {
-     "date": "2027-02-04",
+     "date": "2027-02-05",
      "title": "BFSC",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1mrrslq4vuaj22ocsnkjlmjhdi_202702042215?calid=g-13"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-63fuqidabfhaej6e9uvkfmis42_202702052130?calid=g-13"
     }
    },
    "too_frequent": false
@@ -162994,7 +162994,7 @@
   },
   "girls varsity basketball vs barnum high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Barnum High School",
-   "venue": "5529 EMERALD AVE.",
+   "venue": "5720 Marble Ave",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -167714,7 +167714,7 @@
   },
   "girls varsity basketball vs cherry high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Cherry High School",
-   "venue": "5720 Marble Ave",
+   "venue": "5529 EMERALD AVE.",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -170194,7 +170194,7 @@
   },
   "girls varsity basketball vs mayer lutheran high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Mayer Lutheran High School",
-   "venue": "5720 Marble Ave",
+   "venue": "5529 EMERALD AVE.",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -175096,10 +175096,10 @@
    "category": "sports-rec",
    "occurrences": {
     "2027": {
-     "date": "2027-05-27",
+     "date": "2027-05-25",
      "title": "Softball: vs (Varsity)",
      "source_count": 1,
-     "url": "https://gobound.com/direct/comps/h2026080405492669873db2f96b77a4f/show"
+     "url": "https://gobound.com/direct/comps/h2026080405472531143f899b6667942/show"
     }
    },
    "too_frequent": false
@@ -195222,7 +195222,7 @@
     "2026": {
      "date": "2026-12-20",
      "title": "FREE Family Movie Matinee: The Star",
-     "source_count": 2,
+     "source_count": 3,
      "url": "https://felivelife.org/event/free-family-movie-matinee-the-star/"
     }
    },
@@ -195688,6 +195688,230 @@
      "title": "School Board Organizational and Regular Meeting",
      "source_count": 1,
      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20049/cms/events/generate_ical?filter_ids\u00a7ion_ids"
+    }
+   },
+   "too_frequent": false
+  },
+  "special facility board meeting 5 00|cromwell": {
+   "title": "Special Facility Board Meeting @ 5:00",
+   "venue": "",
+   "city": "Cromwell",
+   "area": "Cromwell",
+   "category": "community",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-09",
+     "title": "Special Facility Board Meeting @ 5:00",
+     "source_count": 1,
+     "url": "https://www.isd95.org/ICalendarHandler?calendarId=72161"
+    }
+   },
+   "too_frequent": false
+  },
+  "girls basketball solon springs vs washburn varsity|washburn": {
+   "title": "Girls Basketball: Solon Springs vs Washburn (Varsity)",
+   "venue": "Washburn High School",
+   "city": "Washburn",
+   "area": "Washburn",
+   "category": "sports-rec",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-11",
+     "title": "Girls Basketball: Solon Springs vs Washburn (Varsity)",
+     "source_count": 1,
+     "url": "https://www.washburn.k12.wi.us"
+    }
+   },
+   "too_frequent": false
+  },
+  "cac christmas concert message received|bayfield county": {
+   "title": "CAC Christmas Concert \"Message Received\"",
+   "venue": "",
+   "city": "Washburn",
+   "area": "Bayfield County",
+   "category": "music",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-13",
+     "title": "CAC Christmas Concert \"Message Received\"",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12814"
+    }
+   },
+   "too_frequent": false
+  },
+  "holiday maker market|hurley": {
+   "title": "Holiday Maker Market",
+   "venue": "Saint Maud's",
+   "city": "Hurley",
+   "area": "Hurley",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-12",
+     "title": "Holiday Maker Market",
+     "source_count": 2,
+     "url": "https://www.hurleywi.com/events/holiday-maker-market/"
+    }
+   },
+   "too_frequent": false
+  },
+  "school confession|ashland": {
+   "title": "School Confession",
+   "venue": "Our Lady of the Lake Master Calendar",
+   "city": "Ashland",
+   "area": "Ashland",
+   "category": "other",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-18",
+     "title": "School Confession",
+     "source_count": 1,
+     "url": "https://calendar.google.com/calendar/ical/ourladycs.org_188f2ndd2db7ggooiiqg86g8jcstu%40resource.calendar.google.com/public/basic.ics"
+    }
+   },
+   "too_frequent": false
+  },
+  "basketball boys robbinsdale cooper vs hermantown varsity|hermantown": {
+   "title": "Basketball, Boys: Robbinsdale Cooper vs Hermantown (Varsity)",
+   "venue": "Hermantown High School",
+   "city": "Hermantown",
+   "area": "Hermantown",
+   "category": "sports-rec",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-18",
+     "title": "Basketball, Boys: Robbinsdale Cooper vs Hermantown (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/mn/schools/hermantown"
+    }
+   },
+   "too_frequent": false
+  },
+  "basketball boys hermantown vs robbinsdale cooper varsity|hermantown": {
+   "title": "Basketball, Boys: Hermantown vs Robbinsdale Cooper (Varsity)",
+   "venue": "Hermantown High School",
+   "city": "Hermantown",
+   "area": "Hermantown",
+   "category": "sports-rec",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-19",
+     "title": "Basketball, Boys: Hermantown vs Robbinsdale Cooper (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/mn/schools/hermantown"
+    }
+   },
+   "too_frequent": false
+  },
+  "brilliance ministries community church sound check|hurley": {
+   "title": "Brilliance Ministries Community Church - Sound Check",
+   "venue": "",
+   "city": "Hurley",
+   "area": "Hurley",
+   "category": "education",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-23",
+     "title": "Brilliance Ministries Community Church - Sound Check",
+     "source_count": 1,
+     "url": "https://hurley.k12.wi.us/apps/events/64499330/"
+    }
+   },
+   "too_frequent": false
+  },
+  "christmas eve lessons and carols|bayfield": {
+   "title": "Christmas Eve Lessons and Carols",
+   "venue": "Bayfield Presbyterian Church",
+   "city": "Bayfield",
+   "area": "Bayfield",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-24",
+     "title": "Christmas Eve Lessons and Carols",
+     "source_count": 1,
+     "url": "https://www.bayfield.org/event/christmas-eve-lessons-and-carols/6097/"
+    }
+   },
+   "too_frequent": false
+  },
+  "brilliance ministries community church christmas eve service|hurley": {
+   "title": "Brilliance Ministries Community Church - Christmas Eve Service",
+   "venue": "",
+   "city": "Hurley",
+   "area": "Hurley",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-24",
+     "title": "Brilliance Ministries Community Church - Christmas Eve Service",
+     "source_count": 1,
+     "url": "https://hurley.k12.wi.us/apps/events/64499335/"
+    }
+   },
+   "too_frequent": false
+  },
+  "brilliance ministries community church|hurley": {
+   "title": "Brilliance Ministries Community Church",
+   "venue": "",
+   "city": "Hurley",
+   "area": "Hurley",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-09",
+     "title": "Brilliance Ministries Community Church",
+     "source_count": 1,
+     "url": "https://hurley.k12.wi.us/apps/events/64499341/"
+    }
+   },
+   "too_frequent": false
+  },
+  "january speed booking kick off your reading goals|duluth": {
+   "title": "January Speed Booking - Kick off Your 2027 Reading Goals!",
+   "venue": "Bookstore At Fitger's",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-11",
+     "title": "January Speed Booking - Kick off Your 2027 Reading Goals!",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/january-speed-booking-kick-off-your-2027-reading-goals/100002006010987865"
+    }
+   },
+   "too_frequent": false
+  },
+  "homecoming dance|butternut": {
+   "title": "Homecoming Dance",
+   "venue": "",
+   "city": "Butternut",
+   "area": "Butternut",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-23",
+     "title": "Homecoming Dance",
+     "source_count": 1,
+     "url": "https://calendar.google.com/calendar/ical/lightatorch.info_8jsj5j6pvafh9a9hv8jn39ls20%40group.calendar.google.com/public/basic.ics"
+    }
+   },
+   "too_frequent": false
+  },
+  "bluey s big play|duluth": {
+   "title": "Bluey\u2019s Big Play",
+   "venue": "Symphony Hall",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-07",
+     "title": "Bluey\u2019s Big Play",
+     "source_count": 1,
+     "url": "https://decc.org/event/blueys-big-play/"
     }
    },
    "too_frequent": false
