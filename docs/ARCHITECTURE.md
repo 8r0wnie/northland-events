@@ -126,7 +126,7 @@ before collapsing, so the trend stays comparable. Tests:
 | `site/data/recurring_events.json` | `recurrence.build_recurring_view` | `recurring.html` | yes | `confirmed` / `likely` / `watch` series, regenerated |
 | `site/data/scrape_stats_history.json` | `recurrence.append_stats_snapshot` | `recurring.html` | yes | one row per day, capped at 730 |
 | `scraper/output/source_cache.json` | `scrape`, `refresh-local` (owner's machine) | `scrape` | yes | last-good events per source; how `refresh: local` sources reach CI |
-| `scraper/output/last_run.json` | `scrape` | humans / health check | yes | counts + per-source detail |
+| `scraper/output/last_run.json` | `scrape` | humans / health check | yes | counts + per-source detail (a 0-event source lists each adapter's failure reason) |
 
 If you add a file CI should keep, add it to the `git add` line in
 `.github/workflows/scrape.yml` — otherwise it's lost after every run.

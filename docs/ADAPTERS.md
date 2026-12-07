@@ -314,6 +314,16 @@ inside the school exception (CLAUDE.md Rule 13, 2026-12-06).
 - A district whose own feed already carries its games (Chisholm, Bayfield,
   Spooner, ...) gets no Bound entry, to avoid listing a game twice. Others get
   a separate `<id>-athletics` entry.
+- **CI / WAF challenge.** Bound is behind CloudFront + AWS WAF, which
+  answers datacenter IPs (GitHub Actions) with a JavaScript challenge page
+  (HTTP 2xx, not JSON), robots.txt included. The adapter tries plain HTTP
+  first; on a challenge it prints `· www.gobound.com: challenge ...` and
+  switches to the shared plain Chromium for the rest of the run. One browser
+  context, warmed once on the home page so the WAF token cookie is
+  reused, then `context.request.get` per school (a page load as a fallback).
+  Owner-approved under the school exception (Rule 13). Crawl-delay 10 is
+  enforced in the adapter, since a challenged robots.txt can't be read.
+  Success details end in `(browser)`.
 - Tests: `tests/test_bound.py`.
 
 ### `watersmeet` — Watersmeet Township School's PHP calendar (one site)

@@ -81,6 +81,8 @@ def scrape_source(source: Source) -> tuple[list[Event], str]:
             continue
         if result.ok and result.events:
             return result.events, f"{adapter.name}: {result.detail}"
+        if result.detail and not result.ok:
+            errors.append(f"{adapter.name}: {result.detail}")
     return [], "no adapter produced events" + (f" ({'; '.join(errors)})" if errors else "")
 
 

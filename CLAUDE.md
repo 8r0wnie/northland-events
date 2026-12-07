@@ -116,7 +116,10 @@ findings go in that entry's `notes:` field, not in docs.
     - **Bound** (gobound.com) athletics: robots.txt disallows `/api/` and
       `/*/calendar*`; the owner explicitly covered Bound with this exception
       on 2026-12-06. The `bound` adapter makes one API call per school per
-      run at Bound's `Crawl-delay: 10`.
+      run at Bound's `Crawl-delay: 10`. Bound's AWS WAF challenges GitHub's
+      IPs, so (owner, 2026-12-06) once a run sees the challenge the
+      adapter *fetches* Bound through the plain shared Chromium. That is the
+      one place the browser is used for fetching, not just discovery.
 
 ## Working on the scraper
 

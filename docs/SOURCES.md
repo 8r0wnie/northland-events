@@ -100,6 +100,9 @@ Discovery scripts: render with the shared Chromium, wait while the title is
 
 **Bound** (gobound.com, owner-approved under the school exception): the
 `bound` adapter reads `/api/schools/<hash>/events` for home varsity games.
+Its AWS WAF challenges GitHub's IPs (the first CI run on 2026-12-06 got 0
+games), so in CI it fetches through the plain shared Chromium
+(`docs/ADAPTERS.md`).
 Districts whose own feed carries no games got a separate `<id>-athletics`
 entry; schools with no other calendar (Grand Rapids, Ashland, Washburn, Hill
 City, Mesabi East, Aitkin, Stella Maris, Deer River, Hinckley-Finlayson, Ely,
