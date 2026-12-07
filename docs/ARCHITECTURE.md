@@ -121,6 +121,7 @@ before collapsing, so the trend stays comparable. Tests:
 | `moderation/category_rules.csv` | admin page (Worker API), owner only | `feedback.py` | no (Worker commits) | `key,decision(off),decided_at`: learned rules the owner switched off |
 | `site/data/category_learning.json` | `scrape` (`feedback.build_learning`) | `admin.html` | yes | learned rules, near-misses, most common mistakes; regenerated |
 | KV `REPORTS` (Cloudflare) | `POST /api/report` | `admin.html` via `/api/reports` | never in git | open reports `open:<id>`; resolved `done:<id>` expire after 180 days |
+| KV `REPORTS`, `sub:*` keys | `POST /api/submit` (`index.html`, "Don't see your event?") | `admin.html` via `/api/submissions` | never in git | visitor-submitted events: `sub:open:<id>`; filed (`added` / `declined`) `sub:done:<id>` expire after 365 days. Nothing publishes from here (`docs/DEPLOY.md` §5) |
 | KV `REPORTS`, `tfb:*` keys | `POST /api/tabling-feedback` (`tabling.html`) | `admin.html` via `/api/tabling-feedback` | never in git | team ratings of tabling picks: `tfb:open:<id>`; marked read `tfb:read:<id>` expire after 365 days |
 | `scraper/output/source_history.json` | `scrape` | `scrape` (auto-promotion) | yes | per source, last 14 runs: events, queued, carried |
 | `site/data/decisions.csv` | `scrape` (copy of the above) | `review.html` | yes | read-only published copy |

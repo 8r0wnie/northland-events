@@ -91,7 +91,36 @@ If you ever want a page for the review queue too, repeat with
 (mark it unlisted in the site's nav, or don't add it to the menu — it's still
 passphrase-gated).
 
-## 5. Manual events (Facebook-only, word-of-mouth) — later
+## 5. Manual events (Facebook-only, word-of-mouth) — submission form DONE, publishing later
+
+**"Don't see your event?" (since 2026-12-07).** A button beside the filters
+on the public calendar opens a form with these fields:
+- name, date, last day, start and end times or all day
+- venue, town, state
+- description, category, link
+- whether the person is the organizer, their name and their email
+
+Name, date, town and description are required. The form posts to
+`POST /api/submit`, which stores the submission in KV `REPORTS` as
+`sub:open:<id>`, the same namespace as reports (§11). The owner reads it on
+`/admin` → **Submitted events** (soonest first, with a reply-by-email link)
+and marks it **Handled / added** or **Not a fit** (`sub:done:<id>`, kept 365
+days).
+
+**Nothing is published automatically.** For now, add the event, or the
+source it came from, yourself. Names and emails never reach the repo.
+
+The Worker's checks:
+- The date must be today or later, and within 2 years.
+- The last day can't be before the first.
+- The link must be http(s), and the email must look valid.
+- A honeypot field, and a form sent in under 4 s, are dropped silently.
+- At most 5 submissions per visitor per hour (`SUBMITS_PER_HOUR`).
+
+**Still planned:** an "Add to calendar" button on the admin card that commits
+the event to a file the scraper publishes (a `manual` source, like the
+original Google Form → Sheet idea below). With it, submitted events wouldn't
+need hand entry. The original idea:
 
 1. Google Form with fields: Title, Date, Start time, End time, Venue, City,
    Category, Description, Link.
@@ -236,7 +265,8 @@ it to:
 - start a scrape now (`workflow_dispatch` on `scrape.yml`),
 - resolve community reports and switch learned category rules off or on
   (`moderation/corrections.csv`, `moderation/category_rules.csv`, §11),
-- read the PBS North team's tabling feedback and mark it read (KV only, §6).
+- read the PBS North team's tabling feedback and mark it read (KV only, §6),
+- read "Don't see your event?" submissions and file them (KV only, §5).
 
 Each save is one commit to `main`, made with a GitHub token held by the
 Worker. The repo stays the single source of truth and keeps a full history

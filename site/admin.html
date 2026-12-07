@@ -133,6 +133,7 @@
   <nav class="tabs" id="tabs">
     <button data-tab="review" class="on">Review queue <span class="n" id="n-review"></span></button>
     <button data-tab="reports">Reports <span class="n" id="n-reports"></span></button>
+    <button data-tab="submissions">Submitted events <span class="n" id="n-subs"></span></button>
     <button data-tab="annual">Annual events <span class="n" id="n-annual"></span></button>
     <button data-tab="sources">Sources <span class="n" id="n-sources"></span></button>
   </nav>
@@ -187,6 +188,17 @@
     <h2 class="sec">Fixes you've applied <span class="n" id="n-fixes"></span></h2>
     <p class="note">Undo removes a fix immediately. The event goes back to what its source says at the next scrape.</p>
     <div id="fixes-list"></div>
+  </section>
+
+  <!-- SUBMISSIONS ------------------------------------------------------- -->
+  <section id="tab-submissions" hidden>
+    <p class="note">Events people sent with <b>Don't see your event?</b> on the public calendar, soonest first. Nothing here is published automatically. Check the event, add it (or the source it came from) yourself, then mark it <b>Handled</b>, or <b>Not a fit</b> if it doesn't belong. Names and emails stay private in Cloudflare and are never committed. Filed submissions are kept a year.</p>
+    <div class="err" id="sub-setup" hidden></div>
+    <div class="filters">
+      <input id="sub-q" type="search" placeholder="Search name, town, description">
+      <label><input type="checkbox" id="sub-show-done"> Show filed</label>
+    </div>
+    <div id="sub-list"></div>
   </section>
 
   <!-- ANNUAL ------------------------------------------------------------ -->
@@ -256,9 +268,10 @@ const S = {
   promote: { window: 7, min_runs: 5 },
   reports: [], reportsConfigured: true, learning: null, corrections: [], rulesOff: new Set(),
   tfb: { open: [], read: [] },            // PBS North tabling feedback
+  subs: { open: [], done: [], configured: true },   // "Don't see your event?"
 };
 const P = { review: new Map(), annual: new Map(), sources: new Map(),     // pending
-            reports: new Map(), rules: new Map(), tfb: new Set() };
+            reports: new Map(), rules: new Map(), tfb: new Set(), subs: new Map() };
 const DRAFT = new Map();   // report group -> editable fixes [{field, value}]
 let TAB = "review";
 
@@ -310,7 +323,7 @@ $("lockform").addEventListener("submit", async (e) => {
 
 async function start() {
   $("lock").hidden = true; $("app").hidden = false;
-  await Promise.all([loadReview(), loadAnnual(), loadSources(), loadRuns(), loadReports(), loadTablingFeedback()]);
+  await Promise.all([loadReview(), loadAnnual(), loadSources(), loadRuns(), loadReports(), loadTablingFeedback(), loadSubmissions()]);
   renderAll();
 }
 
@@ -319,7 +332,7 @@ $("tabs").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-tab]"); if (!b) return;
   TAB = b.dataset.tab;
   for (const x of $("tabs").querySelectorAll("button")) x.classList.toggle("on", x === b);
-  for (const t of ["review", "reports", "annual", "sources"]) $("tab-" + t).hidden = t !== TAB;
+  for (const t of ["review", "reports", "submissions", "annual", "sources"]) $("tab-" + t).hidden = t !== TAB;
 });
 
 // ── loading ──────────────────────────────────────────────────────────────────
@@ -371,7 +384,7 @@ async function loadRuns() {
 }
 
 // ── pending changes / save ───────────────────────────────────────────────────
-function pendingCount() { return P.review.size + P.annual.size + P.sources.size + P.reports.size + P.rules.size + P.tfb.size; }
+function pendingCount() { return P.review.size + P.annual.size + P.sources.size + P.reports.size + P.rules.size + P.tfb.size + P.subs.size; }
 function updateSavebar() {
   const n = pendingCount();
   $("pending").textContent = n ? `${n} unsaved change${n === 1 ? "" : "s"}` : "No unsaved changes";
@@ -380,7 +393,7 @@ function updateSavebar() {
 window.addEventListener("beforeunload", (e) => { if (pendingCount()) { e.preventDefault(); e.returnValue = ""; } });
 
 $("discard").addEventListener("click", () => {
-  P.review.clear(); P.annual.clear(); P.sources.clear(); P.reports.clear(); P.rules.clear(); P.tfb.clear(); DRAFT.clear(); renderAll();
+  P.review.clear(); P.annual.clear(); P.sources.clear(); P.reports.clear(); P.rules.clear(); P.tfb.clear(); P.subs.clear(); DRAFT.clear(); renderAll();
 });
 $("save").addEventListener("click", async () => {
   $("save").disabled = true;
@@ -437,7 +450,15 @@ $("save").addEventListener("click", async () => {
       S.tfb.open = S.tfb.open.filter((r) => !gone.has(r.id));
       done.push(`${ids.length} tabling feedback read`); P.tfb.clear();
     }
-    const onlyFeedback = done.length === 1 && done[0].endsWith("tabling feedback read");
+    if (P.subs.size) {
+      const items = [...P.subs.entries()].map(([id, decision]) => ({ id, decision }));
+      await api("/api/submissions/resolve", { method: "POST", body: JSON.stringify({ items }) });
+      const now = new Date().toISOString();
+      S.subs.done = [...S.subs.open.filter((r) => P.subs.has(r.id)).map((r) => ({ ...r, decision: P.subs.get(r.id), resolved_at: now })), ...S.subs.done];
+      S.subs.open = S.subs.open.filter((r) => !P.subs.has(r.id));
+      done.push(`${items.length} submitted event${items.length === 1 ? "" : "s"} filed`); P.subs.clear();
+    }
+    const onlyFeedback = done.every((d) => d.endsWith("tabling feedback read") || d.endsWith(" filed"));
     flash(`Saved ${done.join(", ")}.${onlyFeedback ? "" : " They apply at the next scrape."}`);
   } catch (err) {
     flash(`Not saved: ${err.message}. Your unsaved changes are kept; try Save again.`, false);
@@ -750,6 +771,57 @@ $("tfb-all-read").addEventListener("click", () => {
 });
 for (const id of ["tfb-verdict", "tfb-show-read"]) $(id).addEventListener("input", renderReports);
 
+// ── submitted events ("Don't see your event?" on the public calendar) ────────
+const ROLE_TXT = { organizer: "the organizer", attending: "going or spreading the word", other: "other" };
+async function loadSubmissions() {
+  try {
+    const r = await api("/api/submissions");
+    S.subs = { open: r.open || [], done: r.done || [], configured: r.configured !== false };
+  } catch (err) { S.subs = { open: [], done: [], configured: true }; flash(`Couldn't load submitted events: ${err.message}`, false); }
+}
+function subWhen(r) {
+  const day = (d) => new Date(`${d}T12:00`).toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric", year: "numeric" });
+  const t = (x) => new Date(`2000-01-01T${x}`).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+  let s = day(r.date) + (r.end_date ? ` – ${day(r.end_date)}` : "");
+  if (!r.all_day && r.start) s += ` · ${t(r.start)}${r.end ? `–${t(r.end)}` : ""}`;
+  return s;
+}
+function subCard(r) {
+  const st = P.subs.get(r.id) || r.decision || "";
+  const filed = !!r.resolved_at;
+  return `<div class="card ${st === "added" ? "approve" : st === "declined" ? "reject" : ""}" data-sub="${esc(r.id)}">
+    <div class="when">${esc(subWhen(r))}</div>
+    <h3>${esc(r.title)}</h3>
+    <div class="where">${esc([r.venue, r.city, r.state].filter(Boolean).join(", "))}</div>
+    <div>${r.category ? `<span class="tag">${esc(CAT_LABEL[r.category] || r.category)}</span>` : ""}
+      ${r.url ? `<a class="tag" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.url.replace(/^https?:\/\//, "").slice(0, 50))}</a>` : ""}
+      ${filed ? `<span class="tag">${r.decision === "added" ? "Handled" : "Not a fit"} ${esc(new Date(r.resolved_at).toLocaleDateString())}</span>` : ""}</div>
+    <div class="desc">${esc(r.description)}</div>
+    <div class="rep"><div class="who">Sent ${esc(new Date(r.at).toLocaleString())} by ${esc(r.name || "someone")}${r.role ? ` (${esc(ROLE_TXT[r.role] || r.role)})` : ""}${r.contact ? ` · <a href="mailto:${esc(r.contact)}?subject=${encodeURIComponent("Your event: " + r.title)}">${esc(r.contact)}</a>` : " · no email given"}</div></div>
+    ${filed ? "" : `<div class="acts" style="margin-top:8px">
+      <button data-sd="added" class="${st === "added" ? "on-yes" : ""}">Handled / added</button>
+      <button data-sd="declined" class="${st === "declined" ? "on-no" : ""}">Not a fit</button>
+      <button data-sd="">Undecided</button></div>`}
+  </div>`;
+}
+function renderSubmissions() {
+  $("sub-setup").hidden = S.subs.configured;
+  $("sub-setup").textContent = S.subs.configured ? "" : "Submissions aren't switched on yet: the Worker has no REPORTS storage. See docs/DEPLOY.md §11.";
+  const q = $("sub-q").value.trim().toLowerCase();
+  const rows = [...S.subs.open, ...($("sub-show-done").checked ? S.subs.done : [])]
+    .filter((r) => !q || `${r.title} ${r.venue} ${r.city} ${r.description} ${r.name}`.toLowerCase().includes(q))
+    .sort((a, b) => !!a.resolved_at - !!b.resolved_at || a.date.localeCompare(b.date) || a.at.localeCompare(b.at));
+  $("n-subs").textContent = S.subs.open.length || "";
+  $("sub-list").innerHTML = rows.length ? rows.map(subCard).join("") : `<div class="empty">No submitted events waiting.</div>`;
+}
+$("sub-list").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button[data-sd]"); if (!b) return;
+  const id = b.closest(".card").dataset.sub;
+  b.dataset.sd ? P.subs.set(id, b.dataset.sd) : P.subs.delete(id);
+  renderSubmissions(); updateSavebar();
+});
+for (const id of ["sub-q", "sub-show-done"]) $(id).addEventListener("input", renderSubmissions);
+
 function renderLearning() {
   const L = S.learning;
   if (!L) { $("learn").innerHTML = `<div class="empty">Nothing yet. This fills in after the first scrape that follows a category fix.</div>`; return; }
@@ -916,7 +988,7 @@ $("rebuild").addEventListener("click", async () => {
   setTimeout(() => { $("rebuild").disabled = false; }, 60000);
 });
 
-function renderAll() { renderReview(); renderReports(); renderAnnual(); renderSources(); updateSavebar(); }
+function renderAll() { renderReview(); renderReports(); renderSubmissions(); renderAnnual(); renderSources(); updateSavebar(); }
 </script>
 </body>
 </html>

@@ -35,6 +35,10 @@
 //   GET  /api/tabling-feedback           -> PBS North team ratings of tabling picks
 //        {configured, open:[...], read:[...]} (KV inbox, same REPORTS namespace)
 //   POST /api/tabling-feedback/read {ids:[...]} -> mark read (kept 365 days)
+//   GET  /api/submissions                -> "Don't see your event?" submissions
+//        {configured, open:[...], done:[...]} (KV, same REPORTS namespace)
+//   POST /api/submissions/resolve {items:[{id, decision: added|declined}]}
+//        -> filed as sub:done:<id> (kept 365 days). Nothing is published by this.
 //
 // Public endpoints (no passphrase):
 //   POST /api/report {event, kind, value?, note?, contact?, website, elapsed_ms}
@@ -46,6 +50,10 @@
 //        on tabling.html. `key` is that page's team passphrase (checked against
 //        TABLING_PASS_HASH, keep it in step with site/tabling.html); the event
 //        must be a current tabling candidate. Stored as tfb:open:<id> in KV.
+//   POST /api/submit {title, date, end_date?, start?, end?, all_day?, venue?, city,
+//        state, url?, description, category?, role?, name?, contact?, website,
+//        elapsed_ms} -> a visitor's event for the owner to consider, stored as
+//        sub:open:<id>. Honeypot + rate limit like /api/report.
 //   POST /api/relay  (scraper only; auth = an in-progress Actions run, not the
 //        passphrase) -> fetch one URL from Cloudflare for a `refresh: relay` host
 
@@ -71,6 +79,9 @@ const TABLING_REASONS = new Set(["right-audience", "mission", "has-tables", "tab
                                  "rank-too-high", "other"]);
 const TABLING_PER_HOUR = 40;         // per visitor: a team member may rate a whole page
 const TABLING_READ_TTL = 365 * 86400;
+const SUBMITS_PER_HOUR = 5;          // per visitor
+const SUBMIT_DONE_TTL = 365 * 86400;
+const SUBMIT_ROLES = new Set(["organizer", "attending", "other"]);
 const DONE_TTL = 180 * 86400;        // resolved reports stay in KV this long (seconds)
 const ANNUAL_COLS = ["key", "decision", "title", "decided_at"];
 const TIERS = new Set(["trusted", "source", "potential"]);
@@ -101,6 +112,8 @@ async function api(request, env, url) {
   if (url.pathname === "/api/report" && request.method === "POST") return report(request, env, url);
   // PBS North team feedback on tabling picks: gated by the tabling page's passphrase
   if (url.pathname === "/api/tabling-feedback" && request.method === "POST") return tablingFeedback(request, env, url);
+  // "Don't see your event?": public, KV only, the owner decides on /admin
+  if (url.pathname === "/api/submit" && request.method === "POST") return submitEvent(request, env);
   if (!env.ADMIN_PASSWORD || !env.GITHUB_TOKEN) {
     return json({ error: "admin API not configured (ADMIN_PASSWORD / GITHUB_TOKEN secrets)" }, 503);
   }
@@ -132,6 +145,8 @@ async function api(request, env, url) {
       await body(request), ["off", ""], "category-rule switch"));
     case "GET /api/tabling-feedback": return json(await listTablingFeedback(env));
     case "POST /api/tabling-feedback/read": return json(await readTablingFeedback(env, await body(request)));
+    case "GET /api/submissions": return json(await listSubmissions(env));
+    case "POST /api/submissions/resolve": return json(await resolveSubmissions(env, await body(request)));
     default: return json({ error: "not found" }, 404);
   }
 }
@@ -686,6 +701,76 @@ async function readTablingFeedback(env, payload) {
     if (!rec) continue;   // already read
     await env.REPORTS.put(`tfb:read:${id}`, JSON.stringify({ ...rec, read_at: now }), { expirationTtl: TABLING_READ_TTL });
     await env.REPORTS.delete(`tfb:open:${id}`);
+    count++;
+  }
+  return { ok: true, count };
+}
+
+// ── "Don't see your event?" submissions (KV, binding REPORTS) ────────────────
+// A visitor tells the owner about an event the calendar is missing. It lives
+// in KV only (the submitter's name and email never reach the repo) as
+// sub:open:<id> until the owner marks it added or declined on /admin, then
+// sub:done:<id> for a year. Nothing here publishes an event.
+async function submitEvent(request, env) {
+  if (!env.REPORTS) return json({ error: "Submissions aren't switched on yet. Please try again soon." }, 503);
+  const p = await body(request);
+  if (p.website || !(Number(p.elapsed_ms) >= 4000)) return json({ ok: true });
+  const title = clip(p.title, 200), city = clip(p.city, 80), description = clipNote(p.description, 2000);
+  const date = clip(p.date, 10), endDate = clip(p.end_date, 10);
+  if (!title) throw httpError("Please give the event's name.", 400);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw httpError("Please give the event's date.", 400);
+  // a day of slack: the Worker runs in UTC, which is tomorrow by Central evening
+  const today = new Date(Date.now() - 86400 * 1000).toISOString().slice(0, 10);
+  const limit = new Date(Date.now() + 2 * 365 * 86400 * 1000).toISOString().slice(0, 10);
+  if (date < today || date > limit) throw httpError("The date should be today or later (within two years).", 400);
+  if (endDate && (!/^\d{4}-\d{2}-\d{2}$/.test(endDate) || endDate < date)) throw httpError("The end date should be on or after the start date.", 400);
+  if (!city) throw httpError("Please say which town it's in.", 400);
+  if (description.length < 10) throw httpError("Please add a short description.", 400);
+  const time = (v) => (/^\d{2}:\d{2}$/.test(String(v || "")) ? String(v) : "");
+  const link = clip(p.url, 300);
+  if (link && !/^https?:\/\//i.test(link)) throw httpError("The link should start with http:// or https://", 400);
+  const contact = clip(p.contact, 120);
+  if (contact && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) throw httpError("That email address doesn't look right.", 400);
+
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const rl = `rl:sub:${(await sha256(`${ip}|${new Date().toISOString().slice(0, 13)}`)).slice(0, 24)}`;
+  const n = Number(await env.REPORTS.get(rl)) || 0;
+  if (n >= SUBMITS_PER_HOUR) throw httpError("Thanks! That's a lot of events from here, though. Please try again in an hour.", 429);
+  await env.REPORTS.put(rl, String(n + 1), { expirationTtl: 3600 });
+
+  const at = new Date().toISOString();
+  const id = `${at.replace(/[-:.TZ]/g, "").slice(0, 14)}-${crypto.randomUUID().slice(0, 8)}`;
+  const allDay = !!p.all_day || !time(p.start);
+  const rec = {
+    id, at, title, date, end_date: endDate && endDate !== date ? endDate : "",
+    start: allDay ? "" : time(p.start), end: allDay ? "" : time(p.end), all_day: allDay,
+    venue: clip(p.venue, 150), city, state: ["MN", "WI", "MI"].includes(p.state) ? p.state : "Other",
+    url: link, description, category: EVENT_CATEGORIES.has(p.category) ? p.category : "",
+    role: SUBMIT_ROLES.has(p.role) ? p.role : "", name: clip(p.name, 80), contact,
+  };
+  await env.REPORTS.put(`sub:open:${id}`, JSON.stringify(rec), { metadata: { date, title: title.slice(0, 60) } });
+  return json({ ok: true });
+}
+
+async function listSubmissions(env) {
+  if (!env.REPORTS) return { configured: false, open: [], done: [] };
+  const [open, done] = await Promise.all([kvJsonByPrefix(env, "sub:open:", 400), kvJsonByPrefix(env, "sub:done:", 200)]);
+  return { configured: true, open, done };
+}
+
+async function resolveSubmissions(env, payload) {
+  if (!env.REPORTS) throw httpError("the REPORTS KV namespace isn't bound yet (docs/DEPLOY.md §11)", 503);
+  const items = Array.isArray(payload.items) ? payload.items.slice(0, 400) : [];
+  const now = new Date().toISOString();
+  let count = 0;
+  for (const it of items) {
+    if (!["added", "declined"].includes(it?.decision)) throw httpError(`bad decision: ${it?.decision}`, 400);
+    const id = String(it.id);
+    const rec = await env.REPORTS.get(`sub:open:${id}`, "json");
+    if (!rec) continue;
+    await env.REPORTS.put(`sub:done:${id}`, JSON.stringify({ ...rec, decision: it.decision, resolved_at: now }),
+                          { expirationTtl: SUBMIT_DONE_TTL });
+    await env.REPORTS.delete(`sub:open:${id}`);
     count++;
   }
   return { ok: true, count };

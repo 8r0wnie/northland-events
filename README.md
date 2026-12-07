@@ -9,7 +9,10 @@ Northwest Wisconsin, and Ironwood, MI.
 - **Report a problem**: every event has a link for visitors to flag a wrong
   date, category or place. The owner reviews reports on `/admin`, and
   accepted category fixes teach the categorizer.
-- **Admin** (`/admin`): review queue, community reports, annual events, and the source list with
+- **Don't see your event?**: a button on the calendar where visitors can send
+  in an event. It goes to the owner's inbox on `/admin` and publishes nothing
+  by itself.
+- **Admin** (`/admin`): review queue, community reports, submitted events, annual events, and the source list with
   trusted, source and potential tiers. It's backed by a small Cloudflare
   Worker API (`worker/`) that commits the owner's decisions to this repo.
 - **Site** (`site/`) — static month/week calendar (FullCalendar) that reads
@@ -87,4 +90,5 @@ reviewed before they publish.
 
 Public data only. No credentialed logins (incl. Facebook/Instagram), no IP or
 fingerprint rotation to defeat blocks. Per-domain crawl delay is 2s. Events the
-scraper can't reach will be added through a Google Form → Sheet (planned).
+scraper can't reach come in through the calendar's "Don't see your event?" form, and
+the owner adds them by hand for now. Publishing them straight from `/admin` is planned.

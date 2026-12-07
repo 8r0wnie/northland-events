@@ -66,6 +66,12 @@
   .report .msg { margin-top: 8px; font-size: 13px; }
   .report .msg.bad { color: var(--no); }
   .report .thanks { color: var(--ok); font-weight: 600; }
+  .submit-btn { margin-left: auto; padding: 7px 14px; border: 1px solid var(--accent); border-radius: 8px;
+                background: var(--panel); color: var(--accent); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .submit-btn:hover { background: var(--accent); color: var(--accent-ink); }
+  #submit .report { margin-top: 0; padding-top: 0; border-top: none; }
+  #submit .report h3 { font-size: 18px; }
+  #submit .req { color: var(--no); }
   .card button.close { position: absolute; top: 10px; right: 12px; border: none; background: none;
                        font-size: 22px; cursor: pointer; color: var(--muted); }
   @media (max-width: 600px) {
@@ -90,6 +96,7 @@
     <input type="search" id="search" placeholder="Search events…" autocomplete="off">
     <select id="area"><option value="">All areas</option></select>
     <select id="category"><option value="">All categories</option></select>
+    <button type="button" class="submit-btn" id="open-submit">Don't see your event?</button>
   </div>
   <div class="legend" id="legend"></div>
   <div id="calendar"></div>
@@ -99,6 +106,11 @@
 <dialog id="detail"><div class="card">
   <button class="close" aria-label="Close" onclick="detail.close()">&times;</button>
   <div id="detail-body"></div>
+</div></dialog>
+
+<dialog id="submit" aria-labelledby="submit-h"><div class="card">
+  <button class="close" aria-label="Close" onclick="submitDlg.close()">&times;</button>
+  <div id="submit-body"></div>
 </div></dialog>
 
 <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
@@ -283,6 +295,98 @@ function reportForm(ev) {
     }
   };
   setTimeout(() => kindSel.focus(), 0);
+  return f;
+}
+
+// ── "Don't see your event?": goes to the editor's inbox (/api/submit) ────────
+const submitDlg = document.getElementById('submit');
+document.getElementById('open-submit').onclick = () => {
+  const body = document.getElementById('submit-body');
+  body.innerHTML = ''; body.appendChild(submitForm()); submitDlg.showModal();
+};
+
+function submitForm() {
+  const opened = Date.now();
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  const minDate = today.toISOString().slice(0, 10);
+  const f = document.createElement('form'); f.className = 'report'; f.noValidate = true;
+  const cats = Object.entries(CAT_LABELS).map(([k, v]) => `<option value="${k}">${escHtml(v)}</option>`).join('');
+  f.innerHTML = `
+    <h3 id="submit-h">Don't see your event?</h3>
+    <p class="meta" style="margin-top:0">Tell us about a public community event in the Northland and the calendar's editor will take a look. Fields marked <span class="req">*</span> are needed.</p>
+    <label for="sx-title">Event name <span class="req">*</span></label>
+    <input id="sx-title" name="title" maxlength="200" required>
+    <div class="row">
+      <div><label for="sx-date">Date <span class="req">*</span></label><input id="sx-date" name="date" type="date" min="${minDate}" required></div>
+      <div><label for="sx-enddate">Last day, if more than one</label><input id="sx-enddate" name="end_date" type="date" min="${minDate}"></div>
+    </div>
+    <div class="row">
+      <div><label for="sx-start">Starts</label><input id="sx-start" name="start" type="time"></div>
+      <div><label for="sx-end">Ends</label><input id="sx-end" name="end" type="time"></div>
+    </div>
+    <label class="inline"><input type="checkbox" name="all_day"> All day, or no set time</label>
+    <label for="sx-venue">Place or venue</label>
+    <input id="sx-venue" name="venue" maxlength="150" placeholder="e.g. Bayfront Festival Park">
+    <div class="row">
+      <div><label for="sx-city">Town <span class="req">*</span></label><input id="sx-city" name="city" maxlength="80" required></div>
+      <div><label for="sx-state">State</label><select id="sx-state" name="state">
+        ${['MN', 'WI', 'MI', 'Other'].map(s => `<option>${s}</option>`).join('')}</select></div>
+    </div>
+    <label for="sx-desc">What is it? <span class="req">*</span></label>
+    <textarea id="sx-desc" name="description" rows="4" maxlength="2000" required placeholder="What happens, who it's for, and the cost (or free)."></textarea>
+    <div class="row">
+      <div><label for="sx-cat">Category</label><select id="sx-cat" name="category"><option value="">Not sure</option>${cats}</select></div>
+      <div><label for="sx-role">You are…</label><select id="sx-role" name="role">
+        <option value="">Choose…</option><option value="organizer">The organizer</option>
+        <option value="attending">Going, or spreading the word</option><option value="other">Other</option></select></div>
+    </div>
+    <label for="sx-url">Link to a web page, Facebook event or flyer (optional)</label>
+    <input id="sx-url" name="url" type="url" maxlength="300" placeholder="https://…">
+    <label for="sx-name">Your name (optional)</label>
+    <input id="sx-name" name="name" maxlength="80" autocomplete="name">
+    <label for="sx-contact">Your email, in case the editor has a question (optional)</label>
+    <input id="sx-contact" name="contact" type="email" maxlength="120" autocomplete="email">
+    <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="send" type="submit">Send to the editor</button>
+    <div class="msg" role="status"></div>
+    <p class="meta">The editor checks every event before it's added, so it won't appear right away. Your name and email are only seen by the editor.</p>`;
+  const msg = f.querySelector('.msg');
+  f.oninput = () => { if (msg.classList.contains('bad')) { msg.textContent = ''; msg.className = 'msg'; } };
+  const allDay = f.elements.all_day;
+  allDay.onchange = () => { f.elements.start.disabled = f.elements.end.disabled = allDay.checked; };
+  f.elements.date.onchange = () => { f.elements.end_date.min = f.elements.date.value || minDate; };
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const fd = new FormData(f), v = n => (fd.get(n) || '').toString().trim();
+    const bad = (text, el) => { msg.className = 'msg bad'; msg.textContent = text; if (el) el.focus(); };
+    if (!v('title')) return bad("Please give the event's name.", f.elements.title);
+    if (!v('date')) return bad("Please give the event's date.", f.elements.date);
+    if (v('date') < minDate) return bad('The date should be today or later.', f.elements.date);
+    if (v('end_date') && v('end_date') < v('date')) return bad('The last day should be on or after the first.', f.elements.end_date);
+    if (!v('city')) return bad("Please say which town it's in.", f.elements.city);
+    if (v('description').length < 10) return bad('Please add a short description.', f.elements.description);
+    if (v('url') && !/^https?:\/\//i.test(v('url'))) return bad('The link should start with https://', f.elements.url);
+    if (v('contact') && !f.elements.contact.checkValidity()) return bad("That email address doesn't look right.", f.elements.contact);
+    const btn = f.querySelector('.send'); btn.disabled = true;
+    msg.className = 'msg'; msg.textContent = 'Sending…';
+    try {
+      const payload = Object.fromEntries(['title', 'date', 'end_date', 'start', 'end', 'venue', 'city', 'state',
+        'description', 'category', 'role', 'url', 'name', 'contact', 'website'].map(n => [n, v(n)]));
+      payload.all_day = !!fd.get('all_day') || !v('start');
+      payload.elapsed_ms = Date.now() - opened;
+      const r = await fetch('/api/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload) });
+      let data = {}; try { data = await r.json(); } catch {}
+      if (!r.ok) throw new Error(data.error || `Something went wrong (${r.status}).`);
+      const done = document.createElement('div'); done.className = 'report';
+      done.innerHTML = `<h3>Thanks!</h3><p class="thanks">We've sent “${escHtml(v('title'))}” to the calendar's editor.</p>
+        <p class="meta">If it's a public community event in the region, it'll be added once it's been checked.</p>`;
+      f.replaceWith(done);
+    } catch (err) {
+      bad(err.message); btn.disabled = false;
+    }
+  };
+  setTimeout(() => f.elements.title.focus(), 0);
   return f;
 }
 

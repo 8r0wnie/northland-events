@@ -233,8 +233,10 @@ The exception is a few `midnight` events that really start at 12 AM.
 
 ## Planned
 
-- Google Form → Sheet CSV `manual` adapter for Facebook-only / word-of-mouth
-  events (`docs/DEPLOY.md` §5).
+- **Publish submitted events from `/admin`.** The "Don't see your event?" form
+  and inbox shipped 2026-12-07 (KV `sub:*`). It lets owner-approved submissions
+  publish through a `manual` source instead of hand entry (`docs/DEPLOY.md` §5).
+  Like reports (Rule 12), a submission changes nothing until the owner acts.
 - **Meta Graph API organizer opt-in** for Facebook-only Pages: an
   owner-approved Meta developer app plus app review. See `docs/SOURCES.md`
   (Facebook). Not started; needs the owner's account.
