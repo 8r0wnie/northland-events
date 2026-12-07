@@ -20,7 +20,8 @@ from pathlib import Path
 EVENTS = Path(__file__).resolve().parent.parent / "site" / "data" / "events.json"
 
 CHECKS = {
-    "encoded": ("URL-encoded text (%20…)", lambda e, d: len(re.findall(r"%[0-9A-Fa-f]{2}", d)) >= 3),
+    # links in a description (registration URLs) legitimately carry %2F etc.
+    "encoded": ("URL-encoded text (%20…)", lambda e, d: len(re.findall(r"%[0-9A-Fa-f]{2}", re.sub(r"https?://\S+", "", d))) >= 3),
     "css": ("CSS in the description", lambda e, d: bool(re.search(r"\{[^{}]*:[^{}]*;[^{}]*\}", d))),
     "html": ("HTML tags or entities left", lambda e, d: bool(re.search(r"</?[a-z][a-z0-9]*[\s>/]|&[a-z]+;|&#\d+;", d))),
     "midnight": ("timed event at exactly 12:00 AM", lambda e, d: not e.get("all_day") and e["start"][11:16] == "00:00"),
