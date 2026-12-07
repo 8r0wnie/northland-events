@@ -262,6 +262,12 @@ to adapters.
     repeat (same source, same start) merges.
   - Until 2026-10-12 consecutive nights were merged, which swallowed ~600
     listings: daily open gym, Fri/Sat hockey series, theater runs.
+  - A merged event fills its blanks from the others, including an end it
+    lacks. If that borrowed end spans days and one of the group's sources
+    lists the same title again inside it, the end is cut back to the first
+    day (`_trim_borrowed_spans`). Without that, Visit Duluth's Grandma's
+    Marathon on Jun 17 and Jun 18 drew Mesabi's Jun 17-18 bar over the
+    second copy (2026-12-07).
 - **Tier** (`registry.Source.effective_tier`, set from the admin page):
   - **trusted**: its own structured events publish on their own.
   - **source**: needs a second, independent website (or your approval).
@@ -456,6 +462,21 @@ Every `Event.start`/`end` is a **naive America/Chicago wall time**.
   - A midnight start with a real end (00:00–02:00) is kept.
   - On 2026-10-12 this cut 12:00 AM events from 77 to 2.
   - Tests: `tests/test_series.py`. Scan: `python quality.py`.
+- **Small-hours placeholders** (`Event._fix_small_hours_placeholder`, after
+  the midnight fix, since 2026-12-07). No community event starts between
+  midnight and 5 AM (`PLACEHOLDER_HOURS`), so a start then is a stand-in:
+  - On a listing that spans days, it's a date range and becomes all-day.
+    An end before 5 AM counts the day before as the last one. Examples:
+    Visit Ashland "Dec 20 3:00 am - Dec 25 3:00 am" → Dec 20-24; CivicPlus
+    "00:00 - Sunday 5 PM" → the weekend.
+  - On a game (sports-rec, title with "vs", "@" or "Varsity"), it's "time
+    TBA": Arbiter and Bound store that as midnight (00:00-02:00, 00:01), and a
+    school once entered a 4:30 PM game as 4:30 AM. The game becomes date-only
+    unless its text names a daytime start.
+- **End a year late** (`Event._fix_year_typo`). A timed event whose end is
+  300+ days later on the same month and day is a typo in the year: Mercer's
+  feed had a 1-hour talk ending Dec 18 2027. It ends the same day instead.
+- Tests for both and for `_trim_borrowed_spans`: `tests/test_collapse.py`.
 
 ## Fetching (`fetch.py`)
 

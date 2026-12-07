@@ -273,6 +273,17 @@ The exception is a few `midnight` events that really start at 12 AM.
   - Found 2026-12-05: one source listing an event many times. Red Light
     Rally was 23 stacked bars, Glensheen tours had 30-day spans, and Open
     Gym ran twice a day. Now handled by `collapse.py`.
+  - Found 2026-12-07: placeholder starts at 3 AM or midnight, and two end-date bugs:
+    - Spirit Mountain labels local times as UTC; it now has `timefix: utc-wall`.
+    - Visit Ashland's "3:00 am" roundup page.
+    - Arbiter and Bound store "time TBA" games as midnight.
+    - Mercer's feed ends a talk a year late (a typo in the year).
+    - A span borrowed from another source stacked Grandma's Marathon.
+
+    Fixed in `models.py` and `verify.py` (`docs/ARCHITECTURE.md`, "Time
+    handling"). The `series-bar` scan still lists about 10 events that
+    really run for weeks (the poker run, ski-lesson sessions, Catholic
+    Schools Week). Their sources publish them as runs, so they're correct.
 
   New adapters tend to repeat these, so run the quality scan in the health
   check after adding one.

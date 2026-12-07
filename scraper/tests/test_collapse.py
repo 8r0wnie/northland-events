@@ -119,6 +119,57 @@ def test_times_round_trip_through_cache():
     assert Event.from_dict(e.to_dict()).times == ["7:30 AM", "11:15 AM"]
 
 
+# --- placeholder times and borrowed spans (quality scan, 2026-12-07) ---
+
+def test_borrowed_span_does_not_stack_on_the_same_sources_next_day():
+    # Visit Duluth lists Grandma's Marathon on Jun 17 and Jun 18; Mesabi's
+    # Jun 17-18 span merged into the first and drew a bar over the second.
+    from verify import group_events
+    vd = ev("visit-duluth", "Grandma's Marathon", dt(2027, 6, 17), all_day=True)
+    vd2 = ev("visit-duluth", "Grandma's Marathon", dt(2027, 6, 18), all_day=True)
+    mt = ev("mesabi-tribune-events", "Grandma's Marathon", dt(2027, 6, 17), dt(2027, 6, 18, 17), all_day=True)
+    merged = group_events([vd, vd2, mt], {})
+    assert len(merged) == 2, merged
+    first = min(merged, key=lambda m: m.event.start).event
+    assert first.end is None, first
+    # a lone source's real two-day span is kept
+    solo = group_events([ev("x", "Snocross", dt(2026, 12, 18, 10), dt(2026, 12, 19, 22))], {})
+    assert solo[0].event.end == dt(2026, 12, 19, 22)
+
+
+def test_midnight_and_small_hours_games_become_date_only():
+    # Arbiter (MIB) and Bound store a TBA game time as midnight + 1-2 h
+    g = ev("mib-isd712", "Girls Varsity Softball vs Hibbing High School", dt(2027, 4, 9), dt(2027, 4, 9, 2),
+           category="sports-rec").normalize()
+    assert g.all_day and g.end is None and g.start == dt(2027, 4, 9), g
+    # Bound: a school entered a 4:30 PM game as 4:30 AM
+    g = ev("moose-lake-isd97-athletics", "Baseball: Moose Lake vs Greenway (Varsity)",
+           dt(2027, 5, 18, 4, 30), dt(2027, 5, 18, 18), category="sports-rec").normalize()
+    assert g.all_day and g.start == dt(2027, 5, 18), g
+    # a real late-night non-game keeps its time
+    n = ev("x", "Northern Lights Night Ski", dt(2027, 1, 9, 0), dt(2027, 1, 9, 2), category="sports-rec").normalize()
+    assert not n.all_day and n.start == dt(2027, 1, 9, 0)
+
+
+def test_multi_day_listing_starting_in_small_hours_is_a_date_range():
+    # Visit Ashland: "Dec 20 3:00 am - Dec 25 3:00 am" roundup page
+    a = ev("visit-ashland", "All Things Christmas", dt(2026, 12, 20, 3), dt(2026, 12, 25, 3)).normalize()
+    assert a.all_day and a.start == dt(2026, 12, 20) and a.end == dt(2026, 12, 24, 23, 59, 59), a
+    # Bayfield County (CivicPlus): date-only start written as 00:00, end Sunday 5 PM
+    b = ev("bayfield-county-wi", "Gitchi Gami Games", dt(2026, 12, 19), dt(2026, 12, 20, 17)).normalize()
+    assert b.all_day and b.end == dt(2026, 12, 20, 23, 59, 59), b
+
+
+def test_end_a_year_late_is_a_typo():
+    # Mercer's feed: DTSTART 20261218T091500, DTEND 20271218T101500
+    t = ev("mercer-schools-wi", "Yellowstone Talk at Methodist Church/Science Club",
+           dt(2026, 12, 18, 9, 15), dt(2027, 12, 18, 10, 15)).normalize()
+    assert t.end == dt(2026, 12, 18, 10, 15), t
+    # a genuine multi-month run is untouched
+    r = ev("x", "Nordic North Stars - Winter 2027", dt(2027, 1, 11, 16), dt(2027, 3, 10, 17, 30)).normalize()
+    assert r.end == dt(2027, 3, 10, 17, 30)
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

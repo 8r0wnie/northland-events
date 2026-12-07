@@ -273,6 +273,14 @@ _SERIES_TEXT = re.compile(
     r"(?:mon|tues|wednes|thurs|fri|satur|sun)days?))\b", re.I)
 SERIES_SPAN = timedelta(days=6)
 
+# No community event starts between midnight and 5 AM. On a multi-day listing
+# that hour is a placeholder (Visit Ashland's "3:00 am" roundup pages, CivicPlus
+# writing a date-only start as 00:00); on a game it's a TBA time or a typo
+# (Arbiter and Bound store "time TBA" as midnight; a school once entered a
+# 4:30 PM game as 4:30 AM).
+PLACEHOLDER_HOURS = time(5, 0)
+_GAME_TITLE = re.compile(r"\b(?:vs?\.?|varsity)\s|\s@\s|\bat\s+\w+\s+(?:high\s+)?school\b", re.I)
+
 _PCT = re.compile(r"%[0-9A-Fa-f]{2}")
 
 _CLOCK = re.compile(r"(?<![\d:])(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*([ap])\.?\s*m\b\.?", re.I)
@@ -477,8 +485,41 @@ class Event:
             self.end = None
         if self.looks_like_series_span():
             self.end = None          # keep the first occurrence, not a bar to the last
+        self._fix_year_typo()
         self._fix_midnight_placeholder()
+        self._fix_small_hours_placeholder()
         return self
+
+    def _fix_year_typo(self) -> None:
+        """A one-session event whose end landed on the same date a year (or
+        more) later (Mercer: a 1-hour talk "Dec 18 2026 - Dec 18 2027") is a
+        typo in the year: end it the same day."""
+        s, e = self.start, self.end
+        if (s and e and not self.all_day and e - s > timedelta(days=300)
+                and (e.month, e.day) == (s.month, s.day) and e.time() > s.time()):
+            self.end = datetime.combine(s.date(), e.time())
+
+    def _fix_small_hours_placeholder(self) -> None:
+        """See PLACEHOLDER_HOURS. A multi-day event starting before 5 AM is a
+        date range; a game starting then has no real time (date-only, unless
+        its text names one)."""
+        if self.all_day or not self.start or self.start.time() >= PLACEHOLDER_HOURS:
+            return
+        if self.end and self.end.date() > self.start.date():
+            self.all_day = True
+            last = self.end.date()
+            if self.end.time() < PLACEHOLDER_HOURS:
+                last -= timedelta(days=1)       # "Dec 20 3 AM - Dec 25 3 AM": through the 24th
+            self.start = datetime.combine(self.start.date(), time(0, 0))
+            self.end = datetime.combine(last, time(23, 59, 59)) if last > self.start.date() else None
+            return
+        if self.category == "sports-rec" and _GAME_TITLE.search(self.title):
+            t = time_from_text(f"{self.title}\n{self.description}")
+            if t and t >= PLACEHOLDER_HOURS:
+                self.start, self.end = datetime.combine(self.start.date(), t), None
+            else:
+                self.start, self.end = datetime.combine(self.start.date(), time(0, 0)), None
+                self.all_day = True
 
     def _fix_midnight_placeholder(self) -> None:
         """Many sources write "no time given" as 00:00 (Visit Duluth: start =

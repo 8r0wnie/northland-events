@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import csv
 import re
+from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
@@ -87,7 +88,6 @@ def group_events(events: list[Event], sources: dict[str, Source]) -> list[Merged
 
     # index merged clusters by day so each new event only compares against the
     # handful of clusters within +/-1 day
-    from collections import defaultdict
     by_day: dict[int, list[MergedEvent]] = defaultdict(list)
     merged: list[MergedEvent] = []
 
@@ -126,7 +126,29 @@ def group_events(events: list[Event], sources: dict[str, Source]) -> list[Merged
             )
             merged.append(m)
             by_day[ord_].append(m)
+    _trim_borrowed_spans(merged)
     return merged
+
+
+def _trim_borrowed_spans(merged: list[MergedEvent]) -> None:
+    """A listing can borrow a multi-day end from another source (_merge_into).
+    If its own source lists the same title again inside that span (Visit
+    Duluth: Grandma's Marathon on Jun 17 and on Jun 18; Mesabi: Jun 17-18),
+    the bar would stack on the next copy. Those are separate dates: end the
+    first one on its own day."""
+    norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())
+    starts: dict[tuple, list] = defaultdict(list)
+    for m in merged:
+        for sid in m.source_ids:
+            starts[(sid, norm(m.event.title))].append(m.event.start)
+    for m in merged:
+        e = m.event
+        if not e.end or e.end.date() <= e.start.date():
+            continue
+        if any(e.start.date() < s.date() and s < e.end
+               for sid in m.source_ids for s in starts[(sid, norm(e.title))]):
+            e.end = None if e.all_day or e.end.time() <= e.start.time() \
+                else datetime.combine(e.start.date(), e.end.time())
 
 
 def _site(url: str) -> str:
