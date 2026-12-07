@@ -17,7 +17,7 @@ from `scraper/`.
 | `id` | stable slug, used in `--only`, the cache and the event `source_id` |
 | `name`, `url` | display name and site root |
 | `events_url` | calendar page (blank = start at `url`). `spektrix:<client>` for Spektrix |
-| `category` | `gov`, `chamber`, `tourism`, `venue`, `news`, `social`, `aggregator`. Drives the trust tier |
+| `category` | `gov`, `chamber`, `tourism`, `venue`, `news`, `school`, `social`, `aggregator`. Drives the trust tier; `school` also turns on `schools.py` |
 | `state`, `area` | `MN`/`WI`/`MI`, and the public filter label |
 | `platform` | pins an adapter (see `docs/ADAPTERS.md`). Blank = generic chain |
 | `status` | see below |
@@ -73,6 +73,58 @@ What usually works, in order of preference:
 4. `posts`, which infers events from text. Those events go to review.
 
 ## Cross-cutting findings
+
+**Schools (2026-12-06).** 76 public, private, charter and tribal schools in
+the DMA were probed (homepage, robots.txt, calendar platform). The owner made
+schools an exception to Rule 1 (CLAUDE.md Rule 13). Almost every school
+publishes a **subscription feed** for calendar apps, and those feeds fetch with
+plain HTTP even when the school's HTML is gated. So the browser is only for
+*finding* the feed once:
+
+| platform | feed | how to find it | schools |
+|---|---|---|---|
+| Apptegy (sites behind a Fastly "Client Challenge") | `https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/<org>/cms/events/generate_ical?filter_ids&section_ids` | render `<site>/events` with `fetch.browser()`; the "Subscribe" link holds `<org>` | Hermantown, Proctor, Cloquet, Carlton, Barnum, Moose Lake, Chisholm, Floodwood, Cook County, Nashwauk-Keewatin, McGregor, Willow River, Pine City, Mercer, Winter, Northwood, Ironwood, Bessemer, Wakefield-Marenisco |
+| Finalsite | `<site>/calendar/calendar_<id>.ics` (outside the robots-disallowed `/fs/`) | render the calendar page; `data-calendar-ids="…"` | Duluth 709 (349), Hibbing (349), Northland (350), South Shore (351), Marshall (990) |
+| Edlio | `<site>/apps/events/ical/?id=0` | fixed path (`/apps/events/` itself 403s) | Harbor City, Hurley, Rush City |
+| rSchoolToday "pro" CMS (`calendar.cfm`) | `/pro/events_ical_subscribe.cfm?detailid=<id>&categoryids=all&categoryids2=all&facultyflag=0` | `ShowICal<id>` on calendar.cfm | Bayfield, Mellen, Spooner, Shell Lake, Solon Springs |
+| rSchoolToday (newer) | `<site>/api/v1/feed` | `webcal://` on the Calendars page | Esko |
+| SharpSchool | `/ICalendarHandler?calendarId=<objectId>` | objectId in the calendar's subscribe link | Superior, Hayward, Cromwell-Wright, East Central |
+| WordPress Events Manager / The Events Calendar | `?ical=1` | | Rock Ridge, Nett Lake, Birch Grove |
+| public Google Calendar (SchoolBlocks and others) | `calendar.google.com/calendar/ical/<id>/public/basic.ics` | `embed?src=` / `ical/` in the page | Drummond, Vermilion Country, Butternut, Greenway, Littlefork, International Falls; plus Mountain Iron-Buhl and Maple, whose Google calendars import Arbiter / Bound |
+| eCatholic / site export | `icalendar.ics` | | Queen of Peace, Assumption |
+
+Discovery scripts: render with the shared Chromium, wait while the title is
+"Client Challenge", then regex the HTML for `generate_ical`, `webcal://`,
+`.ics`, `/apps/events/ical/`, `calendar_<id>.ics`, `data-calendar-ids` and
+`calendar.google.com/calendar/(embed?src=|ical/)`.
+
+**Bound** (gobound.com, owner-approved under the school exception): the
+`bound` adapter reads `/api/schools/<hash>/events` for home varsity games.
+Districts whose own feed carries no games got a separate `<id>-athletics`
+entry; schools with no other calendar (Grand Rapids, Ashland, Washburn, Hill
+City, Mesabi East, Aitkin, Stella Maris, Deer River, Hinckley-Finlayson, Ely,
+Lakeview, Lake Superior/Two Harbors, LCO) use Bound as their only source.
+Slug lookup: `gobound.com/<st>/schools/<slug>` (school name run together;
+WI `northweste`, `laccourteo`), hash read from the page.
+
+Other finds on the second pass: Cathedral School (Superior) through its Simple
+Calendar's Google calendar; Our Lady of the Lake's "Master Calendar" (a
+public Google resource calendar); Duluth Edison's public Google Calendar
+(Chromium fails its HTTP/2, plain fetch works); Watersmeet's PHP calendar
+(`watersmeet` adapter); Greenway, Littlefork, Esko (`/api/v1/feed`).
+
+Not workable (statuses in `sources.yaml`): Wrenshall (Wix, empty events
+page; merged into Carlton-Wrenshall), Marquette (no calendar), Great
+Expectations (PDFs only), Northome (2 events ever, PDF calendar), St. Louis
+County district calendar (PDF), Fond du Lac Ojibwe and St. Joseph's (lapsed
+domains), North Shore Community School (browser check that only stealth
+tooling passes).
+
+Deer River's district calendar is a Google Calendar that its SchoolBlocks
+site embeds through the *private-address* link
+(`ical/<id>/private-<key>/basic.ics`). The district posts that link on its
+own public site, and the owner approved using it on 2026-12-06
+(`deer-river-isd317-calendar`). Its games still come from Bound.
 
 **TV news sites (2026-12-05).** WDIO, Northern News Now (KBJR/KDLH) and FOX21
 (KQDS) have no usable calendar: Northern News Now's Tockify calendar is empty

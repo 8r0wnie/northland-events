@@ -119,7 +119,10 @@ note "plugin renders nothing" was wrong; there was just no adapter.)
 Discovers `<link rel=alternate type=text/calendar>`, `.ics` / `?ical=` /
 `outlook-ical` links, the Tribe `?ical=1` convention, and the WordPress
 Modern Events Calendar site feed `/?mec-ical-feed=1` (Ely Chamber). Also
-follows `webcal://` and a direct feed `events_url`.
+follows `webcal://` and a direct feed `events_url`. Any `events_url` that
+answers with `BEGIN:VCALENDAR` is parsed as a feed, whatever the address
+looks like (rSchoolToday `events_ical_subscribe.cfm`, SharpSchool
+`ICalendarHandler`; since 2026-12-06).
 
 - **Google Calendar embeds:** every `src=` calendar in the iframe is fetched
   and **merged** (one embed often layers city, parks, library calendars). The
@@ -282,6 +285,46 @@ public, no key.
 - **Zeitgeist** uses `|venue=Teatro`: live theater only, not Zinema's film
   showtimes (owner decision 2026-10-12). Its WordPress calendar is empty.
 - Category `arts`. TBD dates are skipped.
+
+### `bound` — school athletics on gobound.com (pin-only)
+
+Most Minnesota districts and many in NW Wisconsin keep game schedules on
+Bound. Its robots.txt disallows `/api/` and `/*/calendar*`; the owner put it
+inside the school exception (CLAUDE.md Rule 13, 2026-12-06).
+
+- `events_url` = `https://www.gobound.com/api/schools/<school hash>/events`,
+  the call Bound's own school page makes. The adapter adds `startDate`,
+  `endDate` (today + 200 days), `includePractices=false`. One request per
+  school per run, at Bound's `Crawl-delay: 10`.
+- The hash is in the school page's data
+  (`gobound.com/<st>/schools/<slug>`, which robots.txt allows):
+  `find_school_hash` reads `/api/schools/<hash>/events` out of it. Slugs are
+  the school name run together (`esko`, `cookcountyschools`,
+  `nashwaukkeewatin`, `duluthdenfeld`, WI `northweste`, `laccourteo`).
+- Each contest lists `Entities[]` (our school has `HomeFlag: true` when it
+  hosts) and `Events[]`, one per level with `LevelDisplay`, `ActName`
+  ("Basketball, Girls"), UTC `StartDateTime`, `TimeIsTba`, `DateIsTbd`,
+  `VenueLocationsDisplay`, `Status`.
+- Kept: active home contests at varsity level (or with no level stated).
+  Title `"<ActName>: <Title> (<Level>)"`, e.g. "Basketball, Girls: Superior
+  vs Esko (Varsity)". Time TBA → all-day. Only `RecordType: comp` (games and
+  meets): Bound is also many districts' facility scheduler, and its "noncomp"
+  entries (practices, set-ups, Community Ed) are dropped. `schools.filter_school` is told
+  `home_known` for these sources and doesn't re-judge home/away from titles.
+- A district whose own feed already carries its games (Chisholm, Bayfield,
+  Spooner, ...) gets no Bound entry, to avoid listing a game twice. Others get
+  a separate `<id>-athletics` entry.
+- Tests: `tests/test_bound.py`.
+
+### `watersmeet` — Watersmeet Township School's PHP calendar (one site)
+
+`watersmeetschool.org/calendar.php?cmonth=<m>&cyear=<y>` is a home-made month
+grid: `<p class="calendar-day">N</p>` then one `<p class="calendar-text">`
+per entry, written as a sentence ("Varsity boys b-ball game at home vs.
+Chassell. Game starts at 4:30pm."). This month plus 5 are read. The title is
+the first sentence ("vs." doesn't end one), the time comes from the text
+(`posts.find_time`). The school filter reads "at home" / "at Bessemer" /
+"games in Ontonagon". Tests: `test_watersmeet_*` in `tests/test_schools.py`.
 
 ### `visitduluth` — Visit Duluth's theme API (one site)
 Visit Duluth dropped The Events Calendar around 2026-12-02 (its Tribe REST

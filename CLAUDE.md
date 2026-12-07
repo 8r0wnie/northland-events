@@ -33,13 +33,15 @@ findings go in that entry's `notes:` field, not in docs.
 1. **Public data only.** No credentialed logins (incl. Facebook/Instagram), no
    API keys that need an account unless the owner approves, no IP or
    fingerprint rotation to defeat blocks. 2s per-domain crawl delay
-   (`fetch.CRAWL_DELAY`). A site that blocks us gets `status: blocked`, not a
-   workaround. Two narrow exceptions, both owner-approved:
+   (`fetch.CRAWL_DELAY`), or longer when the site's robots.txt asks
+   (`Crawl-delay`, capped at 30 s, since 2026-12-06). A site that blocks us gets `status: blocked`, not a
+   workaround. Three narrow exceptions, all owner-approved:
    - Rotating the User-Agent on a *retry*.
    - **Relay, owner decision 2026-10-12.** Sources marked `refresh: relay`
      refuse GitHub's datacenter IPs, so CI fetches them through the site's
      own Cloudflare Worker (`/api/relay`). That's one fixed origin, the same
      2 s crawl delay, and only hosts the registry lists.
+   - **Schools, owner decision 2026-12-06:** see Rule 13 for its bounds.
    Never extend this to proxies, IP pools, stealth browsers or
    challenge-solving. Never add a source to the relay without the owner.
 2. **All free tier.** GitHub Actions (public repo), Cloudflare Workers static
@@ -90,6 +92,31 @@ findings go in that entry's `notes:` field, not in docs.
     Public reports go to the private KV inbox. Only owner verdicts
     (`moderation/corrections.csv`) change events or teach the categorizer.
     Reporters' notes and emails never go in the repo.
+13. **School calendars, owner decision 2026-12-06.** Sources with
+    `category: school` (public, private, charter and tribal schools) are
+    `tier: trusted`. From them, only arts and community events, school board
+    (and committee) meetings, and **home** varsity games publish.
+    `schools.py` drops internal days (no school, breaks, staff days,
+    grading, conferences, testing), practices, cancellations, away games and
+    sub-varsity games when the level is stated. Don't widen that without
+    the owner.
+    **School exception to Rule 1 (owner, 2026-12-06): "schools are going to
+    be important; work around the road blocks."** Within these bounds only:
+    - A school's calendar may be *discovered* with the plain shared
+      headless Chromium (`fetch.browser()`, no stealth), which passes the
+      Fastly "Client Challenge" the way any browser does. Scraping then reads
+      the school's published subscription feed (Apptegy `generate_ical`,
+      Finalsite `/calendar/calendar_<id>.ics`, Edlio `/apps/events/ical/`,
+      eCatholic `icalendar.ics`, public Google Calendars) with plain HTTP.
+      Those feeds are outside every robots.txt `Disallow` seen.
+    - A school's own public Google Calendar may be used even when it imports
+      a robots-disallowed platform (Arbiter, Bound).
+    - Still never: proxies or IP rotation, CAPTCHA services, stealth or
+      fingerprint-faking browsers. `Crawl-delay` is still honoured.
+    - **Bound** (gobound.com) athletics: robots.txt disallows `/api/` and
+      `/*/calendar*`; the owner explicitly covered Bound with this exception
+      on 2026-12-06. The `bound` adapter makes one API call per school per
+      run at Bound's `Crawl-delay: 10`.
 
 ## Working on the scraper
 
@@ -107,7 +134,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -150,7 +177,7 @@ Generic chain, in order (first with events wins): `tribe`, `weblink`,
 Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
-`squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `posts`. Adapters that drive a headless browser, and
+`squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -249,6 +276,15 @@ The exception is a few `midnight` events that really start at 12 AM.
   used to rebase with `-X ours` and mix their `events.json` line by line. The
   retry now re-applies the run's files whole (`docs/DEPLOY.md` §2).
 - `allevents` listings have a date but no time, so those events are all-day.
+- **Schools (2026-12-06):** 107 entries in `sources.yaml` (`category:
+  school`): 99 active (54 iCal / Google feeds, 43 Bound athletics,
+  Watersmeet's PHP calendar, Birch Grove's Events Calendar), 5 `no-calendar` (Wrenshall,
+  Marquette, Great Expectations, Northome, St. Louis County's PDF-only
+  district calendar), 2 `broken` (Fond du Lac Ojibwe and St. Joseph's
+  domains lapsed), 1 `blocked` (North Shore Community School: a browser check
+  only stealth tooling would pass). 43 Bound sources share one host at
+  Crawl-delay 10, adding ~8 minutes to each CI run. Details in
+  `docs/SOURCES.md`.
 - Explore Minnesota answers one search call per page load. The adapter makes
   exactly one call per run. Don't loop it.
 - `tabling.html` and `recurring.html` use a client-side passphrase gate:

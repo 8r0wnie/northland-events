@@ -196,6 +196,12 @@ class IcsAdapter:
         html = fetch.get_text(target)
         if not html:
             return AdapterResult(self.name, ok=False, detail="fetch failed")
+        if html.lstrip()[:100].upper().startswith("BEGIN:VCALENDAR"):
+            # a feed at an address that doesn't look like one (rSchoolToday's
+            # events_ical_subscribe.cfm, SharpSchool's calendar export, ...)
+            events = tag_from_source(self._parse(html, target), source)
+            return AdapterResult(self.name, events=events, ok=bool(events),
+                                 detail=f"{len(events)} events from {target}")
         feeds = _discover(html, target)
         gcal = [f for f in feeds if "calendar.google.com" in f]
         if gcal:

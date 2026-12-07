@@ -33,7 +33,13 @@ RETRYABLE = {403, 429, 500, 502, 503, 504}
 # Minimum seconds between requests to the same host.
 CRAWL_DELAY = 2.0
 
+# A site's own robots.txt `Crawl-delay` (for `User-agent: *`) wins when it is
+# longer, capped here (2026-12-06: ~30 source hosts ask for 10 s, three
+# Sidearm athletics sites for 30 s). Read once per host per run.
+MAX_CRAWL_DELAY = 30.0
+
 _last_hit: dict[str, float] = {}
+_robots_delay: dict[str, float] = {}
 _lock = threading.Lock()
 
 
@@ -41,10 +47,55 @@ def _host(url: str) -> str:
     return urlparse(url).netloc.lower()
 
 
+def parse_crawl_delay(robots_txt: str) -> float | None:
+    """The Crawl-delay a robots.txt sets for `User-agent: *`, or None."""
+    group: list[str] = []
+    in_rules = False
+    delay = None
+    for line in robots_txt.splitlines():
+        line = line.split("#")[0].strip()
+        if not line or ":" not in line:
+            continue
+        key, val = (p.strip() for p in line.split(":", 1))
+        key = key.lower()
+        if key == "user-agent":
+            if in_rules:              # a new group starts after rules
+                group, in_rules = [], False
+            group.append(val)
+        else:
+            in_rules = True
+            if key == "crawl-delay" and "*" in group:
+                try:
+                    delay = float(val)
+                except ValueError:
+                    pass
+    return delay
+
+
+def crawl_delay(url: str) -> float:
+    """Seconds to leave between requests to this URL's host."""
+    host = _host(url)
+    if host not in _robots_delay:
+        d = None
+        if os.environ.get("NO_ROBOTS_DELAY") != "1":
+            try:
+                r = httpx.get(f"{urlparse(url).scheme or 'https'}://{host}/robots.txt", timeout=8.0,
+                              headers={"User-Agent": USER_AGENT}, follow_redirects=True)
+                if r.status_code == 200:
+                    d = parse_crawl_delay(r.text)
+            except httpx.HTTPError:
+                pass
+        _robots_delay[host] = min(max(CRAWL_DELAY, d or 0.0), MAX_CRAWL_DELAY)
+        if _robots_delay[host] > CRAWL_DELAY:
+            print(f"    · {host}: robots.txt Crawl-delay {_robots_delay[host]:g}s")
+    return _robots_delay[host]
+
+
 def _throttle(url: str) -> None:
     host = _host(url)
+    delay = crawl_delay(url)
     with _lock:
-        wait = CRAWL_DELAY - (time.monotonic() - _last_hit.get(host, 0.0))
+        wait = delay - (time.monotonic() - _last_hit.get(host, 0.0))
         if wait > 0:
             time.sleep(wait)
         _last_hit[host] = time.monotonic()

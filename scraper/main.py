@@ -32,6 +32,7 @@ from models import Event, truncate_desc
 from verify import group_events, classify, review_reason, load_decisions
 from collapse import collapse_repeats
 from tabling import classify_tabling
+import schools
 import recurrence
 import feedback
 
@@ -154,6 +155,11 @@ def cmd_scrape(args) -> None:
         else:
             events, detail = scrape_source(s)
         events = [e for e in events if now - timedelta(days=1) <= e.start <= horizon]
+        if s.category == "school":
+            # owner decision 2026-12-06: no internal days, practices or away games
+            events, dropped = schools.filter_school(events, s.area, home_known="bound" in (s.platform or ""))
+            if dropped:
+                detail += f"  [school filter dropped {dropped}]"
         events = trim_frequent(events, now)
         events = [e for e in events if not NOT_PUBLIC.search(e.title)]
 

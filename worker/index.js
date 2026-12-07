@@ -61,7 +61,7 @@ const ANNUAL_COLS = ["key", "decision", "title", "decided_at"];
 const TIERS = new Set(["trusted", "source", "potential"]);
 const STATUSES = new Set(["active", "paused", "todo", "no-calendar", "blocked", "broken",
                           "dead", "duplicate", "closed"]);
-const CATEGORIES = new Set(["gov", "chamber", "tourism", "venue", "news", "social", "aggregator"]);
+const CATEGORIES = new Set(["gov", "chamber", "tourism", "venue", "news", "school", "social", "aggregator"]);
 const FIELD_ORDER = ["id", "name", "url", "events_url", "category", "state", "area", "platform",
                      "status", "tier", "autopromote", "coverage", "inferred_ok", "trust", "refresh", "relay_hosts", "timefix", "notes"];
 

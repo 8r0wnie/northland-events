@@ -10,6 +10,7 @@ every file that pipeline reads or writes. Keep this in sync with
 sources/sources.yaml (status: active)
   └─ per source: adapters (pinned `platform:` chain "a,b" or the generic chain)
        ├─ keep events in [now − 1 day, now + 200 days]       HORIZON_DAYS
+       ├─ category: school → schools.filter_school (internal days, practices, away games out)
        ├─ trim_frequent: a title listed 20+ times → next 60 days only
        ├─ NOT_PUBLIC: drop closures, staff-only entries ("NWLS Closed") and placeholders ("DO NOT USE (internal only)")
        ├─ non-empty → store in source_cache.json
@@ -331,6 +332,38 @@ days of each other count as one edition.
 The long comment block in `recurrence.py` is the authoritative description of
 the clustering logic — update it with any change.
 
+## School calendars (`schools.py`)
+
+Owner decision 2026-12-06 (CLAUDE.md Rule 13). For `category: school`
+sources, `filter_school(events, area)` runs right after the window filter:
+
+- **Dropped:** internal days (`INTERNAL`: no school, breaks, early release,
+  in-service, end of quarter, report cards, conferences, testing, pictures,
+  practices, rehearsals, cancellations, trips, "Unnamed Event"). Also
+  meetings that aren't public: a "meeting" stays only with board, committee,
+  budget, Truth in Taxation, policy, finance or personnel in the title.
+- **Athletics** (`SPORT` word, or "A vs B"): a sub-varsity level (JV, MS,
+  "(Middle School)", "3rd Gr GBB", "[JV]") drops the game unless the entry
+  also lists varsity ("JH 5:45/JV 5:45/V 7:15"). Then only home games stay:
+  - "(Home)" / "(Away)" (SharpSchool feeds); "vs Mellen @ Home" (Finalsite).
+  - "@ Ely" means away; "@ 6:30pm" is a time.
+  - Co-op teams count as the school's own: "Hibbing/Chisholm vs Wayzata" is
+    a Chisholm away game.
+  - rSchoolToday's "A vs B" is AWAY vs HOME. The calendar's own team is
+    its town when that's a team name, else the team in most titles. A
+    LOCATION naming the own school decides it.
+  - A LOCATION at another school, or another host's tournament / invite /
+    triangular, means away.
+  - A synced copy with no opponent ("Basketball: Boys Varsity Game") goes
+    when a named game is on the same day (Mellen).
+- Non-sport entries "@ <place>" (held elsewhere) are dropped.
+
+For Bound sources (`platform: bound`) the adapter has already kept only home
+varsity games from structured data, so `filter_school(..., home_known=True)`
+skips the title-based home/away guess.
+
+Tests: `tests/test_schools.py` (real titles from the 2026-12-06 feeds).
+
 ## Tabling flag (`tabling.py`)
 
 Scope set by PBS North: fairs/festivals/community celebrations,
@@ -399,7 +432,12 @@ Every `Event.start`/`end` is a **naive America/Chicago wall time**.
 
 ## Fetching (`fetch.py`)
 
-- 2s minimum between requests to the same host (`CRAWL_DELAY`).
+- 2s minimum between requests to the same host (`CRAWL_DELAY`), or the
+  host's robots.txt `Crawl-delay` for `User-agent: *` when longer, capped at
+  `MAX_CRAWL_DELAY` (30 s). robots.txt is read once per host per run
+  (`crawl_delay`, `parse_crawl_delay`), and a longer delay is printed in the
+  run log. About 30 source hosts ask for 10 s, the Sidearm athletics sites
+  for 30 s. `NO_ROBOTS_DELAY=1` skips the lookup (local experiments only).
 - Retries `403/429/500/502/503/504` and connection errors twice, with backoff,
   jitter and a different User-Agent on retry. Other statuses fail fast.
 - One shared headless Chromium per run (`fetch.browser()` /
