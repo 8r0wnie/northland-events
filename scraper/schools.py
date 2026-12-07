@@ -37,7 +37,10 @@ INTERNAL = re.compile(
     r"|\breport cards?\b|\bgrades? due\b|\bmidterms?\b|\bconferences?\b"
     r"|\b(?:act|mca|fast|map|ap|aspire|forward|accuplacer) (?:test|testing|exams?)\b|\btesting\b"
     r"|\bpictures?\b|\bpicture day\b|\bretakes?\b"
-    r"|\bpractice\b|\brehearsal\b|\bscrimmage\b|\bbusy\b|\blunch menu\b"
+    r"|\bpractice\b|\brehearsal\b|\bscrimmage\b|\bbusy\b|\bmenus?\b"
+    # daily meal menus ("Breakfast: Mini Waffles Lunch: Chicken Patty/Bun", Esko);
+    # community meals ("Family Breakfast", "Breakfast with Santa") stay
+    r"|^\s*(?:hot\s+)?(?:breakfast|lunch)\s*:"
     r"|\bdental\b|\bscreenings?\b|\bphysicals?\b|\bimmunizations?\b|\bfield trip\b"
     r"|^\s*ost\b|\bbackcourt\b|\bunnamed event\b|\btrip\b|\b(?:team|cheer) meal\b"
     r"|\bprac\b|\btutoring\b|\bhomework\b|\bfinal exams?\b|\bxello\b|\bsloyd\b"

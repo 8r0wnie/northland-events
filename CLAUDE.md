@@ -97,7 +97,8 @@ findings go in that entry's `notes:` field, not in docs.
     `tier: trusted`. From them, only arts and community events, school board
     (and committee) meetings, and **home** varsity games publish.
     `schools.py` drops internal days (no school, breaks, staff days,
-    grading, conferences, testing), practices, cancellations, away games and
+    grading, conferences, testing), practices, cancellations, meal menus
+    (owner, 2026-12-07), away games and
     sub-varsity games when the level is stated. Don't widen that without
     the owner.
     **School exception to Rule 1 (owner, 2026-12-06): "schools are going to

@@ -33,7 +33,9 @@ def test_internal_days_dropped():
             "Tonal Recall Rehearsal", "Busy", "School/Offices Closed", "Grade 7&8 Quarter 2 Midterm",
             "Grading day - No School for students", "NorthLakes Dental", "OST/Backcourt",
             "CANCELLED - Boys Hockey: Baldwin-Woodville vs Spooner (Junior Varsity) Cancelled",
-            "Girl Scout Meeting", "P.I.E. Meeting in Annex", "Beginning Rotation 4"]
+            "Girl Scout Meeting", "P.I.E. Meeting in Annex", "Beginning Rotation 4",
+            "Breakfast: Mini Waffles Lunch: Chicken Patty/Bun, Waffle Fries, Steamed Broccoli",
+            "Lunch: Spaghetti in Meat Sauce", "Lunch Menu", "December Menus"]
     assert kept(drop) == [], kept(drop)
 
 
@@ -43,7 +45,8 @@ def test_public_events_kept():
             "Budget Committee Meeting @ 5:30 p.m.", "Truth in Taxation meeting @ 6:30 p.m.",
             "Homecoming: Coronation @ 6:30pm", "Musical Performance", "Graduation Tower",
             "Comm Ed Pickleball", "Drum and Dance Social", "Sub-Section One Act Competition",
-            "Family Literacy Night", "Gingerbread House Making - Anyone"]
+            "Family Literacy Night", "Gingerbread House Making - Anyone",
+            "Family Breakfast", "Breakfast with Santa", "Pancake Breakfast", "School Lunch Hero Day"]
     assert kept(keep) == keep, set(keep) - set(kept(keep))
 
 

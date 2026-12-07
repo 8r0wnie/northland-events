@@ -379,7 +379,9 @@ sources, `filter_school(events, area)` runs right after the window filter:
 
 - **Dropped:** internal days (`INTERNAL`: no school, breaks, early release,
   in-service, end of quarter, report cards, conferences, testing, pictures,
-  practices, rehearsals, cancellations, trips, "Unnamed Event"). Also
+  practices, rehearsals, cancellations, trips, "Unnamed Event", and daily
+  meal menus such as Esko's "Breakfast: … Lunch: …" (owner, 2026-12-07);
+  community meals like "Family Breakfast" stay). Also
   meetings that aren't public: a "meeting" stays only with board, committee,
   budget, Truth in Taxation, policy, finance or personnel in the title.
 - **Athletics** (`SPORT` word, or "A vs B"): a sub-varsity level (JV, MS,
