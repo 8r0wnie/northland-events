@@ -161,8 +161,17 @@ should add nothing above it. In the Sites editor:
      in the frame, so in a very tall frame it can open off-screen.
 5. **Remove the site footer** if it has one: hover over it and delete it.
    Google's own small "Report abuse / info" button can't be removed.
-6. **Publish.** Then check **Preview → phone** and a real phone. If the
-   embed is cut short on phones, make it taller in the editor.
+6. **Publish.** Then check **Preview → phone** and a real phone.
+   - **Why phones are cramped:** on phones Google Sites appears to keep the
+     embed's desktop shape. A wide, short box becomes about 300 px tall
+     with the phone held upright.
+   - **What the page does about it** (2026-12-07): when its window is under
+     600 px tall, it stops pinning the search bar and shrinks the banner.
+     Inside an embed it also shows **"Open the full calendar ↗"**, which
+     opens it in a new tab.
+   - **What you can do:** make the embed taller (closer to square) in the
+     editor, which gives phones more room. Or link phone visitors straight
+     to the calendar's own address.
 
 If you ever want a page for the review queue too, repeat with
 `https://northland-events.cbrown21.workers.dev/admin` as a second page

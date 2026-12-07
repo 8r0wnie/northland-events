@@ -252,6 +252,18 @@
     .report .row { flex-wrap: wrap; }
   }
   @media (min-width: 720px) { .short { display: none; } }
+  /* a short window (a phone held upright inside Google Sites, whose embed
+     keeps its desktop shape and ends up ~300 px tall): don't pin the bar,
+     shrink the banner, so the events get the room */
+  .open-full { display: inline-block; margin-top: 8px; color: #fff; font-size: 14px; font-weight: 700; }
+  .open-full[hidden] { display: none; }
+  @media (max-height: 600px) {
+    .toolbar { position: static; }
+    .toolbar.stuck { box-shadow: none; border-bottom-color: transparent; }
+    .mast-inner { padding: 12px 16px 12px; }
+    .mast h1 { font-size: 26px; }
+    .mast p { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -263,6 +275,7 @@
   <div class="mast-inner">
     <h1>Northland Events</h1>
     <p>Northern Minnesota, Northwest Wisconsin and Ironwood, Michigan</p>
+    <a class="open-full" id="open-full" href="./" target="_blank" rel="noopener" hidden>Open the full calendar ↗</a>
   </div>
 </header>
 
@@ -1058,8 +1071,16 @@ $('date-panel').onsubmit = e => {
 };
 // the sticky search/filter bar: publish its height for the other sticky parts
 const toolbar = document.querySelector('.toolbar');
-const setStick = () => document.documentElement.style.setProperty('--stick', toolbar.offsetHeight + 'px');
-new ResizeObserver(setStick).observe(toolbar); setStick();
+const setStick = () => {
+  const pinned = getComputedStyle(toolbar).position === 'sticky';   // not pinned in short windows (CSS)
+  document.documentElement.style.setProperty('--stick', (pinned ? toolbar.offsetHeight : 0) + 'px');
+  // inside a short embed, offer the calendar on its own page
+  let framed = false; try { framed = window.top !== window.self; } catch { framed = true; }
+  $('open-full').hidden = !(framed && window.innerHeight < 600);
+};
+new ResizeObserver(setStick).observe(toolbar);
+window.addEventListener('resize', setStick);
+setStick();
 const markStuck = () => toolbar.classList.toggle('stuck', toolbar.getBoundingClientRect().top <= 0 && window.scrollY > 0);
 window.addEventListener('scroll', markStuck, { passive: true }); markStuck();
 areaSel.onchange = refresh;

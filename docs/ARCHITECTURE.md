@@ -567,6 +567,12 @@ in alphabetical order of the labels:
   list's date blocks, the slideshow and FullCalendar's sticky header sit
   below it. Search, area and category carry across all three views. An empty
   result anywhere shows "Clear search and filters".
+  - **Short windows (under 600 px tall):** the bar isn't pinned there
+    (`--stick` is 0) and the banner shrinks. One example is a phone held
+    upright inside the Google Sites embed, which shrinks to about 300 px
+    tall; pinned, the bar left no room for events.
+  - **"Open the full calendar ↗":** shown in the banner when the page is
+    inside an embed in such a window (`docs/DEPLOY.md` §4).
 - **Regional highlights** (slideshow, List view only):
   - **Picks:** up to 6 events, chosen by the scrape (`views.pick_highlights`)
     and written as `highlights` in `events_public.json`. They're neutral by
