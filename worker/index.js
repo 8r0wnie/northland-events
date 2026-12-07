@@ -636,7 +636,7 @@ async function tablingFeedback(request, env, url) {
   if (!["good", "bad"].includes(verdict)) throw httpError("Pick 👍 or 👎.", 400);
   const reasons = [...new Set((Array.isArray(p.reasons) ? p.reasons : []).map(String))].filter((r) => TABLING_REASONS.has(r)).slice(0, 8);
   const note = clipNote(p.note, 800);
-  if (!reasons.length && !note) throw httpError("Tick a reason or add a note.", 400);
+  if (!reasons.length && !note) throw httpError("Tick a reason or say why.", 400);
   const ev = (await publishedEvents(env, url)).get(String(p.event || ""));
   if (!ev || !ev.tabling) throw httpError("That event is no longer on the tabling list.", 404);
 

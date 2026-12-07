@@ -92,6 +92,7 @@
   .fb textarea, .fb input[type=text] { width:100%; font:inherit; font-size:13px; padding:6px 8px; margin-top:6px;
     border:1px solid var(--line); border-radius:8px; background:var(--panel); color:var(--ink); }
   .fb textarea { min-height:56px; resize:vertical; }
+  .fb label.whyq { display:block; font-weight:600; margin-top:10px; }
   .fb .row { display:flex; gap:8px; align-items:center; margin-top:8px; flex-wrap:wrap; }
   .fb .msg { font-size:12.5px; }
   .fb .msg.bad { color:var(--no); }
@@ -168,7 +169,7 @@
   <div class="bar">
     <span class="count"><b id="n-shown">0</b> of <b id="n-total">0</b> upcoming</span>
     <select id="sort" aria-label="Sort">
-      <option value="best">Best match first</option>
+      <option value="best">By rank, then date</option>
       <option value="date">By date</option>
     </select>
     <select id="prio" aria-label="Priority">
@@ -265,10 +266,11 @@ function render(all){
     (!prio || (prio === "top" ? e.tabling_priority === "top" : e.tabling_priority !== "possible")) &&
     (!evd || (evd === "signup" ? e.tabling_evidence === "signup" : e.tabling_evidence !== "type")));
   if (byBest) SHOWN = SHOWN.slice().sort((a, b) =>
+    // within a section, date order wins (owner, 2026-12-07); fit only breaks same-day ties
     (PRIO_RANK[a.tabling_priority] ?? 3) - (PRIO_RANK[b.tabling_priority] ?? 3) ||
+    a.start.localeCompare(b.start) ||
     (b.tabling_fit || 0) - (a.tabling_fit || 0) ||
-    (EV_RANK[a.tabling_evidence] ?? 3) - (EV_RANK[b.tabling_evidence] ?? 3) ||
-    a.start.localeCompare(b.start));
+    (EV_RANK[a.tabling_evidence] ?? 3) - (EV_RANK[b.tabling_evidence] ?? 3));
   document.getElementById("n-shown").textContent = SHOWN.length;
 
   const list = document.getElementById("list");
@@ -394,7 +396,8 @@ function feedbackForm(card, verdict){
     <div class="q">${verdict === "good" ? "What makes it a good pick?" : "Why isn't it a good pick?"} <span style="font-weight:400;color:var(--muted)">Tick any that apply.</span></div>
     <div class="opts">${FB_REASONS[verdict].map(([k, l]) =>
       `<label><input type="checkbox" value="${k}"> ${escapeHtml(l)}</label>`).join("")}</div>
-    <textarea maxlength="800" placeholder="Anything we should know? (e.g. “They charge $200 a booth” or “Great crowd of families last year”)"></textarea>
+    <label class="whyq">${verdict === "good" ? "Why was it a good tabling pick?" : "Why wasn't it a good tabling pick?"} <span style="font-weight:400;color:var(--muted)">Optional, a sentence or two.</span></label>
+    <textarea maxlength="800" placeholder="${verdict === "good" ? "e.g. “Great crowd of families last year, and the booth fee is low.”" : "e.g. “They only take food vendors, and it charges $200 a booth.”"}"></textarea>
     <input type="text" class="who" maxlength="80" placeholder="Your name (optional)">
     <input type="text" class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="row"><button class="btn" type="submit">Send feedback</button><span class="msg"></span></div>`;
@@ -404,7 +407,7 @@ function feedbackForm(card, verdict){
     const msg = f.querySelector(".msg"), btn = f.querySelector("button");
     const reasons = [...f.querySelectorAll(".opts input:checked")].map(x => x.value);
     const note = f.querySelector("textarea").value.trim(), name = f.querySelector(".who").value.trim();
-    if (!reasons.length && !note) { msg.className = "msg bad"; msg.textContent = "Tick a reason or add a note."; return; }
+    if (!reasons.length && !note) { msg.className = "msg bad"; msg.textContent = "Tick a reason or say why."; return; }
     btn.disabled = true; msg.className = "msg"; msg.textContent = "Sending…";
     try {
       const res = await fetch("/api/tabling-feedback", { method: "POST", headers: { "Content-Type": "application/json" },

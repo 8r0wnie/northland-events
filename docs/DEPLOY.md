@@ -120,11 +120,11 @@ Since 2026-12-07 each event is ranked:
   evidence, and a "Score breakdown" with the points behind the fit score.
   The page's "How events are ranked" panel explains the whole scheme for the
   PBS North team (owner request 2026-12-07: the list is shared with the team).
-- The page sorts by best match or by date, and filters by priority, evidence,
+- The page sorts by best match (Top picks, Good, Possible; date order within each) or by date, and filters by priority, evidence,
   initiative and event type. The CSV export includes every one of those fields,
   plus the explanation.
 - **Team feedback (2026-12-07).** Every card has **👍 Good pick** / **👎 Not a
-  good pick**, with tick-box reasons, a note and an optional name.
+  good pick**, with tick-box reasons, an optional "why" sentence and an optional name.
   - It goes to `POST /api/tabling-feedback` and lands in KV (`tfb:open:<id>`),
     beside the community reports (§11). It's never committed to the repo.
   - The owner reads it on `/admin` → **Reports** → "PBS North tabling

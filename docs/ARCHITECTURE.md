@@ -453,7 +453,7 @@ added 2026-12-07 (owner request):
    up a tier.
 
 **Team feedback.** `tabling.html` has 👍 / 👎 on every card, with a short
-list of reasons and a note. It posts to `POST /api/tabling-feedback`, which
+list of reasons and an optional "why" sentence. It posts to `POST /api/tabling-feedback`, which
 checks the page's passphrase and stores the rating in KV `REPORTS` as
 `tfb:open:<id>`, with a snapshot of the rank the person saw. The owner reads
 it on `/admin` → Reports → "PBS North tabling feedback". Nothing is committed

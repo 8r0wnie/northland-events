@@ -705,7 +705,7 @@ function tfbCard(g) {
   const up = g.items.filter((r) => r.verdict === "good").length, down = g.items.length - up;
   const items = g.items.map((r) => `<div class="rep">
       <div><b>${r.verdict === "good" ? "👍 Good pick" : "👎 Not a good pick"}</b>${(r.reasons || []).map((k) => ` <span class="tag">${esc(TFB_REASON[k] || k)}</span>`).join("")}</div>
-      ${r.note ? `<div>“${esc(r.note)}”</div>` : ""}
+      ${r.note ? `<div><b>Why:</b> “${esc(r.note)}”</div>` : ""}
       <div class="who">${esc(r.name || "anonymous")} · ${esc(new Date(r.at).toLocaleString())}${r.read_at ? " · read" : ""}</div></div>`).join("");
   return `<div class="card ${marked ? "ignore" : ""}" data-ev="${esc(g.event)}">
     <div class="when">${esc(fmtWhen(s.start, s.all_day))}</div>
