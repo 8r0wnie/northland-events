@@ -224,7 +224,8 @@ Compare `published` with the trend in `site/data/scrape_stats_history.json`.
 A source that used to produce and now shows 0 is a regression to investigate.
 
 ```bash
-python quality.py                 # encoded text, CSS/HTML left, 12:00 AM times, 1-5 AM times, series bars, stacked copies
+python quality.py                 # encoded text, CSS/HTML left, 12:00 AM times, 1-5 AM times, AM/PM slips, series bars, stacked copies
+                                  # (time-vs-text is a hand-review list, not a bug count)
 python quality.py --show midnight # the events behind one count
 ```
 
@@ -282,6 +283,8 @@ The exception is a few `midnight` events that really start at 12 AM.
     - Arbiter and Bound store "time TBA" games as midnight.
     - Mercer's feed ends a talk a year late (a typo in the year).
     - A span borrowed from another source stacked Grandma's Marathon.
+    - Found later on 2026-12-07: AM/PM slips. Big Band Ball (AllEvents)
+      was listed at 5:30 AM, and its text says 5:30–9:00 PM.
 
     Fixed in `models.py` and `verify.py` (`docs/ARCHITECTURE.md`, "Time
     handling"). The `series-bar` scan still lists about 10 events that

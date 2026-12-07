@@ -287,6 +287,30 @@ _CLOCK = re.compile(r"(?<![\d:])(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*([ap])\.?\s*m\
 _CLOCK_CUE = re.compile(r"(?:show|starts?|begins?|performance|concert|game|puck drop|tip-?off)\W{0,4}$", re.I)
 
 
+# "5:30–9:00 PM", "4 - 4:30 PM", "11-1 pm": the first time borrows the second's
+# AM/PM (or the other one when it would come after the second: 11-1 PM is 11 AM)
+_CLOCK_RANGE = re.compile(
+    r"(?<![\d:])(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*(?:([ap])\.?\s*m\b\.?)?\s*(?:-|–|—|to|until|till)\s*"
+    r"(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*([ap])\.?\s*m\b\.?", re.I)
+
+
+def _t24(h: str, m: Optional[str], ap: str) -> time:
+    return time(int(h) % 12 + (12 if ap.lower() == "p" else 0), int(m or 0))
+
+
+def clock_times(text: str) -> set[time]:
+    """Every clock time the text names, AM/PM resolved."""
+    text = text or ""
+    out = {_t24(m[1], m[2], m[3]) for m in _CLOCK.finditer(text)}
+    for m in _CLOCK_RANGE.finditer(text):
+        if not m[3]:
+            first = (int(m[1]) % 12) * 60 + int(m[2] or 0)
+            second = (int(m[4]) % 12) * 60 + int(m[5] or 0)
+            ap = m[6] if first <= second else ("a" if m[6].lower() == "p" else "p")
+            out.add(_t24(m[1], m[2], ap))
+    return out
+
+
 def time_from_text(text: str) -> Optional[time]:
     """The event's start time named in its text, if that's unambiguous: the
     only distinct clock time, or the one right after "show"/"starts"/...
@@ -488,7 +512,29 @@ class Event:
         self._fix_year_typo()
         self._fix_midnight_placeholder()
         self._fix_small_hours_placeholder()
+        self._fix_ampm_against_text()
         return self
+
+    def _fix_ampm_against_text(self) -> None:
+        """A start time the event's own words contradict by exactly 12 hours is
+        an AM/PM slip (AllEvents: "Big Band Ball" listed 5:30 AM, its text says
+        "5:30–9:00 PM"; Wild State: Plant Bingo 6 AM, text "Game 1: 6–8 PM").
+        Only when the listed time appears nowhere in the text and the flipped
+        one does; never into the small hours."""
+        if self.all_day or not self.start or self.times:
+            return
+        named = clock_times(f"{self.title}\n{self.description}")
+        s = self.start.time()
+        if not named or s in named:
+            return
+        flip = time((s.hour + 12) % 24, s.minute)
+        if flip not in named or flip < PLACEHOLDER_HOURS:
+            return
+        self.start = datetime.combine(self.start.date(), flip)
+        e = self.end
+        if e and e.date() == self.start.date() and e <= self.start:
+            e_flip = time((e.hour + 12) % 24, e.minute)
+            self.end = datetime.combine(e.date(), e_flip) if e_flip in named and e_flip > flip else None
 
     def _fix_year_typo(self) -> None:
         """A one-session event whose end landed on the same date a year (or

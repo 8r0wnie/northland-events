@@ -572,7 +572,24 @@ Every `Event.start`/`end` is a **naive America/Chicago wall time**.
 - **End a year late** (`Event._fix_year_typo`). A timed event whose end is
   300+ days later on the same month and day is a typo in the year: Mercer's
   feed had a 1-hour talk ending Dec 18 2027. It ends the same day instead.
-- Tests for both and for `_trim_borrowed_spans`: `tests/test_collapse.py`.
+- **AM/PM slips** (`Event._fix_ampm_against_text`, last step of
+  `normalize`, since 2026-12-07). The time is checked against the event's
+  own title and description (`clock_times`). Ranges like "5:30–9:00 PM" give
+  the first time the second's AM/PM, or the other one when it would fall
+  after the second ("11-1 pm" is 11 AM).
+  - The start moves 12 hours only when three things hold: the listed time
+    appears nowhere in the text, the flipped time does, and the flipped time
+    is 5 AM or later.
+  - If that leaves the end before the start, the end flips too when the text
+    names it, and is dropped otherwise.
+  - Examples: AllEvents' Big Band Ball, 5:30 AM → 5:30 PM; Wild State's
+    Plant Bingo, 6 AM → 6 PM.
+  - On the 2026-12-07 data it changed exactly those 2 of 7,372 events.
+  - `quality.py` scans: `ampm` (should stay 0) and `time-vs-text`. The
+    second is a hand-review list of about 55 events whose text names one
+    other time. Most are doors vs show, closing times or JV vs varsity
+    starts, so they aren't changed automatically.
+- Tests for all of these and for `_trim_borrowed_spans`: `tests/test_collapse.py`.
 
 ## Fetching (`fetch.py`)
 

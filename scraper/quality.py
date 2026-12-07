@@ -14,7 +14,7 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime, time, timedelta
 from pathlib import Path
 
 EVENTS = Path(__file__).resolve().parent.parent / "site" / "data" / "events.json"
@@ -30,11 +30,33 @@ CHECKS = {
     "series-bar": ("timed event spanning 7+ days", lambda e, d: bool(
         e.get("end") and not e.get("all_day")
         and datetime.fromisoformat(e["end"]) - datetime.fromisoformat(e["start"]) > timedelta(days=6))),
+    # models._fix_ampm_against_text fixes these at scrape time, so this stays 0
+    "ampm": ("start time contradicted 12 h off by its own text (AM/PM slip)", lambda e, d: _ampm(e, d)),
+    # review list, not a bug count: doors vs show, closing times and JV vs
+    # varsity tip-offs differ legitimately; look for times that make no sense
+    "time-vs-text": ("start differs from the one time its text names (review by hand)", lambda e, d: _vs_text(e, d)),
     "no-title": ("empty or one-character title", lambda e, d: len((e.get("title") or "").strip()) < 2),
     "stacked": ("one source repeats a title on a day or over a span (collapse.py missed it)",
                 lambda e, d: id(e) in STACKED),
 }
 STACKED: set[int] = set()
+
+
+def _start_and_named(e: dict, d: str):
+    if e.get("all_day") or e.get("times"):
+        return None, set()
+    from models import clock_times
+    return time(int(e["start"][11:13]), int(e["start"][14:16])), clock_times(e.get("title", "") + "\n" + d)
+
+
+def _ampm(e: dict, d: str) -> bool:
+    s, named = _start_and_named(e, d)
+    return bool(s and named and s not in named and time((s.hour + 12) % 24, s.minute) in named)
+
+
+def _vs_text(e: dict, d: str) -> bool:
+    s, named = _start_and_named(e, d)
+    return bool(s and len(named) == 1 and s not in named)
 
 
 def find_stacked(events: list[dict]) -> set[int]:
@@ -75,6 +97,9 @@ def main() -> None:
     if args.show:
         for e in hits[args.show]:
             print(f"{e['source_id']:28} {e['start'][:16]}  {e['title'][:60]}")
+            if args.show in ("ampm", "time-vs-text"):
+                _, named = _start_and_named(e, e.get("description") or "")
+                print(f"{'':28} text names: {', '.join(t.strftime('%I:%M %p') for t in sorted(named))}")
         return
     print(f"{len(events)} published events")
     for key, (label, _) in CHECKS.items():

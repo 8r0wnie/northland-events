@@ -170,6 +170,31 @@ def test_end_a_year_late_is_a_typo():
     assert r.end == dt(2027, 3, 10, 17, 30)
 
 
+def test_am_pm_slip_fixed_from_the_events_own_text():
+    # AllEvents Ashland, 2026-12-07: listed 5:30 AM, text "5:30–9:00 PM"
+    b = ev("allevents-ashland", "Big Band Ball 2026", dt(2026, 12, 11, 5, 30), city="Ashland",
+           description="Join us for the AHS Big Band Ball on December 11th from 5:30–9:00 PM in the Commons!").normalize()
+    assert b.start == dt(2026, 12, 11, 17, 30), b
+    # Wild State Cider: listed 6 AM - 10 PM, text "Game 1: 6–8 PM Game 2: 8–10 PM"
+    p = ev("wild-state-cider", "Holiday Plant Bingo!", dt(2026, 12, 23, 6), dt(2026, 12, 23, 22),
+           description="We'll be hosting two games: Game 1: 6–8 PM Game 2: 8–10 PM").normalize()
+    assert p.start == dt(2026, 12, 23, 18) and p.end == dt(2026, 12, 23, 22), p
+    # a PM listing whose end slipped too: 7 AM - 9 AM, text "7-9 pm"
+    q = ev("x", "Trivia Night", dt(2027, 1, 5, 7), dt(2027, 1, 5, 9), description="Trivia 7-9 pm.").normalize()
+    assert q.start == dt(2027, 1, 5, 19) and q.end == dt(2027, 1, 5, 21), q
+    # correct times are left alone, including same-hour ranges ("4 - 4:30 PM", "10:15 - 10:45 am")
+    for start, text in ((dt(2026, 12, 13, 16), "See us Sundays from 4 - 4:30 PM in the Tap Room."),
+                        (dt(2026, 12, 8, 10, 15), "Tuesday mornings from 10:15 - 10:45 am."),
+                        (dt(2027, 1, 13, 15, 15), "Wellness Committee meeting, 3:15-3:45pm in the library."),
+                        (dt(2027, 2, 1, 11), "Lunch 11-1 pm"),
+                        (dt(2027, 2, 2, 19), "Doors 6 PM, show 7 PM; afterparty until 1 am")):
+        e = ev("x", "Something", start, description=text).normalize()
+        assert e.start == start, (text, e.start)
+    # text with no matching flipped time: unchanged
+    k = ev("x", "Ice Fishing Derby", dt(2027, 2, 6, 6), description="Registration at 5 PM the night before.").normalize()
+    assert k.start == dt(2027, 2, 6, 6), k
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
