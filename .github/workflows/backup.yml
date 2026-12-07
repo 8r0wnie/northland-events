@@ -1,0 +1,66 @@
+name: Weekly data backup
+
+# A dated snapshot of every piece of accumulated state, kept as a GitHub
+# Release asset (free, outside git history, survives a bad force-push or a
+# corrupted data commit). Restore: download the zip from the release and copy
+# the files back (docs/DEPLOY.md §12).
+#
+# Holds only what is already public in this repo. The community-report inbox
+# (Cloudflare KV) is NOT included: reporters' notes and emails never go in the
+# repo or its releases (Rule 12).
+
+on:
+  schedule:
+    - cron: "40 12 * * 0"     # Sundays ~06:40 Central, after the daily scrape
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build snapshot
+        run: |
+          DAY=$(date -u +%Y-%m-%d)
+          echo "DAY=$DAY" >> "$GITHUB_ENV"
+          FILES="site/data moderation sources/sources.yaml scraper/output"
+          zip -qr "northland-data-$DAY.zip" $FILES
+          # integrity check: every JSON file in the snapshot must parse
+          mkdir -p /tmp/check && unzip -q "northland-data-$DAY.zip" -d /tmp/check
+          find /tmp/check -name '*.json' -print0 | xargs -0 -n1 python3 -m json.tool > /dev/null
+          python3 - <<'EOF'
+          import json
+          h = json.load(open("/tmp/check/site/data/event_history.json"))
+          print("event_history series:", len(h.get("series", {})))
+          EOF
+          ls -l "northland-data-$DAY.zip"
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="backup-$DAY"
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" "northland-data-$DAY.zip" \
+            --title "Data backup $DAY" --latest=false \
+            --notes "Weekly snapshot of site/data, moderation, sources.yaml and scraper/output at $(git rev-parse --short HEAD). Restore steps: docs/DEPLOY.md §12."
+
+      - name: Keep the last 26 weekly backups (~6 months)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq '[.[] | select(.tagName | startswith("backup-"))] | sort_by(.createdAt) | reverse | .[26:] | .[].tagName' |
+          while read -r old; do
+            echo "removing $old"
+            gh release delete "$old" --yes --cleanup-tag
+          done

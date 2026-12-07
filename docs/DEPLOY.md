@@ -301,3 +301,32 @@ the headless browser (via a Playwright route) both use it.
   days. Check the CI log for `relay` lines.
 - **Local test:** `.dev.vars` with `RELAY_DEV=1`, run `wrangler dev`, then
   `RELAY_URL=http://127.0.0.1:8787/api/relay RELAY_TOKEN=<gh token> python main.py scrape --only <id>`.
+
+## 12. Backups — weekly, automatic (since 2026-12-07)
+
+Two layers, both free:
+
+1. **Git history.** Every daily data commit (`scrape.yml`) and every
+   `/admin` decision (Worker commits) is a version on GitHub. Any file can
+   be recovered with `git log -- <path>` and `git show <sha>:<path>`.
+2. **Weekly snapshot releases** (`.github/workflows/backup.yml`):
+   - Runs Sundays at about 06:40 Central, or any time from Actions →
+     "Weekly data backup" → Run workflow.
+   - Zips `site/data/`, `moderation/`, `sources/sources.yaml` and
+     `scraper/output/`.
+   - Checks that every JSON file in the zip parses.
+   - Publishes the zip as the release `backup-YYYY-MM-DD` and keeps the
+     last 26 (about 6 months).
+   - Releases sit outside git history, so a bad force-push or a corrupted
+     data commit can't take them out.
+
+**Restore:** download the zip from the release, unzip it at the repo root
+(it holds the same paths), review with `git diff`, then commit.
+`event_history.json` is the irreplaceable one (Rule 5). Everything else
+regenerates on the next scrape, apart from `moderation/*.csv` (owner
+decisions).
+
+**Not backed up:** the community-report inbox (Cloudflare KV
+`northland-reports`, §11). Reporters' notes and emails must never go in the
+repo or its public releases (Rule 12). Resolved reports already live on as
+`moderation/corrections.csv`.

@@ -28,22 +28,31 @@ CATEGORIES = [
 
 _WS = re.compile(r"\s+")
 
-# Keyword -> category. Checked in this order; first hit wins, so put the more
-# specific buckets before the catch-all "community". Multi-word phrases are
-# matched as substrings; single tokens are matched on word boundaries.
+# Keyword -> category evidence, scored by `category_scores` below (the list
+# order only breaks exact ties). Multi-word phrases and keys with spaces are
+# matched as substrings; single tokens on word boundaries; "re:" keys are
+# regexes.
 _CATEGORY_RULES: list[tuple[str, list[str]]] = [
     ("holiday", [
         "christmas", "halloween", "thanksgiving", "new year", "hanukkah", "easter",
         "4th of july", "fourth of july", "independence day", "valentine",
         "st. patrick", "st patrick", "tree lighting", "trunk or treat",
-        "pumpkin patch", "santa", "holiday market", "holiday concert", "menorah",
+        "pumpkin patch", "santa", "holiday market", "holiday", "menorah", "kwanzaa",
+        "nye", "new year's eve", "solstice", "winter lights", "christmas lights",
+        "light display", "lights display",
     ]),
     ("music", [
+        "music", "musician", "musicians", "band", "bands", "live band", "dj",
+        "piano", "pianist", "guitar", "guitarist", "fiddle", "drumming",
+        "drum circle", "choir", "choral", "caroling", "carolers", "sing-along",
+        "singalong", "polka", "duo", "trio", "quartet", "quintet", "ensemble",
+        "songs", "music bingo", "unplugged", "dueling pianos",
         "concert", "live music", "orchestra", "symphony", "chorale",
         "acoustic", "open mic", "openmic", "jam session", "karaoke", "vinyl",
         "hip hop", "hip-hop", " jazz", "blues band", "bluegrass", "folk music", "punk",
         "metal show", "tribute band", "singer-songwriter", "songwriter", "recital",
-        "porchfest", "music festival", "opera", "feat.", " & the ", "& friends",
+        "porchfest", "music festival", "opera", "feat.", "& friends", "residency",
+        "cover band", "cover show", "tribute", "live at the",
         "live at", "live in the lounge",
     ]),
     ("arts", [
@@ -53,7 +62,8 @@ _CATEGORY_RULES: list[tuple[str, list[str]]] = [
         "literary", "storytelling", "dance ", "ballet", "improv", "comedy",
         "stand-up", "standup", "painting", "pottery", "watercolor", "printmaking",
         "sculpture", "plein air", "craft fair", "quilt", "photography exhibit",
-        "art crawl", "art walk", "open studio",
+        "art crawl", "art walk", "open studio", "a play", "the play", "arts center", "drag show", "drag night", "drag brunch", "nutcracker", "christmas carol",
+        "re:\\bmusicals?\\b",
     ]),
     ("family", [
         "story time", "storytime", "story hour", "kids ", "kid's", "children",
@@ -72,11 +82,12 @@ _CATEGORY_RULES: list[tuple[str, list[str]]] = [
     ("sports-rec", [
         "5k", "10k", "half marathon", "marathon", "fun run", "color run", "glow run",
         " run", "run/walk", "walk/run", " ride", "bike ride", "tournament",
-        "hockey", "basketball", "soccer", " game", "baseball", "softball", "volleyball",
-        "golf scramble", "golf outing", "golf tournament", "disc golf", "pickleball",
+        "hockey", "basketball", "soccer",
+        "re:(?<!board )(?<!video )(?<!card )(?<!trivia )\\bgames?\\b(?!\\s+night)", "baseball", "softball", "volleyball",
+        "golf", "disc golf", "varsity", "re:\\bvs\\.?\\s", "pickleball",
         "ski ", "skiing", "snowshoe", "fat bike", "paddle", "kayak", "canoe", "hike",
         "fishing", "regatta", "yoga", "zumba", "bootcamp", "fitness", "workout",
-        "rec league", "climbing", "curling", "derby", "race ",
+        "rec league", "climbing", "curling", "bonspiel", "rodeo", "barrel racing", "derby", "race ",
     ]),
     ("education", [
         "workshop", "class", "seminar", "lecture", "training", "webinar",
@@ -93,37 +104,152 @@ _CATEGORY_RULES: list[tuple[str, list[str]]] = [
         "ribbon cutting", "town hall", "rummage", "garage sale", "flea market",
         "craft show", "vendor", "expo", "conference", "networking", "chamber",
         "volunteer", "clinic", "food shelf", "food drive", "auction", "raffle",
-        "commission", "council", "caucus",
+        "commission", "council", "caucus", "bingo", "trivia", "game night",
+        "board game", "card game",
     ]),
 ]
-_WORD_KEYS = {kw for _, kws in _CATEGORY_RULES for kw in kws if " " not in kw and not kw.endswith(" ") and not kw.startswith(" ")}
-_WORD_RE = {kw: re.compile(rf"\b{re.escape(kw)}\b", re.I) for kw in _WORD_KEYS}
+def _key_re(kw: str) -> re.Pattern:
+    if kw.startswith("re:"):
+        return re.compile(kw[3:], re.I)
+    if " " not in kw.strip() and not kw.startswith(" ") and not kw.endswith(" "):
+        return re.compile(rf"\b{re.escape(kw)}\b", re.I)    # single word: whole word
+    return re.compile(re.escape(kw), re.I)                  # phrase / spaced key: substring
 
 
-def _match(hay: str) -> Optional[str]:
-    for cat, keywords in _CATEGORY_RULES:
-        for kw in keywords:
-            if kw in _WORD_RE:
-                if _WORD_RE[kw].search(hay):
-                    return cat
-            elif kw in hay:
-                return cat
-    return None
+_CAT_KEYS: list[tuple[str, list[re.Pattern]]] = [
+    (cat, [_key_re(kw) for kw in kws]) for cat, kws in _CATEGORY_RULES]
+_PRIORITY = {cat: i for i, (cat, _) in enumerate(_CATEGORY_RULES)}
+
+# Scoring (smart context). Every category collects evidence instead of the
+# first keyword winning:
+#   - a keyword in the title is worth TITLE_W, in the description DESC_W
+#     (first DESC_CHARS, at most DESC_CAP per category), in the venue VENUE_W;
+#     a second title keyword of the same category adds only a quarter;
+#   - what an event IS beats its theme or a catch-all: "holiday" evidence
+#     counts x THEME_SCALE and "community" x CATCHALL_SCALE, so a Halloween
+#     band show is music and a Christmas market is holiday, not community;
+#   - in "Act @ Venue" / "Act at the Venue" titles the part after @ counts as
+#     venue, and a named act playing a bar/lounge/brewery/taproom is live
+#     music (owner corrections 2026-10-12: "Sidestreet Detour @ Silver Bay
+#     Lounge" was community);
+#   - music emoji in the title (🎵🎶🎸🎤🎹🥁🎻🎷🎺) are music evidence.
+TITLE_W, DESC_W, VENUE_W = 3.0, 1.0, 1.0
+DESC_CHARS, DESC_CAP = 600, 2.0
+THEME_SCALE, CATCHALL_SCALE = 0.75, 0.7
+_SCALE = {"holiday": THEME_SCALE, "community": CATCHALL_SCALE}
+_NOT_FROM_VENUE = {"education", "community", "holiday", "family"}
+_MUSIC_EMOJI = re.compile("[\U0001F3B5\U0001F3B6\U0001F3B8\U0001F3A4\U0001F3B9\U0001F941\U0001F3BB\U0001F3B7\U0001F3BA]")
+_AT_VENUE = re.compile(r"^(?P<act>.{2,80}?)\s+(?:@|at the|at|plays(?: at)?(?: the)?)\s+(?P<venue>[A-Z0-9'\"].{2,80})$")
+_BAR_VENUE = re.compile(
+    r"\b(?:lounge|bar|tavern|saloon|pub|brewing|brewery|brewpub|taproom|tap room|winery|"
+    r"distillery|cidery|supper club|roadhouse|grill|the riv|vfw|legion|club|inn|cafe|"
+    r"coffee|riv|music hall|amphitheat(?:er|re)|bandshell|ballroom)\b", re.I)
 
 
-def infer_category(title: str, description: str = "", fallback: str = "other") -> str:
-    """Guess a category bucket from an event's text; return `fallback` if nothing hits.
+def _hits(text: str) -> dict[str, int]:
+    out: dict[str, int] = {}
+    if not text:
+        return out
+    hay = f" {text} "
+    for cat, pats in _CAT_KEYS:
+        n = sum(1 for p in pats if p.search(hay))
+        if n:
+            out[cat] = n
+    return out
 
-    The title is checked first (high confidence); the description is only
-    consulted when the title gives nothing.
-    """
-    hit = _match(f" {(title or '').lower()} ")
-    if hit:
-        return hit
-    hit = _match(f" {(description or '').lower()[:400]} ")
-    if hit:
-        return hit
-    return fallback if fallback in CATEGORIES else "other"
+
+def category_scores(title: str, description: str = "", venue: str = "") -> dict[str, dict]:
+    """category -> {"title": title score, "score": total}, both after scaling."""
+    title = title or ""
+    head, at_venue = title, ""
+    m = _AT_VENUE.match(title.strip())
+    if m:
+        head, at_venue = m.group("act"), m.group("venue")
+    # more keywords of one category add a little, not a full keyword each
+    raw_t = {c: TITLE_W * (1 + 0.25 * (n - 1)) for c, n in _hits(head).items()}
+    raw = dict(raw_t)
+    for c, n in _hits(description[:DESC_CHARS] if description else "").items():
+        raw[c] = raw.get(c, 0.0) + min(n * DESC_W, DESC_CAP)
+    for c, n in _hits(f"{at_venue} {venue or ''}".strip()).items():
+        if c not in _NOT_FROM_VENUE:          # "Golf Course", "Community Center"
+            raw[c] = raw.get(c, 0.0) + VENUE_W
+    music_t = 0.0
+    if _MUSIC_EMOJI.search(title):
+        music_t += TITLE_W
+    if m and not _hits(head) and _BAR_VENUE.search(at_venue):
+        music_t += TITLE_W                      # a named act at a bar = live music
+    if music_t:
+        raw_t["music"] = raw_t.get("music", 0.0) + music_t
+        raw["music"] = raw.get("music", 0.0) + music_t
+    return {c: {"title": raw_t.get(c, 0.0) * _SCALE.get(c, 1.0), "score": s * _SCALE.get(c, 1.0)}
+            for c, s in raw.items()}
+
+
+def _best(scores: dict[str, dict]) -> Optional[str]:
+    if not scores:
+        return None
+    return max(scores, key=lambda c: (scores[c]["score"], scores[c]["title"], -_PRIORITY.get(c, 99)))
+
+
+def infer_category(title: str, description: str = "", fallback: str = "other", venue: str = "") -> str:
+    """The best-supported category for an event's text, or `fallback` when
+    nothing in the title, description or venue points anywhere."""
+    return _best(category_scores(title, description, venue)) or (
+        fallback if fallback in CATEGORIES else "other")
+
+
+def refine_category(current: str, title: str, description: str = "", venue: str = "") -> str:
+    """Check a category an adapter (or a site's own tags) assigned against the
+    event's text, for every source:
+      - "other" is replaced by any evidence; "community" / "holiday" by title
+        evidence or a description that says it more than once (a holiday
+        tag is kept unless something more specific than community wins);
+      - any other category is kept unless the title has no word for it while
+        it clearly names another (a brewery listing everything as food-drink:
+        "Monday Music @ Voyageur Brewing" -> music)."""
+    scores = category_scores(title, description, venue)
+    best = _best(scores)
+    if not best:
+        return current
+    if current == "other":
+        return best
+    # a site's holiday / community tag gives way to the title, or to a
+    # description that says it more than once - not to one stray word
+    sure = scores[best]["title"] > 0 or scores[best]["score"] >= DESC_CAP
+    if current == "community":
+        return best if sure else current
+    if current == "holiday":
+        return best if sure and best not in ("community", "other") else current
+    if best != current and scores.get(current, {}).get("title", 0.0) == 0.0 \
+            and scores[best]["title"] >= TITLE_W * _SCALE.get(best, 1.0) \
+            and best not in ("community", "holiday"):
+        return best
+    return current
+
+
+# ── court cases (owner decision 2026-12-07: never on the calendar) ──────────
+# County calendars list hearings and foreclosure sales ("Rocket Mortgage, LLC
+# vs. Harkins, Kim AKA ..."). They name private people and aren't community
+# events. A title is a case when it pairs "v." / "vs" with a legal party
+# marker (LLC, Inc., N.A., AKA, et al, Estate of, State of <state>...), or
+# names a court proceeding. Sponsor names are not party markers, so
+# "Bulldogs vs Gophers" and "Credit Union Night: A vs B" stay.
+_LEGAL_PARTY = (r"(?:\bL\.?L\.?C\b|\bL\.?L\.?P\b|\bInc\b\.?|\bN\.\s?A\b\.?|\bF\.?S\.?B\b|\bAKA\b|\ba/k/a\b"
+                r"|\bet\s+al\b|\bEstate\s+of\b|\bTrustee\b|\bState\s+of\s+(?:Wisconsin|Minnesota|Michigan)\b"
+                r"|\bCounty\s+of\s+\w+)")
+_VERSUS = r"\bvs?\.?\s"
+_COURT_CASE = re.compile(
+    rf"{_LEGAL_PARTY}[^|]{{0,80}}{_VERSUS}|{_VERSUS}[^|]{{0,80}}{_LEGAL_PARTY}"
+    r"|\b(?:foreclosure(?:\s+(?:sale|hearing|auction))?|sheriff'?s\s+sale|circuit\s+court|district\s+court"
+    r"|small\s+claims|arraignment|sentencing|(?<!mock\s)(?:jury|court)\s+trial|probate\s+(?:hearing|court)"
+    r"|eviction\s+hearing|motion\s+hearing|pre-?trial\s+(?:hearing|conference)|court\s+hearing"
+    r"|injunction\s+hearing)\b",
+    re.I)
+
+
+def is_court_case(title: str) -> bool:
+    """A court case or proceeding listed on a public calendar."""
+    return bool(_COURT_CASE.search(title or ""))
 
 
 # ── description cleanup ───────────────────────────────────────────────────────
@@ -344,10 +470,9 @@ class Event:
         self.price = clean_text(self.price)
         if self.category not in CATEGORIES:
             self.category = "other"
-        # Adapters that can't determine a real category leave "other" or a coarse
-        # "community" default — refine those from the event text.
-        if self.category in ("other", "community"):
-            self.category = infer_category(self.title, self.description, fallback=self.category)
+        # Check every adapter's category against the event's own words
+        # (weak defaults are replaced, strong ones only on clear title evidence).
+        self.category = refine_category(self.category, self.title, self.description, self.venue)
         if self.end and self.end < self.start:
             self.end = None
         if self.looks_like_series_span():

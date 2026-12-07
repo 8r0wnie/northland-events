@@ -184,8 +184,25 @@ converted from UTC to America/Chicago.
 ### `allevents` — allevents.in aggregator (Facebook events)
 `GET allevents.in/<city>/all?page=N`, JSON-LD, plain httpx. Eight DMA city
 sources, all `category: social`, so they are low-trust and go through review.
-**Limitation:** no time of day, so all events are all-day. Infer-category
-fallback is `community`. Background on why Facebook isn't scraped directly is
+Each listing page carries two copies of its events, joined on the event
+id (since 2026-12-07):
+- **JSON-LD:** name, url, venue, image. It has a date but no time, and
+  mostly no description.
+- **The page's own embedded objects** (`{"event_id": ...}`), one per event:
+  - `start_time_display`, e.g. "Fri Dec 11 2026 at 08:00 pm"; there is no
+    "at ..." when the organiser gave no time, and those events stay all-day.
+  - `end_time_display`.
+  - `short_description`, the organiser's text cut at 255 characters. A cut
+    copy ends at a sentence or word break with "…".
+  - AllEvents' `categories`, which serve only as the fallback when the
+    event's own words give the scorer nothing.
+
+So every event gets its time and description from the listing pages
+alone, with no per-event page fetches and no cap, and each day's pull is
+complete. Don't use the numeric `start_time`: it is local wall time
+labelled as UTC (8 PM Central reads 20:00Z), so it would shift every time.
+A display time is used only when it falls on the listing's day. Tests:
+`tests/test_categories.py`. Background on why Facebook isn't scraped directly is
 in the project memory and summed up in `docs/SOURCES.md`.
 
 ### `sidearm` — college athletics

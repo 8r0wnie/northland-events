@@ -28,7 +28,7 @@ except (AttributeError, ValueError):
 import fetch
 from registry import load_sources, Source
 from adapters import GENERIC, BY_PLATFORM
-from models import Event, truncate_desc
+from models import Event, truncate_desc, is_court_case
 from verify import group_events, classify, review_reason, load_decisions
 from collapse import collapse_repeats
 from tabling import classify_tabling
@@ -164,6 +164,10 @@ def cmd_scrape(args) -> None:
                 detail += f"  [school filter dropped {dropped}]"
         events = trim_frequent(events, now)
         events = [e for e in events if not NOT_PUBLIC.search(e.title)]
+        courts = sum(1 for e in events if is_court_case(e.title))
+        if courts:   # owner decision 2026-12-07: court cases never publish
+            events = [e for e in events if not is_court_case(e.title)]
+            detail += f"  [{courts} court case{'s' if courts > 1 else ''} dropped]"
 
         if events:
             cache[s.id] = {"when": now.isoformat(timespec="seconds"),
@@ -178,7 +182,7 @@ def cmd_scrape(args) -> None:
                 # placeholders, encoded text), and carried events must get it too
                 revived = [e.normalize() for e in revived if e]
                 events = [e for e in revived if now - timedelta(days=1) <= e.start <= horizon
-                          and not NOT_PUBLIC.search(e.title)]
+                          and not NOT_PUBLIC.search(e.title) and not is_court_case(e.title)]
                 for e in events:
                     e.source_id = s.id
                 if events:

@@ -19,7 +19,7 @@ Repo: https://github.com/8r0wnie/northland-events (public)
 | `docs/ARCHITECTURE.md` | pipeline, every data file (writer, reader, committed?), event schema, verification, recurrence, tabling, site pages |
 | `docs/ADAPTERS.md` | every adapter: endpoint, parsing details, gotchas, how to add one |
 | `docs/SOURCES.md` | `sources.yaml` fields + statuses, triage workflow, revisit list, CI-flaky sources |
-| `docs/DEPLOY.md` | GitHub Actions, Cloudflare Workers, Google Site, private pages + passphrases |
+| `docs/DEPLOY.md` | GitHub Actions, Cloudflare Workers, Google Site, private pages + passphrases, backups (§12) |
 | `moderation/README.md` | owner decision files (review, annual, corrections, category rules), written by `/admin` |
 | `worker/index.js` | the admin API (Cloudflare Worker) — its header comment is the endpoint reference |
 | `docs/sources-appendix.md` | the original seed list, as received (frozen — don't edit) |
@@ -121,6 +121,14 @@ findings go in that entry's `notes:` field, not in docs.
       adapter *fetches* Bound through the plain shared Chromium. That is the
       one place the browser is used for fetching, not just discovery.
 
+14. **No court cases, owner decision 2026-12-07.** Hearings, trials,
+    foreclosure and sheriff's sales never publish, from any source: they name
+    private people and aren't community events. `models.is_court_case` drops
+    them in `main.py`, before the cache, the archive and the review queue.
+    It matches "v." / "vs" paired with a legal party marker (LLC, Inc., N.A.,
+    AKA, et al, Estate of, State of <state>) or a named court proceeding, so
+    games ("Esko vs Proctor") stay.
+
 ## Working on the scraper
 
 ```bash
@@ -137,7 +145,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -278,7 +286,9 @@ The exception is a few `midnight` events that really start at 12 AM.
 - **CI push race, fixed 2026-12-05:** two scrape runs finishing close together
   used to rebase with `-X ours` and mix their `events.json` line by line. The
   retry now re-applies the run's files whole (`docs/DEPLOY.md` §2).
-- `allevents` listings have a date but no time, so those events are all-day.
+- `allevents`: times and descriptions come from each listing page's embedded
+  event data (since 2026-12-07). Events the organiser gave no time stay all-day,
+  and descriptions are AllEvents' 255-character summary.
 - **Schools (2026-12-06):** 107 entries in `sources.yaml` (`category:
   school`): 99 active (54 iCal / Google feeds, 43 Bound athletics,
   Watersmeet's PHP calendar, Birch Grove's Events Calendar), 5 `no-calendar` (Wrenshall,
@@ -295,6 +305,8 @@ The exception is a few `midnight` events that really start at 12 AM.
   was removed on 2026-10-12.
 - Community reports live in the KV namespace `northland-reports`, bound as
   `REPORTS` in `wrangler.toml` since 2026-10-12 (`docs/DEPLOY.md` §11).
+- **Backups:** git history plus a weekly snapshot release (`backup.yml`, last 26
+  kept). Restore steps and what isn't backed up: `docs/DEPLOY.md` §12.
 - The admin backend uses two Cloudflare secrets, `GITHUB_TOKEN` (a
   fine-grained PAT, "northland-events-admin") and `ADMIN_PASSWORD`, both set
   2026-10-12 (`docs/DEPLOY.md` §9). **The PAT expires 2027-10-01.** Renew it

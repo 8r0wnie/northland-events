@@ -11,12 +11,13 @@ sources/sources.yaml (status: active)
   └─ per source: adapters (pinned `platform:` chain "a,b" or the generic chain)
        ├─ keep events in [now − 1 day, now + 200 days]       HORIZON_DAYS
        ├─ category: school → schools.filter_school (internal days, practices, away games out)
+       ├─ models.is_court_case → court cases dropped, every source (Rule 14)
        ├─ trim_frequent: a title listed 20+ times → next 60 days only
        ├─ NOT_PUBLIC: drop closures, staff-only entries ("NWLS Closed") and placeholders ("DO NOT USE (internal only)")
        ├─ non-empty → store in source_cache.json
        └─ empty     → reuse cached events if ≤ 6 days old     CACHE_MAX_AGE_DAYS
                       (≤ 10 days for `refresh: local`)        LOCAL_CACHE_MAX_AGE_DAYS
-  └─ Event.normalize()          models.py   clean text, infer category
+  └─ Event.normalize()          models.py   clean text, refine category (all sources)
   └─ collapse_repeats           collapse.py one source's repeated listings → one entry
   └─ group_events + classify    verify.py   fuzzy dedup, tier rules, decisions.csv
   └─ source history + promote   main.py     potential -> source after 5/7 producing runs
@@ -218,11 +219,37 @@ from 71 to 16. The remaining 16 are real "sponsored by …" sentences.
 
 ## Categorization (`models.py`)
 
-Adapters set a category when the platform gives one (Tribe's are mapped and
-left alone). Events left `other`, or at the coarse gov default `community`,
-go through `infer_category(title, desc, fallback)`: keyword table
-`_CATEGORY_RULES`, title checked before description. Add keywords there, not
-in adapters.
+Adapters set a category when the platform gives one; `Event.normalize`
+then checks it against the event's own words for **every** source with
+`refine_category` (since 2026-12-07). Add keywords to `_CATEGORY_RULES`, not
+to adapters.
+
+- **Scoring, not first hit** (`category_scores`):
+  - Every category collects evidence. A keyword in the title is worth 3
+    (+0.75 for each further title keyword of that category). In the
+    description, the first 600 characters count, 1 per keyword, capped at
+    2. In the venue it's worth 1, but never for education, community,
+    holiday or family ("Golf Course", "Community Center").
+  - What an event *is* beats its theme or the catch-all: holiday evidence
+    counts ×0.75 and community ×0.7. So a Halloween band show is music, a
+    Christmas market is holiday, and a Santa 5K is sports-rec.
+  - In "Act @ Venue" / "Act at the Venue" / "Act plays The Venue" titles, the
+    part after @ counts as the venue. A named act (no category word) at a
+    bar, lounge, brewery, taproom or club is live music (owner corrections
+    2026-10-12).
+  - Music emoji in a title count as music.
+  - "musical" is theater (arts). Bingo, trivia and game night are
+    community. Ties fall to list order.
+- **When a category is replaced** (`refine_category`):
+  - `other` gives way to any evidence.
+  - `community` and `holiday` give way to title evidence or a description
+    that says it more than once. Holiday only gives way to something more
+    specific than community.
+  - Any other site category is kept unless the title has no word for it
+    and clearly names another (a brewery tagging everything food-drink:
+    "Monday Music @ Voyageur Brewing" → music).
+- Owner-learned rules (`feedback.py`) still apply after this.
+- Cases: `tests/test_categories.py`.
 
 ## Verification & review queue (`verify.py`)
 
