@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:57:32Z",
+ "generated": "2026-12-07T22:10:10Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -82,7 +82,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "CVB. Custom WP theme since ~2026-12-02 (Tribe REST now 404s): visitduluth adapter reads /wp-json/visit/v1/events (cards) + /wp-json/visit/v1/calendar (series dates) + detail JSON-LD. ~145 events, ~165 requests a run.",
-   "last_events": 254,
+   "last_events": 263,
    "last_queued": 0,
    "runs": [
     {
@@ -123,7 +123,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 254,
+     "events": 263,
      "queued": 0,
      "carried": false
     }
@@ -592,7 +592,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: Adams Publishing evvnt community calendar - organizer-submitted listings (~500, mostly Duluth + Iron Range). Aggregator/low-trust: unmatched events go to review. Hibbing Daily Tribune (7092) shares the same pool, so not added.",
-   "last_events": 338,
+   "last_events": 339,
    "last_queued": 0,
    "runs": [
     {
@@ -633,7 +633,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 338,
+     "events": 339,
      "queued": 0,
      "carried": false
     }
@@ -654,8 +654,8 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: evvnt calendar for APG's northern-Wisconsin papers (Hayward, Hurley, Mercer, Ironwood area). Aggregator/low-trust.",
-   "last_events": 17,
-   "last_queued": 0,
+   "last_events": 19,
+   "last_queued": 1,
    "runs": [
     {
      "date": "2026-12-01",
@@ -695,8 +695,8 @@
     },
     {
      "date": "2026-12-07",
-     "events": 17,
-     "queued": 0,
+     "events": 19,
+     "queued": 1,
      "carried": false
     }
    ]
@@ -778,8 +778,8 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-05 (owner OK): weekly prose list of viewer-submitted events, 'Weekday, Month D - Title. Details', ranges as 'Friday, December 4 - Saturday, December 5 - Title'. ~20 events/week. Text-read, so reviewed unless a second site agrees.",
-   "last_events": 8,
-   "last_queued": 0,
+   "last_events": 9,
+   "last_queued": 1,
    "runs": [
     {
      "date": "2026-12-06",
@@ -789,8 +789,8 @@
     },
     {
      "date": "2026-12-07",
-     "events": 8,
-     "queued": 0,
+     "events": 9,
+     "queued": 1,
      "carried": false
     }
    ]
@@ -1720,7 +1720,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 131,
+   "last_events": 122,
    "last_queued": 0,
    "runs": [
     {
@@ -1761,7 +1761,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 131,
+     "events": 122,
      "queued": 0,
      "carried": false
     }
@@ -1844,7 +1844,7 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Triaged 2026-10-11: WP Simple Calendar (Google-backed) on /calendar-of-events/. 2026-10-12: CI gets HTTP 401, locally 123 events; relay candidate (needs owner OK).",
-   "last_events": 96,
+   "last_events": 97,
    "last_queued": 0,
    "runs": [
     {
@@ -1885,7 +1885,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 96,
+     "events": 97,
      "queued": 0,
      "carried": false
     }
@@ -2259,7 +2259,7 @@
      "date": "2026-12-07",
      "events": 8,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -2774,7 +2774,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Joomla DPCalendar (10 Google-backed calendars).",
-   "last_events": 495,
+   "last_events": 497,
    "last_queued": 0,
    "runs": [
     {
@@ -2815,7 +2815,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 495,
+     "events": 497,
      "queued": 0,
      "carried": false
     }
@@ -4033,7 +4033,7 @@
      "date": "2026-12-07",
      "events": 65,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -4877,7 +4877,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 84,
+   "last_events": 83,
    "last_queued": 0,
    "runs": [
     {
@@ -4918,7 +4918,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 84,
+     "events": 83,
      "queued": 0,
      "carried": false
     }
@@ -5764,7 +5764,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 234,
+   "last_events": 238,
    "last_queued": 0,
    "runs": [
     {
@@ -5805,7 +5805,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 234,
+     "events": 238,
      "queued": 0,
      "carried": false
     }
@@ -5826,7 +5826,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 157,
+   "last_events": 159,
    "last_queued": 0,
    "runs": [
     {
@@ -5867,7 +5867,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 157,
+     "events": 159,
      "queued": 0,
      "carried": false
     }
@@ -5950,7 +5950,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 18,
+   "last_events": 17,
    "last_queued": 0,
    "runs": [
     {
@@ -5991,7 +5991,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 18,
+     "events": 17,
      "queued": 0,
      "carried": false
     }
@@ -6322,7 +6322,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 68,
+   "last_events": 69,
    "last_queued": 0,
    "runs": [
     {
@@ -6363,7 +6363,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 68,
+     "events": 69,
      "queued": 0,
      "carried": false
     }
@@ -7481,7 +7481,7 @@
      "date": "2026-12-07",
      "events": 7,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -9512,7 +9512,7 @@
      "date": "2026-12-07",
      "events": 8,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -10558,12 +10558,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/mesabieast. District events calendar: none usable found (2026-12-06).",
-   "last_events": 34,
+   "last_events": 35,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 34,
+     "events": 35,
      "queued": 0,
      "carried": false
     }
@@ -10610,12 +10610,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: the Calendars page links webcal://www.esko.k12.mn.us/api/v1/feed (district calendar, ~925 entries). Athletics: Bound (pending).",
-   "last_events": 34,
+   "last_events": 22,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 34,
+     "events": 22,
      "queued": 0,
      "carried": false
     }
@@ -11263,12 +11263,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 596) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 17,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 17,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -11965,12 +11965,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/drummond. The district calendar (drummond-schools-wi) has no games.",
-   "last_events": 23,
+   "last_events": 24,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 23,
+     "events": 24,
      "queued": 0,
      "carried": false
     }
@@ -12017,12 +12017,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/greenway. The district calendar (greenway-isd316) has no games.",
-   "last_events": 31,
+   "last_events": 34,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 31,
+     "events": 34,
      "queued": 0,
      "carried": false
     }
@@ -12615,12 +12615,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/southridge.",
-   "last_events": 37,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 37,
+     "events": 36,
      "queued": 0,
      "carried": false
     }

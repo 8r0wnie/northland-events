@@ -166,7 +166,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 254,
+   "events": 263,
    "queued": 0,
    "carried": false
   }
@@ -768,7 +768,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 338,
+   "events": 339,
    "queued": 0,
    "carried": false
   }
@@ -854,8 +854,8 @@
   },
   {
    "date": "2026-12-07",
-   "events": 17,
-   "queued": 0,
+   "events": 19,
+   "queued": 1,
    "carried": false
   }
  ],
@@ -2058,7 +2058,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 131,
+   "events": 122,
    "queued": 0,
    "carried": false
   }
@@ -2230,7 +2230,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 96,
+   "events": 97,
    "queued": 0,
    "carried": false
   }
@@ -2748,7 +2748,7 @@
    "date": "2026-12-07",
    "events": 8,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "virginia-mn": [
@@ -3520,7 +3520,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 495,
+   "events": 497,
    "queued": 0,
    "carried": false
   }
@@ -5156,7 +5156,7 @@
    "date": "2026-12-07",
    "events": 65,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "itasca-county-mn": [
@@ -6358,7 +6358,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 84,
+   "events": 83,
    "queued": 0,
    "carried": false
   }
@@ -7562,7 +7562,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 234,
+   "events": 238,
    "queued": 0,
    "carried": false
   }
@@ -7648,7 +7648,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 157,
+   "events": 159,
    "queued": 0,
    "carried": false
   }
@@ -7820,7 +7820,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 18,
+   "events": 17,
    "queued": 0,
    "carried": false
   }
@@ -8336,7 +8336,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 68,
+   "events": 69,
    "queued": 0,
    "carried": false
   }
@@ -9886,7 +9886,7 @@
    "date": "2026-12-07",
    "events": 7,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "mn-discovery-center": [
@@ -12466,7 +12466,7 @@
    "date": "2026-12-07",
    "events": 8,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "north-house-folk-school": [
@@ -12994,8 +12994,8 @@
   },
   {
    "date": "2026-12-07",
-   "events": 8,
-   "queued": 0,
+   "events": 9,
+   "queued": 1,
    "carried": false
   }
  ],
@@ -13222,7 +13222,7 @@
  "mesabi-east-isd2711": [
   {
    "date": "2026-12-07",
-   "events": 34,
+   "events": 35,
    "queued": 0,
    "carried": false
   }
@@ -13238,7 +13238,7 @@
  "esko-isd99": [
   {
    "date": "2026-12-07",
-   "events": 34,
+   "events": 22,
    "queued": 0,
    "carried": false
   }
@@ -13398,7 +13398,7 @@
  "nashwauk-keewatin-isd319": [
   {
    "date": "2026-12-07",
-   "events": 17,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -13614,7 +13614,7 @@
  "drummond-schools-wi-athletics": [
   {
    "date": "2026-12-07",
-   "events": 23,
+   "events": 24,
    "queued": 0,
    "carried": false
   }
@@ -13630,7 +13630,7 @@
  "greenway-isd316-athletics": [
   {
    "date": "2026-12-07",
-   "events": 31,
+   "events": 34,
    "queued": 0,
    "carried": false
   }
@@ -13814,7 +13814,7 @@
  "stlouis-county-southridge-athletics": [
   {
    "date": "2026-12-07",
-   "events": 37,
+   "events": 36,
    "queued": 0,
    "carried": false
   }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:57:32",
+  "generated": "2026-12-07T22:10:11",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -602,29 +602,6 @@
       "last_url": "https://felivelife.org/event/kentucky-derby-watch-party-2/",
       "predicted_next": "2027-05-01",
       "predicted_rule": "1st Saturday of May",
-      "evidence": [
-        "backfill-tribe"
-      ],
-      "owner_decision": ""
-    },
-    {
-      "key": "duluth homegrown music festival|duluth",
-      "title": "Duluth Homegrown Music Festival",
-      "venue": "Sacred Heart Music Center",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "music",
-      "years_seen": [
-        "2025",
-        "2026"
-      ],
-      "occurrence_count": 2,
-      "claimed_annual_number": null,
-      "signal_reasons": [],
-      "last_date": "2026-05-01",
-      "last_url": "https://sacredheartmusic.org/event/duluth-homegrown-music-festival-7/",
-      "predicted_next": "2027-05-07",
-      "predicted_rule": "1st Friday of May",
       "evidence": [
         "backfill-tribe"
       ],
@@ -2610,6 +2587,31 @@
       "last_url": "https://allevents.in/ironwood/gogebic-community-college-ironwood-xc-championship/200029933205808",
       "predicted_next": "2028-03-18",
       "predicted_rule": "3rd Saturday of March",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "duluth homegrown music festival|duluth",
+      "title": "Duluth Homegrown Music Festival",
+      "venue": "Sacred Heart Music Center",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "music",
+      "years_seen": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 3,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-05-02",
+      "last_url": "https://visitduluth.com/event/duluth-homegrown-music-festival/",
+      "predicted_next": "2028-05-07",
+      "predicted_rule": "1st Sunday of May",
       "evidence": [
         "backfill-tribe",
         "scrape"
