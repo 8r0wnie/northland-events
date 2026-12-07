@@ -322,8 +322,9 @@ The exception is a few `midnight` events that really start at 12 AM.
   report (`scraper/views.py`). `events.json` is still the full record and the
   fallback. Every page and the Worker drop back to it when a view is missing.
 - **Calendar redesign (2026-12-07):** the public page is a date-grouped list
-  (default) plus FullCalendar Week/Month; seasonal highlight from
-  `site/featured.json`. Rollback: tag `pre-redesign` (`docs/DEPLOY.md` §3).
+  (default) plus FullCalendar day-grid Week/Month showing every event; a
+  sticky search/filter bar; a Regional highlights slideshow picked by
+  `views.pick_highlights` (owner pins/hides in `site/featured.json`). Rollback: tag `pre-redesign` (`docs/DEPLOY.md` §3).
   Rollback steps and the `pre-data-split` tag: `docs/DEPLOY.md` §3. If you add
   a field the calendar grid needs, add it to `views.PUBLIC_FIELDS`.
 - `tabling.html` and `recurring.html` use a client-side passphrase gate:

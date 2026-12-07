@@ -52,6 +52,36 @@ def test_views_round_trip():
         assert json.loads((d / "ev" / "ae.json").read_text(encoding="utf-8"))["events"] == []
 
 
+def test_highlights_are_neutral_and_overridable():
+    from datetime import date
+    from views import pick_highlights
+    today = date(2026, 12, 7)
+    ev = lambda fp, title, start, **kw: _event(fp, title, start=start, **kw)
+    events = [
+        ev("a1", "Bentleyville Tour of Lights", "2026-12-07T17:00:00", source_count=3, source_id="vd"),
+        ev("a2", "Bentleyville Tour of Lights", "2026-12-08T17:00:00", source_count=3, source_id="pdd"),  # nightly copy
+        ev("b1", "A Christmas Story", "2026-12-10T18:30:00", source_count=4, source_id="norshor", category="arts"),
+        ev("c1", "City Council Meeting", "2026-12-08T18:00:00", source_count=4, source_id="city"),
+        ev("d1", "No Picture Night", "2026-12-09T19:00:00", source_count=4, source_id="np", image=""),
+        ev("e1", "Plain-http Picture", "2026-12-09T19:00:00", source_id="hp", image="http://x.org/i.jpg"),
+        ev("f1", "Too Far Ahead", "2027-01-30T19:00:00", source_count=4, source_id="far"),
+        ev("g1", "Second Vd Event", "2026-12-09T19:00:00", source_id="vd", area="Hayward"),      # one per source
+        ev("h1", "Text-read", "2026-12-09T19:00:00", source_id="posts", inferred=True),
+        ev("i1", "Ongoing Exhibit", "2026-11-01T00:00:00", end="2027-01-10T23:59:59", all_day=True,
+           source_id="museum", area="Duluth", category="arts"),
+    ]
+    got = [h["fingerprint"] for h in pick_highlights(events, {}, today)]
+    assert got[:2] == ["b1", "a1"] and "i1" in got, got
+    for fp in ("a2", "c1", "d1", "e1", "f1", "g1", "h1"):
+        assert fp not in got, (fp, got)
+    assert all(h["image"].startswith("https://") for h in pick_highlights(events, {}, today))
+    # the owner pins (even with its own image) and hides
+    got = pick_highlights(events, {"pin": [{"fingerprint": "f1x"}, {"fingerprint": "d1", "image": "img/d.jpg"}],
+                                   "hide": ["b1"], "hide_titles": ["bentleyville"]}, today)
+    assert got[0] == {"fingerprint": "d1", "image": "img/d.jpg", "pinned": True}, got
+    assert not {"b1", "a1", "a2"} & {h["fingerprint"] for h in got}, got
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

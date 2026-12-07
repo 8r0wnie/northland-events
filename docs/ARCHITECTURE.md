@@ -113,7 +113,7 @@ before collapsing, so the trend stays comparable. Tests:
 |------|-----------|---------|-----------------|-------|
 | `sources/sources.yaml` | hand, `srcedit.py`, `triage --write` (both line-level, keep comments) | scraper | no (hand commits) | source of truth for sources |
 | `site/data/events.json` | `scrape` | fallback for `index.html`, `tabling.html` and the Worker; `quality.py`, `recurrence` | yes | the full record: rolling window, overwritten each run |
-| `site/data/events_public.json` | `scrape` (`views.py`) | `index.html` | yes | compact calendar view: title, times, place (venue, city, state), area, category, source names (no description, link or tabling fields) |
+| `site/data/events_public.json` | `scrape` (`views.py`) | `index.html` | yes | compact calendar view: title, times, place (venue, city, state), area, category, source names (no description, link or tabling fields); `highlights`: the slideshow's picks (fingerprint + image) |
 | `site/data/ev/<xx>.json` | `scrape` (`views.py`) | `index.html` (on click), Worker (`findEvent`) | yes | 256 shards of full event records, keyed by the fingerprint's first 2 hex characters; all 256 rewritten each run |
 | `site/data/tabling.json` | `scrape` (`views.py`) | `tabling.html` | yes | full records of the tabling candidates only |
 | `site/data/review_queue.json` | `scrape` | `review.html` | yes | pending low-trust items |
@@ -472,7 +472,7 @@ it with `tabling.html` ("Best match first").
 
 | page | audience | data | gate |
 |------|----------|------|------|
-| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event (fallback `events.json`), `featured.json` | none — own date-grouped list (default) + FullCalendar 6.1.15 (jsDelivr, loaded on first Week/Month click), area + category filters, search |
+| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event (fallback `events.json`) | none — own date-grouped list (default) with a Regional highlights slideshow + FullCalendar 6.1.15 day grids for Week/Month (jsDelivr, loaded on first click), sticky search + area + category bar |
 | `admin.html` | owner | `review_queue.json`, `recurring_events.json`, `sources.json` + `/api/*` | server-side passphrase (Worker secret) |
 | `review.html` | — | redirect to `admin` | — |
 | `tabling.html` | PBS North | `tabling.json` (fallback `events.json`) | passphrase, `noindex` |
@@ -518,19 +518,51 @@ never hard-coded colours. The exception is the calendar's category colours
   weekend is Friday to Sunday, or the days left if it's already the weekend.
   A date button is shown as selected only while the list is using it. In
   Week or Month none is, and pressing one switches back to the list.
-- **Week / Month** are FullCalendar views, loaded the first time they're
-  opened. On phones Week is `listWeek`. Search, area and category carry
-  across all three views. An empty result anywhere shows "Clear search and
-  filters".
-- Phones: area and category sit behind a "Filters" button, and the date
-  buttons and view switch stay visible.
-- **Seasonal highlight:** `site/featured.json`, edited by hand, `items: []`
-  by default. The first item that applies today and has a `title` and an
-  `image` is shown. `fingerprint` ties it to an event and hides it when the
-  event is gone; `from` and `until` limit the dates. Desktop shows it in a
-  right column, and phones show it after the first day's events. With no
-  item, a missing photo, or a photo that fails to load, there's no
-  highlight and the list takes the full width.
+- **Week / Month** are FullCalendar day grids (`dayGridWeek`,
+  `dayGridMonth`), loaded the first time they're opened. Owner,
+  2026-12-07:
+  - Every event shows with its whole title, with no "+ more" links. The
+    filters narrow them down.
+  - There's no hour-by-hour grid.
+  - On phones Week is `listWeek`, because seven columns are too narrow for
+    titles.
+
+  The calendar is given only the dates on screen (`calSource`), and refetches
+  only when the filters change. That takes about 0.3 s for Week and 1 s for
+  Month on a desktop.
+- **Filters always visible:** search, area and category sit in a sticky
+  bar at the top at every width, in every view and date range. Phones get a
+  second "Don't see your event?" link below the controls, since the bar has
+  no room for it. The bar's height is published as `--stick`, so the
+  list's date blocks, the slideshow and FullCalendar's sticky header sit
+  below it. Search, area and category carry across all three views. An empty
+  result anywhere shows "Clear search and filters".
+- **Regional highlights** (slideshow, List view only):
+  - **Picks:** up to 6 events, chosen by the scrape (`views.pick_highlights`)
+    and written as `highlights` in `events_public.json`. They're neutral by
+    rule, so no business is favoured (Rule 3):
+    - happening in the next 14 days (Central time);
+    - an `https` image from the event's own posting;
+    - not inferred, not "other", and no meeting, board, council, hearing or
+      cancelled-style titles;
+    - ranked by how many independent sites list it, then by browsable
+      category, then whether it has a description, then how soon it is;
+    - at most one per source, two per area and one per title, so nightly
+      copies count once.
+  - **Owner overrides:** `site/featured.json`. `pin` entries go first (with
+    an optional `image` override, `https://` or `img/`). Fingerprints in
+    `hide`, and titles containing a `hide_titles` word, are never shown.
+    Changes apply at the next scrape.
+  - **Behaviour:**
+    - It advances every 7 s, and holds while the pointer or keyboard focus
+      is on it.
+    - Prev/next or a dot stops it, and a pause/play button toggles it. It
+      doesn't move at all with "reduce motion".
+    - A slide whose image won't load is dropped. With none left, the list
+      takes the full width.
+    - Desktop shows it in a right column, and phones after the first day's
+      events.
+    - The `events.json` fallback has no highlights.
 
 ## Time handling (project rule)
 
