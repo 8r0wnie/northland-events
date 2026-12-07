@@ -1,20 +1,20 @@
 {
-  "when": "2026-12-07T02:46:56Z",
-  "raw": 8331,
-  "merged": 7330,
-  "published": 7316,
-  "queued": 14,
+  "when": "2026-12-07T05:06:29Z",
+  "raw": 8333,
+  "merged": 7333,
+  "published": 7333,
+  "queued": 0,
   "verification": {
-    "confirmed": 7123,
-    "multi_source": 508,
+    "confirmed": 7131,
+    "multi_source": 516,
     "trusted_single": 6615,
-    "reviewed_in": 193,
+    "reviewed_in": 202,
     "reviewed_out": 0,
-    "queued": 14,
+    "queued": 0,
     "corrected": 0,
     "hidden": 0,
     "learned_category": 0,
-    "text_only": 2
+    "text_only": 1
   },
   "sources": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "source": "grand-marais-mn",
-      "detail": "no adapter produced events (simpleview: 0 events (0 pages, 0/0 event pages))  [carried forward from 2026-12-07]",
+      "detail": "simpleview: 55 events (2 pages, 14/14 event pages)",
       "events": 53
     },
     {
@@ -149,7 +149,7 @@
     },
     {
       "source": "bayfield-chamber",
-      "detail": "no adapter produced events (simpleview: 0 events (0 pages, 0/0 event pages))  [carried forward from 2026-12-07]",
+      "detail": "simpleview: 132 events (2 pages, 46/46 event pages)",
       "events": 130
     },
     {
@@ -399,8 +399,8 @@
     },
     {
       "source": "bayfield-county-wi",
-      "detail": "civicplus: 83 events",
-      "events": 82
+      "detail": "civicplus: 82 events",
+      "events": 81
     },
     {
       "source": "bayfield-city-wi",
@@ -439,7 +439,7 @@
     },
     {
       "source": "washburn-county-wi",
-      "detail": "no adapter produced events (simpleview: 0 events (0 pages, 0/0 event pages))  [carried forward from 2026-12-07]",
+      "detail": "simpleview: 46 events (2 pages, 24/24 event pages)",
       "events": 46
     },
     {
@@ -449,8 +449,8 @@
     },
     {
       "source": "sawyer-county-wi",
-      "detail": "civicplus: 4 events",
-      "events": 4
+      "detail": "civicplus: 4 events  [2 court cases dropped]",
+      "events": 2
     },
     {
       "source": "hayward-wi",
@@ -469,97 +469,97 @@
     },
     {
       "source": "allevents-duluth",
-      "detail": "allevents: 243 events",
+      "detail": "allevents: 243 events (209 timed, 242 with descriptions)",
       "events": 243
     },
     {
       "source": "allevents-superior",
-      "detail": "allevents: 157 events",
-      "events": 156
+      "detail": "allevents: 161 events (124 timed, 161 with descriptions)",
+      "events": 160
     },
     {
       "source": "allevents-cloquet",
-      "detail": "allevents: 34 events",
-      "events": 31
+      "detail": "allevents: 35 events (31 timed, 35 with descriptions)",
+      "events": 34
     },
     {
       "source": "allevents-hibbing",
-      "detail": "allevents: 18 events",
-      "events": 17
+      "detail": "allevents: 18 events (18 timed, 18 with descriptions)",
+      "events": 18
     },
     {
       "source": "allevents-grand-rapids",
-      "detail": "allevents: 13 events",
+      "detail": "allevents: 13 events (12 timed, 13 with descriptions)",
       "events": 13
     },
     {
       "source": "allevents-two-harbors",
-      "detail": "allevents: 34 events",
+      "detail": "allevents: 34 events (28 timed, 34 with descriptions)",
       "events": 33
     },
     {
       "source": "allevents-ashland",
-      "detail": "allevents: 16 events",
-      "events": 16
+      "detail": "allevents: 17 events (16 timed, 17 with descriptions)",
+      "events": 17
     },
     {
       "source": "allevents-intl-falls",
-      "detail": "allevents: 6 events",
+      "detail": "allevents: 6 events (5 timed, 6 with descriptions)",
       "events": 6
     },
     {
       "source": "allevents-virginia",
-      "detail": "allevents: 10 events",
+      "detail": "allevents: 10 events (9 timed, 10 with descriptions)",
       "events": 10
     },
     {
       "source": "allevents-ely",
-      "detail": "allevents: 67 events",
-      "events": 67
+      "detail": "allevents: 66 events (59 timed, 66 with descriptions)",
+      "events": 66
     },
     {
       "source": "allevents-grand-marais",
-      "detail": "allevents: 4 events",
+      "detail": "allevents: 4 events (4 timed, 4 with descriptions)",
       "events": 4
     },
     {
       "source": "allevents-hayward",
-      "detail": "allevents: 26 events",
+      "detail": "allevents: 26 events (20 timed, 26 with descriptions)",
       "events": 26
     },
     {
       "source": "allevents-ironwood",
-      "detail": "allevents: 16 events",
+      "detail": "allevents: 16 events (15 timed, 16 with descriptions)",
       "events": 16
     },
     {
       "source": "allevents-spooner",
-      "detail": "allevents: 33 events",
-      "events": 31
+      "detail": "allevents: 34 events (28 timed, 34 with descriptions)",
+      "events": 33
     },
     {
       "source": "allevents-silver-bay",
-      "detail": "allevents: 15 events",
+      "detail": "allevents: 15 events (11 timed, 15 with descriptions)",
       "events": 15
     },
     {
       "source": "allevents-moose-lake",
-      "detail": "allevents: 13 events",
+      "detail": "allevents: 13 events (12 timed, 13 with descriptions)",
       "events": 13
     },
     {
       "source": "allevents-aitkin",
-      "detail": "allevents: 9 events",
+      "detail": "allevents: 9 events (9 timed, 9 with descriptions)",
       "events": 9
     },
     {
       "source": "allevents-hinckley",
-      "detail": "allevents: 11 events",
+      "detail": "allevents: 11 events (10 timed, 11 with descriptions)",
       "events": 11
     },
     {
       "source": "allevents-washburn",
-      "detail": "allevents: 14 events",
+      "detail": "allevents: 14 events (11 timed, 14 with descriptions)",
       "events": 14
     },
     {
@@ -874,7 +874,7 @@
     },
     {
       "source": "hinckley-finlayson-isd2165",
-      "detail": "bound: 36 home varsity events of 425 contests",
+      "detail": "bound: 36 home varsity events of 425 contests (browser)",
       "events": 36
     },
     {
@@ -889,7 +889,7 @@
     },
     {
       "source": "hill-city-isd2",
-      "detail": "bound: 13 home varsity events of 296 contests",
+      "detail": "bound: 13 home varsity events of 296 contests (browser)",
       "events": 13
     },
     {
@@ -899,17 +899,17 @@
     },
     {
       "source": "deer-river-isd317",
-      "detail": "bound: 43 home varsity events of 131 contests",
+      "detail": "bound: 43 home varsity events of 131 contests (browser)",
       "events": 43
     },
     {
       "source": "mesabi-east-isd2711",
-      "detail": "bound: 34 home varsity events of 132 contests",
+      "detail": "bound: 34 home varsity events of 131 contests (browser)",
       "events": 34
     },
     {
       "source": "lake-superior-isd381",
-      "detail": "bound: 44 home varsity events of 191 contests",
+      "detail": "bound: 44 home varsity events of 191 contests (browser)",
       "events": 44
     },
     {
@@ -919,27 +919,27 @@
     },
     {
       "source": "aitkin-isd1",
-      "detail": "bound: 46 home varsity events of 214 contests",
+      "detail": "bound: 46 home varsity events of 214 contests (browser)",
       "events": 46
     },
     {
       "source": "ely-isd696",
-      "detail": "bound: 37 home varsity events of 104 contests",
+      "detail": "bound: 37 home varsity events of 104 contests (browser)",
       "events": 37
     },
     {
       "source": "stella-maris-academy",
-      "detail": "bound: 62 home varsity events of 200 contests  [school filter dropped 1]",
+      "detail": "bound: 62 home varsity events of 200 contests (browser)  [school filter dropped 1]",
       "events": 61
     },
     {
       "source": "lakeview-christian-academy",
-      "detail": "no adapter produced events (bound: 0 home varsity events of 12 contests)",
+      "detail": "no adapter produced events (bound: 0 home varsity events of 12 contests (browser))",
       "events": 0
     },
     {
       "source": "lco-ojibwe-school",
-      "detail": "bound: 19 home varsity events of 80 contests",
+      "detail": "bound: 19 home varsity events of 80 contests (browser)",
       "events": 19
     },
     {
@@ -1079,7 +1079,7 @@
     },
     {
       "source": "grand-rapids-isd318",
-      "detail": "bound: 37 home varsity events of 132 contests",
+      "detail": "bound: 37 home varsity events of 130 contests (browser)",
       "events": 37
     },
     {
@@ -1099,12 +1099,12 @@
     },
     {
       "source": "ashland-schools-wi",
-      "detail": "bound: 74 home varsity events of 469 contests  [school filter dropped 2]",
+      "detail": "bound: 74 home varsity events of 469 contests (browser)  [school filter dropped 2]",
       "events": 72
     },
     {
       "source": "washburn-schools-wi",
-      "detail": "bound: 18 home varsity events of 379 contests",
+      "detail": "bound: 18 home varsity events of 379 contests (browser)",
       "events": 18
     },
     {
@@ -1134,152 +1134,152 @@
     },
     {
       "source": "superior-schools-wi-athletics",
-      "detail": "bound: 53 home varsity events of 157 contests",
+      "detail": "bound: 53 home varsity events of 157 contests (browser)",
       "events": 53
     },
     {
       "source": "east-central-isd2580-athletics",
-      "detail": "bound: 26 home varsity events of 297 contests",
+      "detail": "bound: 26 home varsity events of 297 contests (browser)",
       "events": 26
     },
     {
       "source": "rock-ridge-isd2909-athletics",
-      "detail": "bound: 43 home varsity events of 138 contests",
+      "detail": "bound: 43 home varsity events of 137 contests (browser)",
       "events": 43
     },
     {
       "source": "drummond-schools-wi-athletics",
-      "detail": "bound: 24 home varsity events of 68 contests",
+      "detail": "bound: 24 home varsity events of 68 contests (browser)",
       "events": 24
     },
     {
       "source": "butternut-schools-wi-athletics",
-      "detail": "bound: 20 home varsity events of 81 contests",
+      "detail": "bound: 20 home varsity events of 81 contests (browser)",
       "events": 20
     },
     {
       "source": "greenway-isd316-athletics",
-      "detail": "bound: 36 home varsity events of 172 contests",
-      "events": 36
+      "detail": "bound: 31 home varsity events of 168 contests (browser)",
+      "events": 31
     },
     {
       "source": "littlefork-isd362-athletics",
-      "detail": "bound: 29 home varsity events of 58 contests",
+      "detail": "bound: 29 home varsity events of 58 contests (browser)",
       "events": 29
     },
     {
       "source": "esko-isd99-athletics",
-      "detail": "bound: 37 home varsity events of 186 contests",
+      "detail": "bound: 37 home varsity events of 186 contests (browser)",
       "events": 37
     },
     {
       "source": "hermantown-isd700-athletics",
-      "detail": "bound: 21 home varsity events of 107 contests",
+      "detail": "bound: 21 home varsity events of 107 contests (browser)",
       "events": 21
     },
     {
       "source": "proctor-isd704-athletics",
-      "detail": "bound: 28 home varsity events of 127 contests",
+      "detail": "bound: 28 home varsity events of 127 contests (browser)",
       "events": 28
     },
     {
       "source": "cloquet-isd94-athletics",
-      "detail": "bound: 27 home varsity events of 134 contests",
+      "detail": "bound: 27 home varsity events of 134 contests (browser)",
       "events": 27
     },
     {
       "source": "moose-lake-isd97-athletics",
-      "detail": "bound: 30 home varsity events of 130 contests",
+      "detail": "bound: 30 home varsity events of 130 contests (browser)",
       "events": 30
     },
     {
       "source": "floodwood-isd698-athletics",
-      "detail": "bound: 28 home varsity events of 98 contests",
+      "detail": "bound: 28 home varsity events of 98 contests (browser)",
       "events": 28
     },
     {
       "source": "cook-county-isd166-athletics",
-      "detail": "bound: 20 home varsity events of 153 contests",
+      "detail": "bound: 20 home varsity events of 152 contests (browser)",
       "events": 20
     },
     {
       "source": "nashwauk-keewatin-isd319-athletics",
-      "detail": "bound: 12 home varsity events of 134 contests",
+      "detail": "bound: 12 home varsity events of 133 contests (browser)",
       "events": 12
     },
     {
       "source": "intl-falls-isd361-athletics",
-      "detail": "bound: 58 home varsity events of 532 contests",
+      "detail": "bound: 58 home varsity events of 532 contests (browser)",
       "events": 58
     },
     {
       "source": "mcgregor-isd4-athletics",
-      "detail": "bound: 39 home varsity events of 141 contests",
+      "detail": "bound: 39 home varsity events of 141 contests (browser)",
       "events": 39
     },
     {
       "source": "pine-city-isd578-athletics",
-      "detail": "bound: 59 home varsity events of 636 contests",
+      "detail": "bound: 59 home varsity events of 636 contests (browser)",
       "events": 59
     },
     {
       "source": "mercer-schools-wi-athletics",
-      "detail": "bound: 18 home varsity events of 41 contests",
+      "detail": "bound: 18 home varsity events of 41 contests (browser)",
       "events": 18
     },
     {
       "source": "hibbing-isd701-athletics",
-      "detail": "bound: 21 home varsity events of 109 contests",
+      "detail": "bound: 21 home varsity events of 109 contests (browser)",
       "events": 21
     },
     {
       "source": "northland-isd118-athletics",
-      "detail": "bound: 12 home varsity events of 148 contests",
+      "detail": "bound: 12 home varsity events of 148 contests (browser)",
       "events": 12
     },
     {
       "source": "rush-city-isd139-athletics",
-      "detail": "bound: 24 home varsity events of 306 contests",
+      "detail": "bound: 24 home varsity events of 306 contests (browser)",
       "events": 24
     },
     {
       "source": "lake-superior-silverbay",
-      "detail": "bound: 35 home varsity events of 138 contests",
+      "detail": "bound: 35 home varsity events of 138 contests (browser)",
       "events": 35
     },
     {
       "source": "grand-rapids-bigfork",
-      "detail": "bound: 9 home varsity events of 43 contests",
+      "detail": "bound: 9 home varsity events of 43 contests (browser)",
       "events": 9
     },
     {
       "source": "duluth-denfeld-athletics",
-      "detail": "bound: 15 home varsity events of 80 contests",
+      "detail": "bound: 15 home varsity events of 80 contests (browser)",
       "events": 15
     },
     {
       "source": "duluth-east-athletics",
-      "detail": "bound: 32 home varsity events of 89 contests",
+      "detail": "bound: 32 home varsity events of 89 contests (browser)",
       "events": 32
     },
     {
       "source": "stlouis-county-cherry-athletics",
-      "detail": "bound: 43 home varsity events of 250 contests",
+      "detail": "bound: 43 home varsity events of 250 contests (browser)",
       "events": 43
     },
     {
       "source": "stlouis-county-northwoods-athletics",
-      "detail": "bound: 30 home varsity events of 104 contests",
+      "detail": "bound: 30 home varsity events of 104 contests (browser)",
       "events": 30
     },
     {
       "source": "stlouis-county-southridge-athletics",
-      "detail": "bound: 36 home varsity events of 271 contests",
+      "detail": "bound: 36 home varsity events of 271 contests (browser)",
       "events": 36
     },
     {
       "source": "birchwood-schools-wi",
-      "detail": "bound: 15 home varsity events of 71 contests",
+      "detail": "bound: 15 home varsity events of 71 contests (browser)",
       "events": 15
     }
   ]

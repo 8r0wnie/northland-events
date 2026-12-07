@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:46:56Z",
+ "generated": "2026-12-07T05:06:29Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -554,7 +554,7 @@
      "date": "2026-12-07",
      "events": 53,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -717,7 +717,7 @@
    "refresh": "",
    "notes": "Added 2026-10-12: Northern Community Radio weekly roundup (day headings over Title - time at Venue items). Covers far beyond the DMA, so category news makes posts keep only items naming a DMA town. Inferred: goes to review.",
    "last_events": 14,
-   "last_queued": 1,
+   "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-01",
@@ -758,7 +758,7 @@
     {
      "date": "2026-12-07",
      "events": 14,
-     "queued": 1,
+     "queued": 0,
      "carried": false
     }
    ]
@@ -779,7 +779,7 @@
    "refresh": "",
    "notes": "Added 2026-12-05 (owner OK): weekly prose list of viewer-submitted events, 'Weekday, Month D - Title. Details', ranges as 'Friday, December 4 - Saturday, December 5 - Title'. ~20 events/week. Text-read, so reviewed unless a second site agrees.",
    "last_events": 13,
-   "last_queued": 7,
+   "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-06",
@@ -790,7 +790,7 @@
     {
      "date": "2026-12-07",
      "events": 13,
-     "queued": 7,
+     "queued": 0,
      "carried": false
     }
    ]
@@ -811,7 +811,7 @@
    "refresh": "",
    "notes": "Added 2026-12-05 (owner OK), mainly to corroborate events other sources list. Feed items are 200-char teasers, so posts fetches each recent article (_expand_excerpts). wp-json/wp/v2/posts is 401.",
    "last_events": 1,
-   "last_queued": 1,
+   "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-06",
@@ -822,7 +822,7 @@
     {
      "date": "2026-12-07",
      "events": 1,
-     "queued": 1,
+     "queued": 0,
      "carried": true
     }
    ]
@@ -1763,7 +1763,7 @@
      "date": "2026-12-07",
      "events": 130,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -1969,7 +1969,7 @@
    "refresh": "",
    "notes": "Triaged 2026-10-11: no machine-readable calendar; events inferred from page/news text (go to review).",
    "last_events": 5,
-   "last_queued": 5,
+   "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-01",
@@ -2010,7 +2010,7 @@
     {
      "date": "2026-12-07",
      "events": 5,
-     "queued": 5,
+     "queued": 0,
      "carried": false
     }
    ]
@@ -4877,7 +4877,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 82,
+   "last_events": 81,
    "last_queued": 0,
    "runs": [
     {
@@ -4918,7 +4918,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 82,
+     "events": 81,
      "queued": 0,
      "carried": false
     }
@@ -5416,7 +5416,7 @@
      "date": "2026-12-07",
      "events": 46,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -5497,7 +5497,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Southern edge \u2014 triage scope.",
-   "last_events": 4,
+   "last_events": 2,
    "last_queued": 0,
    "runs": [
     {
@@ -5538,7 +5538,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 4,
+     "events": 2,
      "queued": 0,
      "carried": false
     }
@@ -5826,7 +5826,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 156,
+   "last_events": 160,
    "last_queued": 0,
    "runs": [
     {
@@ -5867,7 +5867,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 156,
+     "events": 160,
      "queued": 0,
      "carried": false
     }
@@ -5888,7 +5888,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 31,
+   "last_events": 34,
    "last_queued": 0,
    "runs": [
     {
@@ -5929,7 +5929,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 31,
+     "events": 34,
      "queued": 0,
      "carried": false
     }
@@ -5950,7 +5950,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 17,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
@@ -5991,7 +5991,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 17,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -6136,7 +6136,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 16,
+   "last_events": 17,
    "last_queued": 0,
    "runs": [
     {
@@ -6177,7 +6177,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 16,
+     "events": 17,
      "queued": 0,
      "carried": false
     }
@@ -6322,7 +6322,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 67,
+   "last_events": 66,
    "last_queued": 0,
    "runs": [
     {
@@ -6363,7 +6363,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 67,
+     "events": 66,
      "queued": 0,
      "carried": false
     }
@@ -6570,7 +6570,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 31,
+   "last_events": 33,
    "last_queued": 0,
    "runs": [
     {
@@ -6611,7 +6611,7 @@
     },
     {
      "date": "2026-12-07",
-     "events": 31,
+     "events": 33,
      "queued": 0,
      "carried": false
     }
@@ -12017,12 +12017,12 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/greenway. The district calendar (greenway-isd316) has no games.",
-   "last_events": 36,
+   "last_events": 31,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-07",
-     "events": 36,
+     "events": 31,
      "queued": 0,
      "carried": false
     }

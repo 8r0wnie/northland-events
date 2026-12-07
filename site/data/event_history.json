@@ -1493,7 +1493,7 @@
    "venue": "Ritual Salad & Marketplace",
    "city": "Superior",
    "area": "Superior",
-   "category": "music",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -2013,7 +2013,7 @@
    "venue": "Bent Paddle Brewing",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-28",
@@ -2165,7 +2165,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "music",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-28",
@@ -2633,7 +2633,7 @@
    "venue": "",
    "city": "Eveleth",
    "area": "Eveleth",
-   "category": "education",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -2687,7 +2687,7 @@
    "venue": "Duluth Public Library",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -3035,7 +3035,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -3067,7 +3067,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-30",
@@ -4427,7 +4427,7 @@
    "venue": "Minnesota Discovery Center",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "family",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -6291,7 +6291,7 @@
    "venue": "11 East Michigan St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -6426,7 +6426,7 @@
     "2027": {
      "date": "2027-06-14",
      "title": "Committee of the Whole/Agenda",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://us02web.zoom.us/j/82477635407?pwd=Y3fkR8YkhT5VPftbA9w0WWMNJENfuq.1"
     }
    },
@@ -10179,7 +10179,7 @@
    "venue": "Bent Paddle Brewing",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-24",
@@ -10571,7 +10571,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -11681,7 +11681,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -12421,7 +12421,7 @@
    "venue": "Castle Danger Brewery",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "food-drink",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-01",
@@ -15857,7 +15857,7 @@
    "venue": "Bayfront Festival Park",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -16653,7 +16653,7 @@
    "venue": "DECC Symphony Hall",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "music",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -16730,16 +16730,16 @@
   },
   "wild santa 5k reindeer run|duluth": {
    "title": "Wild Santa 5k & Reindeer Run",
-   "venue": "Wild State Cider",
+   "venue": "2515 West Superior Street, Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
      "title": "Wild Santa 5k & Reindeer Run",
      "source_count": 2,
-     "url": "https://visitduluth.com/event/wild-santa-5k-reindeer-run-2/"
+     "url": "https://allevents.in/duluth/wild-santa-5k-and-reindeer-run/200030832947224"
     }
    },
    "too_frequent": false
@@ -16973,7 +16973,7 @@
    "venue": "",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -16994,7 +16994,7 @@
     "2027": {
      "date": "2027-01-01",
      "title": "New Year\u2019s Day \u2013 City Hall Closed",
-     "source_count": 1,
+     "source_count": 2,
      "url": "/event/new-years-day-city-hall-closed-3/"
     },
     "2024": {
@@ -17749,7 +17749,7 @@
    "venue": "Wilcox Theater",
    "city": "Grand Rapids",
    "area": "Grand Rapids",
-   "category": "music",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-21",
@@ -17985,7 +17985,7 @@
    "venue": "27 S 1st Ave E",
    "city": "Ely",
    "area": "Ely",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-30",
@@ -18621,7 +18621,7 @@
    "venue": "Duluth Entertainment Convention Center",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-18",
@@ -18637,7 +18637,7 @@
    "venue": "Wilcox Theater",
    "city": "Grand Rapids",
    "area": "Grand Rapids",
-   "category": "music",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-03-07",
@@ -18969,7 +18969,7 @@
    "venue": "",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-01-18",
@@ -19017,7 +19017,7 @@
    "venue": "",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-02-15",
@@ -19033,7 +19033,7 @@
    "venue": "",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-03-26",
@@ -19049,7 +19049,7 @@
    "venue": "Honest Dog Books",
    "city": "Bayfield",
    "area": "Bayfield",
-   "category": "arts",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -19071,7 +19071,7 @@
    "venue": "Duluth Folk School",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -19103,7 +19103,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "food-drink",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-29",
@@ -21183,7 +21183,7 @@
    "venue": "",
    "city": "Grand Rapids",
    "area": "Grand Rapids",
-   "category": "education",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -22592,8 +22592,8 @@
     "2027": {
      "date": "2027-01-02",
      "title": "UMD Men\u2019s Hockey vs University of Manitoba (Exhibition)",
-     "source_count": 2,
-     "url": "https://decc.org/event/umd-mens-hockey-vs-university-of-manitoba/"
+     "source_count": 4,
+     "url": "https://visitduluth.com/event/umd-mens-hockey-vs-university-of-manitoba-2/"
     }
    },
    "too_frequent": false
@@ -24679,7 +24679,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "education",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -25687,7 +25687,7 @@
    "venue": "Minnesota Discovery Center",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -27173,7 +27173,7 @@
    "venue": "11 East Michigan St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -32731,7 +32731,7 @@
    "venue": "Voyageur Brewing Company",
    "city": "Grand Marais",
    "area": "Grand Marais",
-   "category": "food-drink",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-28",
@@ -33079,7 +33079,7 @@
    "venue": "Bessemer VFW Post 3673",
    "city": "Bessemer",
    "area": "Ironwood",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-28",
@@ -33095,7 +33095,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "food-drink",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-28",
@@ -33573,7 +33573,7 @@
    "venue": "Uncle Sam\u2019s Bar",
    "city": "Bessemer",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -34039,7 +34039,7 @@
    "venue": "Cold Iron Brewing",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -37894,16 +37894,16 @@
   },
   "banner making with lauren faherty|duluth": {
    "title": "Banner Making with Lauren Faherty",
-   "venue": "Duluth Art Institute (Lincoln Park Building)",
+   "venue": "Duluth Art Institute",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "education",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
      "title": "Banner Making with Lauren Faherty",
-     "source_count": 2,
-     "url": "https://visitduluth.com/event/banner-making-with-lauren-faherty/"
+     "source_count": 3,
+     "url": "https://allevents.in/duluth/banner-making-with-lauren-faherty/200031145888958"
     }
    },
    "too_frequent": false
@@ -37949,7 +37949,7 @@
   "story hour|washburn county": {
    "title": "Story Hour",
    "venue": "Spooner Memorial Library",
-   "city": "",
+   "city": "Spooner",
    "area": "Washburn County",
    "category": "family",
    "occurrences": {
@@ -38331,7 +38331,7 @@
    "venue": "Shell Lake Arts Center",
    "city": "",
    "area": "Washburn County",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-03-04",
@@ -38737,7 +38737,7 @@
    "venue": "Commander Restaurant & Bar",
    "city": "Pequot Lakes",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -38881,7 +38881,7 @@
    "venue": "95 Outer Dr, Silver Bay, MN, United States, Minnesota 55614",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -39469,7 +39469,7 @@
    "venue": "Java Moose Espresso Cafe",
    "city": "Grand Marais",
    "area": "Grand Marais",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -39501,7 +39501,7 @@
    "venue": "Stormy Kromer Mercantile Co., Inc.",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -39629,7 +39629,7 @@
    "venue": "10655 Nyman Ave, Hayward, WI, United States, Wisconsin 54843",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -39789,7 +39789,7 @@
    "venue": "1530 Tower Ave, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -39821,7 +39821,7 @@
    "venue": "9 Davis Dr, Silver Bay, MN, United States, Minnesota 55614",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -39933,7 +39933,7 @@
    "venue": "9 Davis Dr, Silver Bay, MN, United States, Minnesota 55614",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -40787,7 +40787,7 @@
    "venue": "Mr. D's Bar & Grill",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -41193,7 +41193,7 @@
    "venue": "7047 Rice Lake Road, Duluth, MN, United States, Minnesota 55803",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -41913,7 +41913,7 @@
    "venue": "Sir Benedicts Tavern on the Lake",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -43775,7 +43775,7 @@
    "venue": "N4584 Highway 253, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -44335,7 +44335,7 @@
    "venue": "Mr. D's Bar & Grill",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-10-30",
@@ -45029,7 +45029,7 @@
    "venue": "7153 Rice Lake Rd, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -45141,7 +45141,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -45639,7 +45639,7 @@
    "venue": "Cohaus",
    "city": "Grand Rapids",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -45661,7 +45661,7 @@
    "venue": "Ursa Minor Brewing",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -45677,7 +45677,7 @@
    "venue": "Harbor Rail Pub, Loft & Events",
    "city": "Two Harbors",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -48411,7 +48411,7 @@
    "venue": "499 Arrowhead Lane, Suite 2, Moose Lake, MN",
    "city": "Moose Lake",
    "area": "Moose Lake",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -48513,7 +48513,7 @@
    "venue": "1900 E Camp St, Ely, MN, United States, Minnesota 55731",
    "city": "Ely",
    "area": "Ely",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -48615,7 +48615,7 @@
    "venue": "Norton Park United Methodist Church",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -48695,7 +48695,7 @@
    "venue": "The River Inn Bar & Grill",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -48807,7 +48807,7 @@
    "venue": "The College of St. Scholastica Mitchell Auditorium",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -48839,7 +48839,7 @@
    "venue": "Reif Performing Arts Center",
    "city": "Grand Rapids",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -48877,7 +48877,7 @@
    "venue": "Duluth Entertainment Convention Center",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -48893,7 +48893,7 @@
    "venue": "Havanas",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -48909,7 +48909,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -48925,7 +48925,7 @@
    "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -48995,7 +48995,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -49075,7 +49075,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -49123,7 +49123,7 @@
    "venue": "15791 US Highway 63, Hayward, WI, United States, Wisconsin 54843",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -49187,7 +49187,7 @@
    "venue": "Ursa Minor Brewing",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "food-drink",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-02",
@@ -49219,7 +49219,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-01-07",
@@ -49235,7 +49235,7 @@
    "venue": "YMCA Camp du Nord (3606 N Arm Rd, Ely, MN)",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-07",
@@ -49251,7 +49251,7 @@
    "venue": "506 West Michigan Street, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -49347,7 +49347,7 @@
    "venue": "113 E Aurora St, Ironwood, MI, United States, Michigan 49938",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -49427,7 +49427,7 @@
    "venue": "2405 Woodland Ave, Duluth, MN, United States, Minnesota 55803",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-22",
@@ -49507,7 +49507,7 @@
    "venue": "DECC",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-28",
@@ -49555,7 +49555,7 @@
    "venue": "Amsoil Arena",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-03",
@@ -49571,7 +49571,7 @@
    "venue": "Amsoil Arena",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-03",
@@ -49619,7 +49619,7 @@
    "venue": "NorShor Theatre",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-28",
@@ -49635,7 +49635,7 @@
    "venue": "Solway Volunteer Fire Department",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-19",
@@ -49715,7 +49715,7 @@
    "venue": "DECC Symphony Hall",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-21",
@@ -49763,7 +49763,7 @@
    "venue": "Burnt Onion Kitchen & Brews",
    "city": "Biwabik",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-27",
@@ -49779,7 +49779,7 @@
    "venue": "Black Bear Casino Resort",
    "city": "Carlton",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-27",
@@ -50024,7 +50024,7 @@
     "2027": {
      "date": "2027-04-21",
      "title": "World Championship: Belarus vs. Czechia",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.mesabitribune.com/local-events"
     }
    },
@@ -50088,7 +50088,7 @@
     "2027": {
      "date": "2027-04-23",
      "title": "World Championship: Sweden vs. Denmark",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.mesabitribune.com/local-events"
     }
    },
@@ -50345,7 +50345,7 @@
    "venue": "Stone Lake Lions Hall",
    "city": "Duluth",
    "area": "Washburn County",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -50533,7 +50533,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -50549,7 +50549,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -51187,7 +51187,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-28",
@@ -51267,7 +51267,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-29",
@@ -51913,7 +51913,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-27",
@@ -55507,7 +55507,7 @@
    "venue": "Clyde Iron Works",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -56384,7 +56384,7 @@
   },
   "december free artdai|duluth": {
    "title": "December Free ArtDAI",
-   "venue": "Duluth Art Institute",
+   "venue": "Duluth Art Institute (Lincoln Park Building)",
    "city": "Duluth",
    "area": "Duluth",
    "category": "family",
@@ -56393,7 +56393,7 @@
      "date": "2026-12-12",
      "title": "December Free ArtDAI",
      "source_count": 3,
-     "url": "https://allevents.in/duluth/december-free-artdai/200030906382651"
+     "url": "https://visitduluth.com/event/december-free-artdai-2/"
     }
    },
    "too_frequent": false
@@ -57426,7 +57426,7 @@
     "2026": {
      "date": "2026-12-12",
      "title": "Bluegrass Christmas: Becky & The High 48s",
-     "source_count": 1,
+     "source_count": 3,
      "url": "https://sacredheartmusic.org/event/bluegrass-christmas-becky-the-high-48s/"
     }
    },
@@ -58187,7 +58187,7 @@
    "venue": "101 E Howard St, Hibbing, MN 55746-1733, United States",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-01-21",
@@ -58251,7 +58251,7 @@
    "venue": "30 N 58th Ave W, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -59227,7 +59227,7 @@
    "venue": "Hammond Liquor and Lounge",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-29",
@@ -59403,7 +59403,7 @@
    "venue": "1224 Tower Avenue, Superior, WI",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -60695,7 +60695,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -60807,7 +60807,7 @@
    "venue": "113 E Aurora St, Ironwood, MI, United States, Michigan 49938",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-20",
@@ -61603,7 +61603,7 @@
    "venue": "Honest Dog Books",
    "city": "Bayfield",
    "area": "Bayfield",
-   "category": "arts",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -62105,7 +62105,7 @@
    "venue": "The Shack",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -62281,7 +62281,7 @@
    "venue": "Mt Zion Ski Hill",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-03-20",
@@ -62417,7 +62417,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -62625,7 +62625,7 @@
    "venue": "Pike Lake Golf & Beach",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -62641,7 +62641,7 @@
    "venue": "Keyport Liquor Store, Restaurant & Lounge",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -63480,16 +63480,16 @@
   },
   "winter landscapes with karen savage|duluth": {
    "title": "Winter Landscapes with Karen Savage",
-   "venue": "Duluth Art Institute",
+   "venue": "Duluth Art Institute (Lincoln Park Building)",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
      "title": "Winter Landscapes with Karen Savage",
      "source_count": 4,
-     "url": "https://allevents.in/duluth/winter-landscapes-with-karen-savage/200031046930432"
+     "url": "https://visitduluth.com/event/winter-landscapes-with-karen-savage/"
     }
    },
    "too_frequent": false
@@ -63499,7 +63499,7 @@
    "venue": "",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-05-10",
@@ -63987,7 +63987,7 @@
    "venue": "Bayfield Recreation and Fitness Resources",
    "city": "Bayfield",
    "area": "Bayfield",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -64269,14 +64269,14 @@
   "love light ceremony|washburn county": {
    "title": "Love Light Ceremony",
    "venue": "Spooner Health",
-   "city": "",
+   "city": "Spooner",
    "area": "Washburn County",
    "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
      "title": "Love Light Ceremony",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.washburncounty.org/event/love-light-ceremony/3631/"
     }
    },
@@ -66013,7 +66013,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -66361,7 +66361,7 @@
    "venue": "First Lutheran Church, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -66783,7 +66783,7 @@
    "venue": "215 S 27th Ave W, Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -67274,7 +67274,7 @@
     "2027": {
      "date": "2027-04-16",
      "title": "Mason Jennings",
-     "source_count": 2,
+     "source_count": 3,
      "url": "https://www.mesabitribune.com/local-events"
     }
    },
@@ -67301,7 +67301,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -67339,7 +67339,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -67387,7 +67387,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-01-07",
@@ -67408,7 +67408,7 @@
     "2027": {
      "date": "2027-01-14",
      "title": "The Last Revel",
-     "source_count": 2,
+     "source_count": 4,
      "url": "https://www.mesabitribune.com/local-events"
     }
    },
@@ -67419,7 +67419,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -67563,7 +67563,7 @@
    "venue": "1600 Miller Trunk Hwy, Duluth, MN, United States, Minnesota 55811",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -69295,7 +69295,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -69327,7 +69327,7 @@
    "venue": "",
    "city": "Iron Range",
    "area": "Iron Range",
-   "category": "other",
+   "category": "family",
    "occurrences": {
     "2027": {
      "date": "2027-01-04",
@@ -69765,7 +69765,7 @@
    "venue": "",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-05",
@@ -70107,7 +70107,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -70129,7 +70129,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -70263,7 +70263,7 @@
    "venue": "Aces On First",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -71961,7 +71961,7 @@
    "venue": "Aurora Club",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-02",
@@ -72540,16 +72540,16 @@
   },
   "kids christmas cookie event|ironwood": {
    "title": "Kids Christmas Cookie Event",
-   "venue": "Treat Yourself Bakery",
+   "venue": "215 W McLeod Ave, Ironwood, MI",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "arts",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
      "title": "Kids Christmas Cookie Event",
      "source_count": 1,
-     "url": "https://felivelife.org/event/kids-christmas-cookie-event/"
+     "url": "https://allevents.in/ironwood/kids-christmas-cookie-event/200030952825801"
     }
    },
    "too_frequent": false
@@ -72572,16 +72572,16 @@
   },
   "ias middle school holiday concert|ironwood": {
    "title": "IAS Middle School Holiday Concert",
-   "venue": "113 E Aurora St, Ironwood, MI, United States, Michigan 49938",
+   "venue": "Historic Ironwood Theatre",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
      "title": "IAS Middle School Holiday Concert",
      "source_count": 2,
-     "url": "https://allevents.in/ironwood/ias-middle-school-holiday-concert/200030953936621"
+     "url": "https://felivelife.org/event/30323/"
     }
    },
    "too_frequent": false
@@ -72911,7 +72911,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -72943,7 +72943,7 @@
    "venue": "Spirit of the North Theater - Fitger's Duluth",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -74875,7 +74875,7 @@
    "venue": "Sir Benedicts Tavern on the Lake",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -74891,7 +74891,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -74907,7 +74907,7 @@
    "venue": "Sheraton Duluth Hotel",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -76407,7 +76407,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -76471,7 +76471,7 @@
    "venue": "204 Minnesota Ave N, Aitkin, MN, United States, Minnesota 56431",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "music",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-01-15",
@@ -76487,7 +76487,7 @@
    "venue": "The Ripple Center",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -76503,7 +76503,7 @@
    "venue": "Seeley, Wisconsin",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -76519,7 +76519,7 @@
    "venue": "Superior Tavern",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-05",
@@ -76599,7 +76599,7 @@
    "venue": "Duluth Entertainment Convention Center",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-03-31",
@@ -76647,7 +76647,7 @@
    "venue": "Railhouse Junction",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "food-drink",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-11-24",
@@ -77677,7 +77677,7 @@
    "venue": "845 Weber Ave, PO Box A, Hinckley, MN, United States, Minnesota 55037",
    "city": "Hinckley",
    "area": "Hinckley",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -77693,7 +77693,7 @@
    "venue": "900 5th Street, international Falls, MN 56649",
    "city": "International Falls",
    "area": "International Falls",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -77709,7 +77709,7 @@
    "venue": "The Bookstore at Fitger's",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -77725,7 +77725,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -77805,7 +77805,7 @@
    "venue": "The Ripple Center",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-13",
@@ -78365,7 +78365,7 @@
    "venue": "919 6th Street South, Virginia, MN, United States, Minnesota 55792",
    "city": "Virginia",
    "area": "Virginia",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -78397,7 +78397,7 @@
    "venue": "Walmart Ironwood",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -78413,7 +78413,7 @@
    "venue": "Sheraton Duluth Hotel",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -78477,7 +78477,7 @@
    "venue": "Sheraton Duluth Hotel",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -79069,7 +79069,7 @@
    "venue": "Superior Yarn & Creations",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-11-12",
@@ -79727,7 +79727,7 @@
      "date": "2026-12-19",
      "title": "Readings with Robbie",
      "source_count": 1,
-     "url": "https://allevents.in/superior/readings-with-robbie/200031161929051"
+     "url": "https://allevents.in/superior/readings-with-robbie/200031161929452"
     }
    },
    "too_frequent": false
@@ -79775,7 +79775,7 @@
    "venue": "Mercer Community Center",
    "city": "Mercer",
    "area": "Ironwood",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-02",
@@ -79965,7 +79965,7 @@
    "venue": "Castle Danger Brewery",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -79997,7 +79997,7 @@
    "venue": "First Lutheran Church, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -80026,16 +80026,16 @@
   },
   "a bell no l ringing in holidays|duluth": {
    "title": "A Bell No\u00ebl: Ringing in the holidays!",
-   "venue": "First United Methodist Church, Duluth (The Coppertop)",
+   "venue": "First United Methodist Church",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
      "title": "A Bell No\u00ebl: Ringing in the holidays!",
      "source_count": 3,
-     "url": "https://allevents.in/duluth/a-bell-no\u00ebl-ringing-in-the-holidays/200030975947455"
+     "url": "https://visitduluth.com/event/a-bell-noel-ringing-in-the-holidays-2/"
     }
    },
    "too_frequent": false
@@ -80045,7 +80045,7 @@
    "venue": "Dunlap Island Park, Cloquet Mn",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -81699,7 +81699,7 @@
    "venue": "7153 Rice Lake Rd, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -81715,7 +81715,7 @@
    "venue": "1000 S River St",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -82307,7 +82307,7 @@
    "venue": "623 1st Ave, Two Harbors, MN 55616-1505, United States",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -82387,7 +82387,7 @@
    "venue": "Jester's Sports Bar",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -83267,7 +83267,7 @@
    "venue": "101 E Howard St, Hibbing, MN 55746-1733, United States",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -83283,7 +83283,7 @@
    "venue": "22 4th St NE, Aitkin, MN 56431-1406, United States",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -83315,7 +83315,7 @@
    "venue": "101 E Howard St, Hibbing, MN 55746-1733, United States",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -83331,7 +83331,7 @@
    "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -83347,7 +83347,7 @@
    "venue": "Howard St",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -83395,7 +83395,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -83427,7 +83427,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-01-22",
@@ -83459,7 +83459,7 @@
    "venue": "Old Main 102 Belknap and Catlin P.O. Box 2000, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-03",
@@ -84259,7 +84259,7 @@
    "venue": "Miller Hill Mall",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-06",
@@ -84419,7 +84419,7 @@
    "venue": "Old Main 102 Belknap and Catlin P.O. Box 2000, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-05",
@@ -85539,7 +85539,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -85915,7 +85915,7 @@
    "venue": "Moose Lake Brewing Company",
    "city": "Moose Lake",
    "area": "Moose Lake",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -85931,7 +85931,7 @@
    "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -85979,7 +85979,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -86011,7 +86011,7 @@
    "venue": "Rival House at Grand Casino",
    "city": "Hinckley",
    "area": "Hinckley",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -86043,7 +86043,7 @@
    "venue": "Cloquet Public Library",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -86075,7 +86075,7 @@
    "venue": "The Iron House",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -86091,7 +86091,7 @@
    "venue": "623 1st Ave Two Harbors MN 55616",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -86107,7 +86107,7 @@
    "venue": "7153 Rice Lake Rd, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-27",
@@ -86219,7 +86219,7 @@
    "venue": "319 N Central Ave, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-06",
@@ -86235,7 +86235,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-13",
@@ -86267,7 +86267,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-03-20",
@@ -87237,13 +87237,13 @@
    "venue": "Our Lady Of Peace Catholic Church",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-06",
      "title": "The Chamber Singers Christmas Concert",
-     "source_count": 2,
-     "url": "https://felivelife.org/event/the-chamber-singers-christmas-concert/2026-12-06/"
+     "source_count": 1,
+     "url": "https://www.ironwoodchamber.org"
     }
    },
    "too_frequent": false
@@ -87306,7 +87306,7 @@
   },
   "breakfast with santa|duluth": {
    "title": "Breakfast with Santa",
-   "venue": "Lake Superior Zoo",
+   "venue": "Boat Club Restaurant",
    "city": "Duluth",
    "area": "Duluth",
    "category": "holiday",
@@ -87315,7 +87315,7 @@
      "date": "2026-12-19",
      "title": "Breakfast with Santa",
      "source_count": 1,
-     "url": "https://visitduluth.com/event/breakfast-with-santa-dec-5th/"
+     "url": "https://allevents.in/duluth/breakfast-with-santa/100002003509269157"
     }
    },
    "too_frequent": false
@@ -87418,7 +87418,7 @@
   },
   "glensheen christmas sensory night|duluth": {
    "title": "Glensheen Christmas Sensory Night",
-   "venue": "Glensheen Mansion",
+   "venue": "3300 London Rd, Duluth, MN, United States, Minnesota 55804",
    "city": "Duluth",
    "area": "Duluth",
    "category": "holiday",
@@ -87427,7 +87427,7 @@
      "date": "2026-12-17",
      "title": "Glensheen Christmas Sensory Night",
      "source_count": 1,
-     "url": "https://visitduluth.com/event/glensheen-christmas-sensory-night/"
+     "url": "https://allevents.in/duluth/glensheen-christmas-sensory-night/200031018006313"
     }
    },
    "too_frequent": false
@@ -87453,7 +87453,7 @@
    "venue": "1423 N 8th St, Ste 113, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "holiday",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-03",
@@ -87485,7 +87485,7 @@
    "venue": "St Croix State Park",
    "city": "Hinckley",
    "area": "Hinckley",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -87523,7 +87523,7 @@
      "date": "2027-01-17",
      "title": "Jim Gaffigan: Still Fighting It",
      "source_count": 4,
-     "url": "https://allevents.in/duluth/jim-gaffigan-still-fighting-it/210001067464973"
+     "url": "https://visitduluth.com/event/jim-gaffigan-still-fighting-it/"
     }
    },
    "too_frequent": false
@@ -87533,7 +87533,7 @@
    "venue": "Thorpe-Langley Auditorium",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-04",
@@ -88073,7 +88073,7 @@
    "venue": "Mt Zion Ski Hill",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -88089,7 +88089,7 @@
    "venue": "Wild Rice Retreat",
    "city": "Bayfield",
    "area": "Bayfield",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -88105,7 +88105,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "education",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -88137,7 +88137,7 @@
    "venue": "970 2nd Street NW, Aitkin, MN, United States, Minnesota 56431",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -88169,7 +88169,7 @@
    "venue": "Cedar Lounge - Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Iron Range",
-   "category": "other",
+   "category": "food-drink",
    "occurrences": {
     "2027": {
      "date": "2027-01-27",
@@ -88185,7 +88185,7 @@
    "venue": "Spirit Mountain Pl, Duluth, MN 55810, United States",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-02",
@@ -88233,7 +88233,7 @@
    "venue": "Hibbing, Minnesota",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-10",
@@ -88265,7 +88265,7 @@
    "venue": "",
    "city": "Grand Marais",
    "area": "Grand Marais",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-05-29",
@@ -88287,7 +88287,7 @@
      "date": "2026-12-10",
      "title": "Nerd Networking",
      "source_count": 1,
-     "url": "https://allevents.in/virginia/nerd-networking/200031081458511"
+     "url": "https://allevents.in/virginia/nerd-networking/200031079035925"
     }
    },
    "too_frequent": false
@@ -89527,7 +89527,7 @@
   "pancake breakfast fundraiser|ironwood": {
    "title": "Pancake Breakfast Fundraiser",
    "venue": "Wakefield VFW Post 9084",
-   "city": "Wakefield",
+   "city": "Ironwood",
    "area": "Ironwood",
    "category": "food-drink",
    "occurrences": {
@@ -89535,7 +89535,7 @@
      "date": "2026-12-06",
      "title": "Pancake Breakfast Fundraiser",
      "source_count": 1,
-     "url": "https://felivelife.org/event/pancake-breakfast-fundraiser-2/"
+     "url": "https://www.ironwoodchamber.org"
     },
     "2025": {
      "date": "2025-04-15",
@@ -89617,7 +89617,7 @@
    "venue": "601 N 56th Ave W, 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -89665,7 +89665,7 @@
    "venue": "Rapids Brewing Company",
    "city": "Grand Rapids",
    "area": "Grand Rapids",
-   "category": "other",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -89681,7 +89681,7 @@
    "venue": "Salem Lutheran Church",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "arts",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -89697,7 +89697,7 @@
    "venue": "NorShor Theatre",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -89713,7 +89713,7 @@
    "venue": "327 Harbor Dr, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -89735,7 +89735,7 @@
      "date": "2026-12-19",
      "title": "Shane Nelson album release",
      "source_count": 3,
-     "url": "https://allevents.in/duluth/shane-nelson-album-release/100002004780140367"
+     "url": "https://sacredheartmusic.org/event/shane-nelson-album-release/"
     }
    },
    "too_frequent": false
@@ -89889,7 +89889,7 @@
    "venue": "319 N Central Ave, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-19",
@@ -89969,7 +89969,7 @@
    "venue": "",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-05-31",
@@ -90145,7 +90145,7 @@
    "venue": "Up Yonder on 61",
    "city": "Grand Marais",
    "area": "Grand Marais",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -90337,7 +90337,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "food-drink",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-27",
@@ -90689,7 +90689,7 @@
    "venue": "1307 Cloquet Ave",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -90705,7 +90705,7 @@
    "venue": "Wussow's Concert Cafe",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -90721,7 +90721,7 @@
    "venue": "Kitchi Gammi Club",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -90785,7 +90785,7 @@
    "venue": "Northern Lights Elementary School",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -90951,7 +90951,7 @@
    "venue": "Old Main 102 Belknap and Catlin P.O. Box 2000, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-10",
@@ -91127,7 +91127,7 @@
    "venue": "1401 Tower Avenue, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -91191,7 +91191,7 @@
    "venue": "5401 E Superior St, Duluth, MN, United States, Minnesota 55804",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -91431,7 +91431,7 @@
    "venue": "Havanas",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -91447,7 +91447,7 @@
    "venue": "Tower Avenue Tavern",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -91495,7 +91495,7 @@
    "venue": "507 7th Ave, Two Harbors, MN 55616-1451, United States",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -91511,7 +91511,7 @@
    "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -91895,7 +91895,7 @@
    "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -92323,7 +92323,7 @@
    "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -92371,7 +92371,7 @@
    "venue": "Wussow's Concert Cafe",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -92387,7 +92387,7 @@
    "venue": "95 Outer Dr, Silver Bay, MN, United States, Minnesota 55614",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -92403,7 +92403,7 @@
    "venue": "Superior Public Library",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -92435,7 +92435,7 @@
    "venue": "Backus Community Center",
    "city": "International Falls",
    "area": "International Falls",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -92451,7 +92451,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-23",
@@ -92547,7 +92547,7 @@
    "venue": "7047 Rice Lake Road, Duluth, MN, United States, Minnesota 55803",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -92563,7 +92563,7 @@
    "venue": "5401 E Superior St, Duluth, MN, United States, Minnesota 55804",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-11-22",
@@ -92585,7 +92585,7 @@
    "venue": "10655 Nyman Ave, Hayward, WI, United States, Wisconsin 54843",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -92921,7 +92921,7 @@
    "venue": "2125 West Superior Street, Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -92937,7 +92937,7 @@
    "venue": "616 2nd Avenue, Two Harbors, MN, United States, Minnesota",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -93163,7 +93163,7 @@
    "too_frequent": false
   },
   "grand opening|hibbing": {
-   "title": "Grand opening",
+   "title": "Grand Opening",
    "venue": "101 East Howard Street, Hibbing, MN, United States, Minnesota 55746",
    "city": "Hibbing",
    "area": "Hibbing",
@@ -93171,9 +93171,9 @@
    "occurrences": {
     "2026": {
      "date": "2026-12-06",
-     "title": "Grand opening",
-     "source_count": 2,
-     "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-11-25/events-up-north-dec-1-6-holiday-crafts-and-the-play-that-goes-wrong-in-virginia"
+     "title": "Grand Opening",
+     "source_count": 3,
+     "url": "https://allevents.in/hibbing/grand-opening/200031050249443"
     }
    },
    "too_frequent": false
@@ -93375,7 +93375,7 @@
    "venue": "1400 Washington Ave, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "holiday",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -93439,7 +93439,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-12",
@@ -93701,7 +93701,7 @@
    "venue": "229 E Sheridan St, Ely, MN, United States, Minnesota 55731",
    "city": "Ely",
    "area": "Ely",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -94005,13 +94005,13 @@
    "venue": "Ironwood Church",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-06",
      "title": "Kids Christmas Open House",
-     "source_count": 2,
-     "url": "https://felivelife.org/event/kids-christmas-open-house/"
+     "source_count": 1,
+     "url": "https://www.ironwoodchamber.org"
     }
    },
    "too_frequent": false
@@ -94069,7 +94069,7 @@
    "venue": "Hayward Curling Club",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -94149,7 +94149,7 @@
    "venue": "5401 E Superior St, Duluth, MN, United States, Minnesota 55804",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -94181,7 +94181,7 @@
    "venue": "Royal Canadian Legion Branch 12 Grand Falls-Windsor, Newfoundland",
    "city": "Grand Falls-windsor",
    "area": "Grand Rapids",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -94677,7 +94677,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -95093,7 +95093,7 @@
    "venue": "29270 County Highway G, Ashland, WI, United States, Wisconsin 54806",
    "city": "Ashland",
    "area": "Ashland",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -95125,7 +95125,7 @@
    "venue": "2720 Myers Ave Duluth, Mn",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -95205,7 +95205,7 @@
    "venue": "906 E 2nd St, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -95253,7 +95253,7 @@
    "venue": "900 5th Street, International Falls, MN, United States, Minnesota 56649",
    "city": "International Falls",
    "area": "International Falls",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -95301,7 +95301,7 @@
    "venue": "Glen, Minnesota",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -95333,7 +95333,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-13",
@@ -95381,7 +95381,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -95765,7 +95765,7 @@
    "venue": "206 6th Avenue West - 3rd floor, Ashland, WI, United States, Wisconsin 54806",
    "city": "Ashland",
    "area": "Ashland",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -95973,7 +95973,7 @@
    "venue": "",
    "city": "",
    "area": "Washburn County",
-   "category": "holiday",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -96005,7 +96005,7 @@
    "venue": "614 1st Avenue, Two Harbors, MN, United States, Minnesota 55616",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -96069,7 +96069,7 @@
    "venue": "Willard Munger State Trail, Moose Lake, MN 55767 (Parking lot on walking path across Co Rd 61 from the Hospital)",
    "city": "Moose Lake",
    "area": "Moose Lake",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -96085,7 +96085,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -96181,7 +96181,7 @@
    "venue": "Symphony Hall",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-30",
@@ -96229,7 +96229,7 @@
    "venue": "327 Harbor Dr, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -96261,7 +96261,7 @@
    "venue": "Willard Munger State Trail, Moose Lake, MN 55767 (Parking lot on walking path across Co Rd 61 from the Hospital)",
    "city": "Moose Lake",
    "area": "Moose Lake",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2027": {
      "date": "2027-01-21",
@@ -96277,7 +96277,7 @@
    "venue": "Old Main 102 Belknap and Catlin P.O. Box 2000, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-01-26",
@@ -96357,7 +96357,7 @@
    "venue": "Donation Locations",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -97365,7 +97365,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -97477,7 +97477,7 @@
    "venue": "2600 Catlin Avenue, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "food-drink",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -97493,7 +97493,7 @@
    "venue": "Cold Iron Brewing",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -97525,7 +97525,7 @@
    "venue": "1320 Tower Avenue, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -97541,7 +97541,7 @@
    "venue": "Amnicon Town Hall 8982 E Hwy #2",
    "city": "South Range",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -97557,7 +97557,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -97589,7 +97589,7 @@
    "venue": "Village Lanes",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -97605,7 +97605,7 @@
    "venue": "850 W Beaverbrook Ave, Spooner, WI 54801-8695, United States",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -97621,7 +97621,7 @@
    "venue": "9500 Spirit Mountain Place, Duluth, MN, United States, Minnesota 55810",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -97637,7 +97637,7 @@
    "venue": "301-3rd St, Moose Lake, MN",
    "city": "Moose Lake",
    "area": "Moose Lake",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -97717,7 +97717,7 @@
    "venue": "Skyline Chalet",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-30",
@@ -97733,7 +97733,7 @@
    "venue": "1323 Broadway St, Suite 150, Superior, WI",
    "city": "Superior",
    "area": "Superior",
-   "category": "holiday",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -97781,7 +97781,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -97797,7 +97797,7 @@
    "venue": "Jester's Sports Bar",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -97813,7 +97813,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-15",
@@ -97861,7 +97861,7 @@
    "venue": "Duluth Whiskey Project",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-12",
@@ -97877,7 +97877,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-12",
@@ -97909,7 +97909,7 @@
    "venue": "Old Main 102 Belknap and Catlin P.O. Box 2000, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-16",
@@ -97925,7 +97925,7 @@
    "venue": "Black Bear Casino Resort",
    "city": "Carlton",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-03-20",
@@ -98645,7 +98645,7 @@
    "venue": "9 Davis Dr, Silver Bay, MN, United States, Minnesota 55614",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -98779,7 +98779,7 @@
    "venue": "Black Bear Casino Resort",
    "city": "Carlton",
    "area": "Duluth",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -98839,7 +98839,7 @@
      "date": "2027-01-30",
      "title": "Duluth Does Eurythmics & Heart",
      "source_count": 2,
-     "url": "https://allevents.in/duluth/duluth-does-eurythmics-and-heart/100002005104402243"
+     "url": "https://sacredheartmusic.org/event/duluth-does-eurythmics-heart/"
     }
    },
    "too_frequent": true
@@ -98865,7 +98865,7 @@
    "venue": "1423 N 8th St, Ste 113, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-01-05",
@@ -98881,7 +98881,7 @@
    "venue": "2911 Tower Ave., Suite 9, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-15",
@@ -99511,7 +99511,7 @@
    "venue": "Aces On Twentyninth",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -99575,7 +99575,7 @@
    "venue": "The Lakehaus Gifts and Goods",
    "city": "Moose Lake",
    "area": "Moose Lake",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -99591,7 +99591,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -99607,7 +99607,7 @@
    "venue": "Hayward Curling Club",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-03",
@@ -99639,7 +99639,7 @@
    "venue": "Hayward Curling Club",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-10",
@@ -99671,7 +99671,7 @@
    "venue": "Hayward Curling Club",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-17",
@@ -99703,7 +99703,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "education",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-17",
@@ -99719,7 +99719,7 @@
    "venue": "Willard Munger State Trail, Moose Lake, MN 55767 (Parking lot on walking path across Co Rd 61 from the Hospital)",
    "city": "Moose Lake",
    "area": "Moose Lake",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2027": {
      "date": "2027-02-18",
@@ -99879,7 +99879,7 @@
    "venue": "9 Davis Dr, Silver Bay, MN, United States, Minnesota 55614",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -100173,7 +100173,7 @@
    "venue": "St. Louis County Depot",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -100205,7 +100205,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -100757,7 +100757,7 @@
    "venue": "Northwoods Hub",
    "city": "Mercer",
    "area": "Ironwood",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -100821,7 +100821,7 @@
    "venue": "Wired Whisker",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -100853,7 +100853,7 @@
    "venue": "Mercer Community Center",
    "city": "Mercer",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -100869,7 +100869,7 @@
    "venue": "Perkins American Food Co.",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -100965,7 +100965,7 @@
    "venue": "319 N Central Ave, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -100997,7 +100997,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -101066,7 +101066,7 @@
   },
   "noon year s eve|duluth": {
    "title": "Noon Year\u2019s Eve",
-   "venue": "Duluth Children's Museum",
+   "venue": "30 N 58th Ave W, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
    "category": "holiday",
@@ -101075,7 +101075,7 @@
      "date": "2026-12-31",
      "title": "Noon Year\u2019s Eve",
      "source_count": 2,
-     "url": "https://visitduluth.com/event/noon-years-eve-3/"
+     "url": "https://www.perfectduluthday.com/the-event/noon-years-eve/"
     }
    },
    "too_frequent": false
@@ -101117,7 +101117,7 @@
    "venue": "Rigoni\u2019s Inn",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-01-21",
@@ -101133,7 +101133,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-19",
@@ -101165,7 +101165,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-20",
@@ -101181,7 +101181,7 @@
    "venue": "Duluth Symphony Hall",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-21",
@@ -101261,7 +101261,7 @@
    "venue": "7153 Rice Lake Rd, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -101363,7 +101363,7 @@
    "venue": "",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-25",
@@ -101795,7 +101795,7 @@
    "venue": "Castle Danger Brewery",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "education",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -101971,7 +101971,7 @@
    "venue": "Castle Danger Brewery",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -102003,7 +102003,7 @@
    "venue": "Gopher Bar and Grill",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -102035,7 +102035,7 @@
    "venue": "Essentia Duluth Heritage Center",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -102163,7 +102163,7 @@
    "venue": "Wild Rose Company",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-23",
@@ -102195,7 +102195,7 @@
    "venue": "Leo Burke Academy, NLESD",
    "city": "Grand Falls-Windsor",
    "area": "Grand Rapids",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-17",
@@ -102259,7 +102259,7 @@
    "venue": "",
    "city": "Cable/Hayward",
    "area": "Cable/Hayward",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2027": {
      "date": "2027-06-11",
@@ -102515,7 +102515,7 @@
    "venue": "327 3rd St, International Falls, MN, United States, Minnesota 56649",
    "city": "International Falls",
    "area": "International Falls",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -102803,7 +102803,7 @@
    "venue": "5401 E Superior St, Duluth, MN, United States, Minnesota 55804",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -102835,7 +102835,7 @@
    "venue": "Ely, Minnesota",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -102883,7 +102883,7 @@
    "venue": "138 Moccasin Mike Rd, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -102915,7 +102915,7 @@
    "venue": "First Lutheran Church Hibbing, MN",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -102931,7 +102931,7 @@
    "venue": "Grand Ely Lodge",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -102963,7 +102963,7 @@
    "venue": "The Snug",
    "city": "Washburn",
    "area": "Washburn",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -103011,7 +103011,7 @@
    "venue": "2101 14th St, Cloquet, MN 55720-2964, United States",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -103027,7 +103027,7 @@
    "venue": "The Do You",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -103043,7 +103043,7 @@
    "venue": "Zeitgeist Center for Arts & Community",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -103059,7 +103059,7 @@
    "venue": "112 Howard St, Hibbing, MN, United States, Minnesota 55746",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -103107,7 +103107,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -103116,10 +103116,10 @@
      "url": "https://www.perfectduluthday.com/the-event/jackbox-thursdays/2026-12-31/"
     },
     "2027": {
-     "date": "2027-01-07",
+     "date": "2027-01-14",
      "title": "Jackbox Thursdays",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/jackbox-thursdays/2027-01-07/"
+     "url": "https://www.perfectduluthday.com/the-event/jackbox-thursdays/2027-01-14/"
     }
    },
    "too_frequent": false
@@ -103129,7 +103129,7 @@
    "venue": "The Do You",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -103193,7 +103193,7 @@
    "venue": "101 East Howard Street, Hibbing, MN, United States, Minnesota 55746",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-01",
@@ -103209,7 +103209,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-06",
@@ -103417,7 +103417,7 @@
    "venue": "Sunday Lake Park",
    "city": "Wakefield",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -103759,7 +103759,7 @@
   "community christmas|ironwood": {
    "title": "Community Christmas Celebration",
    "venue": "Bessemer VFW Post 3673",
-   "city": "Bessemer",
+   "city": "Ironwood",
    "area": "Ironwood",
    "category": "holiday",
    "occurrences": {
@@ -103767,7 +103767,7 @@
      "date": "2026-12-06",
      "title": "Community Christmas Celebration",
      "source_count": 1,
-     "url": "https://felivelife.org/event/community-christmas-celebration/"
+     "url": "https://www.ironwoodchamber.org"
     }
    },
    "too_frequent": false
@@ -103775,7 +103775,7 @@
   "christmas parade|ironwood": {
    "title": "Christmas Parade",
    "venue": "Downtown Ontonagon",
-   "city": "Ontonagon",
+   "city": "Ironwood",
    "area": "Ironwood",
    "category": "holiday",
    "occurrences": {
@@ -103783,7 +103783,7 @@
      "date": "2026-12-06",
      "title": "Christmas Parade",
      "source_count": 1,
-     "url": "https://felivelife.org/event/christmas-parade/"
+     "url": "https://www.ironwoodchamber.org"
     }
    },
    "too_frequent": false
@@ -103878,7 +103878,7 @@
     "2026": {
      "date": "2026-12-12",
      "title": "Breakfast with Santa | December 12th",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://allevents.in/duluth/breakfast-with-santa-december-12th/200031141799620"
     }
    },
@@ -103905,7 +103905,7 @@
    "venue": "Saint Maud\u2019s",
    "city": "Pence",
    "area": "Ironwood",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -103921,7 +103921,7 @@
    "venue": "Castle Danger Brewery",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -103982,7 +103982,7 @@
   },
   "nerd nite before christmas|duluth": {
    "title": "Nerd Nite Before Christmas!",
-   "venue": "Dovetail Cafe & Marketplace",
+   "venue": "Dovetail Cafe",
    "city": "Duluth",
    "area": "Duluth",
    "category": "holiday",
@@ -103991,7 +103991,7 @@
      "date": "2026-12-17",
      "title": "Nerd Nite Before Christmas!",
      "source_count": 3,
-     "url": "https://allevents.in/duluth/nerd-nite-before-christmas/200031141799920"
+     "url": "https://visitduluth.com/event/nerd-nite-before-christmas/"
     }
    },
    "too_frequent": false
@@ -104070,7 +104070,7 @@
     "2026": {
      "date": "2026-12-19",
      "title": "Breakfast with Santa | December 19th",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://allevents.in/duluth/breakfast-with-santa-december-19th/200031141804035"
     }
    },
@@ -104110,7 +104110,7 @@
   },
   "salmela sisters winter cabaret|duluth": {
    "title": "4th Annual Salmela Sisters' Winter Cabaret",
-   "venue": "Zeitgeist Teatro",
+   "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
    "category": "arts",
@@ -104119,7 +104119,7 @@
      "date": "2026-12-22",
      "title": "4th Annual Salmela Sisters' Winter Cabaret",
      "source_count": 1,
-     "url": "https://tickets.zeitgeistarts.com/websales/pages/info.aspx?evtinfo=978567~0ed0cf19-bf04-4da7-a1c7-b4f88121587d&"
+     "url": "https://allevents.in/duluth/4th-annual-salmela-sisters-winter-cabaret/200031183177003"
     }
    },
    "too_frequent": false
@@ -104145,7 +104145,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-25",
@@ -104177,7 +104177,7 @@
    "venue": "Hammond Liquor Store",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-12",
@@ -104193,7 +104193,7 @@
    "venue": "Old Main 102 Belknap and Catlin P.O. Box 2000, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-23",
@@ -104209,7 +104209,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-03-06",
@@ -104721,7 +104721,7 @@
    "venue": "Iron Trail Motors Event Center",
    "city": "Virginia",
    "area": "Virginia",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -104753,7 +104753,7 @@
    "venue": "",
    "city": "Iron River",
    "area": "Bayfield County",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -104769,7 +104769,7 @@
    "venue": "Riverside",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -104785,7 +104785,7 @@
    "venue": "UMD Marshall W. Alworth Planetarium",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -104833,7 +104833,7 @@
    "venue": "Spooner High School",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -104881,7 +104881,7 @@
    "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -104913,7 +104913,7 @@
    "venue": "6556 Morris Thomas Rd Cloquet MN 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -104977,7 +104977,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-25",
@@ -105329,7 +105329,7 @@
    "venue": "1900 Beaser Ave, Ashland, WI, United States, Wisconsin 54806",
    "city": "Ashland",
    "area": "Ashland",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -105377,7 +105377,7 @@
    "venue": "",
    "city": "Bayfield",
    "area": "Bayfield County",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -105409,7 +105409,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -105425,7 +105425,7 @@
    "venue": "",
    "city": "Bayfield",
    "area": "Bayfield County",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -105505,7 +105505,7 @@
    "venue": "36 Shopping Center, Silver Bay, MN, United States, Minnesota 55614",
    "city": "Silver Bay",
    "area": "Silver Bay",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -105521,7 +105521,7 @@
    "venue": "Studio Caf\u00e9 Duluth",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -105537,7 +105537,7 @@
    "venue": "Washburn Middle/High School 305 W 4th St, Washburn, WI 54891",
    "city": "Washburn",
    "area": "Washburn",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -105601,7 +105601,7 @@
    "venue": "Ashland High School",
    "city": "Ashland",
    "area": "Ashland",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-20",
@@ -105665,7 +105665,7 @@
    "venue": "113 E Aurora St, Ironwood, MI, United States, Michigan 49938",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-17",
@@ -105929,7 +105929,7 @@
    "venue": "12 3rd Street NE, Aitkin, MN, United States, Minnesota 56431",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -105945,7 +105945,7 @@
    "venue": "Ritual Salad & Marketplace - Superior",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -105961,7 +105961,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-25",
@@ -106025,7 +106025,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-26",
@@ -106171,7 +106171,7 @@
    "venue": "Railhouse Junction",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "food-drink",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-30",
@@ -106423,7 +106423,7 @@
    "venue": "Kitchi Gammi Club",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -106455,7 +106455,7 @@
    "venue": "North Lakeland Discovery Center",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -106557,7 +106557,7 @@
    "venue": "",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "holiday",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -106669,7 +106669,7 @@
    "venue": "Yukon 51",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -106781,7 +106781,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "education",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -106797,7 +106797,7 @@
    "venue": "Manitowish Library (Frank B. Koller)",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -106861,7 +106861,7 @@
    "venue": "Fairlawn Mansion",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -106893,7 +106893,7 @@
    "venue": "The Ripple Center",
    "city": "Aitkin",
    "area": "Aitkin",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -106973,7 +106973,7 @@
    "venue": "North Lakeland Discovery Center",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -107005,7 +107005,7 @@
    "venue": "Willow Pit Productions at StageNorth",
    "city": "Bayfield",
    "area": "Bayfield",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -107261,7 +107261,7 @@
    "venue": "North House Folk School",
    "city": "Grand Marais",
    "area": "Grand Marais",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-06-18",
@@ -107277,7 +107277,7 @@
    "venue": "",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-06-18",
@@ -107549,7 +107549,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-06",
@@ -107603,7 +107603,7 @@
    "venue": "Duluth, Minnesota",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -107747,7 +107747,7 @@
    "venue": "7047 Rice Lake Road, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -107939,7 +107939,7 @@
    "venue": "Waterfront Plaza",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -108179,7 +108179,7 @@
    "venue": "CORE Community Resources",
    "city": "Bayfield",
    "area": "Bayfield",
-   "category": "food-drink",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -108243,7 +108243,7 @@
    "venue": "1530 Tower Ave, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -108259,7 +108259,7 @@
    "venue": "Superior Fly Angler",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -108275,7 +108275,7 @@
    "venue": "2014 W Third St, Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -108291,7 +108291,7 @@
    "venue": "616 2nd Avenue, Two Harbors, MN, United States, Minnesota",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -108323,7 +108323,7 @@
    "venue": "320 Waterfront Dr, Two Harbors, MN, United States, Minnesota 55616",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -108403,7 +108403,7 @@
    "venue": "Jack's Bar",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -108419,7 +108419,7 @@
    "venue": "616 2nd Avenue, Two Harbors, MN, United States, Minnesota",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -108435,7 +108435,7 @@
    "venue": "616 2nd Avenue, Two Harbors, MN, United States, Minnesota",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -108451,7 +108451,7 @@
    "venue": "Superior Shores Dr, Two Harbors, MN 55616, United States",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -108467,7 +108467,7 @@
    "venue": "238 Walnut Street, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -108553,7 +108553,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "sports-rec",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -108623,7 +108623,7 @@
    "venue": "2321 W 1st St, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -108687,7 +108687,7 @@
    "venue": "Lac Vieux Desert Spiritual Center",
    "city": "Watersmeet",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -108895,7 +108895,7 @@
    "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -108911,7 +108911,7 @@
    "venue": "1318 Tower Ave, Superior, WI",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -109087,7 +109087,7 @@
    "venue": "",
    "city": "Babbitt",
    "area": "Babbitt",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -109103,7 +109103,7 @@
    "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -109119,7 +109119,7 @@
    "venue": "7047 Rice Lake Road, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -109151,7 +109151,7 @@
    "venue": "1612 Tower Ave, Superior, WI",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -109183,7 +109183,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -109199,7 +109199,7 @@
    "venue": "Wakefield Public Library",
    "city": "Wakefield",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -109215,7 +109215,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -109383,7 +109383,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -109431,7 +109431,7 @@
    "venue": "319 N Central Ave, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-07",
@@ -109447,7 +109447,7 @@
    "venue": "1108 Tower Ave, Superior, WI, US",
    "city": "Superior",
    "area": "Superior",
-   "category": "music",
+   "category": "community",
    "occurrences": {
     "2027": {
      "date": "2027-01-09",
@@ -109527,7 +109527,7 @@
    "venue": "319 N Central Ave, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-05",
@@ -109543,7 +109543,7 @@
    "venue": "400 N Pioneer Rd, Ely, MN 55731-1057, United States",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2027": {
      "date": "2027-02-06",
@@ -109597,7 +109597,7 @@
      "date": "2027-02-19",
      "title": "An evening with Jeremy Messersmith",
      "source_count": 2,
-     "url": "https://allevents.in/duluth/an-evening-with-jeremy-messersmith/100002005724125853"
+     "url": "https://sacredheartmusic.org/event/an-evening-with-jeremy-messersmith/"
     }
    },
    "too_frequent": false
@@ -109639,7 +109639,7 @@
    "venue": "Cedar Lounge Earth Rider Brewery taproom",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2027": {
      "date": "2027-04-03",
@@ -110143,7 +110143,7 @@
    "venue": "1790 Scribner St, Spooner, WI 54801-1172, United States",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -110191,7 +110191,7 @@
    "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -110319,7 +110319,7 @@
    "venue": "The Firehouse Bar, 10 West Bayfield Street, Washburn, WI",
    "city": "Washburn",
    "area": "Washburn",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -110399,7 +110399,7 @@
    "venue": "238 Walnut Street, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -110491,7 +110491,7 @@
    "venue": "",
    "city": "Babbitt",
    "area": "Babbitt",
-   "category": "education",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -110569,7 +110569,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -110661,7 +110661,7 @@
    "venue": "The Dock Coffee",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "holiday",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -110709,7 +110709,7 @@
    "venue": "320 Waterfront Dr, Two Harbors, MN, United States, Minnesota 55616",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -110725,7 +110725,7 @@
    "venue": "The Main Club",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -110741,7 +110741,7 @@
    "venue": "Our Lady of the Lake Catholic Church",
    "city": "Ashland",
    "area": "Ashland",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -110875,7 +110875,7 @@
    "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -110891,7 +110891,7 @@
    "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -110907,7 +110907,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -110939,7 +110939,7 @@
    "venue": "1325 N 45th Ave E, Duluth, MN, United States, Minnesota 55804",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-24",
@@ -110971,7 +110971,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "music",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -111083,7 +111083,7 @@
    "venue": "Sevenwinds Casino, Lodge & Conference Center",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-02",
@@ -111195,7 +111195,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-09",
@@ -111211,7 +111211,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-12",
@@ -111227,7 +111227,7 @@
    "venue": "Ely Folk School",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-13",
@@ -111275,7 +111275,7 @@
    "venue": "Minnesota Discovery Center",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "other",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-02-25",
@@ -111729,7 +111729,7 @@
    "venue": "Reef Bar Duluth",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -111793,7 +111793,7 @@
    "venue": "Reef Bar Duluth",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -111825,7 +111825,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -111873,7 +111873,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -111921,7 +111921,7 @@
    "venue": "Duluth, Minnesota",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "arts",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -112001,7 +112001,7 @@
    "venue": "",
    "city": "Babbitt",
    "area": "Babbitt",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -112017,7 +112017,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -112113,7 +112113,7 @@
    "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -112161,7 +112161,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -112177,7 +112177,7 @@
    "venue": "7889 Jokela Rd., Cloquet, MN",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -112225,7 +112225,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -112289,7 +112289,7 @@
    "venue": "4101 Normanna Rd, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -112369,7 +112369,7 @@
    "venue": "",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -112417,7 +112417,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -112465,7 +112465,7 @@
    "venue": "1325 N 45th Ave E, Duluth, MN, United States, Minnesota 55804",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-24",
@@ -112481,7 +112481,7 @@
    "venue": "Hayward Middle School",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -112529,7 +112529,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "music",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -112577,7 +112577,7 @@
    "venue": "Wussow's Concert Cafe",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "family",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-29",
@@ -112593,7 +112593,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-29",
@@ -112625,7 +112625,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -112721,7 +112721,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -112769,7 +112769,7 @@
    "venue": "1931 W Michigan St. , Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-04",
@@ -112785,7 +112785,7 @@
    "venue": "400 Third Ave W, Ashland, WI",
    "city": "Ashland",
    "area": "Ashland",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-06",
@@ -112801,7 +112801,7 @@
    "venue": "Historic Ironwood Theatre",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-16",
@@ -113073,7 +113073,7 @@
    "venue": "The Main Club",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -113121,7 +113121,7 @@
    "venue": "The Shack",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -113137,7 +113137,7 @@
    "venue": "Choo Choo Bar & Grill",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -113185,7 +113185,7 @@
    "venue": "Havanas",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -113201,7 +113201,7 @@
    "venue": "801 11th St, Two Harbors, MN, United States, Minnesota 55616",
    "city": "Two Harbors",
    "area": "Two Harbors",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -113249,7 +113249,7 @@
    "venue": "1931 W Michigan St. , Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -113329,7 +113329,7 @@
    "venue": "1623 Broadway Street, Superior, WI",
    "city": "Superior",
    "area": "Superior",
-   "category": "music",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -113361,7 +113361,7 @@
    "venue": "Spooner, Wisconsin",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -113409,7 +113409,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "music",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -113430,7 +113430,7 @@
     "2026": {
      "date": "2026-12-13",
      "title": "Holiday Brass Concert",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://allevents.in/duluth/holiday-brass-concert/200031209030132"
     }
    },
@@ -113617,7 +113617,7 @@
    "venue": "",
    "city": "Iron River",
    "area": "Bayfield County",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -113649,7 +113649,7 @@
    "venue": "",
    "city": "Washburn",
    "area": "Bayfield County",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -113665,7 +113665,7 @@
    "venue": "",
    "city": "Cable",
    "area": "Bayfield County",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -113681,7 +113681,7 @@
    "venue": "1931 W Michigan St. , Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-20",
@@ -113761,7 +113761,7 @@
    "venue": "Wussow's Concert Cafe",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-26",
@@ -113825,7 +113825,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-29",
@@ -113857,7 +113857,7 @@
    "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -113873,7 +113873,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2027": {
      "date": "2027-01-05",
@@ -113905,7 +113905,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-13",
@@ -113937,7 +113937,7 @@
    "venue": "102 Ave C",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-14",
@@ -114001,7 +114001,7 @@
    "venue": "1900 E Camp St, Ely, MN, United States, Minnesota 55731",
    "city": "Ely",
    "area": "Ely",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-09",
@@ -114193,7 +114193,7 @@
    "venue": "Minnesota North College",
    "city": "Virginia",
    "area": "Virginia",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-06",
@@ -114327,7 +114327,7 @@
    "venue": "Superior Tavern",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -114375,7 +114375,7 @@
    "venue": "4402 Haines Rd, Duluth, MN 55811-2852, United States",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -114407,7 +114407,7 @@
    "venue": "Presbyterian Congregational Church",
    "city": "Ashland",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -114455,7 +114455,7 @@
    "venue": "1401 Tower Avenue, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -114551,7 +114551,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -114631,7 +114631,7 @@
    "venue": "5805 Grand Ave, Duluth, MN, United States, Minnesota 55807",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -114663,12 +114663,12 @@
    "venue": "United Protesant Church",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
      "title": "Bill Bastian and the Highland String Quartet",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://visitduluth.com/event/bill-bastian-and-the-highland-string-quartet/"
     }
    },
@@ -114727,7 +114727,7 @@
    "venue": "",
    "city": "Hoyt Lakes",
    "area": "Hoyt Lakes",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -114743,7 +114743,7 @@
    "venue": "",
    "city": "Hoyt Lakes",
    "area": "Hoyt Lakes",
-   "category": "holiday",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -114791,7 +114791,7 @@
    "venue": "Bergey's",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -114807,7 +114807,7 @@
    "venue": "Wild State Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -114823,7 +114823,7 @@
    "venue": "West Theater",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -114839,7 +114839,7 @@
    "venue": "Sir Benedicts Tavern on the Lake",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "sports-rec",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -114871,7 +114871,7 @@
    "venue": "Main Club",
    "city": "Superior",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -114935,7 +114935,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-19",
@@ -115047,7 +115047,7 @@
    "venue": "UpNorth Social",
    "city": "Crosslake",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -115063,7 +115063,7 @@
    "venue": "The Steakhouse & Lodge",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -115207,7 +115207,7 @@
    "venue": "Private event, Duluth, Minnesota",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-02",
@@ -115255,7 +115255,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2027": {
      "date": "2027-01-14",
@@ -115319,7 +115319,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -115367,7 +115367,7 @@
    "venue": "",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "family",
+   "category": "community",
    "occurrences": {
     "2027": {
      "date": "2027-01-09",
@@ -115399,7 +115399,7 @@
    "venue": "Bent Paddle Brewing Co.",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "music",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-09",
@@ -115495,7 +115495,7 @@
    "venue": "DECC Symphony Hall",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-24",
@@ -115655,7 +115655,7 @@
    "venue": "Black Bear Casino Resort",
    "city": "Carlton",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-18",
@@ -115671,7 +115671,7 @@
    "venue": "NorShor Theatre",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-19",
@@ -115687,7 +115687,7 @@
    "venue": "DECC Symphony Hall",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-21",
@@ -115735,7 +115735,7 @@
    "venue": "Duluth Entertainment Convention Center",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "family",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-28",
@@ -115751,7 +115751,7 @@
    "venue": "Northwoods Community Church",
    "city": "Aitkin",
    "area": "Iron Range",
-   "category": "family",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-03-13",
@@ -115767,7 +115767,7 @@
    "venue": "Wussow's Concert Cafe",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-03-14",
@@ -115799,7 +115799,7 @@
    "venue": "Superior Shores Resort",
    "city": "Two Harbors",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-03-27",
@@ -115815,7 +115815,7 @@
    "venue": "The Caddy Shack Indoor Golf & Pub",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-09",
@@ -115948,7 +115948,7 @@
     "2027": {
      "date": "2027-04-26",
      "title": "World Championship: Denmark vs. USA",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.mesabitribune.com/local-events"
     }
    },
@@ -116071,7 +116071,7 @@
    "venue": "The West Theatre",
    "city": "Duluth",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-05-06",
@@ -116087,7 +116087,7 @@
    "venue": "Open Range Concerts",
    "city": "International Falls",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-05-15",
@@ -116199,7 +116199,7 @@
    "venue": "Dead squirrel bar and grille",
    "city": "Glidden",
    "area": "Hayward",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-06-12",
@@ -116247,7 +116247,7 @@
    "venue": "Banning RV Park & Campground",
    "city": "Finlayson",
    "area": "Iron Range",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-06-18",
@@ -116263,7 +116263,7 @@
    "venue": "60545 Hwy 23",
    "city": "Finlayson",
    "area": "Iron Range",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-06-20",
@@ -155329,7 +155329,7 @@
    "venue": "Two Birds Healing Arts Center",
    "city": "Grand Marais",
    "area": "Grand Marais",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -155345,7 +155345,7 @@
    "venue": "Sawmill - Saloon & Restaurant",
    "city": "Virginia",
    "area": "Virginia",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -155377,7 +155377,7 @@
    "venue": "835 W College St, Duluth, MN, United States, Minnesota 55811",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -155393,7 +155393,7 @@
    "venue": "St. James Social",
    "city": "Bayfield",
    "area": "Bayfield",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -155409,7 +155409,7 @@
    "venue": "802 Maple Grove Road, Duluth, MN, United States, Minnesota 55811",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -155425,7 +155425,7 @@
    "venue": "Duluth Cider",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-13",
@@ -155457,7 +155457,7 @@
    "venue": "300 W 3rd St, Grand Marais, MN, United States, Minnesota 55604",
    "city": "Grand Marais",
    "area": "Grand Marais",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -155473,7 +155473,7 @@
    "venue": "310 N 1st Ave W, Duluth, MN, United States, Minnesota 55806",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -155537,7 +155537,7 @@
    "venue": "Wild Rose at Norway Hall, 21 N Lake Ave, Duluth, 55802, Duluth, US",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-01-22",
@@ -155553,7 +155553,7 @@
    "venue": "Old Main 102 Belknap and Catlin P.O. Box 2000, Superior, WI, United States, Wisconsin 54880",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "education",
    "occurrences": {
     "2027": {
      "date": "2027-03-18",
@@ -155655,7 +155655,7 @@
    "venue": "Northwood Technical College",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -155693,7 +155693,7 @@
    "venue": "Solon Springs High School Art Room",
    "city": "Solon Springs",
    "area": "Solon Springs",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -155839,7 +155839,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -155915,7 +155915,7 @@
    "venue": "",
    "city": "Littlefork",
    "area": "Littlefork",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -155979,7 +155979,7 @@
    "venue": "Pine City High School Auditorium",
    "city": "Pine City",
    "area": "Pine City",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-07",
@@ -156259,7 +156259,7 @@
    "venue": "Port Wing",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-09",
@@ -156493,7 +156493,7 @@
    "venue": "",
    "city": "Mercer",
    "area": "Mercer",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -156595,7 +156595,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -156723,7 +156723,7 @@
    "venue": "Hayward High School",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-08",
@@ -157061,7 +157061,7 @@
    "venue": "Chisholm Elementary School",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "family",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-23",
@@ -157413,7 +157413,7 @@
    "venue": "Elementary Gym",
    "city": "Rush City",
    "area": "Rush City",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -157547,7 +157547,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -157671,7 +157671,7 @@
    "venue": "Pine City Elementary Auditorium",
    "city": "Pine City",
    "area": "Pine City",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-10",
@@ -157799,7 +157799,7 @@
    "venue": "327 3rd St, International Falls, MN, United States, Minnesota 56649",
    "city": "International Falls",
    "area": "International Falls",
-   "category": "community",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -157971,7 +157971,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -158003,7 +158003,7 @@
    "venue": "Woodside Wisconsin Dells Center Dome",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-11",
@@ -158243,7 +158243,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "arts",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -158313,7 +158313,7 @@
    "venue": "Woodside Wisconsin Dells Center Dome",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -158329,7 +158329,7 @@
    "venue": "2648 Margaret St",
    "city": "Mercer",
    "area": "Mercer",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -158345,7 +158345,7 @@
    "venue": "Willow River Area School",
    "city": "Willow River",
    "area": "Willow River",
-   "category": "holiday",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-12",
@@ -158489,7 +158489,7 @@
    "venue": "401 N 44th Ave W, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -158785,7 +158785,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -158849,7 +158849,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -159107,7 +159107,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-14",
@@ -159595,7 +159595,7 @@
    "venue": "Pine City High School Auditorium",
    "city": "Pine City",
    "area": "Pine City",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -159863,7 +159863,7 @@
    "venue": "",
    "city": "Shell Lake",
    "area": "Shell Lake",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -159943,7 +159943,7 @@
    "venue": "",
    "city": "Winter",
    "area": "Winter",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -160149,7 +160149,7 @@
    "venue": "",
    "city": "Mercer",
    "area": "Mercer",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-16",
@@ -160477,7 +160477,7 @@
    "venue": "",
    "city": "Minong",
    "area": "Minong",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
@@ -160777,7 +160777,7 @@
    "venue": "",
    "city": "Mercer",
    "area": "Mercer",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -160955,7 +160955,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -161115,7 +161115,7 @@
    "venue": "715 Putnam St",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-18",
@@ -161361,7 +161361,7 @@
    "venue": "",
    "city": "Ashland",
    "area": "Ashland",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -161393,7 +161393,7 @@
    "venue": "",
    "city": "Solon Springs",
    "area": "Solon Springs",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -161517,7 +161517,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -161647,7 +161647,7 @@
    "venue": "",
    "city": "Ironwood",
    "area": "Ironwood",
-   "category": "holiday",
+   "category": "music",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -161787,7 +161787,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-21",
@@ -161905,7 +161905,7 @@
    "venue": "Flint School Forest on Jackson Drive",
    "city": "Solon Springs",
    "area": "Solon Springs",
-   "category": "community",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -161921,7 +161921,7 @@
    "venue": "BES Gym",
    "city": "Barnum",
    "area": "Barnum",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -161937,7 +161937,7 @@
    "venue": "Hodag Dome",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -161953,7 +161953,7 @@
    "venue": "Chisholm High School",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -162033,7 +162033,7 @@
    "venue": "Shell Lake High School Varsity Gym",
    "city": "Shell Lake",
    "area": "Shell Lake",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-22",
@@ -162285,7 +162285,7 @@
    "venue": "",
    "city": "Shell Lake",
    "area": "Shell Lake",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2026": {
      "date": "2026-12-29",
@@ -162799,7 +162799,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "arts",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-05",
@@ -162879,7 +162879,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-05",
@@ -162927,7 +162927,7 @@
    "venue": "Hayward High School",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-05",
@@ -163071,7 +163071,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-05",
@@ -163215,7 +163215,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-07",
@@ -163295,7 +163295,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-07",
@@ -163567,7 +163567,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-08",
@@ -163599,7 +163599,7 @@
    "venue": "2118 W First St, Duluth, MN",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-09",
@@ -163615,7 +163615,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "arts",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-09",
@@ -163839,7 +163839,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "arts",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-12",
@@ -163871,7 +163871,7 @@
    "venue": "",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-12",
@@ -164239,7 +164239,7 @@
    "venue": "Chisholm High School",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-14",
@@ -164271,7 +164271,7 @@
    "venue": "Hayward High School",
    "city": "Hayward",
    "area": "Hayward",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-14",
@@ -164383,7 +164383,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-14",
@@ -164607,7 +164607,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-15",
@@ -164767,7 +164767,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-18",
@@ -164831,7 +164831,7 @@
    "venue": "1215 Rice Lake Rd",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-18",
@@ -165055,7 +165055,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-19",
@@ -165535,7 +165535,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-21",
@@ -165599,7 +165599,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "education",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-22",
@@ -165615,7 +165615,7 @@
    "venue": "Saint Croix Falls",
    "city": "Minong",
    "area": "Minong",
-   "category": "education",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-22",
@@ -165727,7 +165727,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-22",
@@ -165791,7 +165791,7 @@
    "venue": "Shell Lake High School",
    "city": "Shell Lake",
    "area": "Shell Lake",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-23",
@@ -165935,7 +165935,7 @@
    "venue": "WRAS-Public Calendar",
    "city": "Willow River",
    "area": "Willow River",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-25",
@@ -166015,7 +166015,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-25",
@@ -166047,7 +166047,7 @@
    "venue": "Chisholm High School",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-26",
@@ -166319,7 +166319,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-26",
@@ -166351,7 +166351,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-27",
@@ -166623,7 +166623,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-29",
@@ -166783,7 +166783,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "arts",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-01-30",
@@ -167119,7 +167119,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-01",
@@ -167439,7 +167439,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-02",
@@ -167660,7 +167660,7 @@
   },
   "girls varsity basketball vs cherry high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Cherry High School",
-   "venue": "5529 EMERALD AVE.",
+   "venue": "5720 Marble Ave",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -167951,7 +167951,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-06",
@@ -168079,7 +168079,7 @@
    "venue": "South Shore",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-06",
@@ -168095,7 +168095,7 @@
    "venue": "South Shore",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-06",
@@ -168495,7 +168495,7 @@
    "venue": "Elementary Gymnasium",
    "city": "Rush City",
    "area": "Rush City",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-11",
@@ -168591,7 +168591,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-11",
@@ -168639,7 +168639,7 @@
    "venue": "Chisholm High School",
    "city": "Chisholm",
    "area": "Chisholm",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-12",
@@ -168815,7 +168815,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-12",
@@ -168847,7 +168847,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-20",
@@ -168895,7 +168895,7 @@
    "venue": "1-High School",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-02-15",
@@ -169007,7 +169007,7 @@
    "venue": "South Shore",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-15",
@@ -169247,7 +169247,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-16",
@@ -169327,7 +169327,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-18",
@@ -169583,7 +169583,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-22",
@@ -169775,7 +169775,7 @@
    "venue": "School Cafeteria",
    "city": "Solon Springs",
    "area": "Solon Springs",
-   "category": "other",
+   "category": "community",
    "occurrences": {
     "2027": {
      "date": "2027-02-23",
@@ -169871,7 +169871,7 @@
    "venue": "",
    "city": "Butternut",
    "area": "Butternut",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-02-25",
@@ -170047,7 +170047,7 @@
    "venue": "",
    "city": "Port Wing",
    "area": "Port Wing",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-02-25",
@@ -170111,7 +170111,7 @@
    "venue": "RCHS Theater",
    "city": "Rush City",
    "area": "Rush City",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-02-28",
@@ -170140,7 +170140,7 @@
   },
   "girls varsity basketball vs mayer lutheran high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Mayer Lutheran High School",
-   "venue": "5529 EMERALD AVE.",
+   "venue": "5720 Marble Ave",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -170271,7 +170271,7 @@
    "venue": "Northwestern High School Patricia Luostari Theatre for the Performing Arts",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-03-03",
@@ -170639,7 +170639,7 @@
    "venue": "",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-03-13",
@@ -170847,7 +170847,7 @@
    "venue": "Elementary Gymnasium",
    "city": "Rush City",
    "area": "Rush City",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-03-18",
@@ -171615,7 +171615,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-10",
@@ -171647,7 +171647,7 @@
    "venue": "Ladysmith Golf Course | Mickey's on Flambeau",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-12",
@@ -171695,7 +171695,7 @@
    "venue": "",
    "city": "Shell Lake",
    "area": "Shell Lake",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-13",
@@ -171861,7 +171861,7 @@
      "date": "2027-04-15",
      "title": "Boys Golf: Northwestern vs Ashland (Varsity)",
      "source_count": 2,
-     "url": "https://gobound.com/direct/comps/h20260925125518796b959b0efb48b46/show"
+     "url": "https://gobound.com/direct/comps/h20260926014249630ad494b601be64a/show"
     }
    },
    "too_frequent": false
@@ -171887,7 +171887,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-15",
@@ -172143,7 +172143,7 @@
    "venue": "",
    "city": "Rush City",
    "area": "Rush City",
-   "category": "arts",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-18",
@@ -172207,7 +172207,7 @@
    "venue": "Northwestern High School Patricia Luostari Theatre for the Performing Arts",
    "city": "Superior",
    "area": "Superior",
-   "category": "family",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-20",
@@ -172223,7 +172223,7 @@
    "venue": "Botten's Green Acres Golf Course",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-20",
@@ -172335,7 +172335,7 @@
    "venue": "",
    "city": "Winter",
    "area": "Winter",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-21",
@@ -172383,7 +172383,7 @@
    "venue": "Elementary Gymnasium",
    "city": "Rush City",
    "area": "Rush City",
-   "category": "other",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-04-22",
@@ -172543,7 +172543,7 @@
    "venue": "Spooner Golf Club Golf Course",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-23",
@@ -172559,7 +172559,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-23",
@@ -172671,7 +172671,7 @@
    "venue": "Northwestern High School Patricia Luostari Theatre for the Performing Arts",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2027": {
      "date": "2027-04-24",
@@ -172735,7 +172735,7 @@
    "venue": "Botten's Green Acres Golf Course",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-04-26",
@@ -173247,7 +173247,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-05-01",
@@ -173279,7 +173279,7 @@
    "venue": "",
    "city": "Hurley",
    "area": "Hurley",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-05-01",
@@ -173327,7 +173327,7 @@
    "venue": "Rolling Oaks Golf Course",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-03",
@@ -173359,7 +173359,7 @@
    "venue": "RCHS Theater",
    "city": "Rush City",
    "area": "Rush City",
-   "category": "food-drink",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-05-03",
@@ -173391,7 +173391,7 @@
    "venue": "Botten's Green Acres Golf Course",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-04",
@@ -173407,7 +173407,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-04",
@@ -173647,7 +173647,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-06",
@@ -173983,7 +173983,7 @@
    "venue": "Cumberland Golf Course",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-10",
@@ -174479,7 +174479,7 @@
    "venue": "Botten's Green Acres Golf Course",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-14",
@@ -174495,7 +174495,7 @@
    "venue": "",
    "city": "Spooner",
    "area": "Spooner",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-14",
@@ -175042,10 +175042,10 @@
    "category": "sports-rec",
    "occurrences": {
     "2027": {
-     "date": "2027-05-27",
+     "date": "2027-05-25",
      "title": "Softball: vs (Varsity)",
      "source_count": 1,
-     "url": "https://gobound.com/direct/comps/h2026080405492669873db2f96b77a4f/show"
+     "url": "https://gobound.com/direct/comps/h2026080405472531143f899b6667942/show"
     }
    },
    "too_frequent": false
@@ -175423,7 +175423,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-25",
@@ -175807,7 +175807,7 @@
    "venue": "",
    "city": "Superior",
    "area": "Superior",
-   "category": "other",
+   "category": "sports-rec",
    "occurrences": {
     "2027": {
      "date": "2027-05-28",
@@ -176319,7 +176319,7 @@
    "venue": "1-High School",
    "city": "Hibbing",
    "area": "Hibbing",
-   "category": "other",
+   "category": "holiday",
    "occurrences": {
     "2027": {
      "date": "2027-05-31",
@@ -185493,7 +185493,7 @@
    "venue": "The River Inn Bar & Grill",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "community",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-30",
@@ -194876,6 +194876,390 @@
      "title": "Track & Field, Girls (Varsity)",
      "source_count": 1,
      "url": "https://www.gobound.com/mn/schools/rockridge"
+    }
+   },
+   "too_frequent": false
+  },
+  "duluth winter village continues|duluth": {
+   "title": "Duluth Winter Village continues",
+   "venue": "DECC and Harbor Drive",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-06",
+     "title": "Duluth Winter Village continues",
+     "source_count": 1,
+     "url": "https://www.wdio.com/community-events/"
+    }
+   },
+   "too_frequent": false
+  },
+  "caring for kids community christmas extravaganza|duluth": {
+   "title": "Annual Caring For The Kids Community Christmas Extravaganza",
+   "venue": "Aurora Community Center",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "family",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-06",
+     "title": "Annual Caring For The Kids Community Christmas Extravaganza",
+     "source_count": 1,
+     "url": "https://www.wdio.com/community-events/"
+    }
+   },
+   "too_frequent": false
+  },
+  "lake superior college art show|duluth": {
+   "title": "Lake Superior College Art Show",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-07",
+     "title": "Lake Superior College Art Show",
+     "source_count": 1,
+     "url": "https://www.wdio.com/community-events/"
+    }
+   },
+   "too_frequent": false
+  },
+  "old fashioned christmas at fairlawn mansion|superior": {
+   "title": "Old-Fashioned Christmas at Fairlawn Mansion",
+   "venue": "Fairlawn Mansion",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-15",
+     "title": "Old-Fashioned Christmas at Fairlawn Mansion",
+     "source_count": 1,
+     "url": "https://www.wdio.com/community-events/"
+    }
+   },
+   "too_frequent": false
+  },
+  "big beautiful bill cuts to medicaid how will it affect you|cloquet": {
+   "title": "The Big Beautiful Bill cuts to Medicaid: How will it affect you?",
+   "venue": "Our Saviours Lutheran Church, Cloquet, MN",
+   "city": "Cloquet",
+   "area": "Cloquet",
+   "category": "community",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-08",
+     "title": "The Big Beautiful Bill cuts to Medicaid: How will it affect you?",
+     "source_count": 1,
+     "url": "https://allevents.in/cloquet/the-big-beautiful-bill-cuts-to-medicaid-how-will-it-affect-you/200031233425930"
+    }
+   },
+   "too_frequent": false
+  },
+  "community conversation|grand rapids": {
+   "title": "Community conversation",
+   "venue": "Johnson Hall on the Itasca",
+   "city": "Grand Rapids",
+   "area": "Grand Rapids",
+   "category": "community",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-08",
+     "title": "Community conversation",
+     "source_count": 1,
+     "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+    }
+   },
+   "too_frequent": false
+  },
+  "door band plays for united way s day of caring|ashland": {
+   "title": "The Back Door Band plays for United Way's Day of Caring",
+   "venue": "United Presbyterian Congregational Church",
+   "city": "Ashland",
+   "area": "Ashland",
+   "category": "music",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-09",
+     "title": "The Back Door Band plays for United Way's Day of Caring",
+     "source_count": 1,
+     "url": "https://allevents.in/ashland/the-back-door-band-plays-for-united-ways-day-of-caring/200031233396257"
+    }
+   },
+   "too_frequent": false
+  },
+  "lights in pines|duluth": {
+   "title": "Lights in the Pines",
+   "venue": "Itasca county Fairgrounds",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-11",
+     "title": "Lights in the Pines",
+     "source_count": 1,
+     "url": "https://www.wdio.com/community-events/"
+    }
+   },
+   "too_frequent": false
+  },
+  "matt mathews|duluth": {
+   "title": "Matt Mathews",
+   "venue": "Black Bear Casino Resort",
+   "city": "Carlton",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-11",
+     "title": "Matt Mathews",
+     "source_count": 2,
+     "url": "https://visitduluth.com/event/matt-mathews/"
+    }
+   },
+   "too_frequent": false
+  },
+  "duluth public library reopens main library children s section|duluth": {
+   "title": "Duluth Public Library reopens Main Library Children\u2019s Section",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "family",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-12",
+     "title": "Duluth Public Library reopens Main Library Children\u2019s Section",
+     "source_count": 1,
+     "url": "https://www.wdio.com/top-stories/duluth-public-library-reopens-main-library-childrens-section/"
+    }
+   },
+   "too_frequent": false
+  },
+  "livewell winter family fun winter beach day|superior": {
+   "title": "LiveWell Winter Family Fun: Winter Beach Day",
+   "venue": "Wisconsin Point Rd, Superior, WI 54880, United States",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "family",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-12",
+     "title": "LiveWell Winter Family Fun: Winter Beach Day",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/livewell-winter-family-fun-winter-beach-day/200031233798238"
+    }
+   },
+   "too_frequent": false
+  },
+  "rend collective concert|duluth": {
+   "title": "Rend Collective concert",
+   "venue": "Denfeld Auditorium, 401 N 44th Ave W, Duluth MN",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-13",
+     "title": "Rend Collective concert",
+     "source_count": 4,
+     "url": "https://www.northernnewsnow.com/2026/12/05/rend-collective-concert-moved-decc-ballroom-denfeld-auditorium/"
+    }
+   },
+   "too_frequent": false
+  },
+  "meet author mark langenfeld|superior": {
+   "title": "Meet author Mark Langenfeld",
+   "venue": "1401 Tower Avenue, Superior, WI, United States, Wisconsin 54880",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "arts",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-13",
+     "title": "Meet author Mark Langenfeld",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/meet-author-mark-langenfeld/200031233798339"
+    }
+   },
+   "too_frequent": false
+  },
+  "yoga class december popups|spooner": {
+   "title": "Yoga Class - December Popups!",
+   "venue": "Crystal Harbor Studio",
+   "city": "Spooner",
+   "area": "Spooner",
+   "category": "sports-rec",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-15",
+     "title": "Yoga Class - December Popups!",
+     "source_count": 1,
+     "url": "https://allevents.in/spooner/yoga-class-december-popups/200031233891059"
+    }
+   },
+   "too_frequent": false
+  },
+  "shop local shop late|bayfield county": {
+   "title": "Shop Local Shop Late",
+   "venue": "Washburn, WI 54891",
+   "city": "Washburn",
+   "area": "Bayfield County",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-16",
+     "title": "Shop Local Shop Late",
+     "source_count": 2,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=9855"
+    }
+   },
+   "too_frequent": false
+  },
+  "strikepoint|duluth": {
+   "title": "Strikepoint",
+   "venue": "First United Methodist Church",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-18",
+     "title": "Strikepoint",
+     "source_count": 1,
+     "url": "https://www.wdio.com/community-events/"
+    }
+   },
+   "too_frequent": false
+  },
+  "solstice diy light|superior": {
+   "title": "Solstice DIY~Celebrate the LIGHT",
+   "venue": "2724 North 21st Street, Superior, WI, United States, Wisconsin 54880",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-19",
+     "title": "Solstice DIY~Celebrate the LIGHT",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/solstice-diy~celebrate-the-light/200031233802405"
+    }
+   },
+   "too_frequent": false
+  },
+  "free family movie matinee star|ironwood": {
+   "title": "FREE Family Movie Matinee: The Star",
+   "venue": "Historic Ironwood Theatre",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "arts",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-20",
+     "title": "FREE Family Movie Matinee: The Star",
+     "source_count": 2,
+     "url": "https://felivelife.org/event/free-family-movie-matinee-the-star/"
+    }
+   },
+   "too_frequent": false
+  },
+  "wussow s all day new year s eve extravaganza|duluth": {
+   "title": "Wussow\u2019s All-day New Year\u2019s Eve Extravaganza",
+   "venue": "Duluth Children's Museum",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "Wussow\u2019s All-day New Year\u2019s Eve Extravaganza",
+     "source_count": 2,
+     "url": "https://www.perfectduluthday.com/the-event/wussows-all-day-new-years-eve-extravaganza/"
+    }
+   },
+   "too_frequent": false
+  },
+  "new year s eve at ledge rock grille|duluth": {
+   "title": "New Year\u2019s Eve at Ledge Rock Grille",
+   "venue": "Mr D's Bar & Grill",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "New Year\u2019s Eve at Ledge Rock Grille",
+     "source_count": 2,
+     "url": "https://www.perfectduluthday.com/the-event/new-years-eve-at-ledge-rock-grille/"
+    }
+   },
+   "too_frequent": false
+  },
+  "am bacon an afternoon at foxes fireflies|superior": {
+   "title": "AM Bacon: An Afternoon at Foxes & Fireflies",
+   "venue": "1401 Tower Avenue, Superior, WI, United States, Wisconsin 54880",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-02",
+     "title": "AM Bacon: An Afternoon at Foxes & Fireflies",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/am-bacon-an-afternoon-at-foxes-and-fireflies/200031233809454"
+    }
+   },
+   "too_frequent": false
+  },
+  "seed swap|washburn county": {
+   "title": "Seed Swap",
+   "venue": "Spooner Ag Research Station Teaching and Display Garden",
+   "city": "Spooner",
+   "area": "Washburn County",
+   "category": "family",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-30",
+     "title": "Seed Swap",
+     "source_count": 2,
+     "url": "https://www.washburncounty.org/event/seed-swap/3654/"
+    }
+   },
+   "too_frequent": false
+  },
+  "taste of blacksmithing c|ely": {
+   "title": "Taste of Blacksmithing C",
+   "venue": "Ely Folk School",
+   "city": "Ely",
+   "area": "Ely",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-13",
+     "title": "Taste of Blacksmithing C",
+     "source_count": 1,
+     "url": "https://allevents.in/ely/taste-of-blacksmithing-c/200031192721625"
+    }
+   },
+   "too_frequent": false
+  },
+  "world championship finland vs canada|duluth": {
+   "title": "World Championship: Finland vs. Canada",
+   "venue": "AMSOIL Arena",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-25",
+     "title": "World Championship: Finland vs. Canada",
+     "source_count": 2,
+     "url": "https://allevents.in/duluth/world-championship-finland-vs-canada/210001691930702"
     }
    },
    "too_frequent": false

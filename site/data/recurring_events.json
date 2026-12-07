@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T02:46:57",
+  "generated": "2026-12-07T05:06:30",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2524,7 +2524,7 @@
       "venue": "Sunday Lake Park",
       "city": "Wakefield",
       "area": "Ironwood",
-      "category": "holiday",
+      "category": "sports-rec",
       "years_seen": [
         "2025",
         "2026"
@@ -2598,7 +2598,7 @@
       "venue": "Mt Zion Ski Hill",
       "city": "Ironwood",
       "area": "Ironwood",
-      "category": "community",
+      "category": "sports-rec",
       "years_seen": [
         "2026",
         "2027"
@@ -6941,6 +6941,30 @@
       "owner_decision": ""
     },
     {
+      "key": "caring for kids community christmas extravaganza|duluth",
+      "title": "Annual Caring For The Kids Community Christmas Extravaganza",
+      "venue": "Aurora Community Center",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "family",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-06",
+      "last_url": "https://www.wdio.com/community-events/",
+      "predicted_next": "2027-12-05",
+      "predicted_rule": "1st Sunday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "toy drive|cloquet",
       "title": "Annual Toy Drive",
       "venue": "FDL Gas & Grocery",
@@ -7042,7 +7066,7 @@
       "venue": "Aces On Twentyninth",
       "city": "Superior",
       "area": "Superior",
-      "category": "community",
+      "category": "holiday",
       "years_seen": [
         "2026"
       ],
@@ -7066,7 +7090,7 @@
       "venue": "Kitchi Gammi Club",
       "city": "Duluth",
       "area": "Duluth",
-      "category": "community",
+      "category": "holiday",
       "years_seen": [
         "2026"
       ],
@@ -7090,7 +7114,7 @@
       "venue": "614 1st Avenue, Two Harbors, MN, United States, Minnesota 55616",
       "city": "Two Harbors",
       "area": "Two Harbors",
-      "category": "community",
+      "category": "music",
       "years_seen": [
         "2026"
       ],
@@ -7186,7 +7210,7 @@
       "venue": "",
       "city": "Hurley",
       "area": "Hurley",
-      "category": "holiday",
+      "category": "family",
       "years_seen": [
         "2026"
       ],
@@ -7234,7 +7258,7 @@
       "venue": "2600 Catlin Avenue, Superior, WI, United States, Wisconsin 54880",
       "city": "Superior",
       "area": "Superior",
-      "category": "food-drink",
+      "category": "sports-rec",
       "years_seen": [
         "2026"
       ],
@@ -7258,7 +7282,7 @@
       "venue": "Spooner High School",
       "city": "Spooner",
       "area": "Spooner",
-      "category": "community",
+      "category": "holiday",
       "years_seen": [
         "2026"
       ],
@@ -7282,7 +7306,7 @@
       "venue": "Donation Locations",
       "city": "Ironwood",
       "area": "Ironwood",
-      "category": "holiday",
+      "category": "family",
       "years_seen": [
         "2026"
       ],
@@ -7306,7 +7330,7 @@
       "venue": "Bergey's",
       "city": "Duluth",
       "area": "Duluth",
-      "category": "community",
+      "category": "holiday",
       "years_seen": [
         "2026"
       ],
@@ -7330,7 +7354,7 @@
       "venue": "The Lakehaus Gifts and Goods",
       "city": "Moose Lake",
       "area": "Moose Lake",
-      "category": "community",
+      "category": "holiday",
       "years_seen": [
         "2026"
       ],
@@ -7354,7 +7378,7 @@
       "venue": "Washburn Middle/High School 305 W 4th St, Washburn, WI 54891",
       "city": "Washburn",
       "area": "Washburn",
-      "category": "community",
+      "category": "music",
       "years_seen": [
         "2026"
       ],
@@ -7378,7 +7402,7 @@
       "venue": "",
       "city": "Washburn",
       "area": "Bayfield County",
-      "category": "community",
+      "category": "holiday",
       "years_seen": [
         "2026"
       ],
@@ -7426,7 +7450,7 @@
       "venue": "112 Howard St, Hibbing, MN, United States, Minnesota 55746",
       "city": "Hibbing",
       "area": "Hibbing",
-      "category": "community",
+      "category": "sports-rec",
       "years_seen": [
         "2026"
       ],
@@ -7450,7 +7474,7 @@
       "venue": "The College of St. Scholastica Mitchell Auditorium",
       "city": "Duluth",
       "area": "Duluth",
-      "category": "community",
+      "category": "music",
       "years_seen": [
         "2026"
       ],
@@ -7471,7 +7495,7 @@
     {
       "key": "salmela sisters winter cabaret|duluth",
       "title": "4th Annual Salmela Sisters' Winter Cabaret",
-      "venue": "Zeitgeist Teatro",
+      "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
       "city": "Duluth",
       "area": "Duluth",
       "category": "arts",
@@ -7484,7 +7508,7 @@
         "title says \"4th Annual\""
       ],
       "last_date": "2026-12-22",
-      "last_url": "https://tickets.zeitgeistarts.com/websales/pages/info.aspx?evtinfo=978567~0ed0cf19-bf04-4da7-a1c7-b4f88121587d&",
+      "last_url": "https://allevents.in/duluth/4th-annual-salmela-sisters-winter-cabaret/200031183177003",
       "predicted_next": "2027-12-28",
       "predicted_rule": "4th Tuesday of December",
       "evidence": [
@@ -7546,7 +7570,7 @@
       "venue": "Sevenwinds Casino, Lodge & Conference Center",
       "city": "Hayward",
       "area": "Hayward",
-      "category": "holiday",
+      "category": "sports-rec",
       "years_seen": [
         "2027"
       ],
@@ -7570,7 +7594,7 @@
       "venue": "2118 W First St, Duluth, MN",
       "city": "Duluth",
       "area": "Duluth",
-      "category": "community",
+      "category": "music",
       "years_seen": [
         "2027"
       ],
@@ -7714,7 +7738,7 @@
       "venue": "400 N Pioneer Rd, Ely, MN 55731-1057, United States",
       "city": "Ely",
       "area": "Ely",
-      "category": "community",
+      "category": "food-drink",
       "years_seen": [
         "2027"
       ],

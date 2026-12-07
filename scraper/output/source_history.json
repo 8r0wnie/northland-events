@@ -684,7 +684,7 @@
    "date": "2026-12-07",
    "events": 53,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "mesabi-tribune-events": [
@@ -941,7 +941,7 @@
   {
    "date": "2026-12-07",
    "events": 14,
-   "queued": 1,
+   "queued": 0,
    "carried": false
   }
  ],
@@ -2060,7 +2060,7 @@
    "date": "2026-12-07",
    "events": 130,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "visit-ashland": [
@@ -2403,7 +2403,7 @@
   {
    "date": "2026-12-07",
    "events": 5,
-   "queued": 5,
+   "queued": 0,
    "carried": false
   }
  ],
@@ -6358,7 +6358,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 82,
+   "events": 81,
    "queued": 0,
    "carried": false
   }
@@ -7048,7 +7048,7 @@
    "date": "2026-12-07",
    "events": 46,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "spooner-wi": [
@@ -7218,7 +7218,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 4,
+   "events": 2,
    "queued": 0,
    "carried": false
   }
@@ -7648,7 +7648,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 156,
+   "events": 160,
    "queued": 0,
    "carried": false
   }
@@ -7734,7 +7734,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 31,
+   "events": 34,
    "queued": 0,
    "carried": false
   }
@@ -7820,7 +7820,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 17,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -8078,7 +8078,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 16,
+   "events": 17,
    "queued": 0,
    "carried": false
   }
@@ -8336,7 +8336,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 67,
+   "events": 66,
    "queued": 0,
    "carried": false
   }
@@ -8680,7 +8680,7 @@
   },
   {
    "date": "2026-12-07",
-   "events": 31,
+   "events": 33,
    "queued": 0,
    "carried": false
   }
@@ -12995,7 +12995,7 @@
   {
    "date": "2026-12-07",
    "events": 13,
-   "queued": 7,
+   "queued": 0,
    "carried": false
   }
  ],
@@ -13009,7 +13009,7 @@
   {
    "date": "2026-12-07",
    "events": 1,
-   "queued": 1,
+   "queued": 0,
    "carried": true
   }
  ],
@@ -13630,7 +13630,7 @@
  "greenway-isd316-athletics": [
   {
    "date": "2026-12-07",
-   "events": 36,
+   "events": 31,
    "queued": 0,
    "carried": false
   }
