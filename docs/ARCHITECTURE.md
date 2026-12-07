@@ -35,6 +35,15 @@ errors such as redirect loops, bad schemes and broken HTTP/2 are absorbed in
 `fetch._request`. A host that resets HTTP/2 streams is retried over HTTP/1.1
 and remembered.
 
+Carried-forward events (a source came back empty, so its cached events are
+reused) are cleaned with today's rules before they publish:
+- `normalize()` runs again;
+- the window, not-public and court-case filters apply;
+- for `category: school`, so does `schools.filter_school`.
+
+That last one was added on 2026-12-07, after Esko's cached meal menus would
+otherwise have come back.
+
 **Relay (`refresh: relay`, owner decision 2026-10-12):** in CI, requests to those
 sources' hosts go through the site's Cloudflare Worker (`/api/relay`), both
 `fetch._request` and the Playwright page route (`fetch._install_relay_route`).

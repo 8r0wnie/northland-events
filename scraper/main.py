@@ -183,6 +183,10 @@ def cmd_scrape(args) -> None:
                 revived = [e.normalize() for e in revived if e]
                 events = [e for e in revived if now - timedelta(days=1) <= e.start <= horizon
                           and not NOT_PUBLIC.search(e.title) and not is_court_case(e.title)]
+                if s.category == "school":
+                    # the cache may predate a school-filter rule (Esko's meal
+                    # menus, 2026-12-07): carried events get today's rules too
+                    events, _ = schools.filter_school(events, s.area, home_known="bound" in (s.platform or ""))
                 for e in events:
                     e.source_id = s.id
                 if events:
