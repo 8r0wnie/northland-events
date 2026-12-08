@@ -166,7 +166,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 258,
+   "events": 254,
    "queued": 0,
    "carried": false
   }
@@ -424,7 +424,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 178,
+   "events": 180,
    "queued": 0,
    "carried": false
   }
@@ -684,7 +684,7 @@
    "date": "2026-12-08",
    "events": 54,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "mesabi-tribune-events": [
@@ -854,8 +854,8 @@
   },
   {
    "date": "2026-12-08",
-   "events": 19,
-   "queued": 0,
+   "events": 20,
+   "queued": 1,
    "carried": false
   }
  ],
@@ -1370,9 +1370,9 @@
   },
   {
    "date": "2026-12-08",
-   "events": 3,
+   "events": 0,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "hibbing-chamber": [
@@ -2144,7 +2144,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 1,
+   "events": 2,
    "queued": 0,
    "carried": false
   }
@@ -2230,7 +2230,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 97,
+   "events": 94,
    "queued": 0,
    "carried": false
   }
@@ -2402,8 +2402,8 @@
   },
   {
    "date": "2026-12-08",
-   "events": 2,
-   "queued": 1,
+   "events": 4,
+   "queued": 3,
    "carried": false
   }
  ],
@@ -4036,7 +4036,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 7,
+   "events": 6,
    "queued": 0,
    "carried": false
   }
@@ -6358,7 +6358,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 83,
+   "events": 85,
    "queued": 0,
    "carried": false
   }
@@ -6444,7 +6444,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 79,
+   "events": 80,
    "queued": 0,
    "carried": false
   }
@@ -6874,7 +6874,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 6,
+   "events": 5,
    "queued": 0,
    "carried": false
   }
@@ -7562,7 +7562,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 244,
+   "events": 243,
    "queued": 0,
    "carried": false
   }
@@ -7648,7 +7648,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 156,
+   "events": 168,
    "queued": 0,
    "carried": false
   }
@@ -7734,7 +7734,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 37,
+   "events": 39,
    "queued": 0,
    "carried": false
   }
@@ -7820,7 +7820,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 18,
+   "events": 19,
    "queued": 0,
    "carried": false
   }
@@ -7992,7 +7992,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 35,
+   "events": 36,
    "queued": 0,
    "carried": false
   }
@@ -8078,7 +8078,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 18,
+   "events": 19,
    "queued": 0,
    "carried": false
   }
@@ -8164,7 +8164,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 6,
+   "events": 7,
    "queued": 0,
    "carried": false
   }
@@ -8250,7 +8250,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 10,
+   "events": 12,
    "queued": 0,
    "carried": false
   }
@@ -8336,7 +8336,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 67,
+   "events": 68,
    "queued": 0,
    "carried": false
   }
@@ -8422,7 +8422,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 3,
+   "events": 4,
    "queued": 0,
    "carried": false
   }
@@ -8508,7 +8508,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 33,
+   "events": 31,
    "queued": 0,
    "carried": false
   }
@@ -8680,7 +8680,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 34,
+   "events": 31,
    "queued": 0,
    "carried": false
   }
@@ -8852,7 +8852,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 13,
+   "events": 12,
    "queued": 0,
    "carried": false
   }
@@ -8938,7 +8938,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 9,
+   "events": 13,
    "queued": 0,
    "carried": false
   }
@@ -9196,7 +9196,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 69,
+   "events": 66,
    "queued": 0,
    "carried": false
   }
@@ -9282,7 +9282,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 95,
+   "events": 94,
    "queued": 0,
    "carried": false
   }
@@ -9368,7 +9368,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 82,
+   "events": 81,
    "queued": 0,
    "carried": false
   }
@@ -10142,7 +10142,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 113,
+   "events": 114,
    "queued": 0,
    "carried": false
   }
@@ -10400,7 +10400,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 42,
+   "events": 43,
    "queued": 0,
    "carried": false
   }
@@ -10572,7 +10572,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 57,
+   "events": 54,
    "queued": 0,
    "carried": false
   }
@@ -10744,7 +10744,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 54,
+   "events": 53,
    "queued": 0,
    "carried": false
   }
@@ -10831,7 +10831,7 @@
   {
    "date": "2026-12-08",
    "events": 1,
-   "queued": 1,
+   "queued": 0,
    "carried": false
   }
  ],
@@ -12206,7 +12206,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 68,
+   "events": 67,
    "queued": 0,
    "carried": false
   }
@@ -13000,7 +13000,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 9,
+   "events": 8,
    "queued": 0,
    "carried": false
   }
@@ -13041,7 +13041,7 @@
   {
    "date": "2026-12-08",
    "events": 1,
-   "queued": 0,
+   "queued": 1,
    "carried": false
   }
  ],
@@ -13174,7 +13174,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 16,
+   "events": 62,
    "queued": 0,
    "carried": false
   }
@@ -13566,7 +13566,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 4,
+   "events": 10,
    "queued": 0,
    "carried": false
   }
@@ -13748,7 +13748,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 40,
+   "events": 41,
    "queued": 0,
    "carried": false
   }
@@ -13790,7 +13790,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 17,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -13972,7 +13972,7 @@
   },
   {
    "date": "2026-12-08",
-   "events": 85,
+   "events": 86,
    "queued": 0,
    "carried": false
   }
@@ -14432,6 +14432,102 @@
    "queued": 0,
    "carried": false
   },
+  {
+   "date": "2026-12-08",
+   "events": 14,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "umd-events": [
+  {
+   "date": "2026-12-08",
+   "events": 45,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "css-events": [
+  {
+   "date": "2026-12-08",
+   "events": 9,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "lsc-events": [
+  {
+   "date": "2026-12-08",
+   "events": 7,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "fdltcc-events": [
+  {
+   "date": "2026-12-08",
+   "events": 1,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "pine-tech-events": [
+  {
+   "date": "2026-12-08",
+   "events": 3,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "uws-events": [
+  {
+   "date": "2026-12-08",
+   "events": 91,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "mn-north-hibbing-athletics": [
+  {
+   "date": "2026-12-08",
+   "events": 21,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "mn-north-itasca-athletics": [
+  {
+   "date": "2026-12-08",
+   "events": 39,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "mn-north-mesabi-athletics": [
+  {
+   "date": "2026-12-08",
+   "events": 20,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "mn-north-rainy-river-athletics": [
+  {
+   "date": "2026-12-08",
+   "events": 30,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "mn-north-vermilion-athletics": [
+  {
+   "date": "2026-12-08",
+   "events": 19,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "gogebic-athletics": [
   {
    "date": "2026-12-08",
    "events": 15,
