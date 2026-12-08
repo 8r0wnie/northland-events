@@ -102,7 +102,7 @@ class TribeEventsAdapter:
     def scrape(self, source: Source) -> AdapterResult:
         start = date.today()
         end = start + timedelta(days=30 * MONTHS_AHEAD)
-        events, ok = fetch_window(source.url, start, end)
+        events, ok = fetch_window(source.events_url or source.url, start, end)
         if not ok:
             return AdapterResult(self.name, ok=False, detail="not a Tribe site")
         if not events:
@@ -111,10 +111,32 @@ class TribeEventsAdapter:
         return AdapterResult(self.name, events=events, ok=bool(events), detail=f"{len(events)} events")
 
 
+def category_filters(url: str) -> tuple[str, set[str]]:
+    """(categories, exclude) from an events_url's query string. A campus
+    calendar mixes public events with staff meetings and duplicate athletics,
+    and most tag them: `?categories=open-to-the-public&exclude=athletic-event`
+    (UW-Superior) asks the API for one category slug (comma-separate several)
+    and drops events carrying any excluded slug."""
+    from urllib.parse import parse_qs
+    q = parse_qs(urlparse(url).query)
+    cats = (q.get("categories") or [""])[0].strip()
+    exclude = {x.strip() for v in q.get("exclude", []) for x in v.split(",") if x.strip()}
+    return cats, exclude
+
+
+def _slugs(node: dict) -> set[str]:
+    cats = node.get("categories") or []
+    if isinstance(cats, dict):
+        cats = list(cats.values())
+    return {c.get("slug", "") for c in cats if isinstance(c, dict)}
+
+
 def fetch_window(url: str, start: date, end: date, max_pages: int = MAX_PAGES) -> tuple[list[Event], bool]:
     """Every event between two dates from a site's Tribe REST API. Also used
-    by `main.py backfill` with past dates. Returns (events, looks_like_tribe)."""
+    by `main.py backfill` with past dates. Returns (events, looks_like_tribe).
+    `url`'s query may carry category filters (see category_filters)."""
     api = _api_root(url)
+    cats, exclude = category_filters(url)
     events: list[Event] = []
     page = 1
     while page <= max_pages:
@@ -124,6 +146,8 @@ def fetch_window(url: str, start: date, end: date, max_pages: int = MAX_PAGES) -
             "per_page": PER_PAGE,
             "page": page,
         }
+        if cats:
+            params["categories"] = cats
         r = fetch.get(api, params=params)
         if r is None:
             break
@@ -135,6 +159,8 @@ def fetch_window(url: str, start: date, end: date, max_pages: int = MAX_PAGES) -
         if not batch:
             break
         for node in batch:
+            if exclude and _slugs(node) & exclude:
+                continue
             ev = _to_event(node)
             if ev:
                 events.append(ev)

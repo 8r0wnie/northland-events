@@ -33,6 +33,7 @@ from verify import group_events, classify, review_reason, load_decisions
 from collapse import collapse_repeats
 from tabling import assess as assess_tabling
 import schools
+import colleges
 import recurrence
 import feedback
 
@@ -68,6 +69,18 @@ def adapters_for(source: Source):
         # then read it as text (its events all go to review anyway)
         return GENERIC + [BY_PLATFORM["posts"]]
     return GENERIC
+
+
+def audience_filter(s: Source, events: list[Event]) -> tuple[list[Event], int]:
+    """School and college calendars mix public events with internal ones.
+    Schools: owner decision 2026-12-06 (no internal days, practices or away
+    games; schools.py). Colleges: no academic deadlines, recruiting or staff
+    business (colleges.py). Other sources pass through."""
+    if s.category == "school":
+        return schools.filter_school(events, s.area, home_known="bound" in (s.platform or ""))
+    if s.category == "college":
+        return colleges.filter_college(events)
+    return events, 0
 
 
 def scrape_source(source: Source) -> tuple[list[Event], str]:
@@ -157,11 +170,9 @@ def cmd_scrape(args) -> None:
         else:
             events, detail = scrape_source(s)
         events = [e for e in events if now - timedelta(days=1) <= e.start <= horizon]
-        if s.category == "school":
-            # owner decision 2026-12-06: no internal days, practices or away games
-            events, dropped = schools.filter_school(events, s.area, home_known="bound" in (s.platform or ""))
-            if dropped:
-                detail += f"  [school filter dropped {dropped}]"
+        events, dropped = audience_filter(s, events)
+        if dropped:
+            detail += f"  [{s.category} filter dropped {dropped}]"
         events = trim_frequent(events, now)
         events = [e for e in events if not NOT_PUBLIC.search(e.title)]
         courts = sum(1 for e in events if is_court_case(e.title))
@@ -183,10 +194,9 @@ def cmd_scrape(args) -> None:
                 revived = [e.normalize() for e in revived if e]
                 events = [e for e in revived if now - timedelta(days=1) <= e.start <= horizon
                           and not NOT_PUBLIC.search(e.title) and not is_court_case(e.title)]
-                if s.category == "school":
-                    # the cache may predate a school-filter rule (Esko's meal
-                    # menus, 2026-12-07): carried events get today's rules too
-                    events, _ = schools.filter_school(events, s.area, home_known="bound" in (s.platform or ""))
+                # the cache may predate a school-filter rule (Esko's meal
+                # menus, 2026-12-07): carried events get today's rules too
+                events, _ = audience_filter(s, events)
                 for e in events:
                     e.source_id = s.id
                 if events:

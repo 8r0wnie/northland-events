@@ -11,6 +11,7 @@ sources/sources.yaml (status: active)
   └─ per source: adapters (pinned `platform:` chain "a,b" or the generic chain)
        ├─ keep events in [now − 1 day, now + 200 days]       HORIZON_DAYS
        ├─ category: school → schools.filter_school (internal days, practices, away games out)
+       ├─ category: college → colleges.filter_college (deadlines, recruiting, staff business, elsewhere out)
        ├─ models.is_court_case → court cases dropped, every source (Rule 14)
        ├─ trim_frequent: a title listed 20+ times → next 60 days only
        ├─ NOT_PUBLIC: drop closures, staff-only entries ("NWLS Closed") and placeholders ("DO NOT USE (internal only)")
@@ -39,7 +40,9 @@ Carried-forward events (a source came back empty, so its cached events are
 reused) are cleaned with today's rules before they publish:
 - `normalize()` runs again;
 - the window, not-public and court-case filters apply;
-- for `category: school`, so does `schools.filter_school`.
+- for `category: school`, so does `schools.filter_school`, and for
+  `category: college`, `colleges.filter_college` (both via
+  `main.audience_filter`).
 
 That last one was added on 2026-12-07, after Esko's cached meal menus would
 otherwise have come back.
@@ -415,6 +418,42 @@ varsity games from structured data, so `filter_school(..., home_known=True)`
 skips the title-based home/away guess.
 
 Tests: `tests/test_schools.py` (real titles from the 2026-12-06 feeds).
+
+## College calendars (`colleges.py`)
+
+Added 2026-12-08. Campus calendars mix community events with student
+deadlines, admissions recruiting and staff business. Two layers keep only
+the public part:
+
+1. **At the feed**, where the calendar tags its audience, the source asks
+   for the public events only:
+   - UMD: the LiveWhale category feed `/live/ical/events/category/Open%20to%20the%20Public`.
+   - UW-Superior: the Tribe query `?categories=open-to-the-public&exclude=athletic-event`.
+     Athletics are excluded there because `uws-yellowjackets` already has them, home games only.
+   - Lake Superior College: the `lsc` adapter keeps the "Community" audience.
+   - St. Scholastica: the `ics` adapter drops events whose Trumba field
+     "Is this event open to the public?" says No.
+2. **`filter_college`** runs for every `category: college` source, right
+   after the window filter. It is also applied to carried-forward cache
+   events and to `backfill`. It drops:
+   - **Academic dates:** classes begin/end, last day to add/drop/withdraw,
+     registration, breaks, exams, campus closed.
+   - **Recruiting:** info sessions, virtual or campus open houses, campus
+     visits and tours, transfer-centre and employer visits, PSEO /
+     concurrent-enrollment nights.
+   - **Internal:** meetings, senates, training, room reservations, pinning
+     ceremonies, commencement, appreciation days, study sessions.
+   - **Elsewhere:** anything whose text names another US state (", FL",
+     "Kansas") or a venue abroad.
+   - Cancelled entries.
+
+   A game ("… vs …") keeps its promo-night title ("Staff & Faculty
+   Appreciation"). Games drop only when cancelled, elsewhere, or a "trip"
+   or "vs. TBA" placeholder.
+
+Athletics come from `sidearm` (UMD, UWS, St. Scholastica) and `presto` (the
+five Minnesota North campuses and Gogebic). Both keep home games only
+(`docs/ADAPTERS.md`). Tests: `tests/test_colleges.py`.
 
 ## Tabling (`tabling.py`)
 

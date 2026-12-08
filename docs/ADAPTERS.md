@@ -31,6 +31,14 @@ WP hosts rate-limit GitHub Actions IPs (see `refresh: local` in
 closed the REST API often still serve JSON-LD on `/events/` (chain
 `tribe,jsonld`).
 
+**Category filters (since 2026-12-08):** an `events_url` query of
+`?categories=<slug>[,<slug>]&exclude=<slug>[,<slug>]` asks the API for those
+category slugs and drops events tagged with an excluded one. UW-Superior uses
+`?categories=open-to-the-public&exclude=athletic-event`; its full calendar
+has 740+ entries, mostly staff meetings. The API's
+`/wp-json/tribe/events/v1/categories` lists a site's slugs. `backfill`
+applies the same filters.
+
 ### `weblink` — WebLink Connect / "Atlas" chambers
 `GET api-internal.weblinkconnect.com/api/Events?PageSize=0&OrganizationEvent=true&CommunityEvent=true&MembersOnlyEvent=true&InternalEvent=false&EventClosed=false&SearchDateBegin=<iso>&SearchDateEnd=<iso>`
 with header `x-tenant: <subdomain>` (case-insensitive, no auth). The tenant
@@ -124,6 +132,9 @@ answers with `BEGIN:VCALENDAR` is parsed as a feed, whatever the address
 looks like (rSchoolToday `events_ical_subscribe.cfm`, SharpSchool
 `ICalendarHandler`; since 2026-12-06).
 
+- **Not public:** Trumba feeds (St. Scholastica's `trumba.com/calendars/CSSmaster.ics`)
+  carry `X-TRUMBA-CUSTOMFIELD;NAME="Is this event open to the public?"`. An
+  event where that field says No is skipped (`marked_not_public`, 2026-12-08).
 - **Google Calendar embeds:** every `src=` calendar in the iframe is fetched
   and **merged** (one embed often layers city, parks, library calendars). The
   id may be raw (`x%40group.calendar.google.com`) or base64-encoded
@@ -208,7 +219,45 @@ in the project memory and summed up in `docs/SOURCES.md`.
 ### `sidearm` — college athletics
 Public iCal at `<host>/calendar.ashx/calendar.ics`. SUMMARY tags `[H]`/`[A]`/`[N]`
 (+ `[W]/[L]/[T]`). Keep home and neutral games, drop away games, strip tags,
-convert to Central. Sources: umd-bulldogs, uws-yellowjackets, css-saints.
+convert to Central. Sources: umd-bulldogs, uws-yellowjackets, css-saints
+(`category: college` since 2026-12-08, so `colleges.py` drops games played
+out of state).
+
+### `presto` — PrestoSports athletics (two-year colleges)
+Added 2026-12-08. PrestoSports runs most NJCAA sites. Each one serves one
+iCal feed of every sport at `<host>/composite?print=ical`, so a run is one
+request per college at the robots.txt `Crawl-delay: 10`. SUMMARY reads
+`(Sport) Visitor vs. Home` or `(Sport) Visitor at Host`. The calendar's own
+team (named in the most games) is the home side when it is named second.
+Times are UTC (`...Z`) and are converted by the `ics` parser.
+
+Presto writes **neutral-site** games exactly like home games. Their LOCATION
+is "Neutral", "Central Lakes College, Brainerd, Minnesota", or a bare
+"Kansas". So a home-named game must also be at home. It counts as home when:
+- its LOCATION names the source's `area`; or
+- its venue appears in 4+ home-named games (Gogebic's bare "Lindquist
+  Center", Rainy River's "Scheela Field … Int'l Falls"); or
+- it has no LOCATION but has a start time.
+
+A date-only game with no place is a tournament slot and is dropped.
+Titles become "Gogebic Community College Women's Basketball vs. Central
+Lakes-Brainerd" ("College-" is dropped from Minnesota North campus names).
+Sources: the `mn-north-*-athletics` five (Hibbing, Itasca, Mesabi Range,
+Rainy River, Vermilion) and gogebic-athletics. Tests: `tests/test_colleges.py`.
+
+### `lsc` — Lake Superior College's calendar page (one site)
+Added 2026-12-08. `lsc.edu/calendar/` is home-made. One page holds every
+event since 2023 as `<a class="LSCEvent">`. Each link's `title` attribute is
+tooltip HTML:
+- `.lscCalendarTT_title`: the event title.
+- `.lscCalendarTT_date`: the date line, "Tuesday, December 8, 2026 5 PM". A
+  date with no time is all-day.
+- `.lscCalendarTT_taxonomy`: the audience tags.
+
+Only events tagged **Community** are kept (about 1 in 6). The others are
+student deadlines, transfer-centre visits and staff training. Each event also
+has an `.ics` at `/custom-scripts/calendar/data/lsc_calendar_import_<id>.ics`,
+but there is no combined feed. One fetch per run.
 
 ### `ovationtix` — OvationTix / AudienceView · browser
 Captures per-production `api.ovationtix.com/public/events/client(<id>)/production(<pid>)`

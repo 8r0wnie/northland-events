@@ -136,6 +136,18 @@ def _expand(comp, start: datetime, end: datetime | None,
     return out[:MAX_PER_SERIES]
 
 
+def marked_not_public(comp) -> bool:
+    """The feed itself says the event isn't public. Trumba calendars (St.
+    Scholastica) carry a custom field `X-TRUMBA-CUSTOMFIELD;NAME="Is this
+    event open to the public?":No`."""
+    fields = comp.get("x-trumba-customfield")
+    for f in fields if isinstance(fields, list) else [fields] if fields is not None else []:
+        name = str(getattr(f, "params", {}).get("NAME", "")).lower()
+        if "open to the public" in name and str(f).strip().lower().startswith("no"):
+            return True
+    return False
+
+
 class IcsAdapter:
     name = "ics"
 
@@ -154,7 +166,7 @@ class IcsAdapter:
         overridden = {(str(c.get("uid")), _dt(c.get("recurrence-id").dt))
                       for c in comps if c.get("recurrence-id")}
         for comp in comps:
-            if not comp.get("dtstart"):
+            if not comp.get("dtstart") or marked_not_public(comp):
                 continue
             raw_start = comp.get("dtstart").dt
             start = _dt(raw_start)

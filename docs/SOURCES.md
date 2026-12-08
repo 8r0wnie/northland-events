@@ -17,7 +17,7 @@ from `scraper/`.
 | `id` | stable slug, used in `--only`, the cache and the event `source_id` |
 | `name`, `url` | display name and site root |
 | `events_url` | calendar page (blank = start at `url`). `spektrix:<client>` for Spektrix |
-| `category` | `gov`, `chamber`, `tourism`, `venue`, `news`, `school`, `social`, `aggregator`. Drives the trust tier; `school` also turns on `schools.py` |
+| `category` | `gov`, `chamber`, `tourism`, `venue`, `news`, `school`, `college`, `social`, `aggregator`. Drives the trust tier; `school` also turns on `schools.py`, `college` turns on `colleges.py` |
 | `state`, `area` | `MN`/`WI`/`MI`, and the public filter label |
 | `platform` | pins an adapter (see `docs/ADAPTERS.md`). Blank = generic chain |
 | `status` | see below |
@@ -73,6 +73,31 @@ What usually works, in order of preference:
 4. `posts`, which infers events from text. Those events go to review.
 
 ## Cross-cutting findings
+
+**Colleges (2026-12-08).** Every college and university in the DMA was
+surveyed. All are `category: college` (`colleges.py`; `docs/ARCHITECTURE.md`,
+"College calendars"). Rule 1 applies as usual: the Rule 13 school exception
+covers K-12 only.
+
+| college | campus events | athletics |
+|---|---|---|
+| UMD (Duluth) | `umd-events`: LiveWhale "Open to the Public" iCal | `umd-bulldogs` (Sidearm) |
+| St. Scholastica (Duluth) | `css-events`: Trumba `CSSmaster.ics` | `css-saints` (Sidearm) |
+| Lake Superior College (Duluth) | `lsc-events`: `lsc` adapter, "Community" audience | none |
+| UW-Superior | `uws-events`: Tribe, `open-to-the-public` minus athletics | `uws-yellowjackets` (Sidearm) |
+| Fond du Lac Tribal & CC (Cloquet) | `fdltcc-events`: Tribe | no site found |
+| Pine Technical & CC (Pine City) | `pine-tech-events`: Tribe | none |
+| Minnesota North (Hibbing, Itasca, Mesabi Range, Rainy River, Vermilion) | `no-calendar`: admissions open houses only | five `mn-north-*-athletics` (`presto`) |
+| Gogebic CC (Ironwood) | `todo`: Modern Campus JSON, mostly room bookings | `gogebic-athletics` (`presto`) |
+| LCO Ojibwe University (Hayward) | `no-calendar`: Squarespace, no event collection | none |
+| Northwood Tech, ex-WITC (Superior, Ashland) | `blocked`: Cloudflare challenge | none |
+| Northland College (Ashland) | `dead`: closed 2025 | none |
+
+Campus calendars are mostly internal, so start from the calendar's own
+audience tag when there is one: a LiveWhale category feed, a Tribe category
+slug, or a Trumba custom field. Let `colleges.py` catch the rest.
+PrestoSports sites (`*athletics.com`, `gogebicsamsons.com`) refuse curl's
+default UA with a CloudFront 403, but answer `fetch.py` normally.
 
 **Schools (2026-12-06).** 76 public, private, charter and tribal schools in
 the DMA were probed (homepage, robots.txt, calendar platform). The owner made

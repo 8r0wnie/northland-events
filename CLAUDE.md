@@ -146,7 +146,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -189,7 +189,7 @@ Generic chain, in order (first with events wins): `tribe`, `weblink`,
 Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
-`squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `posts`. Adapters that drive a headless browser, and
+`squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -315,6 +315,17 @@ The exception is a few `midnight` events that really start at 12 AM.
   only stealth tooling would pass). 43 Bound sources share one host at
   Crawl-delay 10, adding ~8 minutes to each CI run. Details in
   `docs/SOURCES.md`.
+- **Colleges (2026-12-08):** 20 entries (`category: college`, `colleges.py`):
+  - 15 active: 6 campus calendars plus 9 athletics feeds (3 Sidearm, 6
+    PrestoSports, one call each at Crawl-delay 10).
+  - 2 `no-calendar`: Minnesota North campus events, LCO.
+  - 1 `todo`: Gogebic campus events.
+  - 1 `blocked`: Northwood Tech, Cloudflare challenge. The Rule 13 exception
+    is K-12 only.
+  - 1 `dead`: Northland College closed in 2025.
+
+  About 400 events. The tier is derived (trusted), as for venues. Table in
+  `docs/SOURCES.md` ("Colleges").
 - Explore Minnesota answers one search call per page load. The adapter makes
   exactly one call per run. Don't loop it.
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one

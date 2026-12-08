@@ -24,6 +24,7 @@ import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from email.utils import parsedate_to_datetime
 
+import colleges
 import fetch
 import recurrence
 from adapters import tribe
@@ -65,6 +66,8 @@ def tribe_backfill(sources: list[Source], years: int, today: date) -> tuple[list
             if not ok:
                 break
             events = tag_from_source(events, s)
+            if s.category == "college":   # past deadlines and campus tours aren't history
+                events, _ = colleges.filter_college(events)
             for e in events:
                 e = e.normalize()
                 if e.is_valid():
