@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-07T23:05:06Z",
-  "count": 4,
+  "generated": "2026-12-08T01:31:08Z",
+  "count": 2,
   "events": [
     {
-      "key": "3b667160ea740209",
+      "key": "5b1bbaf2c1b90bdc",
       "reason": "read from page text",
       "source_ids": [
         "ironwood-chamber"
@@ -14,8 +14,8 @@
           "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "BINGO Night at VFW Post 3673",
-      "start": "2026-12-07T18:00:00",
+      "title": "Monday Evening Art Classes at Downtown Art Place",
+      "start": "2026-12-07T16:30:00",
       "end": null,
       "all_day": false,
       "times": [],
@@ -24,7 +24,7 @@
       "area": "Ironwood",
       "category": "community",
       "price": "",
-      "description": "December 7 @ 6:00 pm",
+      "description": "December 7 @ 4:30 pm",
       "image": "",
       "source": {
         "name": "Ironwood Area Chamber",
@@ -32,90 +32,32 @@
       }
     },
     {
-      "key": "354423588afab989",
+      "key": "62e1856557d0eac7",
       "reason": "read from page text",
       "source_ids": [
-        "hoyt-lakes-mn"
+        "bayfront-park"
       ],
       "sources": [
         {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov"
+          "name": "Bayfront Festival Park",
+          "url": "https://www.bayfrontfestivalpark.com/vendor-info"
         }
       ],
-      "title": "Tree Lighting Event City Hall",
-      "start": "2026-12-07T18:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "holiday",
-      "price": "",
-      "description": "December 7 6 PM Tree Lighting Event City Hall",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov"
-      }
-    },
-    {
-      "key": "205d4f670aae57dd",
-      "reason": "read from page text",
-      "source_ids": [
-        "wdio-community-events"
-      ],
-      "sources": [
-        {
-          "name": "WDIO Northland Community Events",
-          "url": "https://www.wdio.com/community-events/"
-        }
-      ],
-      "title": "Christmas Bingo",
-      "start": "2026-12-19T00:00:00",
+      "title": "Vendor Information",
+      "start": "2027-06-26T00:00:00",
       "end": null,
       "all_day": true,
       "times": [],
-      "venue": "VFW Auxiliary Post 3979",
-      "city": "Cloquet",
-      "area": "Cloquet",
-      "category": "holiday",
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
       "price": "",
-      "description": "VFW Auxiliary Post 3979 presents Christmas Bingo! at 210 Arch Street in Cloquet. $0.50 per board or 3 for $1.00. 1 free board with purchase of 3 on games 10 & 20. BBQ pulled pork Porketta will be available for purchase, $5. 50% of board sales support Veterans programs. The other 50% is split among winners.",
+      "description": "The 2026 Bayfront Festival Park Season is just around the corner and we\u2019re excited to present opportunities to be part of upcoming events. Please note that Trampled by Turtles will return next season on June 26, 2027.",
       "image": "",
       "source": {
-        "name": "WDIO Northland Community Events",
-        "url": "https://www.wdio.com/community-events/"
-      }
-    },
-    {
-      "key": "5583f6754805fdbe",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "apg-wisconsin-events"
-      ],
-      "sources": [
-        {
-          "name": "Adams Publishing Wisconsin Local Events (evvnt)",
-          "url": "https://www.apg-wi.com"
-        }
-      ],
-      "title": "Made In America - A Tribute To Toby Keith",
-      "start": "2027-06-25T19:00:00",
-      "end": "2027-06-25T23:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Seven Winds Casino",
-      "city": "Hayward",
-      "area": "Hayward",
-      "category": "music",
-      "price": "",
-      "description": "Made In America \u2014 A Tribute To Toby Keith. The X Tour 2027 \u2014 Celebrating 10 Years. The World's Most Authentic Toby Keith Tribute Experience \u2014 A Full-Scale Concert Production Honoring Toby's Music, America, and the Legacy He Left Behind. We consistently perform with Rich Eckhardt (lead guitarist of Toby's Easy Money Band) !",
-      "image": "",
-      "source": {
-        "name": "Adams Publishing Wisconsin Local Events (evvnt)",
-        "url": "https://www.apg-wi.com"
+        "name": "Bayfront Festival Park",
+        "url": "https://www.bayfrontfestivalpark.com/vendor-info"
       }
     }
   ]
