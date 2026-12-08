@@ -153,25 +153,30 @@ should add nothing above it. In the Sites editor:
    navigation bar then has nothing in it.
 3. **Make the page plain white.** Use **Themes → Simple**, with the white
    background.
-4. **Embed at full width, one screen tall.** Select the embed and drag its
-   side handles to the section's full width. Drag the bottom handle until the
-   embed fills a laptop screen, about 900–1000 px.
-   - The calendar scrolls inside its frame, so there's one scrollbar.
-   - Don't make the embed taller than the window: the details pop-up centers
-     in the frame, so in a very tall frame it can open off-screen.
+4. **Embed at full width, and tall.** Select the embed and drag its side
+   handles to the section's full width. Then drag the bottom handle well
+   down, to about 2,000 px.
+   - **Why so tall:** Google Sites works out an embed's height on phones from
+     its desktop box (Elfsight's notes on Sites embeds say the same). It
+     shrinks with the width, so a laptop-sized box (~900 px) becomes about
+     300 px tall on an upright phone. That leaves room for only the banner
+     and the search bar.
+   - **The cost on desktop:** there's blank space below the calendar, and
+     the search bar is pinned within the frame rather than the browser
+     window. The calendar opens its pop-ups next to the tapped event in tall
+     frames (since 2026-12-07), so they stay on screen.
 5. **Remove the site footer** if it has one: hover over it and delete it.
    Google's own small "Report abuse / info" button can't be removed.
-6. **Publish.** Then check **Preview → phone** and a real phone.
-   - **Why phones are cramped:** on phones Google Sites appears to keep the
-     embed's desktop shape. A wide, short box becomes about 300 px tall
-     with the phone held upright.
-   - **What the page does about it** (2026-12-07): when its window is under
-     600 px tall, it stops pinning the search bar and shrinks the banner.
-     Inside an embed it also shows **"Open the full calendar ↗"**, which
-     opens it in a new tab.
-   - **What you can do:** make the embed taller (closer to square) in the
-     editor, which gives phones more room. Or link phone visitors straight
-     to the calendar's own address.
+6. **Publish.** Then open **Preview → phone** (and a real phone, upright).
+   - If the phone view still shows little more than the banner and the
+     search bar, drag the embed taller and check again.
+   - In short windows (under 600 px tall) the page stops pinning the search
+     bar and shrinks the banner, so it stays usable while you tune it.
+   - **Google Sites can't fully avoid this.** The embed has one shape for
+     every screen, and there's a scroll inside the scroll. A page that
+     fills the whole screen at every size needs the calendar at its own
+     address on a domain, or the planned move to the PBS North website.
+     The page never links to the workers.dev address (owner, 2026-12-07).
 
 If you ever want a page for the review queue too, repeat with
 `https://northland-events.cbrown21.workers.dev/admin` as a second page

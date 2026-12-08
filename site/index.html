@@ -252,11 +252,9 @@
     .report .row { flex-wrap: wrap; }
   }
   @media (min-width: 720px) { .short { display: none; } }
-  /* a short window (a phone held upright inside Google Sites, whose embed
-     keeps its desktop shape and ends up ~300 px tall): don't pin the bar,
-     shrink the banner, so the events get the room */
-  .open-full { display: inline-block; margin-top: 8px; color: #fff; font-size: 14px; font-weight: 700; }
-  .open-full[hidden] { display: none; }
+  /* a short window (a phone held upright inside a Google Sites embed that is
+     too short, since Sites sizes phone embeds from the desktop box): don't
+     pin the bar, shrink the banner, so the events get the room */
   @media (max-height: 600px) {
     .toolbar { position: static; }
     .toolbar.stuck { box-shadow: none; border-bottom-color: transparent; }
@@ -275,7 +273,6 @@
   <div class="mast-inner">
     <h1>Northland Events</h1>
     <p>Northern Minnesota, Northwest Wisconsin and Ironwood, Michigan</p>
-    <a class="open-full" id="open-full" href="./" target="_blank" rel="noopener" hidden>Open the full calendar ↗</a>
   </div>
 </header>
 
@@ -488,11 +485,26 @@ async function fullEvent(ev) {
   return (await SHARD_CACHE.get(key)).get(ev.fingerprint) || ev;
 }
 
+// A pop-up normally centres in the window. Inside an embed taller than the
+// screen (Google Sites: the embed is made very tall so phones get room, and
+// the host page scrolls instead of the calendar), the "window" is the whole
+// frame, so centring could put it off-screen: open it next to what was tapped.
+const SCREEN_H = () => screen.availHeight || screen.height || window.innerHeight;
+function showNear(dlg, anchor) {
+  dlg.style.margin = ''; dlg.style.maxHeight = '';
+  dlg.showModal();
+  if (!anchor || window.innerHeight <= SCREEN_H() * 1.15) return;
+  const vis = Math.round(SCREEN_H() * 0.85);
+  dlg.style.maxHeight = vis + 'px';
+  const top = Math.max(8, Math.min(anchor.getBoundingClientRect().top - 60, window.innerHeight - vis - 8));
+  dlg.style.margin = `${Math.round(top)}px auto auto`;
+}
+
 let OPEN_FP = '';
-function openDetail(ev) {
+function openDetail(ev, anchor) {
   OPEN_FP = ev.fingerprint;
   renderDetail(ev, !SHARDS || ev._full ? 'full' : 'loading');
-  detail.showModal();
+  showNear(detail, anchor);
   if (SHARDS && !ev._full) {
     fullEvent(ev).then(full => { if (OPEN_FP === ev.fingerprint && detail.open) renderDetail(full, full._full ? 'full' : 'failed'); })
       .catch(() => { if (OPEN_FP === ev.fingerprint && detail.open) renderDetail(ev, 'failed'); });
@@ -947,7 +959,7 @@ async function showCalendar() {
       height: 'auto',
       eventDisplay: 'block',
       dayMaxEvents: false,                // every event shows; filters narrow it down (owner, 2026-12-07)
-      eventClick: info => { info.jsEvent.preventDefault(); openDetail(info.event.extendedProps); },
+      eventClick: info => { info.jsEvent.preventDefault(); openDetail(info.event.extendedProps, info.el); },
     });
     cal.render();
   } else {
@@ -1036,7 +1048,7 @@ document.addEventListener('click', e => {
   if (!t) return;
   if (t.classList.contains('open-submit')) {
     const body = $('submit-body');
-    body.innerHTML = ''; body.appendChild(submitForm()); submitDlg.showModal();
+    body.innerHTML = ''; body.appendChild(submitForm()); showNear(submitDlg, t);
   }
   else if (t.dataset.hl) hlControl(t.dataset.hl);
   else if (t.dataset.day) {
@@ -1045,7 +1057,7 @@ document.addEventListener('click', e => {
     const full = tmp.firstElementChild; sec.replaceWith(full);
     full.querySelectorAll('.ev h4 button')[DAY_CAP]?.focus();
   }
-  else if (t.dataset.fp) { const ev = BY_FP.get(t.dataset.fp); if (ev) openDetail(ev); }
+  else if (t.dataset.fp) { const ev = BY_FP.get(t.dataset.fp); if (ev) openDetail(ev, t); }
   else if (t.hasAttribute('data-reset')) resetAll();
   else if (t.dataset.range) setRange(RANGE.kind === t.dataset.range && VIEW === 'list' && t.closest('.dates') ? 'upcoming' : t.dataset.range);
   else if (t.dataset.view) { if (t.dataset.view !== VIEW) setView(t.dataset.view); }
@@ -1074,9 +1086,6 @@ const toolbar = document.querySelector('.toolbar');
 const setStick = () => {
   const pinned = getComputedStyle(toolbar).position === 'sticky';   // not pinned in short windows (CSS)
   document.documentElement.style.setProperty('--stick', (pinned ? toolbar.offsetHeight : 0) + 'px');
-  // inside a short embed, offer the calendar on its own page
-  let framed = false; try { framed = window.top !== window.self; } catch { framed = true; }
-  $('open-full').hidden = !(framed && window.innerHeight < 600);
 };
 new ResizeObserver(setStick).observe(toolbar);
 window.addEventListener('resize', setStick);

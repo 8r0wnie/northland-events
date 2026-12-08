@@ -572,8 +572,13 @@ in alphabetical order of the labels:
     (`--stick` is 0) and the banner shrinks. One example is a phone held
     upright inside the Google Sites embed, which shrinks to about 300 px
     tall; pinned, the bar left no room for events.
-  - **"Open the full calendar ↗":** shown in the banner when the page is
-    inside an embed in such a window (`docs/DEPLOY.md` §4).
+  - **Tall frames:** an embed taller than the screen (Google Sites, sized
+    tall so phones get room) makes the frame the "window". There, pop-ups
+    (`showNear`) open beside the tapped event instead of centring in the
+    whole frame, where they could land off-screen.
+  - **No link to the workers.dev address:** the page never links to it, so
+    visitors only ever see the Google Sites address (owner, 2026-12-07).
+    The "Open the full calendar" link was tried and then removed.
 - **Regional highlights** (slideshow, List view only):
   - **Picks:** up to 6 events, chosen by the scrape (`views.pick_highlights`)
     and written as `highlights` in `events_public.json`. They're neutral by
