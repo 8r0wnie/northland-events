@@ -8,6 +8,12 @@ main = "worker/index.js"
 directory = "./site"
 binding = "ASSETS"
 
+# Daily scrape at 03:20 America/Chicago (owner, 2026-12-08). Cron Triggers run
+# in UTC, so both 08:20 (CDT) and 09:20 (CST) fire and worker/index.js
+# `scheduled` dispatches only on the one that is 03:20 in Chicago.
+[triggers]
+crons = ["20 8 * * *", "20 9 * * *"]
+
 [vars]
 GITHUB_REPO = "8r0wnie/northland-events"
 GITHUB_BRANCH = "main"

@@ -19,8 +19,22 @@ Public repo = unlimited free GitHub Actions minutes.
 
 Already configured in [.github/workflows/scrape.yml](../.github/workflows/scrape.yml):
 
-- runs every day ~05:20 America/Chicago, and on demand via the **Actions → Scrape
-  events → Run workflow** button
+- runs every day at **03:20 America/Chicago** (owner, 2026-12-08), started by
+  the Cloudflare Worker's Cron Trigger (`wrangler.toml` `[triggers]`, handler
+  `scheduled` in `worker/index.js`). Cron Triggers run in UTC, so both 08:20
+  and 09:20 UTC fire and only the one that is 03:20 in Chicago dispatches
+  the workflow; daylight saving needs no edit. The Worker uses the same
+  `GITHUB_TOKEN` and dispatch call as "Rebuild now". Why not GitHub's own
+  schedule: it is best-effort, and it ran 13 hours late on 2026-12-07 and
+  never ran on 2026-12-08.
+- GitHub's `schedule:` (11:20 UTC, ~05:20 CST / 06:20 CDT) is kept as a
+  **backup**. Its `guard` job skips the scrape when a `data: refresh` commit
+  landed since 03:00 Chicago that day, so a normal day has one scrape. If the
+  03:20 run failed or never started, the backup scrapes.
+- on demand via the **Actions → Scrape events → Run workflow** button or
+  "Rebuild now" on `/admin` (those always run)
+- to check the trigger: Cloudflare dashboard → Worker → Settings → Trigger
+  Events lists both crons; Logs show "scheduled scrape dispatched" at 03:20
 - installs deps, runs `python main.py scrape`, commits the refreshed
   `site/data/events.json` back to `main`
 - if the push is rejected (another commit landed meanwhile), it resets to
@@ -329,12 +343,12 @@ Run it by hand:
 powershell -ExecutionPolicy Bypass -File "O:\Projects\Regional Event Scraper\scripts\refresh_local.ps1"
 ```
 
-Schedule it daily at 04:45, before the 05:20 CI scrape. This is a one-time
+Schedule it daily at 02:45, before the 03:20 CI scrape. This is a one-time
 setup on the owner's PC. It needs the repo's `.venv` and the Git credential
 already used for pushes.
 
 ```powershell
-schtasks /Create /TN "NorthlandEvents-LocalRefresh" /SC DAILY /ST 04:45 /F `
+schtasks /Create /TN "NorthlandEvents-LocalRefresh" /SC DAILY /ST 02:45 /F `
   /TR "powershell -NoProfile -ExecutionPolicy Bypass -File `"O:\Projects\Regional Event Scraper\scripts\refresh_local.ps1`""
 ```
 

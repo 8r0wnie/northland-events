@@ -168,9 +168,10 @@ infers categories (`models.py`), collapses one source's repeated listings
 `collapse.py`), groups duplicates and applies trust rules
 (`verify.py`), tags tabling candidates (`tabling.py`), files events into the
 year-over-year archive (`recurrence.py`), and writes `site/data/*.json`.
-GitHub Actions runs this daily (~05:20 America/Chicago, plus
-`workflow_dispatch`, which the admin page's "Rebuild now" calls) and commits
-the data. Cloudflare Workers serves `site/` and redeploys on every push. The
+GitHub Actions runs this daily at 03:20 America/Chicago, started by the
+Worker's Cron Trigger (GitHub's own schedule is only a guarded backup,
+`docs/DEPLOY.md` §2), plus `workflow_dispatch`, which the admin page's
+"Rebuild now" calls, and commits the data. Cloudflare Workers serves `site/` and redeploys on every push. The
 same Worker runs `worker/index.js` for `/api/*`: the admin backend, which
 commits owner decisions to the repo (`docs/DEPLOY.md` §9). A Google Site iframes it as the stable public
 address. Details: `docs/ARCHITECTURE.md`.
@@ -351,4 +352,4 @@ The exception is a few `midnight` events that really start at 12 AM.
   fine-grained PAT, "northland-events-admin") and `ADMIN_PASSWORD`, both set
   2026-10-12 (`docs/DEPLOY.md` §9). **The PAT expires 2027-10-01.** Renew it
   in September 2027, or every admin save and the "Rebuild" button stop
-  working.
+  working, and the 03:20 scrape falls back to GitHub's late backup schedule.

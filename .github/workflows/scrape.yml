@@ -2,7 +2,12 @@ name: Scrape events
 
 on:
   schedule:
-    - cron: "20 11 * * *"   # ~05:20 America/Chicago daily
+    # The daily scrape is started at 03:20 America/Chicago by the Cloudflare
+    # Worker's Cron Trigger (worker/index.js `scheduled`, owner 2026-12-08):
+    # GitHub's schedule is best-effort (13 h late on 2026-12-07, skipped on
+    # 2026-12-08). This one is only the backup, ~05:20 CST / 06:20 CDT, and
+    # the `guard` job skips it when today's 03:20 run already committed data.
+    - cron: "20 11 * * *"
   workflow_dispatch:          # manual "Run workflow" button (admin "Rebuild now" sends no inputs)
     inputs:
       backfill:
@@ -19,7 +24,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Backup schedule only: skip when a data commit landed since 03:00 Chicago
+  # today. Manual runs ("Rebuild now", the Worker's 03:20 dispatch) always run.
+  # The workflow-level concurrency group makes this wait for a run in progress.
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          since=$(TZ=America/Chicago date -d "today 03:00" +%s)
+          last=$(gh api "repos/${{ github.repository }}/commits?sha=main&per_page=50" \
+            --jq '[.[] | select(.commit.message | startswith("data: refresh"))][0].commit.committer.date // ""')
+          if [ -n "$last" ] && [ "$(date -d "$last" +%s)" -ge "$since" ]; then
+            echo "today's scrape already ran ($last); backup schedule skipped"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "no data commit since 03:00 Chicago (last: ${last:-none}); running the backup scrape"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   scrape:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

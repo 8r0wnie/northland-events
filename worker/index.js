@@ -11,6 +11,9 @@
 //   GITHUB_TOKEN    fine-grained PAT, this repo only: Contents R/W, Actions R/W
 // Vars (wrangler.toml): GITHUB_REPO, GITHUB_BRANCH
 //
+// Cron (wrangler.toml [triggers]): `scheduled` dispatches the scrape workflow
+// daily at 03:20 America/Chicago (docs/DEPLOY.md §2).
+//
 // Endpoints (all require header X-Admin-Key: <passphrase>):
 //   POST /api/login                      -> {ok}
 //   GET  /api/decisions                  -> review decisions (moderation/decisions.csv)
@@ -102,7 +105,27 @@ export default {
       return json({ error: String(err && err.message || err) }, err && err.status || 500);
     }
   },
+
+  // Daily scrape trigger (owner, 2026-12-08): GitHub's own schedule is
+  // best-effort and ran 13 hours late on 2026-12-07, then skipped 2026-12-08.
+  // Cloudflare Cron Triggers fire on time. wrangler.toml fires at 08:20 and
+  // 09:20 UTC; only the one that is 03:20 in Chicago dispatches, so the
+  // scrape stays at 03:20 local through daylight-saving changes.
+  async scheduled(event, env, ctx) {
+    if (chicagoHour(new Date(event.scheduledTime)) !== SCRAPE_HOUR) return;
+    if (!env.GITHUB_TOKEN) { console.log("scheduled scrape: GITHUB_TOKEN not set"); return; }
+    ctx.waitUntil(rescrape(env).then(
+      () => console.log("scheduled scrape dispatched"),
+      (err) => console.log(`scheduled scrape failed: ${err && err.message || err}`)));
+  },
 };
+
+const SCRAPE_HOUR = 3;   // 03:20 America/Chicago
+
+function chicagoHour(d) {
+  return Number(new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23" })
+    .format(d));
+}
 
 // ── routing ──────────────────────────────────────────────────────────────────
 async function api(request, env, url) {
