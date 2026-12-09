@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T15:25:08",
+  "generated": "2026-12-09T10:21:38",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2670,30 +2670,6 @@
       "owner_decision": ""
     },
     {
-      "key": "gogebic conservation district meeting and election|ironwood",
-      "title": "Gogebic Conservation District Annual Meeting and Election",
-      "venue": "Marenisco Town Hall",
-      "city": "Marenisco",
-      "area": "Ironwood",
-      "category": "community",
-      "years_seen": [
-        "2026"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": null,
-      "signal_reasons": [
-        "title says \"annual\""
-      ],
-      "last_date": "2026-01-16",
-      "last_url": "https://felivelife.org/event/gogebic-conservation-district-annual-meeting-and-election/",
-      "predicted_next": "2027-01-15",
-      "predicted_rule": "3rd Friday of January",
-      "evidence": [
-        "backfill-tribe"
-      ],
-      "owner_decision": ""
-    },
-    {
       "key": "aitkin area talent show|aitkin",
       "title": "2nd Annual Aitkin Area Talent Show",
       "venue": "The Ripple Center",
@@ -2784,30 +2760,6 @@
       "last_url": "https://felivelife.org/event/2nd-annual-flannel-and-frost-party/",
       "predicted_next": "2027-01-19",
       "predicted_rule": "3rd Tuesday of January",
-      "evidence": [
-        "backfill-tribe"
-      ],
-      "owner_decision": ""
-    },
-    {
-      "key": "mcgregor area chamber of commerce meeting|mcgregor",
-      "title": "McGregor Area Chamber of Commerce Annual Meeting",
-      "venue": "MN National Golf Course",
-      "city": "McGregor",
-      "area": "McGregor",
-      "category": "community",
-      "years_seen": [
-        "2024"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": null,
-      "signal_reasons": [
-        "title says \"annual\""
-      ],
-      "last_date": "2024-02-12",
-      "last_url": "https://www.mcgregormn.com/event/mcgregor-area-chamber-of-commerce-annual-meeting/",
-      "predicted_next": "2027-02-08",
-      "predicted_rule": "2nd Monday of February",
       "evidence": [
         "backfill-tribe"
       ],
@@ -7495,6 +7447,30 @@
       "owner_decision": ""
     },
     {
+      "key": "antique collectibles live auction dec 26 nordic auction|duluth",
+      "title": "58TH ANNUAL ANTIQUE/COLLECTIBLES LIVE AUCTION (DEC. 26) @NORDIC AUCTION",
+      "venue": "2713 Courtland St, Duluth, MN, United States, Minnesota 55806",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 58,
+      "signal_reasons": [
+        "title says \"58TH ANNUAL\""
+      ],
+      "last_date": "2026-12-26",
+      "last_url": "https://allevents.in/duluth/58th-annual-antique-collectibles-live-auction-dec-26-nordic-auction/200031243331205",
+      "predicted_next": "2027-12-25",
+      "predicted_rule": "4th Saturday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "salmela sisters winter cabaret|duluth",
       "title": "4th Annual Salmela Sisters' Winter Cabaret",
       "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
@@ -7535,6 +7511,30 @@
       ],
       "last_date": "2026-12-30",
       "last_url": "https://www.hf.k12.mn.us",
+      "predicted_next": "2027-12-29",
+      "predicted_rule": "last Wednesday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "candlelight snowshoe event|ironwood",
+      "title": "Annual Candlelight Snowshoe Event",
+      "venue": "101 Penokee Rd, Ironwood, MI 49938-3174, United States",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-30",
+      "last_url": "https://allevents.in/ironwood/annual-candlelight-snowshoe-event/200031247006537",
       "predicted_next": "2027-12-29",
       "predicted_rule": "last Wednesday of December",
       "evidence": [
@@ -8026,31 +8026,6 @@
       "status": "confirmed"
     },
     {
-      "key": "gogebic conservation district meeting and election|ironwood",
-      "title": "Gogebic Conservation District Annual Meeting and Election",
-      "venue": "Marenisco Town Hall",
-      "city": "Marenisco",
-      "area": "Ironwood",
-      "category": "community",
-      "years_seen": [
-        "2026"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": null,
-      "signal_reasons": [
-        "title says \"annual\""
-      ],
-      "last_date": "2026-01-16",
-      "last_url": "https://felivelife.org/event/gogebic-conservation-district-annual-meeting-and-election/",
-      "predicted_next": "2027-01-15",
-      "predicted_rule": "3rd Friday of January",
-      "evidence": [
-        "backfill-tribe"
-      ],
-      "owner_decision": "",
-      "status": "likely"
-    },
-    {
       "key": "h o p e animal shelter valentine s day raffle|ironwood",
       "title": "H.O.P.E. Animal Shelter Valentine\u2019s Day Raffle",
       "venue": "",
@@ -8175,5 +8150,54 @@
       "status": "likely"
     }
   ],
-  "rejected": []
+  "rejected": [
+    {
+      "key": "gogebic conservation district meeting and election|ironwood",
+      "title": "Gogebic Conservation District Annual Meeting and Election",
+      "venue": "Marenisco Town Hall",
+      "city": "Marenisco",
+      "area": "Ironwood",
+      "category": "community",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-01-16",
+      "last_url": "https://felivelife.org/event/gogebic-conservation-district-annual-meeting-and-election/",
+      "predicted_next": "2027-01-15",
+      "predicted_rule": "3rd Friday of January",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "reject"
+    },
+    {
+      "key": "mcgregor area chamber of commerce meeting|mcgregor",
+      "title": "McGregor Area Chamber of Commerce Annual Meeting",
+      "venue": "MN National Golf Course",
+      "city": "McGregor",
+      "area": "McGregor",
+      "category": "community",
+      "years_seen": [
+        "2024"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2024-02-12",
+      "last_url": "https://www.mcgregormn.com/event/mcgregor-area-chamber-of-commerce-annual-meeting/",
+      "predicted_next": "2027-02-08",
+      "predicted_rule": "2nd Monday of February",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "reject"
+    }
+  ]
 }
