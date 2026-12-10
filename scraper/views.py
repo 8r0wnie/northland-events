@@ -11,6 +11,10 @@ download and parse all of it. Since 2026-12-07 the scrape also writes:
   fetches one shard when someone opens an event. The Worker (worker/index.js)
   reads one shard to check a report or rating, instead of parsing all of
   events.json inside the free plan's ~10 ms CPU budget.
+- `search.json`: the text the calendar's search box looks through beyond the
+  slim file (description and street address), lowercased and deduplicated
+  (series share one text). The calendar fetches it the first time someone
+  types a search, so the first page load stays small (2026-12-10).
 - `tabling.json`: the full record of the tabling candidates, for tabling.html.
 - `highlights` inside `events_public.json`: up to 6 "Regional highlights" for
   the calendar's slideshow, each with the event's own image (see
@@ -37,6 +41,26 @@ SHARD_DIR = "ev"
 
 def shard_key(fingerprint: str) -> str:
     return (fingerprint or "00")[:2].lower()
+
+
+SEARCH_FILE = "search.json"
+
+
+def search_index(published: list[dict]) -> dict:
+    """{"texts": [unique text], "ev": {fingerprint: index into texts}}.
+    The text is the description and address, lowercased with whitespace
+    collapsed; the calendar adds it to what matchesSearch looks through.
+    Events with neither are left out."""
+    texts, at, ev = [], {}, {}
+    for e in published:
+        text = re.sub(r"\s+", " ", " ".join(filter(None, (e.get("description"), e.get("address"))))).strip().lower()
+        if not text or not e.get("fingerprint"):
+            continue
+        if text not in at:
+            at[text] = len(texts)
+            texts.append(text)
+        ev[e["fingerprint"]] = at[text]
+    return {"texts": texts, "ev": ev}
 
 
 def public_event(e: dict) -> dict:
@@ -171,9 +195,11 @@ def write_views(data_dir: Path, published: list[dict], generated: str, today: da
                                      "shown": update_seen(seen, highlights, published, today)},
                                     indent=1, ensure_ascii=False), encoding="utf-8")
     (data_dir / "events_public.json").write_text(
-        json.dumps({**meta, "shards": SHARD_DIR, "highlights": highlights,
+        json.dumps({**meta, "shards": SHARD_DIR, "search": SEARCH_FILE, "highlights": highlights,
                     "events": [public_event(e) for e in published]}, **compact),
         encoding="utf-8")
+    (data_dir / SEARCH_FILE).write_text(
+        json.dumps({"generated": generated, **search_index(published)}, **compact), encoding="utf-8")
 
     shards: dict[str, list[dict]] = {f"{i:02x}": [] for i in range(256)}
     for e in published:

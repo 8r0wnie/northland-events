@@ -107,6 +107,22 @@ def test_highlights_rotate_daily():
         assert len(seen) == 12 and all(v.startswith("2026-12-0") for v in seen.values()), seen
 
 
+def test_search_index_holds_descriptions():
+    # the slim file has no descriptions; search.json carries them, deduplicated
+    events = [_event("aa00000000000001", "Story Time", description="Puppets and  SONGS\nfor kids"),
+              _event("aa00000000000002", "Story Time", description="Puppets and  SONGS\nfor kids"),
+              _event("aa00000000000003", "Board Meeting", description="", address=""),
+              _event("aa00000000000004", "Fish Fry", description="Walleye dinner", address="")]
+    with tempfile.TemporaryDirectory() as tmp:
+        d = Path(tmp)
+        write_views(d, events, "g")
+        pub = json.loads((d / "events_public.json").read_text(encoding="utf-8"))
+        assert pub["search"] == "search.json"
+        idx = json.loads((d / "search.json").read_text(encoding="utf-8"))
+        assert idx["texts"] == ["puppets and songs for kids 1 main st", "walleye dinner"], idx["texts"]
+        assert idx["ev"] == {"aa00000000000001": 0, "aa00000000000002": 0, "aa00000000000004": 1}
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

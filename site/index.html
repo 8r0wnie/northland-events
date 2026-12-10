@@ -184,6 +184,18 @@
   .card a.src { display: inline-block; margin-top: 10px; padding: 9px 16px; border-radius: 6px; background: var(--accent);
                 color: #fff; font-weight: 700; text-decoration: none; }
   .card a.src:hover { background: var(--accent-strong); }
+  .card .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; margin-top: 10px; }
+  .card .actions a.src { margin-top: 0; }
+  .addcal summary { display: inline-block; padding: 7.5px 16px; border-radius: 6px; border: 1.5px solid var(--accent);
+                    color: var(--accent); font-weight: 700; cursor: pointer; list-style: none; }
+  .addcal summary::-webkit-details-marker { display: none; }
+  .addcal summary::after { content: ' ▾'; }
+  .addcal[open] summary::after { content: ' ▴'; }
+  .addcal summary:hover { background: var(--accent); color: #fff; }
+  .addcal .menu { display: flex; flex-direction: column; margin-top: 6px; border: 1px solid var(--line); border-radius: 6px; }
+  .addcal .menu a { padding: 9px 14px; color: var(--ink); text-decoration: none; font-size: 15px; }
+  .addcal .menu a + a { border-top: 1px solid var(--line); }
+  .addcal .menu a:hover { background: var(--line); }
   .card .tag { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line);
                border-radius: 999px; padding: 2px 10px; font-size: 13px; margin-right: 6px; }
   .card .tag i { width: 10px; height: 10px; border-radius: 3px; }
@@ -436,12 +448,31 @@ const placeOf = e => {
   return [town, venue].filter(Boolean).join(' · ');
 };
 
+// Descriptions and addresses aren't in events_public.json; they come from
+// data/search.json (scraper/views.py), fetched the first time someone types
+// a search. Until it arrives, search covers titles, places and sources, then
+// the results redraw. With events.json loaded instead, the records already
+// carry them.
+let SEARCH_FILE = '', SEARCH_TEXT = null, SEARCH_LOADING = false;
+function loadSearchText() {
+  if (!SEARCH_FILE || SEARCH_TEXT || SEARCH_LOADING) return;
+  SEARCH_LOADING = true;
+  fetch(`data/${SEARCH_FILE}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => {
+      const texts = d.texts || [];
+      SEARCH_TEXT = new Map(Object.entries(d.ev || {}).map(([fp, i]) => [fp, texts[i]]));
+      if (CAL_KEY !== null) CAL_KEY = '';   // the month/week grid redraws too
+      if (searchBox.value.trim()) refresh();
+    })
+    .catch(() => {})                        // titles and places still search
+    .finally(() => { SEARCH_LOADING = false; });
+}
+
 function matchesSearch(e, q) {
   if (!q) return true;
   // events_public.json lists source names as strings; events.json as {name, url}.
-  // Descriptions are only in the full file, so the slim calendar searches
-  // titles, places and sources.
-  const hay = [e.title, e.description, e.venue, e.city, e.area, e.state,
+  const hay = [e.title, e.description, e.address, SEARCH_TEXT && SEARCH_TEXT.get(e.fingerprint),
+               e.venue, e.city, e.area, e.state,
                ...(e.sources || []).map(s => typeof s === 'string' ? s : s.name)]
     .filter(Boolean).join(' \n ').toLowerCase();
   return q.split(/\s+/).filter(Boolean).every(term => hay.includes(term));
@@ -511,6 +542,72 @@ function openDetail(ev, anchor) {
   }
 }
 
+// ── "Add to calendar" (2026-12-10) ───────────────────────────────────────
+// Google Calendar and Outlook on the web take the event in a link; Apple
+// Calendar, desktop Outlook and the rest open an .ics file, which the Worker
+// builds from the event's shard (GET /api/ics?event=<fingerprint>), because a
+// download started inside the Google Sites embed can be blocked. Times are
+// Central wall time (Rule 10): Google gets ctz=America/Chicago, Outlook an
+// explicit offset.
+const pad2 = n => String(n).padStart(2, '0');
+// "YYYY-MM-DDTHH:MM:SS" (Central wall time) + minutes, still wall time
+function wallAdd(s, mins) {
+  const d = new Date(Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13), +s.slice(14, 16)) + mins * 60000);
+  return `${d.getUTCFullYear()}-${pad2(d.getUTCMonth() + 1)}-${pad2(d.getUTCDate())}T${pad2(d.getUTCHours())}:${pad2(d.getUTCMinutes())}:00`;
+}
+// the UTC offset Chicago uses at that wall time, e.g. "-06:00"
+const CT_PARTS = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hourCycle: 'h23',
+  year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' });
+function ctOffset(s) {
+  const asUtc = Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13), +s.slice(14, 16));
+  const p = Object.fromEntries(CT_PARTS.formatToParts(new Date(asUtc + 6 * 3600000)).map(x => [x.type, x.value]));
+  const shown = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute);
+  const off = Math.round((shown - asUtc - 6 * 3600000) / 60000);          // -360 or -300
+  return `${off < 0 ? '-' : '+'}${pad2(Math.floor(Math.abs(off) / 60))}:${pad2(Math.abs(off) % 60)}`;
+}
+function calTimes(ev) {
+  if (ev.all_day) return { allDay: true, from: startDay(ev), to: addDays(lastDay(ev), 1) };   // end date is exclusive
+  const from = ev.start.slice(0, 19);
+  const to = ev.end && ev.end > ev.start ? ev.end.slice(0, 19) : wallAdd(from, 60);   // no end listed: an hour
+  return { allDay: false, from, to };
+}
+function calDetails(ev, max) {
+  const parts = [];
+  if (ev.times && ev.times.length > 1) parts.push('Times: ' + ev.times.join(' · '));
+  if (ev.description) parts.push(ev.description.length > max ? ev.description.slice(0, max).trimEnd() + '…' : ev.description);
+  if (ev.url) parts.push(ev.url);
+  return parts.join('\n\n');
+}
+const calPlace = ev => ev.address || [ev.venue, [ev.city || ev.area, ev.state].filter(Boolean).join(', ')].filter(Boolean).join(', ');
+function addToCalendar(ev) {
+  const t = calTimes(ev), place = calPlace(ev), details = calDetails(ev, 1200);
+  const compact = s => s.replace(/[-:]/g, '');
+  const google = 'https://calendar.google.com/calendar/render?' + new URLSearchParams({
+    action: 'TEMPLATE', text: ev.title, details, location: place,
+    dates: `${compact(t.from)}/${compact(t.to)}`,           // YYYYMMDD or YYYYMMDDTHHMMSS
+    ...(t.allDay ? {} : { ctz: 'America/Chicago' }),
+  });
+  const outlookQuery = new URLSearchParams({
+    path: '/calendar/action/compose', rru: 'addevent', subject: ev.title, body: details, location: place,
+    startdt: t.allDay ? t.from : t.from + ctOffset(t.from),
+    enddt: t.allDay ? t.to : t.to + ctOffset(t.to),
+    ...(t.allDay ? { allday: 'true' } : {}),
+  });
+  const links = [
+    ['Google Calendar', google],
+    ['Outlook (work or school)', 'https://outlook.office.com/calendar/deeplink/compose?' + outlookQuery],
+    ['Outlook.com', 'https://outlook.live.com/calendar/deeplink/compose?' + outlookQuery],
+    ['Apple Calendar or other (.ics file)', 'api/ics?event=' + encodeURIComponent(ev.fingerprint)],
+  ];
+  const box = document.createElement('details'); box.className = 'addcal';
+  box.innerHTML = '<summary>Add to calendar</summary><div class="menu"></div>';
+  for (const [label, href] of links) {
+    const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener';
+    a.textContent = label; box.lastChild.appendChild(a);
+  }
+  return box;
+}
+
 function renderDetail(ev, state) {
   const b = $('detail-body');
   b.innerHTML = '';
@@ -532,10 +629,13 @@ function renderDetail(ev, state) {
   if (ev.price) tags.innerHTML += `<span class="tag">${escHtml(ev.price)}</span>`;
   b.appendChild(tags);
   if (ev.description) { const p = document.createElement('p'); p.textContent = ev.description; b.appendChild(p); }
+  const actions = document.createElement('div'); actions.className = 'actions';
   if (ev.url) {
     const a = document.createElement('a'); a.className = 'src'; a.href = ev.url; a.target = '_blank';
-    a.rel = 'noopener'; a.textContent = 'Event details ↗'; b.appendChild(a);
+    a.rel = 'noopener'; a.textContent = 'Event details ↗'; actions.appendChild(a);
   }
+  if (state !== 'loading') actions.appendChild(addToCalendar(ev));
+  if (actions.firstChild) b.appendChild(actions);
   const src = document.createElement('div'); src.className = 'meta';
   const list = (ev.sources || []).map(s => typeof s === 'string' ? s : s.name).filter(Boolean);
   if (ev.verification === 'reviewed') {
@@ -1004,6 +1104,7 @@ function syncControls() {
 
 function refresh() {
   const a = areaSel.value, c = catSel.value, q = searchBox.value.trim().toLowerCase();
+  if (q) loadSearchText();
   FILTERED = ALL.filter(e => (!a || e.area === a) && (!c || e.category === c) && matchesSearch(e, q));
   syncControls();
   const note = $('note');
@@ -1104,6 +1205,7 @@ loadJson('data/events_public.json')
   .catch(() => loadJson('data/events.json'))   // fallback: the full file (also the rollback path); no highlights
   .then(data => {
   SHARDS = data.shards || '';
+  SEARCH_FILE = data.search || '';
   ALL = data.events || [];
   BY_FP = new Map(ALL.map(e => [e.fingerprint, e]));
   LAST_UPDATED = new Date(data.generated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });

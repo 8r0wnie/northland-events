@@ -339,6 +339,10 @@ The exception is a few `midnight` events that really start at 12 AM.
   `views.pick_highlights` (owner pins/hides in `site/featured.json`). Rollback: tag `pre-redesign` (`docs/DEPLOY.md` §3).
   Rollback steps and the `pre-data-split` tag: `docs/DEPLOY.md` §3. If you add
   a field the calendar grid needs, add it to `views.PUBLIC_FIELDS`.
+  Since 2026-12-10, descriptions and addresses are searchable again through
+  `search.json`, fetched on the first search. Each event pop-up has "Add to
+  calendar": Google and Outlook links, plus an `.ics` file from the Worker
+  (`GET /api/ics`).
 - `tabling.html` and `recurring.html` use a client-side passphrase gate:
   casual-view privacy only, since the JSON is public. The `__dev__` bypass
   was removed on 2026-10-12. Since 2026-12-07 the tabling passphrase also

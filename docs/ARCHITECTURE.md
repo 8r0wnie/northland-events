@@ -126,6 +126,7 @@ before collapsing, so the trend stays comparable. Tests:
 | `sources/sources.yaml` | hand, `srcedit.py`, `triage --write` (both line-level, keep comments) | scraper | no (hand commits) | source of truth for sources |
 | `site/data/events.json` | `scrape` | fallback for `index.html`, `tabling.html` and the Worker; `quality.py`, `recurrence` | yes | the full record: rolling window, overwritten each run |
 | `site/data/events_public.json` | `scrape` (`views.py`) | `index.html` | yes | compact calendar view: title, times, place (venue, city, state), area, category, source names (no description, link or tabling fields); `highlights`: the slideshow's picks (fingerprint + image) |
+| `site/data/search.json` | `scrape` (`views.py`) | `index.html` (on the first search) | yes | `{texts, ev}`: each event's description + address, lowercased, deduplicated; `ev` maps fingerprint → index in `texts`. `events_public.json` names it in `search` |
 | `site/data/ev/<xx>.json` | `scrape` (`views.py`) | `index.html` (on click), Worker (`findEvent`) | yes | 256 shards of full event records, keyed by the fingerprint's first 2 hex characters; all 256 rewritten each run |
 | `site/data/tabling.json` | `scrape` (`views.py`) | `tabling.html` | yes | full records of the tabling candidates only |
 | `site/data/highlights_seen.json` | `scrape` (`views.py`) | `scrape` (next run) | yes | Regional highlights rotation memory: normalized title → last day shown, kept 14 days. Deleting it only resets the rotation |
@@ -521,7 +522,7 @@ it with `tabling.html` ("Best match first").
 
 | page | audience | data | gate |
 |------|----------|------|------|
-| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event (fallback `events.json`) | none — own date-grouped list (default) with a Regional highlights slideshow + FullCalendar 6.1.15 day grids for Week/Month (jsDelivr, loaded on first click), sticky search + area + category bar |
+| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event, `search.json` on the first search (fallback `events.json`) | none — own date-grouped list (default) with a Regional highlights slideshow + FullCalendar 6.1.15 day grids for Week/Month (jsDelivr, loaded on first click), sticky search + area + category bar; each event's pop-up has **Add to calendar** (Google and Outlook links built in the page; Apple/other gets an `.ics` from `GET /api/ics`) |
 | `admin.html` | owner | `review_queue.json`, `recurring_events.json`, `sources.json` + `/api/*` | server-side passphrase (Worker secret) |
 | `review.html` | — | redirect to `admin` | — |
 | `tabling.html` | PBS North | `tabling.json` (fallback `events.json`) | passphrase, `noindex` |

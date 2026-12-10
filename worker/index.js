@@ -58,6 +58,10 @@
 //        state, url?, description, category?, role?, name?, contact?, website,
 //        elapsed_ms} -> a visitor's event for the owner to consider, stored as
 //        sub:open:<id>. Honeypot + rate limit like /api/report.
+//   GET  /api/ics?event=<fingerprint> -> that published event as an iCalendar
+//        file (text/calendar, attachment), for the calendar's "Add to calendar"
+//        → Apple / other. Read from its shard like /api/report; times are
+//        Central wall time with TZID=America/Chicago and a VTIMEZONE block.
 //   POST /api/relay  (scraper only; auth = an in-progress Actions run, not the
 //        passphrase) -> fetch one URL from Cloudflare for a `refresh: relay` host
 
@@ -138,6 +142,8 @@ async function api(request, env, url) {
   if (url.pathname === "/api/tabling-feedback" && request.method === "POST") return tablingFeedback(request, env, url);
   // "Don't see your event?": public, KV only, the owner decides on /admin
   if (url.pathname === "/api/submit" && request.method === "POST") return submitEvent(request, env);
+  // "Add to calendar" → Apple / other: one published event as an .ics file
+  if (url.pathname === "/api/ics" && request.method === "GET") return icsFile(env, url);
   if (!env.ADMIN_PASSWORD || !env.GITHUB_TOKEN) {
     return json({ error: "admin API not configured (ADMIN_PASSWORD / GITHUB_TOKEN secrets)" }, 503);
   }
@@ -821,6 +827,83 @@ async function resolveSubmissions(env, payload) {
     count++;
   }
   return { ok: true, count };
+}
+
+// ── "Add to calendar" .ics (2026-12-10) ──────────────────────────────────────
+// Event times are Central wall time ("2026-12-09T10:00:00", Rule 10), so they
+// go out as local times with TZID=America/Chicago; the VTIMEZONE block holds
+// the US rules (since 2007) so every client reads them the same way.
+const ICS_TZ = [
+  "BEGIN:VTIMEZONE", "TZID:America/Chicago",
+  "BEGIN:DAYLIGHT", "TZOFFSETFROM:-0600", "TZOFFSETTO:-0500", "TZNAME:CDT",
+  "DTSTART:20070311T020000", "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", "END:DAYLIGHT",
+  "BEGIN:STANDARD", "TZOFFSETFROM:-0500", "TZOFFSETTO:-0600", "TZNAME:CST",
+  "DTSTART:20071104T020000", "RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU", "END:STANDARD",
+  "END:VTIMEZONE",
+];
+const icsText = (v) => String(v ?? "").replace(/\r\n?/g, "\n").replace(/\\/g, "\\\\")
+  .replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
+// RFC 5545: lines over 75 octets continue on the next line after a space
+function icsFold(line) {
+  const enc = new TextEncoder();
+  let out = "", cur = "", bytes = 0;
+  for (const ch of line) {
+    const n = enc.encode(ch).length;
+    if (bytes + n > 74) { out += cur + "\r\n "; cur = ""; bytes = 1; }
+    cur += ch; bytes += n;
+  }
+  return out + cur;
+}
+const icsDate = (s) => s.slice(0, 10).replace(/-/g, "");
+const icsLocal = (s) => s.slice(0, 19).replace(/[-:]/g, "");
+function addDaysIso(day, n) {
+  const d = new Date(`${day}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+function addHourLocal(s) {
+  const d = new Date(`${s.slice(0, 19)}Z`);
+  d.setUTCHours(d.getUTCHours() + 1);
+  return d.toISOString().slice(0, 19);
+}
+
+async function icsFile(env, url) {
+  const ev = await findEvent(env, url, url.searchParams.get("event"));
+  if (!ev || !ev.start) {
+    return new Response("This event is no longer on the Northland Events calendar.", {
+      status: 404, headers: { "Content-Type": "text/plain; charset=utf-8", "X-Robots-Tag": "noindex" } });
+  }
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Northland Events//Calendar//EN",
+                 "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+  if (ev.all_day) {
+    // an iCal all-day end is the next day; sources give either that or 23:59:59 / the same day
+    let last = (ev.end || ev.start).slice(0, 10);
+    if (ev.end && last > ev.start.slice(0, 10) && ev.end.slice(11, 19) === "00:00:00") last = addDaysIso(last, -1);
+    if (last < ev.start.slice(0, 10)) last = ev.start.slice(0, 10);
+    lines.push("BEGIN:VEVENT", `DTSTART;VALUE=DATE:${icsDate(ev.start)}`, `DTEND;VALUE=DATE:${icsDate(addDaysIso(last, 1))}`);
+  } else {
+    const end = ev.end && ev.end > ev.start ? ev.end : addHourLocal(ev.start);   // no end listed: an hour
+    lines.splice(5, 0, ...ICS_TZ);
+    lines.push("BEGIN:VEVENT", `DTSTART;TZID=America/Chicago:${icsLocal(ev.start)}`,
+               `DTEND;TZID=America/Chicago:${icsLocal(end)}`);
+  }
+  const place = ev.address || [ev.venue, [ev.city || ev.area, ev.state].filter(Boolean).join(", ")]
+    .filter(Boolean).join(", ");
+  const details = [ev.times && ev.times.length > 1 ? `Times: ${ev.times.join(" · ")}` : "",
+                   ev.description || "", ev.url || ""].filter(Boolean).join("\n\n");
+  lines.push(`UID:${ev.fingerprint}@northland-events`,
+             `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
+             `SUMMARY:${icsText(ev.title)}`);
+  if (place) lines.push(`LOCATION:${icsText(place)}`);
+  if (details) lines.push(`DESCRIPTION:${icsText(details)}`);
+  if (/^https?:\/\//.test(ev.url || "")) lines.push(`URL:${ev.url}`);
+  lines.push("END:VEVENT", "END:VCALENDAR");
+  const name = (ev.title || "event").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60) || "event";
+  return new Response(lines.map(icsFold).join("\r\n") + "\r\n", {
+    headers: { "Content-Type": "text/calendar; charset=utf-8",
+               "Content-Disposition": `attachment; filename="${name}.ics"`,
+               "Cache-Control": "public, max-age=3600", "X-Robots-Tag": "noindex" },
+  });
 }
 
 // ── helpers ──────────────────────────────────────────────────────────────────

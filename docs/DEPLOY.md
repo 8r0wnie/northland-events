@@ -95,11 +95,12 @@ the forms until midnight UTC. The calendar keeps working.
 - the Worker parsed it (~24 ms of CPU, more than the free plan's ~10 ms) to
   check each report.
 
-The scrape now also writes three smaller views (`scraper/views.py`):
+The scrape now also writes smaller views (`scraper/views.py`):
 
 | file | what | size |
 |------|------|------|
 | `events_public.json` | what the calendar needs to draw, filter and search | 1.9 MB, 315 KB compressed |
+| `search.json` | descriptions and addresses for the search box, deduplicated (2026-12-10) | ~850 KB, ~315 KB compressed |
 | `ev/<xx>.json` | 256 shards with the full record of each event, by fingerprint prefix | ~24 KB each |
 | `tabling.json` | full records of the tabling candidates | ~80 KB |
 
@@ -110,8 +111,11 @@ How the pages and the Worker use them:
 - The Worker checks reports and ratings against one shard (0.08 ms).
 - Each one falls back to `events.json` by itself if its view is missing.
 
-One trade-off: the calendar's search covers titles, venues, towns and source
-names, but no longer descriptions.
+Search: the slim file has titles, venues, towns and source names. Since
+2026-12-10 the calendar also fetches `search.json` the first time someone types
+a search, so descriptions and addresses are searchable again without making
+the first page load bigger. Until it arrives (or if it's missing), search
+covers the slim fields only.
 
 **Rolling the data split back.** `events.json` is still written in full every
 run, so a rollback needs no data rebuild:
@@ -404,6 +408,15 @@ secrets exist.
   either way, as it always was.
 - If a save conflicts with a running scrape, the Worker retries. The scrape's
   own commit rebases with `-X ours`, so the owner's change wins.
+- **Public, read-only: `GET /api/ics?event=<fingerprint>`** (2026-12-10). The
+  calendar's "Add to calendar → Apple Calendar or other" link. It returns one
+  published event as an `.ics` file, read from its shard like reports are
+  (no KV, no GitHub, no secrets needed). It's served by the Worker, not built
+  in the page, because Google Sites embeds can block downloads started inside
+  the iframe; the link opens in a new tab instead. The Google and Outlook
+  choices are plain links to those sites, built in the page. With
+  `python -m http.server` there's no Worker, so the `.ics` link 404s
+  locally; use `npx wrangler dev` to try it.
 - Local test: put `ADMIN_PASSWORD` and `GITHUB_TOKEN` in `.dev.vars`
   (git-ignored) and run `npx wrangler dev --var GITHUB_BRANCH:<test-branch>`
   against a throwaway branch, never `main`.
