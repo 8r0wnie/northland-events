@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T10:21:38",
+  "generated": "2026-12-10T10:19:50",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -7775,6 +7775,30 @@
       ],
       "last_date": "2027-03-03",
       "last_url": "https://calendar.d.umn.edu/event/107337-annual-research-ethics-day-conference-2027-",
+      "predicted_next": "2028-03-01",
+      "predicted_rule": "1st Wednesday of March",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "research ethics day conference|duluth",
+      "title": "Annual Research Ethics Day Conference 2027",
+      "venue": "Live Webinar on Zoom",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-03-03",
+      "last_url": "https://calendar.d.umn.edu/event/105002-annual-research-ethics-day-conference-2027",
       "predicted_next": "2028-03-01",
       "predicted_rule": "1st Wednesday of March",
       "evidence": [

@@ -1,9 +1,67 @@
 {
-  "generated": "2026-12-09T10:21:37Z",
-  "count": 1,
+  "generated": "2026-12-10T10:19:49Z",
+  "count": 5,
   "events": [
     {
-      "key": "beab67f18b68bd2f",
+      "key": "f44afb9c3da4fcc0",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-community-events"
+      ],
+      "sources": [
+        {
+          "name": "WDIO Northland Community Events",
+          "url": "https://www.wdio.com/community-events/"
+        }
+      ],
+      "title": "Zoo Trivia Night",
+      "start": "2026-12-09T17:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Lake Superior Zoo",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Zoo Trivia Night returns at the Lake Superior Zoo, happens the second Wednesday of every month at the Porcupine Pub at the Lake Superior Zoo. Each night features a mix of animal-inspired questions alongside general trivia pulled from headlines, pop culture, sports, history and more. The Porcupine Pub opens at 5:00 p.m. with team registration at 5:50. Trivia starts at 6:00 p.m. Teams of up to 6 people. Fuel your trivia prowess with local favorites from Bent Paddle, Earth Rider, Wild State Cider, and more.",
+      "image": "",
+      "source": {
+        "name": "WDIO Northland Community Events",
+        "url": "https://www.wdio.com/community-events/"
+      }
+    },
+    {
+      "key": "3bdc1fa0ffad68c0",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Team Trivia",
+      "start": "2026-12-09T18:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "December 9 @ 6:30 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "681ed3811a8d77fd",
       "reason": "read from page text",
       "source_ids": [
         "northern-news-now"
@@ -11,24 +69,82 @@
       "sources": [
         {
           "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/09/play-iron-range-prepares-open-year-round-indoor-play-center-eveleth/"
+          "url": "https://www.northernnewsnow.com/2026/12/09/duluth-superior-harbormasters-host-first-christmas-concert/"
         }
       ],
-      "title": "Play Iron Range prepares to",
-      "start": "2026-12-26T00:00:00",
+      "title": "Duluth-Superior Harbormasters to host first Christmas concert",
+      "start": "2026-12-13T00:00:00",
       "end": null,
       "all_day": true,
       "times": [],
-      "venue": "",
-      "city": "Eveleth",
-      "area": "Eveleth",
-      "category": "community",
+      "venue": "Kenwood Lutheran Church",
+      "city": "Superior",
+      "area": "Superior",
+      "category": "music",
       "price": "",
-      "description": "Families on the Iron Range will soon have a new place to climb, slide, learn and play together, no matter the season. Play Iron Range is preparing to open Dec. 26 at 1402 Wolverine Way in Eveleth.",
+      "description": "The sounds of Christmas will fill a Duluth church this weekend as the Duluth-Superior Harbormasters prepare for a milestone performance: their first Christmas concert. The barbershop harmony group will host the concert at 2 p.m. Sunday, Dec. 13, at Kenwood Lutheran Church.",
       "image": "",
       "source": {
         "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/09/play-iron-range-prepares-open-year-round-indoor-play-center-eveleth/"
+        "url": "https://www.northernnewsnow.com/2026/12/09/duluth-superior-harbormasters-host-first-christmas-concert/"
+      }
+    },
+    {
+      "key": "9602e49a9adc7d0a",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "World Championship: USA vs. Sweden",
+      "start": "2027-04-24T19:00:00",
+      "end": "2027-04-24T23:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "AMSOIL Arena",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00pm Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden @ 7:00pm Sunday, April 25th 2027 - Norway vs.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "2179b617610fd306",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Ted Hajnasiewicz \"Musician\": The Treasures at North Shore Winery",
+      "start": "2027-06-27T15:30:00",
+      "end": "2027-06-27T19:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "North Shore Winery",
+      "city": "Lutsen",
+      "area": "Iron Range",
+      "category": "music",
+      "price": "",
+      "description": "Driven to write the perfect song, Minneapolis-born singer/songwriter Ted Hajnasiewicz (Hi-Nah-SHEV-Its) performs with a magnetizing honesty and reflective tone that speaks to the very essence of the human spirit. Ted is a prolific writer that enjoys co-writing in various styles. He loves singing solo, with his rock and roll band HebbaJebba, or with his partner Doyle Turner in the International Treasures. He also likes short walks on the beach - long walks are too long.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     }
   ]
