@@ -80,7 +80,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 400,
+   "events": 380,
    "queued": 0,
    "carried": true
   }
@@ -166,7 +166,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 268,
+   "events": 267,
    "queued": 0,
    "carried": false
   }
@@ -424,7 +424,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 168,
+   "events": 169,
    "queued": 0,
    "carried": false
   }
@@ -512,7 +512,7 @@
    "date": "2026-12-11",
    "events": 12,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "arrowhead-library-system": [
@@ -598,7 +598,7 @@
    "date": "2026-12-11",
    "events": 19,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "grand-marais-mn": [
@@ -682,7 +682,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 62,
+   "events": 56,
    "queued": 0,
    "carried": true
   }
@@ -769,7 +769,7 @@
   {
    "date": "2026-12-11",
    "events": 337,
-   "queued": 2,
+   "queued": 1,
    "carried": false
   }
  ],
@@ -940,8 +940,8 @@
   },
   {
    "date": "2026-12-11",
-   "events": 10,
-   "queued": 0,
+   "events": 11,
+   "queued": 2,
    "carried": false
   }
  ],
@@ -1026,7 +1026,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 24,
+   "events": 23,
    "queued": 0,
    "carried": false
   }
@@ -1198,7 +1198,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 3,
+   "events": 2,
    "queued": 0,
    "carried": false
   }
@@ -1716,7 +1716,7 @@
    "date": "2026-12-11",
    "events": 6,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "ifalls-chamber": [
@@ -2230,7 +2230,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 89,
+   "events": 99,
    "queued": 0,
    "carried": false
   }
@@ -2748,7 +2748,7 @@
    "date": "2026-12-11",
    "events": 12,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "virginia-mn": [
@@ -3264,7 +3264,7 @@
    "date": "2026-12-11",
    "events": 31,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "gilbert-mn": [
@@ -3350,7 +3350,7 @@
    "date": "2026-12-11",
    "events": 2,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "hoyt-lakes-mn": [
@@ -3436,7 +3436,7 @@
    "date": "2026-12-11",
    "events": 14,
    "queued": 7,
-   "carried": false
+   "carried": true
   }
  ],
  "babbitt-mn": [
@@ -3520,7 +3520,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 493,
+   "events": 496,
    "queued": 0,
    "carried": false
   }
@@ -3866,7 +3866,7 @@
    "date": "2026-12-11",
    "events": 5,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "carlton-county-mn": [
@@ -6358,7 +6358,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 77,
+   "events": 75,
    "queued": 0,
    "carried": false
   }
@@ -7562,7 +7562,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 239,
+   "events": 245,
    "queued": 0,
    "carried": false
   }
@@ -7648,7 +7648,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 159,
+   "events": 188,
    "queued": 0,
    "carried": false
   }
@@ -7734,7 +7734,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 25,
+   "events": 36,
    "queued": 0,
    "carried": false
   }
@@ -7820,7 +7820,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 17,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -7906,7 +7906,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 11,
+   "events": 12,
    "queued": 0,
    "carried": false
   }
@@ -7992,7 +7992,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 30,
+   "events": 40,
    "queued": 0,
    "carried": false
   }
@@ -8078,7 +8078,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 17,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -8164,7 +8164,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 7,
+   "events": 8,
    "queued": 0,
    "carried": false
   }
@@ -8250,7 +8250,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 10,
+   "events": 12,
    "queued": 0,
    "carried": false
   }
@@ -8336,7 +8336,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 69,
+   "events": 75,
    "queued": 0,
    "carried": false
   }
@@ -8422,7 +8422,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 3,
+   "events": 4,
    "queued": 0,
    "carried": false
   }
@@ -8508,7 +8508,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 33,
+   "events": 43,
    "queued": 0,
    "carried": false
   }
@@ -8680,7 +8680,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 23,
+   "events": 34,
    "queued": 0,
    "carried": false
   }
@@ -8766,7 +8766,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 12,
+   "events": 16,
    "queued": 0,
    "carried": false
   }
@@ -8852,7 +8852,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 10,
+   "events": 11,
    "queued": 0,
    "carried": false
   }
@@ -8938,7 +8938,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 14,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -9196,7 +9196,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 70,
+   "events": 69,
    "queued": 0,
    "carried": false
   }
@@ -9542,7 +9542,7 @@
    "date": "2026-12-11",
    "events": 55,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "sacred-heart": [
@@ -9628,7 +9628,7 @@
    "date": "2026-12-11",
    "events": 6,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "minnesota-ballet": [
@@ -9886,7 +9886,7 @@
    "date": "2026-12-11",
    "events": 7,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "mn-discovery-center": [
@@ -9972,7 +9972,7 @@
    "date": "2026-12-11",
    "events": 14,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "wild-state-cider": [
@@ -10144,7 +10144,7 @@
    "date": "2026-12-11",
    "events": 112,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "zeitgeist": [
@@ -10572,7 +10572,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 51,
+   "events": 52,
    "queued": 0,
    "carried": false
   }
@@ -10916,7 +10916,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 19,
+   "events": 20,
    "queued": 0,
    "carried": false
   }
@@ -12122,7 +12122,7 @@
    "date": "2026-12-11",
    "events": 3,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "hurley-area-chamber": [
@@ -12208,7 +12208,7 @@
    "date": "2026-12-11",
    "events": 64,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "spirit-mountain": [
@@ -13582,7 +13582,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 16,
+   "events": 17,
    "queued": 0,
    "carried": false
   }
@@ -13966,7 +13966,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 44,
+   "events": 43,
    "queued": 0,
    "carried": false
   }
@@ -14190,7 +14190,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 22,
+   "events": 21,
    "queued": 0,
    "carried": false
   }
@@ -14702,7 +14702,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 38,
+   "events": 39,
    "queued": 0,
    "carried": false
   }
@@ -14766,7 +14766,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 76,
+   "events": 77,
    "queued": 0,
    "carried": false
   }
@@ -14990,7 +14990,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 36,
+   "events": 35,
    "queued": 0,
    "carried": false
   }
@@ -15118,7 +15118,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 70,
+   "events": 69,
    "queued": 0,
    "carried": false
   }
@@ -15182,7 +15182,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 39,
+   "events": 40,
    "queued": 0,
    "carried": false
   }
@@ -15214,7 +15214,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 80,
+   "events": 82,
    "queued": 0,
    "carried": false
   }
@@ -16296,7 +16296,7 @@
   },
   {
    "date": "2026-12-11",
-   "events": 20,
+   "events": 49,
    "queued": 0,
    "carried": false
   }
@@ -16376,7 +16376,7 @@
    "date": "2026-12-11",
    "events": 1,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "pine-tech-events": [
@@ -16402,7 +16402,7 @@
    "date": "2026-12-11",
    "events": 3,
    "queued": 0,
-   "carried": false
+   "carried": true
   }
  ],
  "uws-events": [
@@ -16583,6 +16583,174 @@
   {
    "date": "2026-12-11",
    "events": 15,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "the-north-1033": [
+  {
+   "date": "2026-12-11",
+   "events": 73,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "kaxe-community-calendar": [
+  {
+   "date": "2026-12-11",
+   "events": 0,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "midwest-radio": [
+  {
+   "date": "2026-12-11",
+   "events": 5,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "duluth-reader": [
+  {
+   "date": "2026-12-11",
+   "events": 216,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "wvcb-ashland": [
+  {
+   "date": "2026-12-11",
+   "events": 0,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "ironwood-daily-globe": [
+  {
+   "date": "2026-12-11",
+   "events": 2,
+   "queued": 1,
+   "carried": false
+  }
+ ],
+ "hometown-focus": [
+  {
+   "date": "2026-12-11",
+   "events": 56,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "second-harvest-northern-lakes": [
+  {
+   "date": "2026-12-11",
+   "events": 0,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "chum-duluth": [
+  {
+   "date": "2026-12-11",
+   "events": 9,
+   "queued": 8,
+   "carried": false
+  }
+ ],
+ "damiano-center": [
+  {
+   "date": "2026-12-11",
+   "events": 1,
+   "queued": 1,
+   "carried": false
+  }
+ ],
+ "safe-haven-duluth": [
+  {
+   "date": "2026-12-11",
+   "events": 1,
+   "queued": 1,
+   "carried": false
+  }
+ ],
+ "ywca-duluth": [
+  {
+   "date": "2026-12-11",
+   "events": 2,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "duluth-childrens-museum": [
+  {
+   "date": "2026-12-11",
+   "events": 4,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "duluth-folk-school": [
+  {
+   "date": "2026-12-11",
+   "events": 139,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "superior-hiking-trail": [
+  {
+   "date": "2026-12-11",
+   "events": 0,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "twin-ports-pride": [
+  {
+   "date": "2026-12-11",
+   "events": 0,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "kootasca": [
+  {
+   "date": "2026-12-11",
+   "events": 1,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "grand-marais-art-colony": [
+  {
+   "date": "2026-12-11",
+   "events": 66,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "cook-county-historical": [
+  {
+   "date": "2026-12-11",
+   "events": 3,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "wtip-calendar": [
+  {
+   "date": "2026-12-11",
+   "events": 0,
+   "queued": 0,
+   "carried": false
+  }
+ ],
+ "northwoods-humane": [
+  {
+   "date": "2026-12-11",
+   "events": 0,
    "queued": 0,
    "carried": false
   }

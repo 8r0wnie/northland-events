@@ -1,7 +1,36 @@
 {
-  "generated": "2026-12-11T10:19:33Z",
-  "count": 10,
+  "generated": "2026-12-11T20:36:40Z",
+  "count": 22,
   "events": [
+    {
+      "key": "41197e904cd379f5",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-daily-globe"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Daily Globe community calendar",
+          "url": "https://www.yourdailyglobe.com/section/calendar"
+        }
+      ],
+      "title": "14 (and at Iron County fire stations",
+      "start": "2026-12-12T08:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Hurley",
+      "area": "Hurley",
+      "category": "community",
+      "price": "",
+      "description": "From 8 a.m. to noon). Call Stacy Ofstad at 715-561-3266 or 715-292-9912, or contact your local Fire Chief. Wakefield\u2019s Winter Wonderlights, 5 to 9 p.m. daily until Dec. 31, free drive-through Christmas lights event at Sunday Lake Campground, with a decorated walking path in E...",
+      "image": "",
+      "source": {
+        "name": "Ironwood Daily Globe community calendar",
+        "url": "https://www.yourdailyglobe.com/section/calendar"
+      }
+    },
     {
       "key": "483f3df9d94ae6ed",
       "reason": "read from page text",
@@ -32,32 +61,235 @@
       }
     },
     {
-      "key": "5caeeb02e1ff84f6",
-      "reason": "single source, not yet corroborated",
+      "key": "89726f871e4a1ffe",
+      "reason": "read from page text",
       "source_ids": [
-        "mesabi-tribune-events"
+        "chum-duluth"
       ],
       "sources": [
         {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3961293-tcs-presents-mantress-gnarwals-stoney-point-red-shroom"
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
         }
       ],
-      "title": "TCS Presents: Mantress, Gnarwals, Stoney Point, & Red Shroom",
-      "start": "2026-12-18T19:30:00",
-      "end": "2026-12-18T23:59:00",
-      "all_day": false,
+      "title": "Multiple Dates",
+      "start": "2026-12-17T00:00:00",
+      "end": null,
+      "all_day": true,
       "times": [],
-      "venue": "The Caddy Shack Indoor Golf & Pub",
+      "venue": "",
       "city": "Duluth",
-      "area": "Iron Range",
-      "category": "sports-rec",
+      "area": "Duluth",
+      "category": "community",
       "price": "",
-      "description": "Friday December 18th, Mantress and friends are bringing TCS some rock-n-roll + an ugly sweater contest! Get in the Christmas spirit with rock brought to you by Mantress, Gnarwals, Stoney Point, & Red Shroom\u2026",
+      "description": "Multiple Dates Thu, Dec 17 Walk-In Clinic / Damiano Center Dec 17, 2026, 8:30 AM \u2013 11:00 AM Damiano Center, 206 W 4th St, Duluth, MN 55806, USA Free medical services at Chum's Drop-In on the 3rd floor of the Damiano. Receive things such as wound care, blood pressure checks, urgent care needs, and basic medical care and advice in a confidential, free, and informal environment. No appointment needed. Staffed by professional medical providers.",
       "image": "",
       "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3961293-tcs-presents-mantress-gnarwals-stoney-point-red-shroom"
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "fb96343d8ff490c9",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "Walk-In Clinic / Damiano Center",
+      "start": "2026-12-17T08:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Multiple Dates Thu, Dec 17 Walk-In Clinic / Damiano Center Dec 17, 2026, 8:30 AM \u2013 11:00 AM Damiano Center, 206 W 4th St, Duluth, MN 55806, USA Free medical services at Chum's Drop-In on the 3rd floor of the Damiano. Receive things such as wound care, blood pressure checks, urgent care needs, and basic medical care and advice in a confidential, free, and informal environment. No appointment needed. Staffed by professional medical providers.",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "1d56faa083393d19",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "Member Congregation Event",
+      "start": "2026-12-19T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Member Congregation Event Sat, Dec 19 A Solstice Night / St Andrew's By-The-Lake Dec 19, 2026, 6:30 PM \u2013 8:00 PM St Andrew's By-The-Lake, 2802 Minnesota Ave, Duluth, MN 55802, USA Music by Water Cat to benefit Safe Haven\u2026",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "d72a8090d3a403fd",
+      "reason": "read from page text",
+      "source_ids": [
+        "safe-haven-duluth"
+      ],
+      "sources": [
+        {
+          "name": "Safe Haven Shelter & Resource Center",
+          "url": "https://www.safehavenshelter.org/get-involved/events"
+        }
+      ],
+      "title": "Take action with us. Attend, learn, and make a difference.",
+      "start": "2026-12-19T09:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Saturday, December 19, 2026 | 9AM",
+      "image": "",
+      "source": {
+        "name": "Safe Haven Shelter & Resource Center",
+        "url": "https://www.safehavenshelter.org/get-involved/events"
+      }
+    },
+    {
+      "key": "460d40c0515f90b7",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
+        }
+      ],
+      "title": "Virginia Market Square indoor market",
+      "start": "2026-12-19T10:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Cupoletti Park",
+      "city": "Virginia",
+      "area": "Virginia",
+      "category": "community",
+      "price": "",
+      "description": "10 a.m.-3 p.m. in the Cupoletti Park building on Silver Lake",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
+      }
+    },
+    {
+      "key": "44366c355221976e",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
+        }
+      ],
+      "title": "Northland MUFON meeting",
+      "start": "2026-12-19T14:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "VFW Post 1720",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "community",
+      "price": "",
+      "description": "2-4:30 p.m. at VFW Post 1720 in Grand Rapids",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
+      }
+    },
+    {
+      "key": "1fc25528234f7a90",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "A Solstice Night / St Andrew's By-The-Lake",
+      "start": "2026-12-19T18:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "holiday",
+      "price": "",
+      "description": "Member Congregation Event Sat, Dec 19 A Solstice Night / St Andrew's By-The-Lake Dec 19, 2026, 6:30 PM \u2013 8:00 PM St Andrew's By-The-Lake, 2802 Minnesota Ave, Duluth, MN 55802, USA Music by Water Cat to benefit Safe Haven\u2026",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "3fda8a9f14d9998c",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "Chum Event",
+      "start": "2026-12-21T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Chum Event Mon, Dec 21 2026 Homeless Memorial Vigil / Duluth City Hall Dec 21, 2026, 4:30 PM \u2013 7:00 PM Duluth City Hall, 411 W 1st St, Duluth, MN 55802, USA Homeless Memorial Vigil honors those who have passed away while experiencing homelessness this past year. Those who would like to march to City Hall are encouraged to arrive by 4:30pm at the Chum Food Shelf. Event includes music, light refreshments, and community speakers.",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
       }
     },
     {
@@ -82,7 +314,7 @@
       "area": "Hoyt Lakes",
       "category": "community",
       "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
       "image": "",
       "source": {
         "name": "City of Hoyt Lakes",
@@ -111,7 +343,7 @@
       "area": "Hoyt Lakes",
       "category": "community",
       "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
       "image": "",
       "source": {
         "name": "City of Hoyt Lakes",
@@ -140,7 +372,7 @@
       "area": "Hoyt Lakes",
       "category": "community",
       "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
       "image": "",
       "source": {
         "name": "City of Hoyt Lakes",
@@ -169,7 +401,7 @@
       "area": "Hoyt Lakes",
       "category": "community",
       "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
       "image": "",
       "source": {
         "name": "City of Hoyt Lakes",
@@ -198,7 +430,7 @@
       "area": "Hoyt Lakes",
       "category": "community",
       "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
       "image": "",
       "source": {
         "name": "City of Hoyt Lakes",
@@ -227,7 +459,7 @@
       "area": "Hoyt Lakes",
       "category": "community",
       "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
       "image": "",
       "source": {
         "name": "City of Hoyt Lakes",
@@ -261,6 +493,122 @@
       "source": {
         "name": "City of Hoyt Lakes",
         "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "aeb13bcc154f6a30",
+      "reason": "read from page text",
+      "source_ids": [
+        "damiano-center"
+      ],
+      "sources": [
+        {
+          "name": "Damiano Center",
+          "url": "https://www.damianocenter.org/community-kitchen"
+        }
+      ],
+      "title": "Community Kitchen",
+      "start": "2027-03-15T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "On March 15, 1982, the Community Kitchen was the Damiano Center's founding program. This is currently the largest on-site meal program in Northeastern Minnesota, serving sixteen meals each week.",
+      "image": "",
+      "source": {
+        "name": "Damiano Center",
+        "url": "https://www.damianocenter.org/community-kitchen"
+      }
+    },
+    {
+      "key": "1f28835ef69800f1",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "Chum Event",
+      "start": "2027-06-26T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Chum Event Sat, Jun 26 2027 Rhubarb Festival / Asbury United Methodist Church Jun 26, 2027, 9:00 AM \u2013 3:00 PM Asbury United Methodist Church, 6822 Grand Ave, Duluth, MN 55807, USA Rhubarb for a Compassionate Duluth! The 22nd Annual Rhubarb Festival will be on June 26th, 2027. For more information, please visit chumduluth.org.",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "83f3c643b54ea0b7",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "Rhubarb Festival / Asbury United Methodist Church",
+      "start": "2027-06-26T09:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Chum Event Sat, Jun 26 2027 Rhubarb Festival / Asbury United Methodist Church Jun 26, 2027, 9:00 AM \u2013 3:00 PM Asbury United Methodist Church, 6822 Grand Ave, Duluth, MN 55807, USA Rhubarb for a Compassionate Duluth! The 22nd Annual Rhubarb Festival will be on June 26th, 2027. For more information, please visit chumduluth.org.",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "d5d945643cb0e289",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "22nd Annual Rhubarb Festival",
+      "start": "2027-06-26T15:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Chum Event Sat, Jun 26 2027 Rhubarb Festival / Asbury United Methodist Church Jun 26, 2027, 9:00 AM \u2013 3:00 PM Asbury United Methodist Church, 6822 Grand Ave, Duluth, MN 55807, USA Rhubarb for a Compassionate Duluth! The 22nd Annual Rhubarb Festival will be on June 26th, 2027. For more information, please visit chumduluth.org.",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
       }
     },
     {

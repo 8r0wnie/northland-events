@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:19:34Z",
+ "generated": "2026-12-11T20:36:40Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -20,7 +20,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Densest single calendar in the region. Priority 1.",
-   "last_events": 400,
+   "last_events": 380,
    "last_queued": 0,
    "runs": [
     {
@@ -61,7 +61,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 400,
+     "events": 380,
      "queued": 0,
      "carried": true
     }
@@ -82,7 +82,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "CVB. Custom WP theme since ~2026-12-02 (Tribe REST now 404s): visitduluth adapter reads /wp-json/visit/v1/events (cards) + /wp-json/visit/v1/calendar (series dates) + detail JSON-LD. ~145 events, ~165 requests a run.",
-   "last_events": 268,
+   "last_events": 267,
    "last_queued": 0,
    "runs": [
     {
@@ -123,7 +123,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 268,
+     "events": 267,
      "queued": 0,
      "carried": false
     }
@@ -306,7 +306,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-11: community events calendar for Iron County WI + Gogebic County MI; the City of Ironwood's 'Events' link points here. Tribe REST.",
-   "last_events": 168,
+   "last_events": 169,
    "last_queued": 0,
    "runs": [
     {
@@ -347,7 +347,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 168,
+     "events": 169,
      "queued": 0,
      "carried": false
     }
@@ -411,7 +411,7 @@
      "date": "2026-12-11",
      "events": 12,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -473,7 +473,7 @@
      "date": "2026-12-11",
      "events": 19,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -511,7 +511,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: grandmaraismn.com is now a parked domain (redirects to a domain-sale page); Visit Grand Marais became Visit Cook County, Simpleview.",
-   "last_events": 62,
+   "last_events": 56,
    "last_queued": 0,
    "runs": [
     {
@@ -552,7 +552,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 62,
+     "events": 56,
      "queued": 0,
      "carried": true
     }
@@ -593,7 +593,7 @@
    "refresh": "",
    "notes": "Added 2026-10-12: Adams Publishing evvnt community calendar - organizer-submitted listings (~500, mostly Duluth + Iron Range). Aggregator/low-trust: unmatched events go to review. Hibbing Daily Tribune (7092) shares the same pool, so not added.",
    "last_events": 337,
-   "last_queued": 2,
+   "last_queued": 1,
    "runs": [
     {
      "date": "2026-12-05",
@@ -634,7 +634,7 @@
     {
      "date": "2026-12-11",
      "events": 337,
-     "queued": 2,
+     "queued": 1,
      "carried": false
     }
    ]
@@ -716,8 +716,8 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: Northern Community Radio weekly roundup (day headings over Title - time at Venue items). Covers far beyond the DMA, so category news makes posts keep only items naming a DMA town. Inferred: goes to review.",
-   "last_events": 10,
-   "last_queued": 0,
+   "last_events": 11,
+   "last_queued": 2,
    "runs": [
     {
      "date": "2026-12-05",
@@ -757,8 +757,8 @@
     },
     {
      "date": "2026-12-11",
-     "events": 10,
-     "queued": 0,
+     "events": 11,
+     "queued": 2,
      "carried": false
     }
    ]
@@ -958,6 +958,245 @@
    ]
   },
   {
+   "id": "the-north-1033",
+   "name": "The North 103.3 (WDSE) community calendar",
+   "url": "https://www.thenorth1033.org",
+   "events_url": "https://www.thenorth1033.org/community-calendar",
+   "category": "news",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "grove",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Grove/Brightspot list, 10 a page (~15 pages); detail pages give city/state.",
+   "last_events": 73,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 73,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "kaxe-community-calendar",
+   "name": "KAXE community calendar",
+   "url": "https://www.kaxe.org",
+   "events_url": "https://www.kaxe.org/community-calendar",
+   "category": "news",
+   "state": "MN",
+   "area": "Grand Rapids",
+   "platform": "grove",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Same Grove calendar as The North; only ~5 entries. Same website as kaxe-events-up-north, so the two never corroborate each other.",
+   "last_events": 0,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "midwest-radio",
+   "name": "Midwest Communications radio (Duluth + Hibbing stations)",
+   "url": "https://mwcradio.com",
+   "events_url": "socast:95kqds.com=2458,my957.com=2459,northlandnewsradio.com=2451,katcountry989.com=2462,dukecountry.fm=2460,98xrocks.com=2916,979weve.com=2438,wtbx.com=2439",
+   "category": "news",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "socast",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. SoCast /ajax/eventCalendar JSON per station (account id from new EventCalendar(...) on /events/). One source for all stations: they share most listings. WDSM 710 has no events page. Mostly promoted concerts; Twin Cities venues dropped.",
+   "last_events": 5,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 5,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "duluth-reader",
+   "name": "Duluth Reader events calendar",
+   "url": "https://duluthreader.com",
+   "events_url": "https://duluthreader.com/events",
+   "category": "news",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "duluthreader",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. ~60 a page, ~5 pages; robots Crawl-delay 10. No descriptions (detail pages skipped).",
+   "last_events": 216,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 216,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "wvcb-ashland",
+   "name": "WVCB 97.7 FM (Ashland community radio) events",
+   "url": "https://wvcb.org",
+   "events_url": "https://wvcb.org/events/",
+   "category": "news",
+   "state": "WI",
+   "area": "Ashland",
+   "platform": "tribe",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. The Events Calendar (tribe), 27 events. robots.txt Crawl-delay (fetch honours it; capped at 30 s).",
+   "last_events": 0,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "ironwood-daily-globe",
+   "name": "Ironwood Daily Globe community calendar",
+   "url": "https://www.yourdailyglobe.com",
+   "events_url": "https://www.yourdailyglobe.com/section/calendar",
+   "category": "news",
+   "state": "MI",
+   "area": "Ironwood",
+   "platform": "posts",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Weekly 'Community Calendar' story: day headings, then 'Title, time, place. Details.' items, ~15-20 a day, many recurring (AA, lodge meetings, pantry hours). posts reads only ~3; a dedicated parser could read the whole list. robots Crawl-delay 10.",
+   "last_events": 2,
+   "last_queued": 1,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 2,
+     "queued": 1,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "rj-broadcasting-news",
+   "name": "R&J Broadcasting news (KSDM/KGHS and Range stations)",
+   "url": "https://rjbroadcasting.com",
+   "events_url": "https://rjbroadcasting.com/feed/",
+   "category": "news",
+   "state": "MN",
+   "area": "International Falls",
+   "platform": "posts",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: WordPress news feed (robots Crawl-delay 3); posts read 0 events from 10 stories. Revisit as a corroborating feed if posts improves.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "townsquare-duluth",
+   "name": "Townsquare Media Duluth (B105, Kool 101.7, Mix 108)",
+   "url": "https://b105country.com",
+   "events_url": "",
+   "category": "news",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: Townsquare sites have no event calendar (/events/ is 404), only 'annual events' articles. posts on b105country.com/feed/ read 1 event from 35 mostly national stories: not worth it.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "hometown-focus",
+   "name": "Hometown Focus (Iron Range weekly) event calendar",
+   "url": "https://www.hometownfocus.us",
+   "events_url": "https://www.hometownfocus.us/events/events/",
+   "category": "news",
+   "state": "MN",
+   "area": "Iron Range",
+   "platform": "geodir",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. GeoDirectory REST /wp-json/geodir/v2/events (one call, ~56 events, reader-submitted). The site 429s fast repeat requests.",
+   "last_events": 56,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 56,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "cook-county-news-herald",
+   "name": "Cook County News-Herald community calendar",
+   "url": "https://www.cookcountynews-herald.com",
+   "events_url": "https://www.cookcountynews-herald.com/category/community/calendars/",
+   "category": "news",
+   "state": "MN",
+   "area": "Grand Marais",
+   "platform": "",
+   "status": "blocked",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: weekly Community Calendar story, but robots.txt is Disallow: / for every agent (only the homepage allowed). Do not scrape.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
    "id": "duluth-chamber",
    "name": "Duluth Area Chamber",
    "url": "https://duluthchamber.com",
@@ -972,7 +1211,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "WebLink Atlas; events_url set to MIC",
-   "last_events": 24,
+   "last_events": 23,
    "last_queued": 0,
    "runs": [
     {
@@ -1013,7 +1252,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 24,
+     "events": 23,
      "queued": 0,
      "carried": false
     }
@@ -1096,7 +1335,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: JSON-LD on the events page; news posts as fallback.",
-   "last_events": 3,
+   "last_events": 2,
    "last_queued": 0,
    "runs": [
     {
@@ -1137,7 +1376,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 3,
+     "events": 2,
      "queued": 0,
      "carried": false
     }
@@ -1549,7 +1788,7 @@
      "date": "2026-12-11",
      "events": 6,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -1916,7 +2155,7 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Triaged 2026-10-11: WP Simple Calendar (Google-backed) on /calendar-of-events/. 2026-10-12: CI gets HTTP 401, locally 123 events; relay candidate (needs owner OK).",
-   "last_events": 89,
+   "last_events": 99,
    "last_queued": 0,
    "runs": [
     {
@@ -1957,7 +2196,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 89,
+     "events": 99,
      "queued": 0,
      "carried": false
     }
@@ -2331,7 +2570,7 @@
      "date": "2026-12-11",
      "events": 12,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -2703,7 +2942,7 @@
      "date": "2026-12-11",
      "events": 31,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -2765,7 +3004,7 @@
      "date": "2026-12-11",
      "events": 2,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -2827,7 +3066,7 @@
      "date": "2026-12-11",
      "events": 14,
      "queued": 7,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -2846,7 +3085,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Joomla DPCalendar (10 Google-backed calendars).",
-   "last_events": 493,
+   "last_events": 496,
    "last_queued": 0,
    "runs": [
     {
@@ -2887,7 +3126,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 493,
+     "events": 496,
      "queued": 0,
      "carried": false
     }
@@ -3137,7 +3376,7 @@
      "date": "2026-12-11",
      "events": 5,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -4949,7 +5188,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 77,
+   "last_events": 75,
    "last_queued": 0,
    "runs": [
     {
@@ -4990,7 +5229,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 77,
+     "events": 75,
      "queued": 0,
      "carried": false
     }
@@ -5836,7 +6075,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 239,
+   "last_events": 245,
    "last_queued": 0,
    "runs": [
     {
@@ -5877,7 +6116,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 239,
+     "events": 245,
      "queued": 0,
      "carried": false
     }
@@ -5898,7 +6137,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 159,
+   "last_events": 188,
    "last_queued": 0,
    "runs": [
     {
@@ -5939,7 +6178,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 159,
+     "events": 188,
      "queued": 0,
      "carried": false
     }
@@ -5960,7 +6199,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 25,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
     {
@@ -6001,7 +6240,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 25,
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -6022,7 +6261,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 17,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
@@ -6063,7 +6302,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 17,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -6084,7 +6323,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 11,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
     {
@@ -6125,7 +6364,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 11,
+     "events": 12,
      "queued": 0,
      "carried": false
     }
@@ -6146,7 +6385,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 30,
+   "last_events": 40,
    "last_queued": 0,
    "runs": [
     {
@@ -6187,7 +6426,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 30,
+     "events": 40,
      "queued": 0,
      "carried": false
     }
@@ -6208,7 +6447,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 17,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
@@ -6249,7 +6488,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 17,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -6270,7 +6509,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 7,
+   "last_events": 8,
    "last_queued": 0,
    "runs": [
     {
@@ -6311,7 +6550,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 7,
+     "events": 8,
      "queued": 0,
      "carried": false
     }
@@ -6332,7 +6571,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: slug is virginia-mn (virginia-minnesota redirects away). Social/low-trust: events go to review.",
-   "last_events": 10,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
     {
@@ -6373,7 +6612,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 10,
+     "events": 12,
      "queued": 0,
      "carried": false
     }
@@ -6394,7 +6633,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 69,
+   "last_events": 75,
    "last_queued": 0,
    "runs": [
     {
@@ -6435,7 +6674,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 69,
+     "events": 75,
      "queued": 0,
      "carried": false
     }
@@ -6456,7 +6695,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 3,
+   "last_events": 4,
    "last_queued": 0,
    "runs": [
     {
@@ -6497,7 +6736,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 3,
+     "events": 4,
      "queued": 0,
      "carried": false
     }
@@ -6518,7 +6757,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 33,
+   "last_events": 43,
    "last_queued": 0,
    "runs": [
     {
@@ -6559,7 +6798,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 33,
+     "events": 43,
      "queued": 0,
      "carried": false
     }
@@ -6642,7 +6881,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 23,
+   "last_events": 34,
    "last_queued": 0,
    "runs": [
     {
@@ -6683,7 +6922,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 23,
+     "events": 34,
      "queued": 0,
      "carried": false
     }
@@ -6704,7 +6943,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 12,
+   "last_events": 16,
    "last_queued": 0,
    "runs": [
     {
@@ -6745,7 +6984,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 12,
+     "events": 16,
      "queued": 0,
      "carried": false
     }
@@ -6766,7 +7005,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 10,
+   "last_events": 11,
    "last_queued": 0,
    "runs": [
     {
@@ -6807,7 +7046,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 10,
+     "events": 11,
      "queued": 0,
      "carried": false
     }
@@ -6828,7 +7067,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 14,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
@@ -6869,7 +7108,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 14,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -7014,7 +7253,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "D-I hockey; iCal at /calendar.ashx/calendar.ics, home+neutral only.",
-   "last_events": 70,
+   "last_events": 69,
    "last_queued": 0,
    "runs": [
     {
@@ -7055,7 +7294,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 70,
+     "events": 69,
      "queued": 0,
      "carried": false
     }
@@ -7200,7 +7439,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. LiveWhale calendar. Its 'Open to the Public' category feed (~40 of ~500 events): planetarium, theatre, concerts, lectures, Tweed. The full feed is mostly student-club events. Athletics come from umd-bulldogs.",
-   "last_events": 20,
+   "last_events": 49,
    "last_queued": 0,
    "runs": [
     {
@@ -7223,7 +7462,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 20,
+     "events": 49,
      "queued": 0,
      "carried": false
     }
@@ -7357,7 +7596,7 @@
      "date": "2026-12-11",
      "events": 1,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -7401,7 +7640,7 @@
      "date": "2026-12-11",
      "events": 3,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -7928,7 +8167,7 @@
      "date": "2026-12-11",
      "events": 55,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -7990,7 +8229,7 @@
      "date": "2026-12-11",
      "events": 6,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -8176,7 +8415,7 @@
      "date": "2026-12-11",
      "events": 7,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -8238,7 +8477,7 @@
      "date": "2026-12-11",
      "events": 14,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -8362,7 +8601,7 @@
      "date": "2026-12-11",
      "events": 112,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -8648,7 +8887,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: WP Simple Calendar renders events server-side.",
-   "last_events": 51,
+   "last_events": 52,
    "last_queued": 0,
    "runs": [
     {
@@ -8689,7 +8928,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 51,
+     "events": 52,
      "queued": 0,
      "carried": false
     }
@@ -8915,7 +9154,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Wix widget gone; concerts via Eventbrite organizer 42879398303 (Cedar Lounge).",
-   "last_events": 19,
+   "last_events": 20,
    "last_queued": 0,
    "runs": [
     {
@@ -8956,7 +9195,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 19,
+     "events": 20,
      "queued": 0,
      "carried": false
     }
@@ -9864,7 +10103,7 @@
      "date": "2026-12-11",
      "events": 3,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -9964,7 +10203,7 @@
      "date": "2026-12-11",
      "events": 64,
      "queued": 0,
-     "carried": false
+     "carried": true
     }
    ]
   },
@@ -11336,7 +11575,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. Charter 7-12. Public Google Calendar embedded on /school-calendar.",
-   "last_events": 16,
+   "last_events": 17,
    "last_queued": 0,
    "runs": [
     {
@@ -11365,7 +11604,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 16,
+     "events": 17,
      "queued": 0,
      "carried": false
     }
@@ -11955,7 +12194,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/aitkin. District events calendar: none usable found (2026-12-06).",
-   "last_events": 44,
+   "last_events": 43,
    "last_queued": 0,
    "runs": [
     {
@@ -11984,7 +12223,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 44,
+     "events": 43,
      "queued": 0,
      "carried": false
     }
@@ -12400,7 +12639,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: watersmeetschool.org (the k12.mi.us host has a bad certificate). Home-made PHP month calendar (calendar.php?cmonth=&cyear=), read by the one-site watersmeet adapter; entries are sentences ('Varsity boys b-ball game at home vs. Chassell').",
-   "last_events": 22,
+   "last_events": 21,
    "last_queued": 0,
    "runs": [
     {
@@ -12429,7 +12668,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 22,
+     "events": 21,
      "queued": 0,
      "carried": false
     }
@@ -13238,7 +13477,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 18459) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 38,
+   "last_events": 39,
    "last_queued": 0,
    "runs": [
     {
@@ -13267,7 +13506,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 38,
+     "events": 39,
      "queued": 0,
      "carried": false
     }
@@ -13338,7 +13577,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 7028) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 76,
+   "last_events": 77,
    "last_queued": 0,
    "runs": [
     {
@@ -13367,7 +13606,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 76,
+     "events": 77,
      "queued": 0,
      "carried": false
     }
@@ -13688,7 +13927,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/grandrapids. District events calendar: none usable found (2026-12-06).",
-   "last_events": 36,
+   "last_events": 35,
    "last_queued": 0,
    "runs": [
     {
@@ -13717,7 +13956,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 36,
+     "events": 35,
      "queued": 0,
      "carried": false
     }
@@ -13888,7 +14127,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/ashland. District events calendar: none usable found (2026-12-06).",
-   "last_events": 70,
+   "last_events": 69,
    "last_queued": 0,
    "runs": [
     {
@@ -13917,7 +14156,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 70,
+     "events": 69,
      "queued": 0,
      "carried": false
     }
@@ -13988,7 +14227,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Edlio. /apps/events/ 403s to plain requests but its own subscription feed /apps/events/ical/?id=0 fetches plainly (robots.txt allows; Crawl-delay 5).",
-   "last_events": 39,
+   "last_events": 40,
    "last_queued": 0,
    "runs": [
     {
@@ -14017,7 +14256,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 39,
+     "events": 40,
      "queued": 0,
      "carried": false
     }
@@ -14038,7 +14277,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Edlio subscription feed /apps/events/ical/?id=0 (~1,500 entries incl. games).",
-   "last_events": 80,
+   "last_events": 82,
    "last_queued": 0,
    "runs": [
     {
@@ -14067,7 +14306,7 @@
     },
     {
      "date": "2026-12-11",
-     "events": 80,
+     "events": 82,
      "queued": 0,
      "carried": false
     }
@@ -15718,6 +15957,959 @@
     {
      "date": "2026-12-11",
      "events": 14,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "hl-united-way",
+   "name": "Head of the Lakes United Way",
+   "url": "https://www.hlunitedway.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: no calendar. Events go out as Eventbrite registrations (Be On Board) and a GalaBid auction; Days of Caring via Galaxy Digital volunteer pages (volunteering is out of scope).",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "uw-northeastern-mn",
+   "name": "United Way of Northeastern Minnesota",
+   "url": "https://www.unitedwayofnemn.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Iron Range",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. The guessed domain doesn't resolve; find the organization's real site.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "uw-1000-lakes",
+   "name": "United Way of 1000 Lakes",
+   "url": "https://www.uwlakes.org",
+   "events_url": "https://uwlakes.org/upcoming-events/",
+   "category": "venue",
+   "state": "MN",
+   "area": "Grand Rapids",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: /upcoming-events/ is prose; posts read 0 events.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "gogebic-range-united-way",
+   "name": "Gogebic Range United Way",
+   "url": "https://www.unitedway.org/local/united-states/michigan/gogebic-range-united-way",
+   "events_url": "",
+   "category": "venue",
+   "state": "MI",
+   "area": "Ironwood",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. No website of its own (only the unitedway.org directory listing; PO Box 248, Ironwood). Events appear in the Ironwood Daily Globe and Ironwood Chamber.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "dsacf",
+   "name": "Boreal Waters Community Foundation (formerly Duluth Superior Area Community Foundation)",
+   "url": "https://www.borealwaters.org",
+   "events_url": "https://www.borealwaters.org/who-we-are/news-events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: renamed Boreal Waters (May 2025; dsacommunityfoundation.org redirects to borealwaters.org). /who-we-are/news-events is grant news; posts read 0 events.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "northland-foundation",
+   "name": "Northland Foundation",
+   "url": "https://northlandfdn.org",
+   "events_url": "https://northlandfdn.org/events/",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: /events/ has no upcoming events (grantmaker); posts read 0.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "second-harvest-northern-lakes",
+   "name": "Second Harvest Northern Lakes Food Bank",
+   "url": "https://secondharvestnorthland.org",
+   "events_url": "https://secondharvestnorthland.org/get-involved/events/",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "posts",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Now secondharvestnorthland.org. posts on /get-involved/events/ (Project Joy, distributions); 1 text-read event, past. Not Second Harvest Heartland (shfb.org).",
+   "last_events": 0,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "chum-duluth",
+   "name": "CHUM",
+   "url": "https://www.chumduluth.org",
+   "events_url": "https://www.chumduluth.org/events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "posts",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Shelter, food shelf, drives.",
+   "last_events": 9,
+   "last_queued": 8,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 9,
+     "queued": 8,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "damiano-center",
+   "name": "Damiano Center",
+   "url": "https://www.damianocenter.org",
+   "events_url": "https://www.damianocenter.org/events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "posts",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Soup kitchen + free store; clothing drives.",
+   "last_events": 1,
+   "last_queued": 1,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 1,
+     "queued": 1,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "salvation-army-duluth",
+   "name": "Salvation Army \u2014 Duluth",
+   "url": "https://www.salvationarmyusa.org/mn/duluth/south-27th-ave-west-corps",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Corps at 215 S. 27th Ave. W. Black & White Ball (May), Red Kettle, Coats for Kids. Also mirrored at salvationarmyusa.org/mn/duluth/south-27th-ave-west-corps/.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "duluth-habitat",
+   "name": "Western Lake Superior Habitat for Humanity",
+   "url": "https://www.wlshabitat.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: wlshabitat.org (Wix), no events page.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "community-action-duluth",
+   "name": "Community Action Duluth",
+   "url": "https://www.communityactionduluth.org",
+   "events_url": "https://www.communityactionduluth.org/copy-of-events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: Wix /copy-of-events page; posts read 0 events.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "aicho",
+   "name": "American Indian Community Housing Organization (AICHO)",
+   "url": "https://www.aicho.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: Weebly site, no events page.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "life-house",
+   "name": "Life House",
+   "url": "https://www.lifehouseyouth.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. The guessed domain doesn't resolve; find the organization's real site.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "safe-haven-duluth",
+   "name": "Safe Haven Shelter & Resource Center",
+   "url": "https://www.safehavenshelter.org",
+   "events_url": "https://www.safehavenshelter.org/get-involved/events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "posts",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Fundraisers, drives.",
+   "last_events": 1,
+   "last_queued": 1,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 1,
+     "queued": 1,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "ywca-duluth",
+   "name": "YWCA Duluth",
+   "url": "https://www.ywcaduluth.org",
+   "events_url": "https://www.ywcaduluth.org/events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "squarespace",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11.",
+   "last_events": 2,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "duluth-ymca",
+   "name": "Lake Superior YMCA (Duluth + Superior)",
+   "url": "https://www.lakesuperiorymca.org",
+   "events_url": "https://www.lakesuperiorymca.org/schedules-events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: Duluth and Superior Ys merged as Lake Superior YMCA. Schedules page is classes, swims and fitness only.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "arc-northland",
+   "name": "Arc Northland",
+   "url": "https://arcnorthland.org",
+   "events_url": "https://arcnorthland.org/upcoming-events/",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: /upcoming-events/ prose; posts read 0.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "bgc-northland",
+   "name": "Boys & Girls Clubs of the Northland",
+   "url": "https://www.bgcnorthland.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. The guessed domain doesn't resolve; find the organization's real site.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "animal-allies",
+   "name": "Animal Allies Humane Society",
+   "url": "https://animalallies.org",
+   "events_url": "https://animalallies.org/events/",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: no events page (/events/ empty); posts read 0.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "ecolibrium3",
+   "name": "Ecolibrium3",
+   "url": "https://www.ecolibrium3.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: no events page.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "hartley-nature",
+   "name": "Hartley Nature Center",
+   "url": "https://hartleynature.org",
+   "events_url": "https://hartleynature.org/events/",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. /events/ unreachable; /signature-events/ lists the big annual events in prose.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "duluth-childrens-museum",
+   "name": "Duluth Children's Museum",
+   "url": "https://www.duluthchildrensmuseum.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "jsonld",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11.",
+   "last_events": 4,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 4,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "duluth-folk-school",
+   "name": "Duluth Folk School",
+   "url": "https://www.duluthfolkschool.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "tribe",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Mostly classes; check for community events.",
+   "last_events": 139,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 139,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "superior-hiking-trail",
+   "name": "Superior Hiking Trail Association",
+   "url": "https://superiorhiking.org",
+   "events_url": "https://superiorhiking.org/calendar/",
+   "category": "venue",
+   "state": "MN",
+   "area": "North Shore",
+   "platform": "jsonld",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. JSON-LD on /calendar/ (3 events, all past in December: seasonal). Its ?ical=1 feed failed to fetch.",
+   "last_events": 0,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "coggs",
+   "name": "COGGS (Cyclists of Gitchee Gumee Shores)",
+   "url": "https://www.coggs.com",
+   "events_url": "https://www.coggs.com/calendar",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Squarespace site, but /calendar and /events-1 aren't events collections; inspect the page (embedded Google Calendar?).",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "twin-ports-pride",
+   "name": "Duluth-Superior Pride",
+   "url": "https://www.dspride.org",
+   "events_url": "https://www.dspride.org/events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Duluth",
+   "platform": "jsonld",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Wix site; JSON-LD only after a browser render (jsonld renders). 18 events, festival early September. Pfund lists duluthsuperiorpride.com as an alternate domain.",
+   "last_events": 0,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "hs-douglas-county",
+   "name": "Humane Society of Douglas County",
+   "url": "https://www.hsdouglascounty.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "WI",
+   "area": "Superior",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. The guessed domain doesn't resolve; find the organization's real site.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "harbor-house-superior",
+   "name": "Harbor House Crisis Shelters",
+   "url": "https://harborhousecs.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "WI",
+   "area": "Superior",
+   "platform": "",
+   "status": "broken",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. harborhousecs.org: SSL hostname mismatch. Recheck later.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "nwcsa",
+   "name": "Northwest Wisconsin Community Services Agency",
+   "url": "https://www.northwest-csa.org",
+   "events_url": "https://www.northwest-csa.org/calendar",
+   "category": "venue",
+   "state": "WI",
+   "area": "Superior",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: northwest-csa.org/calendar (nwcsa.org is a Connecticut club, wrong org); posts read 0.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "superior-ymca",
+   "name": "Superior-Douglas County Family YMCA",
+   "url": "https://www.superiorymca.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "WI",
+   "area": "Superior",
+   "platform": "",
+   "status": "duplicate",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: same organization as duluth-ymca (Lake Superior YMCA).",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "aeoa",
+   "name": "Arrowhead Economic Opportunity Agency (AEOA)",
+   "url": "https://www.aeoa.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Iron Range",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: no events page.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "mesabi-ymca",
+   "name": "Mesabi Family YMCA",
+   "url": "https://www.mesabiymca.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Iron Range",
+   "platform": "",
+   "status": "closed",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: the Mesabi Family YMCA closed (board dissolved it); Mesabi Fit Coalition runs a fitness center in the building. mesabiymca.org now serves spam. Do not scrape.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "kootasca",
+   "name": "KOOTASCA Community Action",
+   "url": "https://www.kootasca.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Grand Rapids",
+   "platform": "tribe",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Itasca + Koochiching.",
+   "last_events": 1,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "itasca-ymca",
+   "name": "Itasca County Family YMCA",
+   "url": "https://www.itascaymca.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Grand Rapids",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. The guessed domain doesn't resolve; find the organization's real site.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "international-wolf-center",
+   "name": "International Wolf Center",
+   "url": "https://wolf.org",
+   "events_url": "https://wolf.org/events/",
+   "category": "venue",
+   "state": "MN",
+   "area": "Ely",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: no public events list (/events/); posts read 0. Programs are ticketed on-site.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "ely-folk-school",
+   "name": "Ely Folk School",
+   "url": "https://www.elyfolkschool.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Ely",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Events in NeonCRM's portal (elyfolkschool.app.neoncrm.com/nx/portal/neonevents/events, category community-events); needs a neon adapter.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "grand-marais-art-colony",
+   "name": "Grand Marais Art Colony",
+   "url": "https://www.grandmaraisartcolony.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Grand Marais",
+   "platform": "tribe",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11.",
+   "last_events": 66,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 66,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "care-partners-cook",
+   "name": "Care Partners of Cook County",
+   "url": "https://www.carepartnersofcookcounty.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "MN",
+   "area": "Grand Marais",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: upcoming events are a monthly PDF (wp-content/uploads/.../Upcoming-Events-*.pdf); WTIP's calendar carries them (wtip-calendar).",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "cook-county-historical",
+   "name": "Cook County Historical Society",
+   "url": "https://www.cookcountyhistory.org",
+   "events_url": "https://www.cookcountyhistory.org/events",
+   "category": "venue",
+   "state": "MN",
+   "area": "Grand Marais",
+   "platform": "squarespace",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Harbor history walks, demonstrations.",
+   "last_events": 3,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 3,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "wtip-calendar",
+   "name": "WTIP Community Radio \u2014 event calendar",
+   "url": "https://wtip.org",
+   "events_url": "https://wtip.org/events.ics",
+   "category": "aggregator",
+   "state": "MN",
+   "area": "Grand Marais",
+   "platform": "ics",
+   "status": "active",
+   "tier": "source",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Events Manager plugin; its iCal feed /events.ics (= /?ical=1) gives 50 events with TZID America/Chicago. The HTML calendar only yields JSON-LD after a browser render. Aggregator (community-submitted).",
+   "last_events": 0,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    }
+   ]
+  },
+  {
+   "id": "core-community-resources",
+   "name": "CORE Community Resources",
+   "url": "https://www.corecr.org",
+   "events_url": "https://www.corecr.org/events.html",
+   "category": "venue",
+   "state": "WI",
+   "area": "Bayfield",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: Weebly /events.html and /calendar1.html; posts read 0. Also a tinyurl to Bayfield events.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "chequamegon-humane",
+   "name": "Chequamegon Humane Association",
+   "url": "https://www.chequamegonhumane.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "WI",
+   "area": "Ashland",
+   "platform": "",
+   "status": "todo",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. The guessed domain doesn't resolve; find the organization's real site.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "brick-ministries",
+   "name": "The BRICK Ministries",
+   "url": "https://thebrickcares.org",
+   "events_url": "",
+   "category": "venue",
+   "state": "WI",
+   "area": "Ashland",
+   "platform": "",
+   "status": "no-calendar",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Checked 2026-12-11: now thebrickcares.org; no events page.",
+   "last_events": null,
+   "last_queued": 0,
+   "runs": []
+  },
+  {
+   "id": "northwoods-humane",
+   "name": "Northwoods Humane Society",
+   "url": "https://northwoodshumanesociety.org",
+   "events_url": "https://northwoodshumanesociety.org/events/",
+   "category": "venue",
+   "state": "WI",
+   "area": "Hayward",
+   "platform": "posts",
+   "status": "active",
+   "tier": "trusted",
+   "tier_set": false,
+   "autopromote": false,
+   "refresh": "",
+   "notes": "Added 2026-12-11. Domain unverified.",
+   "last_events": 0,
+   "last_queued": 0,
+   "runs": [
+    {
+     "date": "2026-12-11",
+     "events": 0,
      "queued": 0,
      "carried": false
     }
