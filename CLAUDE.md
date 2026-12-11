@@ -272,9 +272,12 @@ The exception is a few `midnight` events that really start at 12 AM.
 - **CI runtime:** ~151 active sources, several of them browser-driven, plus
   posts link-following, one detail page per Simpleview event, and ~165
   Visit Duluth requests (~5 min, since 2026-12-05). A full
-  local run took 21 minutes on 2026-10-11, and the CI timeout is 90 minutes.
-  Check run times; if they get close to the limit, parallelize across
-  domains.
+  local run took 21 minutes on 2026-10-11. A CI run took about 60 minutes on
+  2026-12-10, and over 70 once the 2026-12-11 nonprofit and media sources
+  were added (several at Crawl-delay 10). The CI timeout went from 90 to 150
+  minutes that day. A run that times out commits nothing: no data is lost,
+  but that day is skipped. Check run times; if they get close to the limit,
+  parallelize across domains.
 - **Data-quality bugs found 2026-10-12, all fixed with tests:**
   - CSS in descriptions (Reif).
   - Weekly series drawn as week-long bars (Simpleview).

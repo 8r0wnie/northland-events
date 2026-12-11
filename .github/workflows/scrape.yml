@@ -52,7 +52,9 @@ jobs:
     needs: guard
     if: needs.guard.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # 150 since 2026-12-11: the nonprofit/media sources (several at robots
+    # Crawl-delay 10) pushed a full run past 70 minutes. Public repo: no cost.
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
