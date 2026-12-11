@@ -225,6 +225,16 @@ Per-adapter endpoints, parsing details and gotchas: `docs/ADAPTERS.md`.
 
 ## Health check (start of a session)
 
+**Session notes (owner rule, 2026-12-11).** Claude's project memory holds the
+running status and open items (`project_status.md`). It's outside the repo
+and never holds secrets.
+- **Start of every session:** read the notes first, then run the commands
+  below, and tell the owner about any open item that's due.
+- **Update the notes** at every major milestone (shipped feature, source
+  batch, owner decision, fixed incident), whenever the owner asks, and when
+  the session ends.
+- Technical detail still goes in these docs (Rule 9), not in the notes.
+
 ```bash
 git pull --ff-only
 cd scraper && python -c "import json;r=json.load(open('output/last_run.json'));print(r['when'],r['published'],r['queued']);print([s['source'] for s in r['sources'] if s['events']==0])"
