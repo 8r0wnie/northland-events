@@ -28,6 +28,7 @@ except (AttributeError, ValueError):
 import fetch
 from registry import load_sources, Source
 from adapters import GENERIC, BY_PLATFORM
+from adapters.base import in_dma
 from models import Event, truncate_desc, is_court_case
 from verify import group_events, classify, review_reason, load_decisions
 from collapse import collapse_repeats
@@ -185,6 +186,13 @@ def cmd_scrape(args) -> None:
         else:
             events, detail = scrape_source(s)
         events = [e for e in events if now - timedelta(days=1) <= e.start <= horizon]
+        if s.coverage == "wide":
+            # statewide/regional calendars (WPR, Northern Wilds, LSS): keep
+            # events in DMA towns, or that name no town at all
+            inside = [e for e in events if in_dma(e.city, e.state)]
+            if len(inside) < len(events):
+                detail += f"  [{len(events) - len(inside)} outside the DMA dropped]"
+            events = inside
         events, dropped = audience_filter(s, events)
         if dropped:
             detail += f"  [{s.category} filter dropped {dropped}]"

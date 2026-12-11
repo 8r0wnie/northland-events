@@ -10,6 +10,7 @@ every file that pipeline reads or writes. Keep this in sync with
 sources/sources.yaml (status: active)
   └─ per source: adapters (pinned `platform:` chain "a,b" or the generic chain)
        ├─ keep events in [now − 1 day, now + 200 days]       HORIZON_DAYS
+       ├─ coverage: wide → drop events in towns outside the DMA (adapters.base.in_dma)
        ├─ category: school → schools.filter_school (internal days, practices, away games out)
        ├─ category: college → colleges.filter_college (deadlines, recruiting, staff business, elsewhere out)
        ├─ models.is_court_case → court cases dropped, every source (Rule 14)
@@ -17,8 +18,8 @@ sources/sources.yaml (status: active)
        ├─ NOT_PUBLIC: drop closures, staff-only entries ("NWLS Closed") and placeholders ("DO NOT USE (internal only)"), 12-step meetings and support groups (Al-Anon, AA, NA, SMART Recovery, caregiver groups; Rule 15)
        ├─ non-empty → store in source_cache.json
        ├─ empty     → reuse cached events if ≤ 6 days old     CACHE_MAX_AGE_DAYS
+       │              (≤ 10 days for `refresh: local`)        LOCAL_CACHE_MAX_AGE_DAYS
        └─ empty_is_real (the inbox answered with nothing) → drop the cache, carry nothing
-                      (≤ 10 days for `refresh: local`)        LOCAL_CACHE_MAX_AGE_DAYS
   └─ Event.normalize()          models.py   clean text, refine category (all sources)
   └─ collapse_repeats           collapse.py one source's repeated listings → one entry
   └─ group_events + classify    verify.py   fuzzy dedup, tier rules, decisions.csv
@@ -523,7 +524,7 @@ it with `tabling.html` ("Best match first").
 
 | page | audience | data | gate |
 |------|----------|------|------|
-| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event, `search.json` on the first search (fallback `events.json`) | none — own date-grouped list (default) with a Regional highlights slideshow + FullCalendar 6.1.15 day grids for Week/Month (jsDelivr, loaded on first click), sticky search + area + category bar; each event's pop-up has **Add to calendar** (Google and Outlook links built in the page; Apple/other gets an `.ics` from `GET /api/ics`) |
+| `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event, `search.json` on the first search (fallback `events.json`) | none — own date-grouped list (default) with a Regional highlights slideshow + FullCalendar 6.1.15 day grids for Week/Month (jsDelivr, loaded on first click), sticky search + area + category bar (search expands community terms through `search_terms.js`: "diversity" also finds Native, Black, Latine, Asian and LGBTQI2S+ events); each event's pop-up has **Add to calendar** (Google and Outlook links built in the page; Apple/other gets an `.ics` from `GET /api/ics`) |
 | `admin.html` | owner | `review_queue.json`, `recurring_events.json`, `sources.json` + `/api/*` | server-side passphrase (Worker secret) |
 | `review.html` | — | redirect to `admin` | — |
 | `tabling.html` | PBS North | `tabling.json` (fallback `events.json`) | passphrase, `noindex` |

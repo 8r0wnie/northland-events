@@ -151,7 +151,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py && python tests/test_search_terms.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -360,6 +360,15 @@ The exception is a few `midnight` events that really start at 12 AM.
   `search.json`, fetched on the first search. Each event pop-up has "Add to
   calendar": Google and Outlook links, plus an `.ics` file from the Worker
   (`GET /api/ics`).
+- **Community search terms (owner, 2026-12-11).** A search for "diversity"
+  (diverse, multicultural, inclusion, BIPOC...) also finds Native/Indigenous,
+  Black, Latine, Asian and LGBTQI2S+ events. A search for one community
+  ("native", "latino", "queer"...) finds that community's events under their
+  other names. This is search only: no category, no tag. The term lists live
+  in `site/search_terms.js`. Keep them specific ("native" alone would match
+  native plants) and add a case to `scraper/tests/test_search_terms.py`.
+  Sports matchups don't count, and a typed community word must match a whole
+  word ("trans" isn't "transit").
 - `tabling.html` and `recurring.html` use a client-side passphrase gate:
   casual-view privacy only, since the JSON is public. The `__dev__` bypass
   was removed on 2026-10-12. Since 2026-12-07 the tabling passphrase also

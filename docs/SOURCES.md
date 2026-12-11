@@ -26,7 +26,7 @@ from `scraper/`.
 | `trust` | legacy `high`/`low` override, used only when `tier` is blank |
 | `refresh` | `relay` = the site refuses GitHub's datacenter IPs; CI fetches it through the site's Cloudflare Worker (`docs/DEPLOY.md` §10). `local` = legacy owner-PC refresh, unused |
 | `relay_hosts` | extra hosts to relay for a `refresh: relay` source, comma list (e.g. its ticketing API) |
-| `coverage` | news sources only. `local` = a TV station that covers only the DMA, so a story naming no place gets `area`. Blank = regional media (KAXE): an item must name a DMA town |
+| `coverage` | `wide` (any category, since 2026-12-11) = the calendar reaches beyond the DMA (WPR, Northern Wilds, LSS). `main.py` drops events whose town is outside it (`adapters.base.in_dma`) and keeps events that name no town. For news sources read by `posts`: `local` = a TV station that covers only the DMA, so a story naming no place gets `area`. Blank = regional media (KAXE): an item must name a DMA town |
 | `inferred_ok` | `yes` = the owner opted this prose source in on `/admin` ("Text-read: publish"): its clean text-read events publish without review (`docs/ARCHITECTURE.md`, Verification). Owner-only; never set it in code |
 | `timefix` | per-site time correction an adapter applies. `utc-wall` = the site publishes local time as if it were UTC (jsonld) |
 | `notes` | triage findings, dated (e.g. "Triaged 2026-09: …") |

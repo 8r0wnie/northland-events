@@ -352,6 +352,7 @@
   <div id="submit-body"></div>
 </div></dialog>
 
+<script src="search_terms.js"></script>
 <script>
 const CAT_LABELS = {
   "music":"Music","arts":"Arts & Theater","family":"Family","food-drink":"Food & Drink",
@@ -475,6 +476,9 @@ function matchesSearch(e, q) {
                e.venue, e.city, e.area, e.state,
                ...(e.sources || []).map(s => typeof s === 'string' ? s : s.name)]
     .filter(Boolean).join(' \n ').toLowerCase();
+  // search_terms.js: "diversity", "native", "queer"... also find those
+  // communities' events under their other names (owner, 2026-12-11)
+  if (window.SearchTerms) return SearchTerms.matches(hay, q);
   return q.split(/\s+/).filter(Boolean).every(term => hay.includes(term));
 }
 
