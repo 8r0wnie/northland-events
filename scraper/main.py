@@ -120,7 +120,12 @@ NOT_PUBLIC = re.compile(
     r"|\bbig book study\b"
     # ...and every support group (owner, 2026-12-11): SMART Recovery, grief,
     # DOVE, caregiver groups
-    r"|\bsupport (?:groups?|meetings?|circles?)\b|\bsmart recovery\b|\brecovery (?:meetings?|groups?)\b",
+    r"|\bsupport (?:groups?|meetings?|circles?)\b|\bsmart recovery\b|\brecovery (?:meetings?|groups?)\b"
+    # parking rules aren't events (owner, 2026-12-11): Hoyt Lakes' calendar
+    # parking page reads as "Odd December 27", "CALENDAR PARKING REGULATIONS"
+    r"|^\W*(?:odd|even)\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}\W*$"
+    r"|\b(?:calendar|alternate[- ]side|odd[/ -]even|even[/ -]odd|winter|overnight|snow) parking\b"
+    r"|\bparking (?:regulations?|rules?|restrictions?|ban)\b|\b(?:odd|even)[- ](?:side|day|numbered)\b.*\bparking\b",
     re.I)
 
 FREQUENT_MIN_COUNT = 20    # same title this often in the window ≈ weekly or more

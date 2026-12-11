@@ -131,6 +131,13 @@ def test_not_public_filter():
               "Alcoholics Anonymous", "AA Meeting", "Narcotics Anonymous - Ironwood",
               "12-Step Recovery Group"):
         assert main.NOT_PUBLIC.search(t), t
+    for t in ("Odd December 27", "Even January 3", "CALENDAR PARKING REGULATIONS",
+              "Calendar Parking for December & January:", "Winter parking restrictions begin",
+              "Odd-side parking reminder"):
+        assert main.NOT_PUBLIC.search(t), t
+    for t in ("J Streitz and the Long Odds", "Oddities Bingo!", "Odd Fellows Lodge pancake breakfast",
+              "Even Stevens live", "Parking lot sale", "Free holiday parking downtown"):
+        assert not main.NOT_PUBLIC.search(t), t
     for t in ("Closed Captioned Movie Night", "Fall Open House", "Garage Sale",
               "AAU Basketball Tournament", "Anonymous 4 in concert"):
         assert not main.NOT_PUBLIC.search(t), t
