@@ -267,6 +267,18 @@ crawlers, and Northern News Now's allows `/news/` and doesn't disallow its
 `/arc/outboundfeeds/` feeds. **Check robots.txt by hand when adding a source:**
 `fetch.py` doesn't read it.
 
+**Explore Minnesota is `status: blocked` (2026-12-11).** Every non-browser
+client (GitHub, the relay, plain requests from home) gets a Cloudflare
+challenge (`cf-mitigated: challenge`). Its listings are submitted by local
+organizers, so the fix was to read those organizers directly. Compare a
+blocked aggregator's DMA listings with `archive/` to find which ones we lack
+(37 of 60 here), then group the gaps by organizer: Friends of Sax-Zim Bog
+(`datehead`), MNHS Forest History Center and Split Rock Lighthouse (`mnhs`).
+**MN DNR state parks** (`mn-dnr-state-parks`, blocked) has a clean JSON
+calendar, but the host's robots.txt disallows everything. The route back for
+both is permission or a feed. Audubon Center of the North Woods (Sandstone)
+is still to triage (robots Crawl-delay 30; `/events` is a 404).
+
 **Government (62):** all triaged in 2026-09. 18 dead URLs from the original
 appendix were corrected in `sources.yaml` (e.g. hibbingmn.gov, koochiching.gov,
 ironwoodmi.gov, cityofmooselake.gov). Many small gov calendars legitimately
@@ -313,7 +325,7 @@ ironwood-theatre. hoops-brewing closed in Feb 2026.
 datacenter IPs: spooner-chamber, virginia-mn, hill-city-mn, norshor-playhouse
 (plus `api.ovationtix.com`), duluth-art-institute, wolf-ridge,
 fond-du-lac-band. Added with the owner's OK on 2026-10-12 after the health
-check: explore-minnesota (0 in CI, ~95 locally), hayward-chamber (HTTP 401)
+check: explore-minnesota (0 in CI, ~95 locally; blocked 2026-12-11, see above), hayward-chamber (HTTP 401)
 and washburn-wi (HTTP 403). CI fetches them through the site's Cloudflare Worker
 (`docs/DEPLOY.md` §10). A new source that's blank in CI but fine locally
 goes on this list only with the owner's OK. Check the CI log for `HTTP 403`

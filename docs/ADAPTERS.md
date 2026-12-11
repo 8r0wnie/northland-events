@@ -342,6 +342,34 @@ Times come from `dailyglobe.find_time`. The reference date is the story's
 `article:published_time`. Forum asks for Crawl-delay 10, so a run is 3
 requests. Tests: `tests/test_media.py`.
 
+### `datehead` — event pages laid out as headings (page builders)
+For sites with no calendar plugin, where each event is a date heading, then a
+title heading, then paragraphs (Elementor and similar). First used for
+Friends of Sax-Zim Bog (`/events/`; its Events Calendar plugin is empty).
+- A heading that is only a date ("Saturday, January 23", year optional and
+  inferred with `posts.find_dates`) starts a day. A non-date heading at the
+  same level or higher ends it.
+- Deeper headings under a day are event titles. Several titles can share one
+  date.
+- Time: the first am/pm time or range (`dailyglobe.find_time`) that opens a
+  detail line, or follows a short label ("Program- 4:00- 5:00pm"). With no
+  time, the event is all-day.
+- "Activity Rating", "Register here" and the time line stay out of the
+  description. The place is the source's area. Events aren't `inferred`: the
+  page states each date and title outright.
+
+### `mnhs` — Minnesota Historical Society historic sites
+`GET https://www.mnhs.org/event-collection-data?startDate=<epoch ms>&historicsites=<site>&limit=200&offset=0`,
+the list the MNHS calendar loads (HTML rows, `div.eventrow` with `title`,
+`data-date` "December 20, 2026", `data-times` "10:30:00", the price button and
+the `/events/<id>` link). Without `limit` it returns no rows. `events_url` is
+the calendar link with `historicsites=`, and the adapter reads the site name
+from it. One request per source per run. Each row is one showing (start
+only), and same-day showings collapse into one entry with `times`. The venue
+is the site name, and the price is kept only when it starts with "Free".
+Sources: Forest History Center (Grand Rapids) and Split Rock Lighthouse (Two
+Harbors). Other MNHS sites are outside the DMA.
+
 ### `inbox` — community inbox (submissions + emailed press releases)
 Added 2026-12-11 for the `community-inbox` source (tier *potential*, so
 everything goes to review). Reads `GET /api/inbox/feed` on the Worker with
@@ -433,7 +461,17 @@ Google calendar wired into DPCalendar, digits = native), `Itemid` and
 `module_id` are read from the page. Queried in 60-day windows. Recurrence
 arrives expanded. The frequent-series rule keeps daily programs to 60 days.
 
-### `exploremn` — Explore Minnesota (state tourism) · browser
+### `exploremn` — Explore Minnesota (state tourism) · browser · source BLOCKED
+**The only source using it, `explore-minnesota`, is `status: blocked` since
+2026-12-11.** It never produced an event in CI. The page and its
+`/cludosearch/api` answer non-browser clients with a Cloudflare challenge
+(`cf-mitigated: challenge`), from GitHub's IPs, the relay and plain requests
+alike. A browser passes the challenge only from a home connection, and we
+don't solve challenges (Rule 1). A plain POST succeeded once, but only with the
+`__cf_bm` cookie from a preceding page request, so we don't rely on that. Its
+DMA listings come from local organizers; read them at the source (`datehead`,
+`mnhs`). Kept for the day Explore Minnesota grants feed access.
+
 Statewide Cludo search `POST /cludosearch/api`, run from inside the loaded
 public page (plain requests 403). **One call per run** with `perPage: 2000`:
 the site 403s repeat search calls from the same page load, and we don't

@@ -203,7 +203,7 @@ Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
 `squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `grove`,
-`socast`, `duluthreader`, `geodir`, `dailyglobe`, `calstory`, `inbox`, `posts`. Adapters that drive a headless browser, and
+`socast`, `duluthreader`, `geodir`, `dailyglobe`, `calstory`, `datehead`, `mnhs`, `inbox`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -367,8 +367,17 @@ The exception is a few `midnight` events that really start at 12 AM.
   Bog, Red Cliff, WPR (`coverage: wide`), plus the Superior Telegram, Pine
   Journal and Ely Echo calendar stories (`calstory`) and Pine Knot News
   (`dailyglobe`). About 100 events in the window.
-- Explore Minnesota answers one search call per page load. The adapter makes
-  exactly one call per run. Don't loop it.
+- **Explore Minnesota is `status: blocked` (2026-12-11).** It never produced
+  in CI. Its page and search API answer every non-browser client with a
+  Cloudflare challenge, and the relay gets the same. Passing it would be
+  challenge-solving (Rule 1). On 2026-12-11 it had 60 DMA listings; we
+  already had 23. Most of the other 37 came from organizers now read directly:
+  `sax-zim-bog` (`datehead`) and `mnhs-forest-history` / `mnhs-split-rock`
+  (`mnhs`), 65 events with times. The rest (Cook County winter festivals,
+  Icebox Days, Ely Winter Festival...) are annual events their own sources
+  usually post closer to the date. MN DNR's state-park calendar is
+  robots-disallowed (`mn-dnr-state-parks`, blocked). The route back for both
+  is the owner asking for feed access.
 - **Long-term archive (2026-12-11):** `archive/` keeps every event ever
   published or queued, with its full record, first/last-seen dates, every
   source and its changes, plus every source's result on every run. It was
@@ -376,8 +385,8 @@ The exception is a few `midnight` events that really start at 12 AM.
   grows about 7 MB a month uncompressed; check the repo size once a year
   (`git count-objects -vH`; GitHub's soft limit is 1 GB). `insights.py
   reliability` listed 41 sources with no event in any run on 2026-12-11.
-  Most are summer fairs and sites read only by `posts`; `explore-minnesota`
-  (relay) is the one to look at. See `docs/ARCHITECTURE.md`, "Long-term
+  Most are summer fairs and sites read only by `posts`. `explore-minnesota`
+  was the exception; it's now blocked (below). See `docs/ARCHITECTURE.md`, "Long-term
   archive".
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one
   `ev/<xx>.json` shard per opened event, and the Worker reads one shard per

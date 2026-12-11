@@ -327,6 +327,51 @@ def test_pineknot_plain_paragraphs():
     assert ev["Tinker Kids"].venue == ""                 # a schedule, not a place
 
 
+def test_datehead_saxzim_layout():
+    from adapters.datehead import parse
+    html = ("<body><h2>Events &amp; Trips</h2><h3>Saturday, January 9</h3>"
+            "<h4>Master Naturalist Training</h4><p>Register for this program here.</p>"
+            "<h3><strong>Saturday, January 23</strong></h3>"
+            "<h4>A Closer Look Series: Weasels!</h4><p><em>10:00- 11:30 am</em></p>"
+            "<p>Meeting in the Lois King Education Center</p><p>Activity Rating- 1</p>"
+            "<p>Our series continues.</p><p>Register here:</p>"
+            "<h4>A Closer Look Series: Bobcat and Lynx!</h4><p>1:30- 3:00 pm</p>"
+            "<h3>Saturday, March 6</h3><h4>Northern Owls Evening Program</h4>"
+            "<p>Program- 4:00- 5:00pm, with field trip until 8:00 pm</p>"
+            "<h3>Saturday, January 16</h3><h4>Snowshoe Hike</h4><p>9:00- 1:00pm Meeting</p>"
+            "<h2>Contact us</h2><h4>Not an event</h4><p>Call 10:00 am</p></body>")
+    items = parse(html, date(2026, 12, 11))
+    got = [(i["title"], i["day"].isoformat(), i["start"] and i["start"].strftime("%H:%M"),
+            i["end"] and i["end"].strftime("%H:%M")) for i in items]
+    assert got == [
+        ("Master Naturalist Training", "2027-01-09", None, None),
+        ("A Closer Look Series: Weasels!", "2027-01-23", "10:00", "11:30"),
+        ("A Closer Look Series: Bobcat and Lynx!", "2027-01-23", "13:30", "15:00"),
+        ("Northern Owls Evening Program", "2027-03-06", "16:00", "17:00"),
+        ("Snowshoe Hike", "2027-01-16", "09:00", "13:00"),
+    ], got
+    weasels = items[1]["description"]
+    assert "Our series continues." in weasels and "Activity Rating" not in weasels
+    assert "Register" not in weasels
+
+
+def test_mnhs_rows():
+    from adapters.mnhs import parse, site_of
+    assert site_of("https://www.mnhs.org/calendar?historicsites=Split%20Rock%20Lighthouse") == "Split Rock Lighthouse"
+    html = ('<div class="events-listing-main"><div class="eventrow dis-flex" title="Winter Sleigh Rides" '
+            'data-times="10:30:00" data-date="December 20, 2026"><div class="eventbtn"><p>Free with admission</p></div>'
+            '<div class="eventrowlink"><a href="/events/62001995173"></a></div></div>'
+            '<div class="eventrow" title="Keepers Tour" data-times="14:30:00" data-date="January 2, 2027">'
+            '<div class="eventbtn"><p>Purchase</p></div><a href="/events/48296348454"></a></div>'
+            '<div class="eventrow" title="Bad" data-date="soon"></div></div>')
+    rows = parse(html, "Forest History Center")
+    assert [(r["title"], r["start"].isoformat(), r["price"], r["url"]) for r in rows] == [
+        ("Winter Sleigh Rides", "2026-12-20T10:30:00", "Free with admission",
+         "https://www.mnhs.org/events/62001995173"),
+        ("Keepers Tour", "2027-01-02T14:30:00", "", "https://www.mnhs.org/events/48296348454"),
+    ]
+
+
 if __name__ == "__main__":
     tests = [v for k, v in dict(globals()).items() if k.startswith("test_")]
     for t in tests:
