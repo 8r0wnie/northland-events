@@ -120,7 +120,7 @@ jobs:
                 scraper/output/last_run.json scraper/output/source_cache.json
                 scraper/output/source_history.json
                 archive
-                site/events site/data/sitemap.txt"
+                site/events site/data/sitemap.txt site/data/expected.json"
           git add $DATA sources/sources.yaml
           git diff --staged --quiet && { echo "no changes"; exit 0; }
           MSG="data: refresh events $(date -u +%Y-%m-%d)"

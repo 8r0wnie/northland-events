@@ -143,6 +143,7 @@ before collapsing, so the trend stays comparable. Tests:
 | KV `REPORTS`, `sub:*` keys | `POST /api/submit` (`index.html`, "Don't see your event?"), `POST /api/inbound` and the Worker's `email()` handler (emailed press releases, `kind: "email"`) | `admin.html` via `/api/submissions`; the scrape via `GET /api/inbox/feed` (`community-inbox` source, adapter `inbox`) | never in git | `sub:open:<id>`; filed (`added` / `declined`) `sub:done:<id>` expire after 365 days. The scrape turns open and `added` items into review-queue events (tier *potential*); `declined` ones drop out. The feed has no names or addresses (`docs/DEPLOY.md` §5, §13) |
 | KV `REPORTS`, `nl:*` keys | `POST /api/subscribe` / `/api/unsubscribe` (`index.html`, "Events by email") | `newsletter.html` via `GET /api/subscribers` (admin) | never in git, not in backups | one key per address, `nl:<sha256(lowercased address)>`; address, regions and dates in the key's metadata. The owner exports a CSV into the newsletter software (`docs/DEPLOY.md` §14) |
 | `site/events/<town>.html`, `site/events/index.html` | `scrape` (`seo.py`) | search engines, people (`/events/<town>`) | yes | one plain HTML page per town with events in the next 60 days; regenerated, pages for towns with nothing coming up are removed |
+| `site/data/expected.json` | `scrape` (`vanished.build_expected`) | `index.html` ("Expected" entries) | yes | annual series predicted in the window that nothing lists yet: key, title (year and edition number removed), date, rule, years, area, state, category, last_url |
 | `site/data/sitemap.txt` | `scrape` (`seo.py`) | Worker → `/sitemap.xml` | yes | one site path per line: the calendar, town pages, every upcoming event page |
 | KV `REPORTS`, `tfb:*` keys | `POST /api/tabling-feedback` (`tabling.html`) | `admin.html` via `/api/tabling-feedback` | never in git | team ratings of tabling picks: `tfb:open:<id>`; marked read `tfb:read:<id>` kept for good (no expiry, since 2026-12-11): the training data for the tabling ranking |
 | `scraper/output/source_history.json` | `scrape` | `scrape` (auto-promotion) | yes | per source, last 14 runs: events, queued, carried. The full run log is `archive/source_runs/` |
@@ -181,6 +182,7 @@ From `models.Event.to_dict()` plus fields added downstream:
 | `inferred` | `true` when the `posts` adapter read the event out of prose; drives review (below) |
 | `times` | start times ("7:30 AM", …) when one source listed the event several times that day; empty otherwise (`collapse.py`). Also in `review_queue.json` |
 | `corrected` | `true` when an owner-approved community correction changed the event |
+| `vanished`, `last_listed` | `true` when the event's source stopped listing it before its date (`vanished.py`); the calendar shows it with a "No longer listed" notice. `last_listed` = the last day a source listed it. Vanished events come from `archive/`, not a source, and are never written back to it |
 
 Top level: `generated`, `count`, `areas`, `categories`, `events`.
 
@@ -601,6 +603,22 @@ Yahoo about new pages through IndexNow (`scraper/indexnow.py`; key file
 `site/<key>.txt`). Google reads the sitemap through Search Console
 (`docs/DEPLOY.md` §14). The slug rule (`seo.slug`, `pages.js slug`,
 `pageSlug` in the pages) must stay the same; `test_seo.py` checks it.
+
+**Vanished and expected events (2026-12-11, `vanished.py`).**
+- `main.py` collects every raw listing's title and date before any filter
+  (`seen_keys`). After verification it reads the archive ledger (before
+  recording today) and runs `find_vanished`; the rules are in that module's
+  docstring. The vanished events join the published ones only in
+  `events.json` and the views. The archive, `event_history`, stats and
+  `last_run.published` count published events only; `last_run.vanished` and
+  the stats' `vanished` count the rest.
+- The calendar shows a "No longer listed: check before you go" badge and a
+  notice naming the source and date, with no "Add to calendar". The event's
+  page shows the notice, has `noindex` and no JSON-LD, and stays out of the
+  sitemap, town pages, highlights, tabling and the newsletter builder.
+- `build_expected` writes `expected.json`. `index.html` adds those as
+  "Expected" entries (dashed in Week/Month), and their pop-up explains the
+  estimate and links last year's listing.
 
 **Newsletter (2026-12-11).**
 - `newsletter.html` picks events for a region (`site/regions.js`, ten regions

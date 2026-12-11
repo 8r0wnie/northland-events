@@ -37,6 +37,7 @@ import schools
 import colleges
 import recurrence
 import feedback
+import vanished
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "site" / "data"
@@ -180,6 +181,9 @@ def cmd_scrape(args) -> None:
 
     cache = _load_cache()
     carried = 0
+    # title + date of every listing any source gave this run, before our own
+    # filters: an event in here wasn't removed by its organizer (vanished.py)
+    seen_keys: set = set()
 
     fetch.RELAY_HOSTS = relay_hosts(load_sources())
     for s in sources:
@@ -190,6 +194,7 @@ def cmd_scrape(args) -> None:
             events, detail = [], "refresh: local — skipped in CI"
         else:
             events, detail = scrape_source(s)
+        seen_keys.update(vanished.seen_key(e.title, e.start.date().isoformat()) for e in events if e.start)
         events = [e for e in events if now - timedelta(days=1) <= e.start <= horizon]
         if s.coverage == "wide":
             # statewide/regional calendars (WPR, Northern Wilds, LSS): keep
@@ -230,6 +235,8 @@ def cmd_scrape(args) -> None:
                 # re-normalize: the cache may predate a cleanup fix (midnight
                 # placeholders, encoded text), and carried events must get it too
                 revived = [e.normalize() for e in revived if e]
+                seen_keys.update(vanished.seen_key(e.title, e.start.date().isoformat())
+                                 for e in revived if e.start)
                 events = [e for e in revived if now - timedelta(days=1) <= e.start <= horizon
                           and not NOT_PUBLIC.search(e.title) and not is_court_case(e.title)]
                 # the cache may predate a school-filter rule (Esko's meal
@@ -338,17 +345,31 @@ def cmd_scrape(args) -> None:
         fetch.shutdown()
         return
 
+    # ── events their source stopped listing: shown with a notice (vanished.py)
+    import archive
+    from zoneinfo import ZoneInfo
+    today_ct = datetime.now(ZoneInfo("America/Chicago")).date()
+    fresh_sources = {r["source"] for r in report if r["events"] and "carried forward" not in r["detail"]}
+    months = sorted({(today_ct + timedelta(days=d)).isoformat()[:7] for d in range(0, HORIZON_DAYS + 31, 28)})
+    gone, vstats = vanished.find_vanished(archive.load_events(months), published, queue,
+                                          seen_keys, fresh_sources, today_ct,
+                                          {s.id: s.category for s in load_sources()})
+    if vstats["suppressed_sources"]:
+        print(f"   vanished: not flagged, source lost too many at once: {vstats['suppressed_sources']}")
+    print(f"   vanished: {len(gone)} upcoming events no longer listed by their source (shown with a notice)")
+    calendar = sorted(published + gone, key=lambda e: e["start"] or "")
+
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     (DATA_DIR / "events.json").write_text(json.dumps({
         "generated": generated,
-        "count": len(published),
-        "areas": sorted({e["area"] for e in published if e["area"]}),
-        "categories": sorted({e["category"] for e in published}),
-        "events": published,
+        "count": len(calendar),
+        "areas": sorted({e["area"] for e in calendar if e["area"]}),
+        "categories": sorted({e["category"] for e in calendar}),
+        "events": calendar,
     }, indent=2), encoding="utf-8")
     # smaller views for the calendar, the tabling page and the Worker (views.py)
     from views import write_views
-    write_views(DATA_DIR, published, generated)
+    write_views(DATA_DIR, calendar, generated)
     (DATA_DIR / "review_queue.json").write_text(json.dumps({
         "generated": generated,
         "count": len(queue),
@@ -367,7 +388,7 @@ def cmd_scrape(args) -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     (REPORT_DIR / "last_run.json").write_text(json.dumps(
         {"when": generated, "raw": raw_count, "merged": len(merged),
-         "published": len(published), "queued": len(queue),
+         "published": len(published), "queued": len(queue), "vanished": len(gone),
          "verification": stats, "sources": report}, indent=2), encoding="utf-8")
 
     # ── per-source history, auto-promotion, admin source list ────────────────
@@ -378,9 +399,7 @@ def cmd_scrape(args) -> None:
     src_hist = _update_source_history(report, queued_by_source, generated[:10])
 
     # ── long-term archive: every event and every source run, never trimmed ──
-    import archive
-    from zoneinfo import ZoneInfo
-    run_day = datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+    run_day = today_ct.isoformat()
     name_to_id = {s.name: s.id for s in load_sources()}
     arch = archive.record_events(published, queue, run_day, name_to_id)
     archive.record_source_runs(report, queued_by_source, run_day)
@@ -392,11 +411,19 @@ def cmd_scrape(args) -> None:
     history = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
     # series already on the calendar or in review don't belong on the watch list
     current_keys = {recurrence.series_key(e["title"], e.get("area", "")) for e in published + queue}
-    RECURRING_PATH.write_text(
-        json.dumps(recurrence.build_recurring_view(
-            history, recurrence.load_annual_decisions(ANNUAL_DECISIONS_PATH),
-            current_keys), indent=2),
-        encoding="utf-8")
+    rview = recurrence.build_recurring_view(
+        history, recurrence.load_annual_decisions(ANNUAL_DECISIONS_PATH), current_keys)
+    RECURRING_PATH.write_text(json.dumps(rview, indent=2), encoding="utf-8")
+    # annual events not listed yet: "Expected" on the calendar (vanished.py)
+    area_state: dict[str, str] = {}
+    for e in published:
+        if e.get("area") and e.get("state"):
+            area_state.setdefault(e["area"], e["state"])
+    expected = vanished.build_expected(rview, current_keys, area_state, today_ct, HORIZON_DAYS)
+    (DATA_DIR / "expected.json").write_text(json.dumps(
+        {"generated": generated, "count": len(expected), "events": expected}, indent=1,
+        ensure_ascii=False), encoding="utf-8")
+    print(f"   expected: {len(expected)} annual events not listed yet")
 
     LEARNING_PATH.write_text(json.dumps({"generated": generated, **learning}, indent=2),
                              encoding="utf-8")
@@ -420,6 +447,7 @@ def cmd_scrape(args) -> None:
         "verification": verification_counts,
         "multi_source": sum(1 for e in published if e.get("source_count", 1) > 1),
         "new_events": arch["new"],
+        "vanished": len(gone), "expected": len(expected),
     })
 
     print(f"\n{raw_count} raw → {len(merged)} merged → "

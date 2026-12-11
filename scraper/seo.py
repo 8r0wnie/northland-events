@@ -89,6 +89,8 @@ def write_seo(site_dir: Path, published: list[dict], today: date) -> dict:
     until = (today + timedelta(days=TOWN_DAYS)).isoformat()
     by_area: dict[str, list[dict]] = {}
     for e in published:
+        if e.get("vanished"):         # no longer listed: kept off the search pages
+            continue
         if e.get("area") and e.get("fingerprint") and today.isoformat() <= e.get("start", "")[:10] <= until:
             by_area.setdefault(e["area"], []).append(e)
 
@@ -150,7 +152,7 @@ def write_seo(site_dir: Path, published: list[dict], today: date) -> dict:
 
     paths = ["/", "/events/"] + [f"/events/{s}" for _a, _st, s, _n in towns]
     paths += [event_path(e) for e in sorted(published, key=lambda e: (e.get("start", ""), e.get("fingerprint", "")))
-              if e.get("fingerprint") and e.get("start", "")[:10] >= today.isoformat()]
+              if e.get("fingerprint") and not e.get("vanished") and e.get("start", "")[:10] >= today.isoformat()]
     (site_dir / "data" / "sitemap.txt").write_text("\n".join(paths) + "\n", encoding="utf-8")
     return {"towns": len(towns), "paths": len(paths)}
 

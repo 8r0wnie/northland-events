@@ -125,6 +125,7 @@ ${meta}
   .crumbs { font-size: .9rem; margin-bottom: 10px; }
   img.hero { width: 100%; max-height: 360px; object-fit: cover; border-radius: 8px; margin: 12px 0; }
   .desc { white-space: pre-line; line-height: 1.5; }
+  .notice { background: var(--warn-bg); color: var(--warn); border-radius: 8px; padding: 10px 12px; }
   .actions a { display: inline-block; margin: 8px 12px 0 0; }
   a { color: var(--accent); }
 </style>
@@ -164,6 +165,7 @@ async function eventPage(env, url, findEvent) {
   const body = `<p class="crumbs"><a href="/">Northland Events calendar</a>${ev.area ? ` › <a href="/events/${slug(ev.area)}">${esc(ev.area)}</a>` : ""}</p>
 <article class="card">
 <h1>${esc(ev.title)}</h1>
+${ev.vanished ? `<p class="notice">No longer listed. ${esc((ev.sources || []).map((s) => s && s.name).filter(Boolean).join(", ") || "Its source")} stopped listing this event${ev.last_listed ? ` after ${esc(longDate(ev.last_listed))}` : ""}. It may be cancelled, moved or full. Check with the organizer before you go.</p>` : ""}
 <p class="when">${esc(when)}</p>
 ${placeLine ? `<p class="where">${esc(placeLine)}</p>` : ""}
 ${ev.price ? `<p class="meta">${esc(ev.price)}</p>` : ""}
@@ -178,7 +180,9 @@ ${areaLink}
 ${sources.length ? `<p class="meta">Listed by ${sources.join(", ")}. Check with the organizer before you go.</p>` : ""}
 </article>`;
   return shell({ title: `${ev.title} – ${longDate(ev.start)}${town ? `, ${town}` : ""} | Northland Events`,
-                 description: desc, canonical, image: img, body, jsonld: eventJsonLd(ev, canonical) });
+                 description: desc, canonical, image: img, body,
+                 // a listing its source removed isn't offered to search engines
+                 jsonld: ev.vanished ? null : eventJsonLd(ev, canonical), noindex: !!ev.vanished });
 }
 
 async function sitemap(env, url) {

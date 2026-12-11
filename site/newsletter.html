@@ -183,6 +183,7 @@ function headingDefault() {
 function candidates() {
   const r = $("region").value, from = $("from").value, to = $("to").value;
   return (DATA.events || []).filter((e) => {
+    if (e.vanished) return false;          // no longer listed by its source (vanished.py)
     const sd = e.start.slice(0, 10), ld = (e.end || e.start).slice(0, 10);
     if (ld < from || sd > to) return false;
     return !r || Regions.regionOf(e.area) === r;

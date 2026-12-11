@@ -37,7 +37,7 @@ from zoneinfo import ZoneInfo
 # fields events_public.json keeps; anything else (description, link, price,
 # address, image, tabling fields) comes from the event's shard on click
 PUBLIC_FIELDS = ("fingerprint", "title", "start", "end", "all_day", "times", "venue", "city",
-                 "state", "area", "category")   # state: the list shows "City, ST" (2026-12-07 redesign)
+                 "state", "area", "category", "vanished")   # vanished: "No longer listed" (vanished.py)   # state: the list shows "City, ST" (2026-12-07 redesign)
 SHARD_DIR = "ev"
 
 
@@ -117,6 +117,7 @@ def pick_highlights(published: list[dict], featured: dict | None = None, today: 
     def usable(e: dict) -> bool:
         first, last = _days(e)
         return (last >= today and first <= horizon and e.get("fingerprint") not in hide
+                and not e.get("vanished")
                 and not any(h in e["title"].lower() for h in hide_titles))
 
     out, seen_titles = [], set()

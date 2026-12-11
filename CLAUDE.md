@@ -157,7 +157,7 @@ python main.py backfill [--years 2]      # past years -> event_history.json only
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
 python insights.py [lead|withdrawn|sources|areas|reliability]   # what the archive/ ledger shows
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py && python tests/test_search_terms.py && python tests/test_archive.py && python tests/test_seo.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py && python tests/test_search_terms.py && python tests/test_archive.py && python tests/test_seo.py && python tests/test_vanished.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -410,6 +410,25 @@ The exception is a few `midnight` events that really start at 12 AM.
     address).
   - The slug rule exists three times: `seo.py`, `pages.js` and the pages. The
     test checks Python against the Worker.
+- **Vanished and expected events (2026-12-11, `scraper/vanished.py`).**
+  - When a source stops listing an upcoming event, it stays on the calendar
+    marked "No longer listed: check before you go", naming the source and the
+    last day it was listed. It's never fed back into the archive, highlights,
+    tabling, the newsletter, the sitemap or Google's event data.
+  - To limit false alarms (backtest on 2026-12-11: 233 raw candidates down
+    to about 40), an event counts only if:
+    - it starts tomorrow or later;
+    - it was listed steadily, on 3+ runs and without gaps;
+    - a primary (non-aggregator) source carried it;
+    - nothing seen this run matches it, before our filters, with a similar
+      title within a day in any area or the same title within 45 days;
+    - its source ran fresh;
+    - the source didn't lose 30%+ of its upcoming events at once.
+  - Expected annual events ("Expected · date not announced yet") come from
+    `site/data/expected.json`. They're shown only for series the owner
+    confirmed on the Annual events page, or auto-confirmed series whose title
+    marks a yearly event. Approximate, Easter-type and already-listed series
+    are skipped. Reject a series on the Annual events page to hide it.
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one
   `ev/<xx>.json` shard per opened event, and the Worker reads one shard per
   report (`scraper/views.py`). `events.json` is still the full record and the
