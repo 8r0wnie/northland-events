@@ -17,7 +17,8 @@ export function slug(text, limit = 60) {   // same rule as scraper/seo.py `slug`
   return s.slice(0, limit).replace(/-+$/, "") || "event";
 }
 
-const STAFF = ["/admin.html", "/review.html", "/tabling.html", "/recurring.html", "/newsletter.html"];
+// prefixes: Cloudflare serves admin.html as /admin too, and a prefix covers both
+const STAFF = ["/admin", "/review", "/tabling", "/recurring", "/newsletter"];
 const STATES = { MN: "Minnesota", WI: "Wisconsin", MI: "Michigan" };
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
