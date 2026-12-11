@@ -466,6 +466,14 @@ def parse_dt(value, *, default_tz=None, dayfirst=False) -> Optional[datetime]:
     return _to_local_naive(dt) if dt else dt
 
 
+def fingerprint_of(title: str, day: str, city: str) -> str:
+    """Event.fingerprint from plain values (`day` is YYYY-MM-DD), for records
+    that are dicts, such as review-queue items (archive.py)."""
+    key = "|".join([re.sub(r"[^a-z0-9]", "", (title or "").lower()), day or "",
+                    re.sub(r"[^a-z0-9]", "", (city or "").lower())])
+    return hashlib.sha1(key.encode()).hexdigest()[:16]
+
+
 @dataclass
 class Event:
     source_id: str
@@ -606,12 +614,8 @@ class Event:
     @property
     def fingerprint(self) -> str:
         """Stable identity for cross-source dedup: same title + same day + same city."""
-        key = "|".join([
-            re.sub(r"[^a-z0-9]", "", self.title.lower()),
-            self.start.date().isoformat() if self.start else "",
-            re.sub(r"[^a-z0-9]", "", self.city.lower()),
-        ])
-        return hashlib.sha1(key.encode()).hexdigest()[:16]
+        return fingerprint_of(self.title, self.start.date().isoformat() if self.start else "",
+                              self.city)
 
     def is_valid(self) -> bool:
         return bool(self.title) and isinstance(self.start, datetime)

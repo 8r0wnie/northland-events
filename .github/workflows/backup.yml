@@ -32,7 +32,7 @@ jobs:
         run: |
           DAY=$(date -u +%Y-%m-%d)
           echo "DAY=$DAY" >> "$GITHUB_ENV"
-          FILES="site/data moderation sources/sources.yaml scraper/output"
+          FILES="site/data archive moderation sources/sources.yaml scraper/output"
           zip -qr "northland-data-$DAY.zip" $FILES
           # integrity check: every JSON file in the snapshot must parse
           mkdir -p /tmp/check && unzip -q "northland-data-$DAY.zip" -d /tmp/check

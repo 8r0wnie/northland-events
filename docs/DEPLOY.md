@@ -279,7 +279,7 @@ Since 2026-12-07 each event is ranked:
     beside the community reports (§11). It's never committed to the repo.
   - The owner reads it on `/admin` → **Reports** → "PBS North tabling
     feedback", grouped by event with the rank the person saw. **Mark read**
-    files it (`tfb:read:<id>`, kept 365 days).
+    files it (`tfb:read:<id>`, kept for good, no expiry).
   - Nothing changes automatically. Use the feedback to retune `tabling.py`.
   - The Worker accepts feedback only with the team passphrase
     (`TABLING_PASS_HASH` in `worker/index.js`) or the admin password. It also needs a current tabling
@@ -513,7 +513,7 @@ Two layers, both free:
 2. **Weekly snapshot releases** (`.github/workflows/backup.yml`):
    - Runs Sundays at about 06:40 Central, or any time from Actions →
      "Weekly data backup" → Run workflow.
-   - Zips `site/data/`, `moderation/`, `sources/sources.yaml` and
+   - Zips `site/data/`, `archive/`, `moderation/`, `sources/sources.yaml` and
      `scraper/output/`.
    - Checks that every JSON file in the zip parses.
    - Publishes the zip as the release `backup-YYYY-MM-DD` and keeps the
@@ -523,14 +523,17 @@ Two layers, both free:
 
 **Restore:** download the zip from the release, unzip it at the repo root
 (it holds the same paths), review with `git diff`, then commit.
-`event_history.json` is the irreplaceable one (Rule 5). Everything else
-regenerates on the next scrape, apart from `moderation/*.csv` (owner
+`event_history.json` and `archive/` are the irreplaceable ones (Rule 5).
+`archive/` was seeded from git history once (`python archive.py
+--seed-from-git`); that refuses to run over an existing ledger, so restore it
+from a backup, never by re-seeding. Everything else regenerates on the next scrape, apart from `moderation/*.csv` (owner
 decisions).
 
 **Not backed up:** the community-report inbox (Cloudflare KV
 `northland-reports`, §11). Reporters' notes and emails must never go in the
 repo or its public releases (Rule 12). Resolved reports already live on as
-`moderation/corrections.csv`.
+`moderation/corrections.csv`. The tabling team's ratings (`tfb:*`) are in KV
+too; since 2026-12-11 they never expire, but they aren't in the zip.
 
 ## 13. Emailed press releases — code DONE (2026-12-11), address not set up yet
 

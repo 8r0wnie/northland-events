@@ -141,12 +141,14 @@ before collapsing, so the trend stays comparable. Tests:
 | `site/data/category_learning.json` | `scrape` (`feedback.build_learning`) | `admin.html` | yes | learned rules, near-misses, most common mistakes; regenerated |
 | KV `REPORTS` (Cloudflare) | `POST /api/report` | `admin.html` via `/api/reports` | never in git | open reports `open:<id>`; resolved `done:<id>` expire after 180 days |
 | KV `REPORTS`, `sub:*` keys | `POST /api/submit` (`index.html`, "Don't see your event?"), `POST /api/inbound` and the Worker's `email()` handler (emailed press releases, `kind: "email"`) | `admin.html` via `/api/submissions`; the scrape via `GET /api/inbox/feed` (`community-inbox` source, adapter `inbox`) | never in git | `sub:open:<id>`; filed (`added` / `declined`) `sub:done:<id>` expire after 365 days. The scrape turns open and `added` items into review-queue events (tier *potential*); `declined` ones drop out. The feed has no names or addresses (`docs/DEPLOY.md` §5, §13) |
-| KV `REPORTS`, `tfb:*` keys | `POST /api/tabling-feedback` (`tabling.html`) | `admin.html` via `/api/tabling-feedback` | never in git | team ratings of tabling picks: `tfb:open:<id>`; marked read `tfb:read:<id>` expire after 365 days |
-| `scraper/output/source_history.json` | `scrape` | `scrape` (auto-promotion) | yes | per source, last 14 runs: events, queued, carried |
+| KV `REPORTS`, `tfb:*` keys | `POST /api/tabling-feedback` (`tabling.html`) | `admin.html` via `/api/tabling-feedback` | never in git | team ratings of tabling picks: `tfb:open:<id>`; marked read `tfb:read:<id>` kept for good (no expiry, since 2026-12-11): the training data for the tabling ranking |
+| `scraper/output/source_history.json` | `scrape` | `scrape` (auto-promotion) | yes | per source, last 14 runs: events, queued, carried. The full run log is `archive/source_runs/` |
+| `archive/events/<YYYY-MM>.jsonl` | `scrape` (`archive.record_events`) | `insights.py` | yes | **never trimmed**: every event ever published or queued, one line each, with first/last seen and changes ("Long-term archive" below) |
+| `archive/source_runs/<YYYY>.csv` | `scrape` (`archive.record_source_runs`) | `insights.py` | yes | **never trimmed**: one row per source per full run |
 | `site/data/decisions.csv` | `scrape` (copy of the above) | `review.html` | yes | read-only published copy |
 | `site/data/event_history.json` | `recurrence.update_history`, `add_backfill` | `recurrence` | yes | **never trimmed**, the only long-term memory |
 | `site/data/recurring_events.json` | `recurrence.build_recurring_view` | `recurring.html` | yes | `confirmed` / `likely` / `watch` series, regenerated |
-| `site/data/scrape_stats_history.json` | `recurrence.append_stats_snapshot` | `recurring.html` | yes | one row per day, capped at 730 |
+| `site/data/scrape_stats_history.json` | `recurrence.append_stats_snapshot` | `recurring.html` | yes | one row per day, **never trimmed** (the 730-day cap was lifted 2026-12-11) |
 | `scraper/output/source_cache.json` | `scrape`, `refresh-local` (owner's machine) | `scrape` | yes | last-good events per source; how `refresh: local` sources reach CI |
 | `scraper/output/last_run.json` | `scrape` | humans / health check | yes | counts + per-source detail (a 0-event source lists each adapter's failure reason) |
 
@@ -383,10 +385,54 @@ days of each other count as one edition.
   `origin` and `approx`. Scraped occurrences have no `origin` and count as
   `scrape`.
 - `scrape_stats_history.json` holds one daily snapshot (raw, merged,
-  published, queued, active sources, category mix) for the trend charts.
+  published, queued, active sources, category mix; since 2026-12-11 also
+  `areas`, `verification`, `multi_source` and `new_events`) for the trend
+  charts. Never trimmed.
 
 The long comment block in `recurrence.py` is the authoritative description of
 the clustering logic — update it with any change.
+
+## Long-term archive (`archive.py`, since 2026-12-11)
+
+`events.json` forgets an event once it leaves the window, and
+`event_history.json` keeps only one date per series per year. `archive/` keeps
+the rest, so the data can be studied later. It only grows (Rule 5), and only a
+full `scrape` writes it (Rule 6).
+
+- **Event ledger**, `archive/events/<YYYY-MM>.jsonl`, filed by start month.
+  - One line per fingerprint, sorted by start, so a day's diff is small.
+  - Each line holds the latest full listing (title, times, place, category,
+    price, link, image, description, verification, tabling flags; `reason`
+    for queued items).
+  - It also records what we saw over time:
+    - `first_seen` and `last_seen`: Central dates. The lead time is
+      `start − first_seen`.
+    - `days_seen`.
+    - `status`: `published` or `queued`, plus `ever_published`.
+    - `source_ids` and `sources`: every source that ever carried the event.
+      Published events name their sources only, so ids come from the
+      registry's names.
+    - `changes`: start, end, venue, category and status edits, the last 20.
+  - A new date or title gives a new fingerprint, so an event that moved
+    leaves its old line behind with `last_seen` before its start. That's how
+    withdrawn or re-dated events show up.
+- **Source run log**, `archive/source_runs/<YYYY>.csv`: `date, source,
+  events, queued, carried, detail`. A same-day re-run replaces that day.
+- **Seeded** on 2026-12-11 from every committed `events.json`,
+  `review_queue.json` and `last_run.json` back to 2026-09-02
+  (`python archive.py --seed-from-git`, one-off; it refuses to run over an
+  existing ledger). Queued counts per source before that date are 0, and an
+  event already listed on 2026-09-02 has no real lead time.
+- **Size:** about 7 MB of JSONL a month (about 1.5 MB gzipped, which is
+  roughly how git stores it).
+- **`python insights.py [section] [--since YYYY-MM-DD]`** reads it. It
+  reports:
+  - `lead`: lead time by category.
+  - `withdrawn`: events that vanished before their date, by source.
+  - `sources`: events per source and how many no other source had.
+  - `areas`: area × month.
+  - `reliability`: per source, the share of fresh non-empty runs, plus every
+    source that has never produced.
 
 ## School calendars (`schools.py`)
 

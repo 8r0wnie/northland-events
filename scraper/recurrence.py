@@ -17,9 +17,10 @@ recurring.html dashboard the same way tabling.html reads events.json — same
   event_history.json     the growing archive (source of truth, never trimmed)
   recurring_events.json  precomputed, UI-ready view (regenerated each run)
 
-A third small file, scrape_stats_history.json, is a capped day-by-day time
-series (published/queued/category counts) for the "how is coverage trending"
-half of the dashboard.
+A third small file, scrape_stats_history.json, is a day-by-day time series
+(published/queued/category/area counts), never trimmed, for the "how is
+coverage trending" half of the dashboard. The full per-event record lives
+in archive/ (archive.py).
 """
 from __future__ import annotations
 
@@ -28,7 +29,7 @@ import re
 from datetime import date, datetime
 from pathlib import Path
 
-STATS_HISTORY_MAX_DAYS = 730  # ~2 years of daily snapshots is plenty for a trend line
+STATS_HISTORY_MAX_DAYS = None  # never trimmed (Rule 5): ~1 KB a day, the long-term trend line
 
 _ORDINAL_ANNUAL = re.compile(r"\b(\d{1,3})(?:st|nd|rd|th)\s+annual\b", re.I)
 _ANNUAL_WORD = re.compile(r"\bannual\b", re.I)
@@ -459,7 +460,7 @@ def add_backfill(history: dict, events: list[dict], origin: str, approx: bool = 
 
 
 def append_stats_snapshot(stats_path: Path, snapshot: dict) -> None:
-    """Append today's run stats to the capped daily time series, replacing
+    """Append today's run stats to the daily time series (never trimmed), replacing
     any existing entry for the same date (so a manual re-run doesn't double
     up)."""
     history = _load_json(stats_path, [])
@@ -467,7 +468,7 @@ def append_stats_snapshot(stats_path: Path, snapshot: dict) -> None:
     history = [row for row in history if row.get("date") != today]
     history.append(snapshot)
     history.sort(key=lambda r: r["date"])
-    if len(history) > STATS_HISTORY_MAX_DAYS:
+    if STATS_HISTORY_MAX_DAYS and len(history) > STATS_HISTORY_MAX_DAYS:
         history = history[-STATS_HISTORY_MAX_DAYS:]
     stats_path.parent.mkdir(parents=True, exist_ok=True)
     stats_path.write_text(json.dumps(history, indent=1), encoding="utf-8")

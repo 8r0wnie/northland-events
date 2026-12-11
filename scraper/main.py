@@ -376,6 +376,14 @@ def cmd_scrape(args) -> None:
         for sid in q["source_ids"]:
             queued_by_source[sid] = queued_by_source.get(sid, 0) + 1
     src_hist = _update_source_history(report, queued_by_source, generated[:10])
+
+    # ── long-term archive: every event and every source run, never trimmed ──
+    import archive
+    from zoneinfo import ZoneInfo
+    run_day = datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+    name_to_id = {s.name: s.id for s in load_sources()}
+    arch = archive.record_events(published, queue, run_day, name_to_id)
+    archive.record_source_runs(report, queued_by_source, run_day)
     promoted = promote_sources(src_hist)
     _write_sources_view(src_hist, queued_by_source)
 
@@ -396,12 +404,22 @@ def cmd_scrape(args) -> None:
     category_counts: dict[str, int] = {}
     for e in published:
         category_counts[e["category"]] = category_counts.get(e["category"], 0) + 1
+    area_counts: dict[str, int] = {}
+    verification_counts: dict[str, int] = {}
+    for e in published:
+        area_counts[e.get("area") or "?"] = area_counts.get(e.get("area") or "?", 0) + 1
+        v = e.get("verification") or "?"
+        verification_counts[v] = verification_counts.get(v, 0) + 1
     recurrence.append_stats_snapshot(STATS_HISTORY_PATH, {
         "date": generated[:10],
         "raw": raw_count, "merged": len(merged),
         "published": len(published), "queued": len(queue),
         "active_sources": len(sources),
         "categories": category_counts,
+        "areas": area_counts,
+        "verification": verification_counts,
+        "multi_source": sum(1 for e in published if e.get("source_count", 1) > 1),
+        "new_events": arch["new"],
     })
 
     print(f"\n{raw_count} raw → {len(merged)} merged → "
@@ -413,6 +431,8 @@ def cmd_scrape(args) -> None:
               f"{stats['learned_category']} re-categorized by {len(learning['rules'])} learned rule(s)")
     if promoted:
         print(f"promoted potential -> source: {', '.join(promoted)}")
+    print(f"archive: {arch['new']} new events, {arch['updated']} seen again, "
+          f"{arch['changed']} field changes")
     print(f"recurrence: {hist_stats['series_total']} series tracked "
           f"(+{hist_stats['new_series']} new, +{hist_stats['new_occurrences']} new occurrences)")
     fetch.shutdown()

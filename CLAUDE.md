@@ -62,8 +62,10 @@ findings go in that entry's `notes:` field, not in docs.
    Social and aggregator sources default to *source*, so a lone
    social/aggregator event is never published unverified. Never change a
    tier in code without the owner.
-5. **Don't destroy accumulated state.** `site/data/event_history.json` is an
-   ever-growing archive (never trim it, never regenerate it from scratch).
+5. **Don't destroy accumulated state.** `site/data/event_history.json`,
+   `archive/` (the event ledger and source run log, `scraper/archive.py`) and
+   `site/data/scrape_stats_history.json` only ever grow (never trim them,
+   never regenerate them from scratch).
    `scraper/output/source_cache.json` and `scraper/output/source_history.json`
    are hand-off state, and `moderation/*.csv` is owner-only (the admin page
    writes it, and CI never does). Change them only through the code paths
@@ -154,7 +156,8 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py && python tests/test_search_terms.py   # regression tests (also run in CI)
+python insights.py [lead|withdrawn|sources|areas|reliability]   # what the archive/ ledger shows
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py && python tests/test_search_terms.py && python tests/test_archive.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -175,7 +178,8 @@ infers categories (`models.py`), collapses one source's repeated listings
 (daily copies of one run, several showtimes a day → one entry with `times`;
 `collapse.py`), groups duplicates and applies trust rules
 (`verify.py`), tags tabling candidates (`tabling.py`), files events into the
-year-over-year archive (`recurrence.py`), and writes `site/data/*.json`.
+year-over-year archive (`recurrence.py`) and the full event ledger
+(`archive.py`, `archive/`), and writes `site/data/*.json`.
 GitHub Actions runs this daily at 03:20 America/Chicago, started by the
 Worker's Cron Trigger (GitHub's own schedule is only a guarded backup,
 `docs/DEPLOY.md` §2), plus `workflow_dispatch`, which the admin page's
@@ -365,6 +369,16 @@ The exception is a few `midnight` events that really start at 12 AM.
   (`dailyglobe`). About 100 events in the window.
 - Explore Minnesota answers one search call per page load. The adapter makes
   exactly one call per run. Don't loop it.
+- **Long-term archive (2026-12-11):** `archive/` keeps every event ever
+  published or queued, with its full record, first/last-seen dates, every
+  source and its changes, plus every source's result on every run. It was
+  seeded from git history back to 2026-09-02. Read it with `insights.py`. It
+  grows about 7 MB a month uncompressed; check the repo size once a year
+  (`git count-objects -vH`; GitHub's soft limit is 1 GB). `insights.py
+  reliability` listed 41 sources with no event in any run on 2026-12-11.
+  Most are summer fairs and sites read only by `posts`; `explore-minnesota`
+  (relay) is the one to look at. See `docs/ARCHITECTURE.md`, "Long-term
+  archive".
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one
   `ev/<xx>.json` shard per opened event, and the Worker reads one shard per
   report (`scraper/views.py`). `events.json` is still the full record and the

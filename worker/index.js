@@ -37,7 +37,7 @@
 //   POST /api/category-rules {items:[{key, decision: off|""}]} -> switch a learned rule off/on
 //   GET  /api/tabling-feedback           -> PBS North team ratings of tabling picks
 //        {configured, open:[...], read:[...]} (KV inbox, same REPORTS namespace)
-//   POST /api/tabling-feedback/read {ids:[...]} -> mark read (kept 365 days)
+//   POST /api/tabling-feedback/read {ids:[...]} -> mark read (kept for good: tabling training data)
 //   GET  /api/submissions                -> "Don't see your event?" submissions
 //        {configured, open:[...], done:[...]} (KV, same REPORTS namespace)
 //   POST /api/submissions/resolve {items:[{id, decision: added|declined}]}
@@ -97,7 +97,6 @@ const TABLING_REASONS = new Set(["right-audience", "mission", "has-tables", "tab
                                  "no-tables", "wrong-audience", "too-small", "too-far", "cost",
                                  "rank-too-high", "other"]);
 const TABLING_PER_HOUR = 40;         // per visitor: a team member may rate a whole page
-const TABLING_READ_TTL = 365 * 86400;
 const SUBMITS_PER_HOUR = 5;          // per visitor
 const SUBMIT_DONE_TTL = 365 * 86400;
 const SUBMIT_ROLES = new Set(["organizer", "attending", "other"]);
@@ -714,7 +713,8 @@ async function resolveReports(env, payload) {
 // The team rates tabling picks on tabling.html. Nothing is committed to the
 // repo (names and notes stay private, like report notes); the owner reads it
 // on /admin and uses it to retune scraper/tabling.py. tfb:open:<id> until
-// marked read, then tfb:read:<id> for a year.
+// marked read, then tfb:read:<id>, kept for good (no expiry): the team's
+// ratings are what the tabling ranking will be tuned against.
 async function tablingFeedback(request, env, url) {
   if (!env.REPORTS) return json({ error: "Feedback isn't switched on yet. Please try again soon." }, 503);
   const p = await body(request);
@@ -777,7 +777,7 @@ async function readTablingFeedback(env, payload) {
   for (const id of ids) {
     const rec = await env.REPORTS.get(`tfb:open:${id}`, "json");
     if (!rec) continue;   // already read
-    await env.REPORTS.put(`tfb:read:${id}`, JSON.stringify({ ...rec, read_at: now }), { expirationTtl: TABLING_READ_TTL });
+    await env.REPORTS.put(`tfb:read:${id}`, JSON.stringify({ ...rec, read_at: now }));
     await env.REPORTS.delete(`tfb:open:${id}`);
     count++;
   }
