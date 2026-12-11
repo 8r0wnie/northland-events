@@ -49,6 +49,10 @@ from .bound import BoundAdapter
 from .watersmeet import WatersmeetAdapter
 from .presto import PrestoAdapter
 from .lsc import LscAdapter
+from .grove import GroveAdapter
+from .socast import SocastAdapter
+from .duluthreader import DuluthReaderAdapter
+from .geodir import GeoDirAdapter
 
 GENERIC: list[Adapter] = [
     TribeEventsAdapter(),      # one API call, unambiguous when present
@@ -108,6 +112,10 @@ BY_PLATFORM: dict[str, Adapter] = {
     "watersmeet": WatersmeetAdapter(),
     "presto": PrestoAdapter(),
     "lsc": LscAdapter(),
+    "grove": GroveAdapter(),
+    "socast": SocastAdapter(),
+    "duluthreader": DuluthReaderAdapter(),
+    "geodir": GeoDirAdapter(),
 }
 
 __all__ = ["Adapter", "AdapterResult", "GENERIC", "BY_PLATFORM"]

@@ -29,6 +29,35 @@ class Adapter(Protocol):
         ...
 
 
+_STATE_NAMES = {"minnesota": "MN", "wisconsin": "WI", "michigan": "MI"}
+
+
+def state_code(value: str) -> str:
+    """'Minnesota' / 'MN' / 'mn' -> 'MN'; '' for anything else."""
+    v = (value or "").strip()
+    return _STATE_NAMES.get(v.lower(), v.upper() if len(v) == 2 else "")
+
+
+def in_dma(city: str = "", state: str = "", zip_code: str = "") -> bool:
+    """Is a venue inside the Duluth DMA? For regional media calendars that
+    also list Twin Cities shows or Northwoods events outside our area.
+    True when there's nothing to judge by: the source itself is local.
+    Minnesota: a DMA town, or a 556-558 ZIP. Wisconsin/Michigan: one of the
+    DMA towns in evvnt's list, or a 548 (NW Wisconsin) ZIP."""
+    from adapters.exploremn import DMA_TOWNS        # lazy: both import this module
+    from adapters.evvnt import _TOWN_STATE
+    city = (city or "").strip().lower()
+    st = state_code(state) if state else ""
+    z = (zip_code or "").strip()[:3]
+    if st and st not in ("MN", "WI", "MI"):
+        return False
+    if not city and not z:
+        return True
+    if city in DMA_TOWNS or city in _TOWN_STATE:
+        return True
+    return z in ("556", "557", "558", "548")
+
+
 def tag_from_source(events: Iterable[Event], source: Source) -> list[Event]:
     """Fill in provenance/geo fields the site itself didn't give us."""
     out = []

@@ -130,6 +130,10 @@ findings go in that entry's `notes:` field, not in docs.
     AKA, et al, Estate of, State of <state>) or a named court proceeding, so
     games ("Esko vs Proctor") stay.
 
+15. **No 12-step meetings, owner decision 2026-12-11.** Al-Anon, Alateen, AA,
+    NA and other "... Anonymous" or 12-step meetings never publish, from any
+    source. `main.NOT_PUBLIC` drops them by title.
+
 ## Working on the scraper
 
 ```bash
@@ -146,7 +150,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -190,7 +194,8 @@ Generic chain, in order (first with events wins): `tribe`, `weblink`,
 Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
-`squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `posts`. Adapters that drive a headless browser, and
+`squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `grove`,
+`socast`, `duluthreader`, `geodir`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -327,6 +332,15 @@ The exception is a few `midnight` events that really start at 12 AM.
 
   About 400 events. The tier is derived (trusted), as for venues. Table in
   `docs/SOURCES.md` ("Colleges").
+- **Nonprofits and local media (2026-12-11):** 45 nonprofits checked, 14
+  active, filed as `category: venue` (owner: no nonprofit category; dated
+  events only, no volunteer listings). Local media added: The North 103.3
+  and KAXE (`grove`), Midwest radio (`socast`, one source for all
+  stations), Duluth Reader (`duluthreader`), Hometown Focus (`geodir`),
+  WVCB, WTIP and the Ironwood Daily Globe. Details and the left-out list:
+  `docs/SOURCES.md`. `adapters.base.in_dma` drops out-of-area venues for
+  regional media. WTIP and the Daily Globe list Al-Anon/AA meetings, and
+  Rule 15 drops them.
 - Explore Minnesota answers one search call per page load. The adapter makes
   exactly one call per run. Don't loop it.
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one

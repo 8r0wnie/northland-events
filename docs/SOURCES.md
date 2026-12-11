@@ -74,6 +74,71 @@ What usually works, in order of preference:
 
 ## Cross-cutting findings
 
+**Nonprofits (2026-12-11).** The owner wants regional nonprofits' dated
+events: drives, fundraisers, days of service, community meals. Open-ended
+volunteer listings are out of scope. They're filed as `category: venue` ("Venue /
+organization"); there is no nonprofit category (owner). 45 organizations
+across the DMA were checked. Most nonprofit sites have no machine-readable
+calendar.
+- **Active (14):**
+  - Duluth Folk School, Grand Marais Art Colony and KOOTASCA (`tribe`).
+  - Duluth Children's Museum, Superior Hiking Trail and Duluth-Superior
+    Pride (`jsonld`; Pride needs a browser render).
+  - YWCA Duluth and Cook County Historical Society (`squarespace`).
+  - WTIP's community calendar (`ics`, aggregator).
+  - CHUM, Damiano Center, Safe Haven, Second Harvest and Northwoods Humane
+    (`posts`: text-read events go to review).
+- **`no-calendar` (19):** Head of the Lakes and Gogebic Range United Ways
+  (Head of the Lakes uses Eventbrite and GalaBid pages), United Way of 1000
+  Lakes, both community foundations, the community action agencies, the
+  Salvation Army, Habitat, AICHO, Arc Northland, Animal Allies, the
+  International Wolf Center and others. Each one's `notes` say why.
+- **Other statuses:**
+  - Mesabi Family YMCA is `closed`, and its old domain serves spam.
+  - The Lake Superior YMCA (Duluth + Superior merged) has class schedules
+    only (`no-calendar`; the Superior entry is a `duplicate`).
+  - Harbor House is `broken` (SSL).
+- **`todo` (9):** COGGS, Hartley Nature Center, Ely Folk School (NeonCRM
+  portal), and six organizations whose guessed domains don't resolve (United
+  Way of NE MN, Life House, Boys & Girls Clubs, Douglas County and Chequamegon
+  humane societies, Itasca YMCA).
+
+Several were renamed or moved: Duluth Superior Area Community Foundation is
+now Boreal Waters (borealwaters.org), Second Harvest Northern Lakes is now
+secondharvestnorthland.org, and NWCSA is northwest-csa.org (`nwcsa.org` is a
+Connecticut gun club). Many nonprofits' events also reach us through Visit
+Duluth, Perfect Duluth Day, the Duluth Reader and WTIP.
+
+**Local media (2026-12-11).** Radio groups and local papers were surveyed for
+calendars (owner: "if they have calendars, I want that data"). All are
+`category: news`, tier derived (*trusted*, like KAXE and Perfect Duluth Day).
+
+| outlet | source | how | events |
+|---|---|---|---|
+| The North 103.3 (WDSE) | `the-north-1033` | `grove`: community calendar, ~15 pages + detail pages | ~120 |
+| KAXE | `kaxe-community-calendar` | `grove`, same platform | ~3 |
+| Midwest Communications (KQ95, My 95.7, KDAL, Kat Country, Duke Country, 98X, WEVE, WTBX) | `midwest-radio` | `socast`: one JSON call per station, one source for all | ~5 |
+| Duluth Reader | `duluth-reader` | `duluthreader`: 5 list pages at Crawl-delay 10 | ~220 |
+| WVCB 97.7 (Ashland community radio) | `wvcb-ashland` | `tribe` | ~27 |
+| Hometown Focus (Iron Range weekly) | `hometown-focus` | `geodir`: one REST call | ~56 |
+| Ironwood Daily Globe | `ironwood-daily-globe` | `posts` on the weekly Community Calendar story | ~3 |
+| WTIP (Cook County community radio) | `wtip-calendar` | `ics`: Events Manager `/events.ics` | ~50 |
+
+Checked and left out:
+- **Townsquare Duluth** (B105, Kool 101.7, Mix 108): no calendars. `posts` on
+  the B105 feed found 1 event in 35 mostly national stories.
+- **Northland News Radio's feed** is wire copy.
+- **R&J Broadcasting**'s news feed gave 0 events (`no-calendar`).
+- **Cook County News-Herald** is `blocked`: its robots.txt disallows
+  everything but the homepage.
+- **WXPR** (Rhinelander) mostly covers areas outside the DMA.
+- **KUMD** and **WELY** didn't answer.
+
+The **Daily Globe**'s Community Calendar story is a regular day-by-day list
+(about 15–20 items a day), and a dedicated parser could read all of it. Much
+of it is recurring support-group and lodge meetings, though, so it waits on
+an owner decision.
+
 **Colleges (2026-12-08).** Every college and university in the DMA was
 surveyed. All are `category: college` (`colleges.py`; `docs/ARCHITECTURE.md`,
 "College calendars"). Rule 1 applies as usual: the Rule 13 school exception

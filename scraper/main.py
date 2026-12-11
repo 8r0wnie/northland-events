@@ -105,7 +105,12 @@ NOT_PUBLIC = re.compile(
     r"^\W*(?:[\w&.'-]+\s+){0,4}closed\W*$|\bclosed for\b|\b(?:office|library|offices) (?:is |are )?closed\b"
     r"|\bstaff (?:only|training|meeting|in-?service)\b|\bfor (?:library |city )?staff\b"
     r"|\bno school\b|\bholiday\s*-\s*closed\b"
-    r"|\bdo not use\b|\binternal (?:use )?only\b", re.I)    # evvnt placeholders (mesabi-tribune-events)
+    r"|\bdo not use\b|\binternal (?:use )?only\b"    # evvnt placeholders (mesabi-tribune-events)
+    # 12-step meetings (owner decision 2026-12-11): WTIP and the Daily Globe
+    # list them, and they aren't community events
+    r"|\bal-?anon\b|\bala-?teen\b|\bnar-?anon\b|\b12[- ]step\b|\btwelve[- ]step\b"
+    r"|\b(?:alcoholics|narcotics|overeaters|gamblers|cocaine|debtors|sex(?:ual)? addicts|emotions)\s+anonymous\b"
+    r"|\b(?:AA|NA)\s+(?:meetings?|groups?)\b", re.I)
 
 FREQUENT_MIN_COUNT = 20    # same title this often in the window ≈ weekly or more
 FREQUENT_SERIES_DAYS = 60   # ...then show only its next 60 days (rolling)

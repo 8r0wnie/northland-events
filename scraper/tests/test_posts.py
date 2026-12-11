@@ -127,7 +127,12 @@ def test_not_public_filter():
     for t in ("NWLS Closed", "Horizon Circulation Training for Library Staff",
               "Library closed for Thanksgiving", "Staff Meeting"):
         assert main.NOT_PUBLIC.search(t), t
-    for t in ("Closed Captioned Movie Night", "Fall Open House", "Garage Sale"):
+    for t in ("Grand Marais Al-Anon Meetings", "Cook County West End Alanon",
+              "Alcoholics Anonymous", "AA Meeting", "Narcotics Anonymous - Ironwood",
+              "12-Step Recovery Group"):
+        assert main.NOT_PUBLIC.search(t), t
+    for t in ("Closed Captioned Movie Night", "Fall Open House", "Garage Sale",
+              "AAU Basketball Tournament", "Anonymous 4 in concert"):
         assert not main.NOT_PUBLIC.search(t), t
 
 

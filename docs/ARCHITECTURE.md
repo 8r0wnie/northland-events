@@ -14,7 +14,7 @@ sources/sources.yaml (status: active)
        ├─ category: college → colleges.filter_college (deadlines, recruiting, staff business, elsewhere out)
        ├─ models.is_court_case → court cases dropped, every source (Rule 14)
        ├─ trim_frequent: a title listed 20+ times → next 60 days only
-       ├─ NOT_PUBLIC: drop closures, staff-only entries ("NWLS Closed") and placeholders ("DO NOT USE (internal only)")
+       ├─ NOT_PUBLIC: drop closures, staff-only entries ("NWLS Closed") and placeholders ("DO NOT USE (internal only)"), and 12-step meetings (Al-Anon, AA, NA; owner 2026-12-11)
        ├─ non-empty → store in source_cache.json
        └─ empty     → reuse cached events if ≤ 6 days old     CACHE_MAX_AGE_DAYS
                       (≤ 10 days for `refresh: local`)        LOCAL_CACHE_MAX_AGE_DAYS

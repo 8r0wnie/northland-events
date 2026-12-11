@@ -259,6 +259,68 @@ student deadlines, transfer-centre visits and staff training. Each event also
 has an `.ics` at `/custom-scripts/calendar/data/lsc_calendar_import_<id>.ics`,
 but there is no combined feed. One fetch per run.
 
+### `grove` — public-radio community calendars (NPR's Grove/Brightspot)
+Added 2026-12-11. The North 103.3 (WDSE) and KAXE run Grove sites. Their
+`/community-calendar` is server-rendered HTML, 10 items a page, `?p=N`, with
+a "1 of 15" page count. There's no feed, JSON-LD or RSS (WXPR's
+`community-calendar.rss` is a 404 on these two). Each item is one occurrence:
+- `.PromoEvent-date-date`: "Dec 10", no year. It's this year unless that's
+  more than 60 days past.
+- `.PromoEvent-time`: "05:00 PM - 08:00 PM, every day through Dec 27, 2026."
+  A weekly schedule is `<br>`-separated "Thursday: 10:00 AM - 04:00 PM"
+  lines, and the listed weekday's line is used.
+- A date written out with its year ("... on Sat, 12 Feb 2022") wins. KAXE
+  still lists a 2022 trip. A listing dated after its own "through <date>"
+  is stale and skipped.
+
+The list has no city, so each distinct event page is read once (up to 80) for
+`VenueInformation` street, city, state and ZIP, plus the full description.
+Venues outside the DMA are dropped (`base.in_dma`). A daily run lists once
+per day, and `collapse.py` merges the copies. The North runs about 15 pages
+plus 30 detail pages. Tests: `tests/test_media.py`.
+
+### `socast` — Midwest Communications radio stations (SoCast sites)
+Added 2026-12-11. Each station's `/events/` page draws a SoCast
+`EventCalendar` widget that loads
+`/ajax/eventCalendar?id=all&range=current&offset=0&limit=100&timezone=America/Chicago&accountID=<n>`.
+The account id is the second argument of `new EventCalendar(...)` in the
+page. The JSON gives `start_time`/`end_time` as epochs (`from_epoch`) and a
+Google-Places venue string ("DECC, Harbor Drive, Duluth, MN, USA").
+
+The stations of a market share most entries, so they're **one source**,
+`events_url: socast:<host>=<account>,...`, deduplicated by event id.
+Separate sources would count one listing as independent corroboration.
+Most entries are promoted concerts, many in the Twin Cities. Venues outside
+the DMA are dropped, and an empty venue is kept. One call per station.
+Tests: `tests/test_media.py`.
+
+### `duluthreader` — Duluth Reader events calendar (one site)
+Added 2026-12-11. `duluthreader.com/events` lists every upcoming event in
+date order, about 60 a page, `?p=N`. About 5 pages reach four months out.
+Each `article.result.event` has:
+- `p.date`: `<b>Fri. Dec. 11</b> <i>11am-4pm</i>`, no year. The listed day
+  is used, not the URL's date (that's the first day of a run).
+- `p.location_text`: "Edna G 2 Waterfront Dr., Two Harbors". The city
+  follows the last comma, and the street starts at the first number.
+- `p.cost`, plus `p.category`, which maps to our categories.
+
+Times look like "7pm", "5-8pm", "noon-7pm" or "10-11:30am". The start
+borrows the end's am/pm, or the other one when it would fall after the end.
+robots.txt asks for `Crawl-delay: 10`, so detail pages aren't read (no
+descriptions). Tests: `tests/test_media.py`.
+
+### `geodir` — GeoDirectory events (WordPress) via REST
+Added 2026-12-11 for Hometown Focus (Iron Range weekly). One call:
+`<site>/wp-json/geodir/v2/events?per_page=100&orderby=event_dates_asc`
+(headers `X-WP-Total`/`X-WP-TotalPages`). `orderby` must be one of
+`event_dates_asc`, `post_title_asc`, `post_date_desc` or `distance`, and
+anything else is a 400. Each recurring date is its own item. `title.raw`
+has no date suffix (`rendered` adds " - December 11, 2026"). The
+`start_datetime`/`end_datetime` raw values are local wall time without an
+offset, and the address comes as `street`, `city`, `region` and `zip`. The
+site answers fast repeat requests with HTTP 429, so keep it to one call. The
+theme's `logo-background` placeholder image is skipped. Tests: `tests/test_media.py`.
+
 ### `ovationtix` — OvationTix / AudienceView · browser
 Captures per-production `api.ovationtix.com/public/events/client(<id>)/production(<pid>)`
 JSON from the venue page (bare requests are rejected). norshor-playhouse uses
