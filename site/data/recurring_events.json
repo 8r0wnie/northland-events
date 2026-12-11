@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T10:19:50",
+  "generated": "2026-12-11T10:19:34",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2520,6 +2520,30 @@
       "owner_decision": ""
     },
     {
+      "key": "wolf moon snowshoe hike|chisholm",
+      "title": "Wolf Moon Snowshoe Hike",
+      "venue": "Minnesota Discovery Center",
+      "city": "Chisholm",
+      "area": "Chisholm",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-01-21",
+      "last_url": "https://www.mndiscoverycenter.org/event/wolf-moon-snowshoe-hike-2/",
+      "predicted_next": "2028-01-27",
+      "predicted_rule": "last Thursday of January",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "double points for loyalty members|two harbors",
       "title": "Double-Points for Loyalty Members",
       "venue": "Castle Danger Brewery",
@@ -2539,6 +2563,30 @@
       "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-03/",
       "predicted_next": "2028-02-02",
       "predicted_rule": "1st Wednesday of February",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "snow moon snowshoe hike|chisholm",
+      "title": "Snow Moon Snowshoe Hike",
+      "venue": "Minnesota Discovery Center",
+      "city": "Chisholm",
+      "area": "Chisholm",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-02-18",
+      "last_url": "https://www.mndiscoverycenter.org/event/snow-moon-snowshoe-hike-2/",
+      "predicted_next": "2028-02-24",
+      "predicted_rule": "last Thursday of February",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -7367,6 +7415,30 @@
       ],
       "last_date": "2026-12-19",
       "last_url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=9901",
+      "predicted_next": "2027-12-18",
+      "predicted_rule": "3rd Saturday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "zaverl s bar christmas party|ely",
+      "title": "Zaverl\u2019s Bar annual Christmas party",
+      "venue": "509 E Sheridan St, Ely, MN",
+      "city": "Ely",
+      "area": "Ely",
+      "category": "holiday",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-19",
+      "last_url": "https://allevents.in/ely/zaverls-bar-annual-christmas-party/200031262730655",
       "predicted_next": "2027-12-18",
       "predicted_rule": "3rd Saturday of December",
       "evidence": [

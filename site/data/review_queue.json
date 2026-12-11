@@ -1,38 +1,9 @@
 {
-  "generated": "2026-12-10T10:19:49Z",
-  "count": 5,
+  "generated": "2026-12-11T10:19:33Z",
+  "count": 10,
   "events": [
     {
-      "key": "f44afb9c3da4fcc0",
-      "reason": "read from page text",
-      "source_ids": [
-        "wdio-community-events"
-      ],
-      "sources": [
-        {
-          "name": "WDIO Northland Community Events",
-          "url": "https://www.wdio.com/community-events/"
-        }
-      ],
-      "title": "Zoo Trivia Night",
-      "start": "2026-12-09T17:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Lake Superior Zoo",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Zoo Trivia Night returns at the Lake Superior Zoo, happens the second Wednesday of every month at the Porcupine Pub at the Lake Superior Zoo. Each night features a mix of animal-inspired questions alongside general trivia pulled from headlines, pop culture, sports, history and more. The Porcupine Pub opens at 5:00 p.m. with team registration at 5:50. Trivia starts at 6:00 p.m. Teams of up to 6 people. Fuel your trivia prowess with local favorites from Bent Paddle, Earth Rider, Wild State Cider, and more.",
-      "image": "",
-      "source": {
-        "name": "WDIO Northland Community Events",
-        "url": "https://www.wdio.com/community-events/"
-      }
-    },
-    {
-      "key": "3bdc1fa0ffad68c0",
+      "key": "483f3df9d94ae6ed",
       "reason": "read from page text",
       "source_ids": [
         "ironwood-chamber"
@@ -43,8 +14,8 @@
           "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "Team Trivia",
-      "start": "2026-12-09T18:30:00",
+      "title": "Gingerbread House Building Event",
+      "start": "2026-12-12T10:00:00",
       "end": null,
       "all_day": false,
       "times": [],
@@ -53,7 +24,7 @@
       "area": "Ironwood",
       "category": "community",
       "price": "",
-      "description": "December 9 @ 6:30 pm",
+      "description": "December 12 @ 10:00 am",
       "image": "",
       "source": {
         "name": "Ironwood Area Chamber",
@@ -61,36 +32,7 @@
       }
     },
     {
-      "key": "681ed3811a8d77fd",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/09/duluth-superior-harbormasters-host-first-christmas-concert/"
-        }
-      ],
-      "title": "Duluth-Superior Harbormasters to host first Christmas concert",
-      "start": "2026-12-13T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "Kenwood Lutheran Church",
-      "city": "Superior",
-      "area": "Superior",
-      "category": "music",
-      "price": "",
-      "description": "The sounds of Christmas will fill a Duluth church this weekend as the Duluth-Superior Harbormasters prepare for a milestone performance: their first Christmas concert. The barbershop harmony group will host the concert at 2 p.m. Sunday, Dec. 13, at Kenwood Lutheran Church.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/09/duluth-superior-harbormasters-host-first-christmas-concert/"
-      }
-    },
-    {
-      "key": "9602e49a9adc7d0a",
+      "key": "5caeeb02e1ff84f6",
       "reason": "single source, not yet corroborated",
       "source_ids": [
         "mesabi-tribune-events"
@@ -98,28 +40,231 @@
       "sources": [
         {
           "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
+          "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3961293-tcs-presents-mantress-gnarwals-stoney-point-red-shroom"
         }
       ],
-      "title": "World Championship: USA vs. Sweden",
-      "start": "2027-04-24T19:00:00",
-      "end": "2027-04-24T23:00:00",
+      "title": "TCS Presents: Mantress, Gnarwals, Stoney Point, & Red Shroom",
+      "start": "2026-12-18T19:30:00",
+      "end": "2026-12-18T23:59:00",
       "all_day": false,
       "times": [],
-      "venue": "AMSOIL Arena",
+      "venue": "The Caddy Shack Indoor Golf & Pub",
       "city": "Duluth",
       "area": "Iron Range",
       "category": "sports-rec",
       "price": "",
-      "description": "Ticketing Info: If you are interested in Game Package deals, All Games are General Admission - see map for details on seating. Wednesday, April 21st 2027 - Sweden vs. Latvia 11:00am Belarus vs. Czechia 3:00pm USA vs. Norway 7:00pm Thursday, April 22nd 2027 - Finland vs. Belarus 11:00pm Denmark vs. Norway 3:00pm Canada vs. Slovakia 7:00pm Friday, April 23rd 2027 - Czechia vs. Finland 11:00am Sweden vs. Denmark 3:00pm Latvia vs. USA 7:00pm Saturday, April 24th 2027 - Slovakia vs. Czechia 11:00am Canada vs. Belarus 3:00pm USA vs. Sweden @ 7:00pm Sunday, April 25th 2027 - Norway vs.",
+      "description": "Friday December 18th, Mantress and friends are bringing TCS some rock-n-roll + an ugly sweater contest! Get in the Christmas spirit with rock brought to you by Mantress, Gnarwals, Stoney Point, & Red Shroom\u2026",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
+        "url": "https://www.mesabitribune.com/local-events/?_evDiscoveryPath=/event/3961293-tcs-presents-mantress-gnarwals-stoney-point-red-shroom"
       }
     },
     {
-      "key": "2179b617610fd306",
+      "key": "6e2da3bfc8caeba3",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        }
+      ],
+      "title": "Even January 3",
+      "start": "2026-12-27T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "community",
+      "price": "",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "7063ba66dd671524",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        }
+      ],
+      "title": "Odd January 10",
+      "start": "2027-01-03T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "community",
+      "price": "",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "44d3b889419af697",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        }
+      ],
+      "title": "Even January 17",
+      "start": "2027-01-10T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "community",
+      "price": "",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "f11dcb7603a0ad67",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        }
+      ],
+      "title": "Odd January 24",
+      "start": "2027-01-17T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "community",
+      "price": "",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "5f9d9dc05b5d1610",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        }
+      ],
+      "title": "Even January 31",
+      "start": "2027-01-24T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "community",
+      "price": "",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "34be8525e7e68319",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        }
+      ],
+      "title": "CALENDAR PARKING REGULATIONS",
+      "start": "2027-01-31T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "community",
+      "price": "",
+      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31\u2026",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "2619736ef1be71e7",
+      "reason": "read from page text",
+      "source_ids": [
+        "hoyt-lakes-mn"
+      ],
+      "sources": [
+        {
+          "name": "City of Hoyt Lakes",
+          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+        }
+      ],
+      "title": "Calendar Parking for December & January:",
+      "start": "2027-01-31T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Hoyt Lakes",
+      "area": "Hoyt Lakes",
+      "category": "community",
+      "price": "",
+      "description": "January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31 - Odd",
+      "image": "",
+      "source": {
+        "name": "City of Hoyt Lakes",
+        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
+      }
+    },
+    {
+      "key": "5018ab819726bcdf",
       "reason": "single source, not yet corroborated",
       "source_ids": [
         "mesabi-tribune-events"
@@ -130,13 +275,13 @@
           "url": "https://www.mesabitribune.com/local-events"
         }
       ],
-      "title": "Ted Hajnasiewicz \"Musician\": The Treasures at North Shore Winery",
-      "start": "2027-06-27T15:30:00",
-      "end": "2027-06-27T19:30:00",
+      "title": "Ted Hajnasiewicz \"Musician\": The Treasures at BlueFin",
+      "start": "2027-06-28T20:00:00",
+      "end": "2027-06-29T00:00:00",
       "all_day": false,
       "times": [],
-      "venue": "North Shore Winery",
-      "city": "Lutsen",
+      "venue": "Bluefin Grille",
+      "city": "Tofte",
       "area": "Iron Range",
       "category": "music",
       "price": "",
