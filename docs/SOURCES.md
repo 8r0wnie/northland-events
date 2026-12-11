@@ -121,7 +121,7 @@ calendars (owner: "if they have calendars, I want that data"). All are
 | Duluth Reader | `duluth-reader` | `duluthreader`: 5 list pages at Crawl-delay 10 | ~220 |
 | WVCB 97.7 (Ashland community radio) | `wvcb-ashland` | `tribe` | ~27 |
 | Hometown Focus (Iron Range weekly) | `hometown-focus` | `geodir`: one REST call | ~56 |
-| Ironwood Daily Globe | `ironwood-daily-globe` | `posts` on the weekly Community Calendar story | ~3 |
+| Ironwood Daily Globe | `ironwood-daily-globe` | `dailyglobe`: the weekly Community Calendar story | ~70 |
 | WTIP (Cook County community radio) | `wtip-calendar` | `ics`: Events Manager `/events.ics` | ~50 |
 
 Checked and left out:
@@ -135,9 +135,10 @@ Checked and left out:
 - **KUMD** and **WELY** didn't answer.
 
 The **Daily Globe**'s Community Calendar story is a regular day-by-day list
-(about 15–20 items a day), and a dedicated parser could read all of it. Much
-of it is recurring support-group and lodge meetings, though, so it waits on
-an owner decision.
+(about 15–20 items a day), read by `dailyglobe` since 2026-12-11, once the
+owner ruled that 12-step meetings never publish (Rule 15). Food pantry
+hours, lodge and VFW meetings and other support groups (SMART Recovery,
+DOVE) still come through.
 
 **Colleges (2026-12-08).** Every college and university in the DMA was
 surveyed. All are `category: college` (`colleges.py`; `docs/ARCHITECTURE.md`,

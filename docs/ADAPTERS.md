@@ -321,6 +321,30 @@ offset, and the address comes as `street`, `city`, `region` and `zip`. The
 site answers fast repeat requests with HTTP 429, so keep it to one call. The
 theme's `logo-background` placeholder image is skipped. Tests: `tests/test_media.py`.
 
+### `dailyglobe` — Ironwood Daily Globe weekly Community Calendar story
+Added 2026-12-11. The Globe has no calendar, only a "Community Calendar" story
+each Thursday, linked from `/section/calendar` as
+`/story/YYYY/MM/DD/calendar/community-calendar/NNNNN.html`. The adapter reads
+the newest 2 stories (Crawl-delay 10, so 3 requests). The body is
+`div.c-box`, one `<P>` per item: `<strong>Title,</strong> time, place.
+details`. A paragraph that is only bold text is a heading:
+- a day, "Thursday, Dec. 17", with no year (the story's year, or the next
+  one when the date falls 60+ days before the story);
+- "Daily": items that run "until <date>", read as one all-day span from the
+  story date;
+- "Government": meetings, category `community`.
+
+The time is the first one with a.m./p.m. or noon, because a phone number can
+come first. The site writes "a.m ." and "a.m ;", and these are normalised
+first. The place is the text after the time up to the sentence end
+(abbreviations like "St." and "E." don't end it) and the first ";". When the
+place comes before the time ("Pioneer Park Apartments, Ironwood, 9 to 9:30
+a.m.; ...") the text before the time is used. Towns are Gogebic County MI
+and Iron County WI plus evvnt's DMA list. Ontonagon County and Vilas County
+towns are dropped. EST/EDT times (Ontonagon is on Eastern time) move back an
+hour. 12-step meetings are dropped by `main.NOT_PUBLIC` (Rule 15). Tests:
+`tests/test_media.py`.
+
 ### `ovationtix` — OvationTix / AudienceView · browser
 Captures per-production `api.ovationtix.com/public/events/client(<id>)/production(<pid>)`
 JSON from the venue page (bare requests are rejected). norshor-playhouse uses

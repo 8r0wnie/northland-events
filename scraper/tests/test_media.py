@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from adapters import grove, socast, duluthreader, geodir  # noqa: E402
+from adapters import grove, socast, duluthreader, geodir, dailyglobe  # noqa: E402
 from adapters.base import in_dma  # noqa: E402
 
 TODAY = date(2026, 12, 11)
@@ -173,6 +173,64 @@ def test_in_dma():
     assert not in_dma("Minneapolis", "MN", "55403")
     assert not in_dma("Isla Mujeres", "Quintana Roo")
     assert not in_dma("Bemidji", "MN")
+
+GLOBE = """<div class="c-box"><P><strong>Daily </strong></P>
+<P><strong>Wakefield&#8217;s Winter Wonderlights,</strong> 5 to 9 p.m. daily until Dec. 31, free drive-through lights at Sunday Lake Campground.</P>
+<P><strong>Thursday, Dec. 10</strong></P>
+<P><strong>Bessemer St. Vincent de Paul, financial assistance,</strong> 9 to 10 a.m .; food pantry, 10 a.m. to noon. 906-663-4436.</P>
+<P><strong>Alcoholics Anonymous,</strong> noon, Salem Lutheran Church, <a href='x'>Ironwood</a>. Area74.org.</P>
+<P><strong>Harbortown AA,</strong> 7:30 p.m. EST, Ontonagon United Methodist Church basement, Ontonagon.</P>
+<P><strong>Mercer Food Pantry,</strong> noon to 1 p.m., Railroad Street, Mercer, Wis. Emergencies call 715-000-0000.</P>
+<P><strong>Friday, Dec. 11</strong></P>
+<P><strong>Red Light Rally Parade</strong>, 6 p.m., Downtown <a href='x'>Hurley</a>. Theme: Nightmare Before Christmas.</P>
+<P><strong>Community food commodity distribution,</strong> Pioneer Park Apartments, Ironwood, 9 to 9:30 a.m .; Our Lady of Peace, Ironwood, 10 to 10:30 a.m.</P>
+<P><strong>Food commodity distribution,</strong> Bergland Lake Gogebic Senior Center from 9:25 to 9:40 a.m. EST.</P>
+<P><strong>Government</strong></P>
+<P><strong>Wakefield City Council</strong>, 5:30 p.m., City Hall.</P>
+<P><strong>Friday, Jan. 1</strong></P>
+<P><strong>New Year Polar Plunge,</strong> 1 p.m., Sunday Lake, Wakefield.</P>
+</div>"""
+
+
+def test_globe_story():
+    import main
+    ev = dailyglobe.parse_story(GLOBE, date(2026, 12, 10), "https://x/story")
+    by = {e.title: e for e in ev}
+    w = by["Wakefield\u2019s Winter Wonderlights"]
+    assert w.start == datetime(2026, 12, 10) and w.end == datetime(2026, 12, 31) and w.all_day
+    b = by["Bessemer St. Vincent de Paul, financial assistance"]   # "a.m ." and a phone number
+    assert b.start == datetime(2026, 12, 10, 9) and b.end == datetime(2026, 12, 10, 10)
+    assert b.city == "Bessemer" and b.state == "MI"
+    assert main.NOT_PUBLIC.search("Alcoholics Anonymous")             # Rule 15 drops it in main
+    assert "Harbortown AA" not in by                                   # Ontonagon: outside the DMA
+    m = by["Mercer Food Pantry"]
+    assert m.start.hour == 12 and m.end.hour == 13 and m.venue == "Railroad Street" and m.state == "WI"
+    r = by["Red Light Rally Parade"]
+    assert r.start == datetime(2026, 12, 11, 18) and r.venue == "Downtown Hurley" and r.city == "Hurley"
+    c = by["Community food commodity distribution"]                    # place before the time
+    assert c.venue == "Pioneer Park Apartments" and c.start == datetime(2026, 12, 11, 9)
+    assert "Food commodity distribution" not in by                     # Bergland: outside the DMA
+    g = by["Wakefield City Council"]
+    assert g.category == "community" and g.city == "Wakefield" and g.start.hour == 17
+    assert by["New Year Polar Plunge"].start == datetime(2027, 1, 1, 13)   # rolls into next year
+
+
+def test_globe_story_links():
+    html = ('<a href="HTTPS://www.yourdailyglobe.com/story/2026/12/03/calendar/community-calendar/21088.html">'
+            '<a href="HTTPS://www.yourdailyglobe.com/story/2026/12/10/calendar/community-calendar/21105.html">'
+            '<a href="HTTPS://www.yourdailyglobe.com/story/2026/12/10/news/other/21097.html">')
+    links = dailyglobe.story_links(html)
+    assert [d for d, _ in links] == [date(2026, 12, 10), date(2026, 12, 3)]
+    assert links[0][1].startswith("https://")
+
+
+def test_twelve_step_filter():
+    import main
+    for t in ("Never Had It So Good AA Open Meeting", "Harbortown AA",
+              "Never Had It So Good AA Open Big Book Study", "Al-Anon Family Group"):
+        assert main.NOT_PUBLIC.search(t), t
+    for t in ("Klassic Kruisers Car Club", "AAU Volleyball", "Banana Split Social"):
+        assert not main.NOT_PUBLIC.search(t), t
 
 
 if __name__ == "__main__":

@@ -195,7 +195,7 @@ Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
 `squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `grove`,
-`socast`, `duluthreader`, `geodir`, `posts`. Adapters that drive a headless browser, and
+`socast`, `duluthreader`, `geodir`, `dailyglobe`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -337,7 +337,7 @@ The exception is a few `midnight` events that really start at 12 AM.
   events only, no volunteer listings). Local media added: The North 103.3
   and KAXE (`grove`), Midwest radio (`socast`, one source for all
   stations), Duluth Reader (`duluthreader`), Hometown Focus (`geodir`),
-  WVCB, WTIP and the Ironwood Daily Globe. Details and the left-out list:
+  WVCB, WTIP and the Ironwood Daily Globe (`dailyglobe`). Details and the left-out list:
   `docs/SOURCES.md`. `adapters.base.in_dma` drops out-of-area venues for
   regional media. WTIP and the Daily Globe list Al-Anon/AA meetings, and
   Rule 15 drops them.
