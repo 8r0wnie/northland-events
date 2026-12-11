@@ -196,10 +196,12 @@ should add nothing above it. In the Sites editor:
      address on a domain, or the planned move to the PBS North website.
      The page never links to the workers.dev address (owner, 2026-12-07).
 
-If you ever want a page for the review queue too, repeat with
-`https://northland-events.cbrown21.workers.dev/admin` as a second page
-(mark it unlisted in the site's nav, or don't add it to the menu — it's still
-passphrase-gated).
+**Staff pages (since 2026-12-11).** No second page is needed. The calendar
+ends with a discreet **Staff login** link that opens the staff login
+(`admin.html`) inside the same embed. From there a menu reaches Review &
+sources, Annual events & trends, and Tabling (`site/staff.js`). "Open in a
+new tab" shows the full page outside the embed. You log in again there,
+because browsers keep an embedded page's login separate.
 
 ## 5. Manual events (Facebook-only, word-of-mouth) — submission form DONE, publishing via review DONE
 
@@ -246,9 +248,11 @@ The original idea, before the inbox, was:
 
 ## 6. PBS North tabling list — DONE, private
 
-**https://northland-events.cbrown21.workers.dev/tabling.html** — passphrase-gated
-(client-side passphrase gate), passphrase **`pbsnorth-tabling`**. Not linked
-from anywhere public and marked `noindex, nofollow`.
+**Staff login → Tabling** (`tabling.html`, `noindex, nofollow`). Since
+2026-12-11 it's behind the staff login (§9). The admin password opens it, and
+so does the PBS North team's passphrase **`pbsnorth-tabling`**, which opens
+only this page. The team types it on the same login screen: the calendar's
+**Staff login** link, or `/tabling.html`, which sends them there.
 
 Lists upcoming events that could take a PBS North table. The candidates are fairs
 and festivals, expos and health/resource fairs, community celebrations,
@@ -277,8 +281,8 @@ Since 2026-12-07 each event is ranked:
     feedback", grouped by event with the rank the person saw. **Mark read**
     files it (`tfb:read:<id>`, kept 365 days).
   - Nothing changes automatically. Use the feedback to retune `tabling.py`.
-  - The Worker accepts feedback only with the page's passphrase
-    (`TABLING_PASS_HASH` in `worker/index.js`). It also needs a current tabling
+  - The Worker accepts feedback only with the team passphrase
+    (`TABLING_PASS_HASH` in `worker/index.js`) or the admin password. It also needs a current tabling
     event, a honeypot left empty, and at most 40 ratings per visitor per hour.
 
 The ranking is keyword rules, not AI (Rule 2: free, no API keys). It's
@@ -288,18 +292,20 @@ It never appears on the public calendar or its filters, and this page is the
 only consumer. To retune it, edit the word lists at the top of `tabling.py` and
 add a case to `tests/test_tabling.py`.
 
-To change the passphrase: compute `sha256("yournewpassphrase")` (browser
-console snippet is in a comment at the top of `tabling.html`'s script) and
-swap `PASS_HASH` in [`site/tabling.html`](../site/tabling.html) **and**
-`TABLING_PASS_HASH` in [`worker/index.js`](../worker/index.js). If the
-Worker's copy is stale, the team's feedback is refused with "reload the page
-and unlock it again".
+To change the team passphrase:
+1. Compute `sha256("yournewpassphrase")`. A browser console snippet is in a
+   comment at the top of `tabling.html`'s script.
+2. Put the result in `TEAM_HASH` in [`site/staff.js`](../site/staff.js)
+   **and** in `TABLING_PASS_HASH` in [`worker/index.js`](../worker/index.js).
+
+If the Worker's copy is stale, the team's feedback is refused with "Please
+log in again".
 
 ## 7. Annual events & trends dashboard — DONE, private
 
-**https://northland-events.cbrown21.workers.dev/recurring.html** — same
-passphrase-gate mechanism, passphrase **`northland-annual-trends`**. Not
-linked from anywhere public and marked `noindex, nofollow`.
+**Staff login → Annual events & trends** (`recurring.html`, `noindex,
+nofollow`). Since 2026-12-11 only the admin password opens it (§9). Its old
+passphrase (`northland-annual-trends`) is retired.
 
 Tracks recurring events year-over-year and regional coverage trends over
 time — `events.json` is only a rolling ~200-day window and remembers
@@ -326,8 +332,6 @@ scrape, and the same commit step commits `event_history.json` and
 again is harmless: it only fills years a series is missing. The schedule and
 the admin page's "Rebuild now" send no inputs, so they never backfill.
 
-To change the passphrase: same recipe as above, swap `PASS_HASH` in
-[`site/recurring.html`](../site/recurring.html).
 
 ## 8. Local refresh for CI-blocked sources — owner's machine (superseded by §10)
 
@@ -408,6 +412,11 @@ secrets exist.
    is missing or misnamed.
 
 **Notes:**
+- **Staff login (2026-12-11).** `/admin` is also the login screen for every
+  staff page, reached from the calendar's **Staff login** link. The admin
+  password opens Review & sources, Annual events & trends and Tabling. The
+  tabling team's passphrase opens Tabling only (§6). A shared menu
+  (`site/staff.js`) links the pages and has "Log out" and "Back to calendar".
 - Saves take effect at the next scrape. "Rebuild calendar now" starts one,
   which takes about 30 minutes.
 - The passphrase is checked server-side (SHA-256, constant-time compare). A

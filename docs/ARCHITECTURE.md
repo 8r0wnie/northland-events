@@ -525,16 +525,19 @@ it with `tabling.html` ("Best match first").
 | page | audience | data | gate |
 |------|----------|------|------|
 | `index.html` | public | `events_public.json`, one `ev/<xx>.json` per opened event, `search.json` on the first search (fallback `events.json`) | none — own date-grouped list (default) with a Regional highlights slideshow + FullCalendar 6.1.15 day grids for Week/Month (jsDelivr, loaded on first click), sticky search + area + category bar (search expands community terms through `search_terms.js`: "diversity" also finds Native, Black, Latine, Asian and LGBTQI2S+ events); each event's pop-up has **Add to calendar** (Google and Outlook links built in the page; Apple/other gets an `.ics` from `GET /api/ics`) |
-| `admin.html` | owner | `review_queue.json`, `recurring_events.json`, `sources.json` + `/api/*` | server-side passphrase (Worker secret) |
+| `admin.html` | owner (+ staff login screen) | `review_queue.json`, `recurring_events.json`, `sources.json` + `/api/*` | server-side password (Worker secret); reached from the calendar's **Staff login** link |
 | `review.html` | — | redirect to `admin` | — |
-| `tabling.html` | PBS North | `tabling.json` (fallback `events.json`) | passphrase, `noindex` |
-| `recurring.html` | owner | `recurring_events.json`, `scrape_stats_history.json` | passphrase, `noindex` |
+| `tabling.html` | owner + PBS North team | `tabling.json` (fallback `events.json`) | staff login (admin or team passphrase), `noindex` |
+| `recurring.html` | owner | `recurring_events.json`, `scrape_stats_history.json` | staff login (admin), `noindex` |
 
-`tabling.html` and `recurring.html` gate on a client-side SHA-256 (`PASS_HASH`
-in each file). `admin.html` is different: the Worker checks the passphrase
-server-side on every API call. They keep
-casual viewers out, not determined ones: the JSON files are public. Current
-passphrases and how to change them: `docs/DEPLOY.md`.
+**Staff login (2026-12-11).** `site/staff.js` gives the three staff pages one
+login (on `admin.html`), a shared menu and logout. The admin password, checked
+by the Worker's `/api/login`, opens all three. The tabling team's passphrase
+(a client-side SHA-256, `TEAM_HASH`) opens `tabling.html` only. A page opened
+without a login goes to `admin.html?next=<page>`. Logins last for the
+browser tab (`sessionStorage`). The tabling and trends pages keep casual
+viewers out, not determined ones: their JSON files are public. Passphrases
+and how to change them: `docs/DEPLOY.md` §6, §9.
 
 **Look (owner decision 2026-10-12).** The site is meant to live on the PBS
 North website, so every page follows the PBS style guide's colours and type,

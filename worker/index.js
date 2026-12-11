@@ -51,8 +51,9 @@
 //        data/ev/<xx>.json shard; events.json only if the shards are missing).
 //   POST /api/tabling-feedback {event, verdict: good|bad, reasons:[...], note?, name?,
 //        key, website, elapsed_ms} -> the PBS North team rating a tabling pick
-//        on tabling.html. `key` is that page's team passphrase (checked against
-//        TABLING_PASS_HASH, keep it in step with site/tabling.html); the event
+//        on tabling.html. `key` is the team passphrase (checked against
+//        TABLING_PASS_HASH, keep it in step with TEAM_HASH in site/staff.js) or
+//        the admin password (staff login, 2026-12-11); the event
 //        must be a current tabling candidate. Stored as tfb:open:<id> in KV.
 //   POST /api/submit {title, date, end_date?, start?, end?, all_day?, venue?, city,
 //        state, url?, description, category?, role?, name?, contact?, website,
@@ -90,7 +91,7 @@ const FIX_FIELDS = new Set(["category", "when", "venue", "city", "state", "title
 const EVENT_CATEGORIES = new Set(["music", "arts", "family", "food-drink", "sports-rec", "community",
                                   "education", "holiday", "other"]);
 const REPORTS_PER_HOUR = 8;          // per visitor
-// tabling.html's team passphrase, sha256 (same value as PASS_HASH there)
+// the tabling team's passphrase, sha256 (same value as TEAM_HASH in site/staff.js)
 const TABLING_PASS_HASH = "c4983dfac6aae24d8937bb1005e8be60ac4c8878b428989a8f46365cc3e0b5f3";
 const TABLING_REASONS = new Set(["right-audience", "mission", "has-tables", "tabled-before", "rank-too-low",
                                  "no-tables", "wrong-audience", "too-small", "too-far", "cost",
@@ -718,7 +719,12 @@ async function tablingFeedback(request, env, url) {
   if (!env.REPORTS) return json({ error: "Feedback isn't switched on yet. Please try again soon." }, 503);
   const p = await body(request);
   if (p.website || !(Number(p.elapsed_ms) >= 1500)) return json({ ok: true });
-  if ((await sha256(String(p.key || ""))) !== TABLING_PASS_HASH) throw httpError("Please reload the page and unlock it again.", 403);
+  // the team's passphrase, or the admin password (staff login, 2026-12-11)
+  const k = String(p.key || "");
+  const team = (await sha256(k)) === TABLING_PASS_HASH;
+  if (!team && !(env.ADMIN_PASSWORD && k.length > 0 && (await sha256(k)) === (await sha256(env.ADMIN_PASSWORD)))) {
+    throw httpError("Please log in again (Staff login on the calendar).", 403);
+  }
   const verdict = String(p.verdict || "");
   if (!["good", "bad"].includes(verdict)) throw httpError("Pick 👍 or 👎.", 400);
   const reasons = [...new Set((Array.isArray(p.reasons) ? p.reasons : []).map(String))].filter((r) => TABLING_REASONS.has(r)).slice(0, 8);

@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Northland Events — Annual Events &amp; Trends</title>
 <link rel="stylesheet" href="theme.css">
+<script src="staff.js"></script>
 <style>
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink);
@@ -55,10 +56,7 @@
 
 <div id="lock">
   <h1>Annual Events &amp; Trends</h1>
-  <p class="sub">Enter the passphrase.</p>
-  <input id="pass" type="password" autocomplete="off" placeholder="passphrase" autofocus>
-  <button id="unlock">Unlock</button>
-  <p class="err" id="lockerr"></p>
+  <p class="sub">Checking your staff login…</p>
 </div>
 
 <div class="wrap" id="app" hidden>
@@ -109,11 +107,9 @@
 </div>
 
 <script>
-// NOT real security — the whole page is public. It only keeps this view out of
-// casual sight. To change the passphrase, replace PASS_HASH with the SHA-256 of
-// the new one (run in any browser console):
-//   crypto.subtle.digest('SHA-256', new TextEncoder().encode('YOURPASS')).then(b => console.log([...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')))
-const PASS_HASH = "a6e25d4883d864d385fe81231bac850b062c3807ae7564474f90b396b9d7837f"; // sha256("northland-annual-trends")
+// Staff only (staff.js, owner 2026-12-11): the admin login opens this page;
+// without it the visitor goes to the login screen. The data files are public,
+// so this keeps the view out of casual sight.
 
 const RECURRING_PATH = "data/recurring_events.json";
 const STATS_PATH = "data/scrape_stats_history.json";
@@ -124,19 +120,8 @@ const CAT_LABELS = {
   "holiday":"Holiday","other":"Other"
 };
 
-async function sha256(s){
-  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
-  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
-}
 
-document.getElementById("unlock").onclick = tryUnlock;
-document.getElementById("pass").addEventListener("keydown", e => { if (e.key === "Enter") tryUnlock(); });
-
-async function tryUnlock(){
-  const v = document.getElementById("pass").value;
-  if (await sha256(v) === PASS_HASH) { start(); }
-  else document.getElementById("lockerr").textContent = "Nope.";
-}
+Staff.require("recurring.html").then(r => { start(); Staff.nav("recurring", r); });
 
 function fmtDate(iso){
   if (!iso) return "—";

@@ -50,8 +50,11 @@ findings go in that entry's `notes:` field, not in docs.
    business. The *look* follows the PBS style guide (colours and type in
    `site/theme.css`, owner decision 2026-10-12: the calendar will live on
    the PBS North website). Logos stay out until the owner says otherwise. Owner-specific tools (PBS North tabling list, trends dashboard,
-   review queue) live on separate, unlinked, `noindex`, passphrase-gated pages
-   and never leak into public filters or UI.
+   review queue) live on separate `noindex` pages behind the **Staff login**
+   and never leak into public filters or UI. **Owner decision 2026-12-11:** a
+   discreet "Staff login" link at the foot of `index.html` is the way in, so
+   the tools work inside the embedded site (Google Sites, later PBS North).
+   It's the only staff element on the public page (`site/staff.js`).
 4. **Source tiers decide what publishes** (owner-set on `/admin`):
    - *trusted* publishes alone.
    - *source* needs a second independent website, or the owner's approval.
@@ -372,11 +375,19 @@ The exception is a few `midnight` events that really start at 12 AM.
   native plants) and add a case to `scraper/tests/test_search_terms.py`.
   Sports matchups don't count, and a typed community word must match a whole
   word ("trans" isn't "transit").
-- `tabling.html` and `recurring.html` use a client-side passphrase gate:
-  casual-view privacy only, since the JSON is public. The `__dev__` bypass
-  was removed on 2026-10-12. Since 2026-12-07 the tabling passphrase also
-  authorizes the team's 👍/👎 feedback (`POST /api/tabling-feedback`), so a
-  passphrase change must update `TABLING_PASS_HASH` in `worker/index.js` too.
+- **Staff login (2026-12-11):** `admin.html` is the login screen for every
+  staff page, and `site/staff.js` holds the roles and the shared menu.
+  - The admin password (Worker secret, checked by `/api/login`) opens Review &
+    sources, Annual events & trends and Tabling.
+  - The PBS North team's tabling passphrase opens Tabling only.
+  - A staff page opened without a login goes to `admin.html?next=<page>`.
+  - The old `recurring.html` passphrase is retired.
+  - The tabling passphrase's hash is in `staff.js` (`TEAM_HASH`) **and**
+    `worker/index.js` (`TABLING_PASS_HASH`); change both together. The team's
+    👍/👎 feedback is accepted with either the team passphrase or the admin
+    password.
+  - This is casual-view privacy for the tabling and trends pages: their JSON
+    (and the repo) are public. The admin API is checked on the server.
 - Community reports live in the KV namespace `northland-reports`, bound as
   `REPORTS` in `wrangler.toml` since 2026-10-12 (`docs/DEPLOY.md` §11).
 - **Backups:** git history plus a weekly snapshot release (`backup.yml`, last 26

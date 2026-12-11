@@ -170,6 +170,9 @@
   .fc .fc-daygrid-event .fc-event-time { font-weight: 700; margin-right: 3px; }
   .fc .fc-scrollgrid-section-sticky > * { top: var(--stick, 0px); }
   .meta { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .staff-login { text-align: right; margin-top: 18px; }
+  .staff-login a { color: var(--muted); text-decoration: none; }
+  .staff-login a:hover, .staff-login a:focus-visible { color: var(--accent); text-decoration: underline; }
   #stamp { margin-top: 28px; }
 
   /* ── dialogs (details, report, submit) ────────────────────── */
@@ -340,6 +343,8 @@
     <aside class="hl-side" id="hl-side" hidden aria-label="Regional highlights"></aside>
   </div>
   <p class="meta" id="stamp"></p>
+  <!-- owner decision 2026-12-11: the staff tools are reached from here (staff.js) -->
+  <p class="meta staff-login"><a href="admin.html">Staff login</a></p>
 </main>
 
 <dialog id="detail"><div class="card">

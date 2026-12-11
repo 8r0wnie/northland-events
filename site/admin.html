@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Northland Events — Admin</title>
 <link rel="stylesheet" href="theme.css">
+<script src="staff.js"></script>
 <style>
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink);
@@ -110,13 +111,14 @@
 <div class="wrap">
 
 <div id="lock">
-  <h1>Northland Events admin</h1>
-  <p class="sub">Review queue, annual events, and the source list.</p>
+  <h1>Staff login</h1>
+  <p class="sub">Review &amp; sources, annual events &amp; trends, and the PBS North tabling list. The tabling team's passphrase opens the tabling list.</p>
   <form id="lockform">
-    <input id="pass" type="password" autocomplete="current-password" placeholder="Passphrase" autofocus>
-    <button class="btn primary" type="submit">Unlock</button>
+    <input id="pass" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" autofocus>
+    <button class="btn primary" type="submit">Log in</button>
   </form>
   <div class="err" id="lockerr"></div>
+  <p class="sub"><a href="index.html">Back to calendar</a></p>
 </div>
 
 <main id="app" hidden>
@@ -305,24 +307,32 @@ function fmtWhen(iso, allDay) {
 }
 
 // ── unlock ───────────────────────────────────────────────────────────────────
+// One login for every staff page (staff.js): the admin password opens them
+// all; the tabling team's passphrase opens only the tabling list.
 $("lockform").addEventListener("submit", async (e) => {
   e.preventDefault();
-  PASS = $("pass").value;
   $("lockerr").textContent = "Checking…";
-  try { await api("/api/login", { method: "POST", body: "{}" }); }
-  catch (err) { $("lockerr").textContent = err.message; return; }
-  store.set("nl-admin", PASS);
+  const r = await Staff.login($("pass").value);
+  if (!r) { $("lockerr").textContent = "That password didn't work."; return; }
+  const go = Staff.after(r);
+  if (go) { location.href = go; return; }
+  if (r !== "admin") {
+    $("lockerr").innerHTML = 'That passphrase opens only the <a href="tabling.html">tabling list</a>.';
+    return;
+  }
+  PASS = Staff.key("admin");
   start();
 });
 (async () => {
-  const saved = store.get("nl-admin");
-  if (!saved) return;
-  PASS = saved;
-  try { await api("/api/login", { method: "POST", body: "{}" }); start(); } catch { store.del("nl-admin"); }
+  const r = await Staff.role();
+  const go = r && Staff.after(r);
+  if (go) { location.replace(go); return; }
+  if (r === "admin") { PASS = Staff.key("admin"); start(); }
 })();
 
 async function start() {
   $("lock").hidden = true; $("app").hidden = false;
+  Staff.nav("admin", "admin");
   await Promise.all([loadReview(), loadAnnual(), loadSources(), loadRuns(), loadReports(), loadTablingFeedback(), loadSubmissions()]);
   renderAll();
 }

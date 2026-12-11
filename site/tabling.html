@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Northland Events — PBS North Tabling List</title>
 <link rel="stylesheet" href="theme.css">
+<script src="staff.js"></script>
 <style>
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink);
@@ -104,10 +105,7 @@
 
 <div id="lock">
   <h1>PBS North Tabling List</h1>
-  <p class="sub">Enter the passphrase.</p>
-  <input id="pass" type="password" autocomplete="off" placeholder="passphrase" autofocus>
-  <button id="unlock">Unlock</button>
-  <p class="err" id="lockerr"></p>
+  <p class="sub">Checking your staff login…</p>
 </div>
 
 <div class="wrap" id="app" hidden>
@@ -194,40 +192,26 @@
 </div>
 
 <script>
-// NOT real security — the whole page is public. It only keeps this list out of
-// casual view. To change the passphrase, replace PASS_HASH with the SHA-256 of
-// the new one (run in any browser console):
+// Staff only (staff.js, owner 2026-12-11): the admin login, or the PBS North
+// team's passphrase typed on the same login screen, opens this page. The team
+// passphrase's hash is Staff.TEAM_HASH; keep it in step with
+// TABLING_PASS_HASH in worker/index.js. To change it, put the SHA-256 of the
+// new one in both (any browser console):
 //   crypto.subtle.digest('SHA-256', new TextEncoder().encode('YOURPASS')).then(b => console.log([...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')))
-const PASS_HASH = "c4983dfac6aae24d8937bb1005e8be60ac4c8878b428989a8f46365cc3e0b5f3"; // sha256("pbsnorth-tabling")
 
 // tabling.json holds only the candidates (scraper/views.py); events.json is
 // the fallback (and the rollback path)
 const EVENTS_PATH = "data/tabling.json", EVENTS_FALLBACK = "data/events.json";
 
-async function sha256(s){
-  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
-  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
-}
 
 let SHOWN = [];
-let PASS = "", UNLOCKED_AT = 0;   // the passphrase also authorizes team feedback (worker TABLING_PASS_HASH)
-
-document.getElementById("unlock").onclick = tryUnlock;
-document.getElementById("pass").addEventListener("keydown", e => { if (e.key === "Enter") tryUnlock(); });
-
-async function tryUnlock(){
-  const v = document.getElementById("pass").value;
-  if (await sha256(v) === PASS_HASH) {
-    PASS = v; UNLOCKED_AT = Date.now();
-    try { sessionStorage.setItem("nl-tabling", v); } catch {}
-    start();
-  }
-  else document.getElementById("lockerr").textContent = "Nope.";
-}
-(async () => {   // stay unlocked for this browser tab
-  let v = ""; try { v = sessionStorage.getItem("nl-tabling") || ""; } catch {}
-  if (v && await sha256(v) === PASS_HASH) { PASS = v; UNLOCKED_AT = Date.now(); start(); }
-})();
+// the login (admin password or team passphrase) also authorizes team
+// feedback: the Worker accepts either as `key`
+let PASS = "", UNLOCKED_AT = 0;
+Staff.require("tabling.html").then(r => {
+  PASS = Staff.key(r); UNLOCKED_AT = Date.now();
+  start(); Staff.nav("tabling", r);
+});
 
 async function start(){
   document.getElementById("lock").hidden = true;
