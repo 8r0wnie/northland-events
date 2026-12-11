@@ -596,7 +596,10 @@ Google Sites frame, so search engines saw no events. Three things fix that:
   `/robots.txt` (which keeps out `/api/` and the staff pages).
 
 `index.html` links to the town pages ("Browse events by town"), and each
-pop-up has "Share this event". The slug rule (`seo.slug`, `pages.js slug`,
+pop-up has "Share this event". The daily scrape tells Bing, DuckDuckGo and
+Yahoo about new pages through IndexNow (`scraper/indexnow.py`; key file
+`site/<key>.txt`). Google reads the sitemap through Search Console
+(`docs/DEPLOY.md` §14). The slug rule (`seo.slug`, `pages.js slug`,
 `pageSlug` in the pages) must stay the same; `test_seo.py` checks it.
 
 **Newsletter (2026-12-11).**

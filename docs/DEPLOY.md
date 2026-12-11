@@ -585,15 +585,36 @@ these on its own over time. To speed it up and see what it indexed (owner, one
 time, free):
 1. Go to [Google Search Console](https://search.google.com/search-console) →
    **Add property** → **URL prefix** → `https://northland-events.cbrown21.workers.dev/`.
-2. Verify with **HTML file**: download Google's `google<code>.html`, put it in
-   `site/`, commit and push. Wait for the deploy, then press **Verify**. Keep
-   the file.
+2. Verify with **HTML file**: Google offers a file named `google<code>.html`
+   (its content is one line, `google-site-verification: google<code>.html`).
+   Put it in `site/`, commit and push (or give the file name to Claude). Wait
+   for the deploy (a couple of minutes), then press **Verify**. Keep the file
+   for good: Google re-checks it.
 3. **Sitemaps** → enter `sitemap.xml` → **Submit**.
 4. Check **Pages** and **Enhancements → Events** after a few days.
 
-When the calendar moves to a PBS North address, add that address as a new
-property and submit its sitemap. The pages use whatever address they're
-served from, so no code changes.
+**Bing, DuckDuckGo, Yahoo (IndexNow, automatic since 2026-12-11).** No
+account. The site serves its key at `/<KEY>.txt` (`site/<KEY>.txt`; the key is
+in `scraper/indexnow.py`). Each daily scrape's "Announce new pages" step sends
+the event and town pages that are new since yesterday's sitemap. The first
+full submission was sent by hand on 2026-12-11 (`python indexnow.py --all`
+with `SITE_URL` set). Google doesn't use IndexNow.
+
+**Moving to PBS North.** It depends on how PBS North hosts the calendar:
+- **In a frame on a PBS North page** (as Google Sites does now): the indexed
+  pages stay at workers.dev. Keep the Search Console property, and nothing
+  else changes. A PBS North page can link to `/events/` so its own visitors
+  and Google find the town pages.
+- **At a PBS North address** (e.g. events.pbsnorth.org; a Workers custom
+  domain needs that DNS zone on Cloudflare, or a proxy on PBS North's side):
+  1. Add the new address in Search Console and submit its `sitemap.xml`.
+  2. In `worker/index.js`, answer every workers.dev request with a 301 to
+     the same path on the new address. Rankings move with permanent
+     redirects.
+  3. Change `SITE_URL` in `.github/workflows/scrape.yml`.
+
+  The pages build their links, canonical addresses and sitemap from whichever
+  address they're served on, so nothing else changes.
 
 **Newsletter.** Staff login → **Newsletter**:
 1. Pick a region and dates, then use "Pick for me" and adjust: tick or untick,

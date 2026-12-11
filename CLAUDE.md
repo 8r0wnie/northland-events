@@ -402,8 +402,12 @@ The exception is a few `midnight` events that really start at 12 AM.
     text, HTML or plain text) and exports the sign-ups as CSV.
   - Regions: `site/regions.js`. A new area belongs in a region there;
     `test_seo.py` prints any area left out.
+  - IndexNow (`scraper/indexnow.py`, a CI step) tells Bing, DuckDuckGo and
+    Yahoo about new pages each day. No account; the key file is
+    `site/<key>.txt`.
   - Owner to do: verify the site in Google Search Console and submit the
-    sitemap (`docs/DEPLOY.md` §14).
+    sitemap (`docs/DEPLOY.md` §14, which also covers moving to a PBS North
+    address).
   - The slug rule exists three times: `seo.py`, `pages.js` and the pages. The
     test checks Python against the Worker.
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one

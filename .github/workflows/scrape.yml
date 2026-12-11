@@ -90,6 +90,16 @@ jobs:
         working-directory: scraper
         run: python main.py scrape
 
+      # Tell Bing/DuckDuckGo/Yahoo about new event pages (IndexNow, no account;
+      # scraper/indexnow.py). Before the commit: it diffs against HEAD's sitemap.txt.
+      - name: Announce new pages to search engines
+        if: ${{ !inputs.backfill }}
+        continue-on-error: true
+        env:
+          SITE_URL: https://northland-events.cbrown21.workers.dev
+        working-directory: scraper
+        run: python indexnow.py --new
+
       - name: Commit refreshed data
         run: |
           git config user.name "northland-events-bot"
