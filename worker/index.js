@@ -42,6 +42,9 @@
 //        {configured, open:[...], done:[...]} (KV, same REPORTS namespace)
 //   POST /api/submissions/resolve {items:[{id, decision: added|declined}]}
 //        -> filed as sub:done:<id> (kept 365 days). Nothing is published by this.
+//   GET  /api/subscribers                -> "Events by email" sign-ups {configured, items:
+//        [{email, regions, signed_up, updated}]} (KV nl:*, newsletter.html)
+//   POST /api/subscribers/remove {emails:[...]} -> take addresses off the list
 //
 // Public endpoints (no passphrase):
 //   POST /api/report {event, kind, value?, note?, contact?, website, elapsed_ms}
@@ -73,8 +76,19 @@
 //        -> an emailed press release into the inbox as sub:open:<id>, kind
 //        "email". Used by scripts/gmail_forwarder.gs. Max 10 a sender a day.
 //
+//   POST /api/subscribe {email, regions:[region ids from site/regions.js], website, elapsed_ms}
+//        -> one KV key per address, nl:<sha256(address)>, data in its metadata.
+//        Honeypot + rate limit. Never in the repo (docs/DEPLOY.md §14).
+//   POST /api/unsubscribe {email} -> deletes that key (same answer either way)
+//
+// Pages (worker/pages.js, any path that isn't a file in site/):
+//   GET /event/<fingerprint>[/<slug>]  the event's own page (JSON-LD, Open Graph)
+//   GET /sitemap.xml, GET /robots.txt
+//
 // Email handler: `email(message)` takes mail from Cloudflare Email Routing
 // (when a domain is set up, docs/DEPLOY.md §13) into the same inbox.
+
+import { page } from "./pages.js";
 
 const DECISIONS = "moderation/decisions.csv";
 const ANNUAL = "moderation/annual_decisions.csv";
@@ -98,6 +112,8 @@ const TABLING_REASONS = new Set(["right-audience", "mission", "has-tables", "tab
                                  "rank-too-high", "other"]);
 const TABLING_PER_HOUR = 40;         // per visitor: a team member may rate a whole page
 const SUBMITS_PER_HOUR = 5;          // per visitor
+const SUBSCRIBES_PER_HOUR = 10;      // per visitor (sign-ups + unsubscribes)
+const EMAIL_RE = /^[^\s@<>(),;:"]{1,64}@[A-Za-z0-9.-]{1,190}\.[A-Za-z]{2,24}$/;
 const SUBMIT_DONE_TTL = 365 * 86400;
 const SUBMIT_ROLES = new Set(["organizer", "attending", "other"]);
 const DONE_TTL = 180 * 86400;        // resolved reports stay in KV this long (seconds)
@@ -112,7 +128,17 @@ const FIELD_ORDER = ["id", "name", "url", "events_url", "category", "state", "ar
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
+    if (!url.pathname.startsWith("/api/")) {
+      // event pages, sitemap.xml, robots.txt for search engines (worker/pages.js);
+      // any path that is a file in site/ never reaches the Worker at all
+      try {
+        const res = await page(request, env, url, findEvent);
+        if (res) return res;
+      } catch (err) {
+        return new Response("Something went wrong. Please try again.", { status: 500 });
+      }
+      return env.ASSETS.fetch(request);
+    }
     try {
       return await api(request, env, url);
     } catch (err) {
@@ -161,6 +187,9 @@ async function api(request, env, url) {
   if (url.pathname === "/api/tabling-feedback" && request.method === "POST") return tablingFeedback(request, env, url);
   // "Don't see your event?": public, KV only, the owner decides on /admin
   if (url.pathname === "/api/submit" && request.method === "POST") return submitEvent(request, env);
+  // weekly events email sign-up: public, KV only, never in the repo
+  if (url.pathname === "/api/subscribe" && request.method === "POST") return subscribe(request, env);
+  if (url.pathname === "/api/unsubscribe" && request.method === "POST") return unsubscribe(request, env);
   // "Add to calendar" → Apple / other: one published event as an .ics file
   if (url.pathname === "/api/ics" && request.method === "GET") return icsFile(env, url);
   if (!env.ADMIN_PASSWORD || !env.GITHUB_TOKEN) {
@@ -195,6 +224,8 @@ async function api(request, env, url) {
     case "GET /api/tabling-feedback": return json(await listTablingFeedback(env));
     case "POST /api/tabling-feedback/read": return json(await readTablingFeedback(env, await body(request)));
     case "GET /api/submissions": return json(await listSubmissions(env));
+    case "GET /api/subscribers": return json(await listSubscribers(env));
+    case "POST /api/subscribers/remove": return json(await removeSubscribers(env, await body(request)));
     case "POST /api/submissions/resolve": return json(await resolveSubmissions(env, await body(request)));
     default: return json({ error: "not found" }, 404);
   }
@@ -789,6 +820,79 @@ async function readTablingFeedback(env, payload) {
 // in KV only (the submitter's name and email never reach the repo) as
 // sub:open:<id> until the owner marks it added or declined on /admin, then
 // sub:done:<id> for a year. Nothing here publishes an event.
+// ── weekly events email sign-ups (2026-12-11) ───────────────────────────────
+// The calendar's "Get events by email" form. One KV key per address,
+// nl:<sha256(lowercased address)>; the address, regions and dates live in the
+// key's metadata so the admin export is one list() call, not one read each.
+// Never committed, never in the backups (docs/DEPLOY.md §14). The owner
+// exports the list on newsletter.html and imports it into the newsletter
+// software, which sends the email and handles its own unsubscribes.
+async function rateLimited(env, request, prefix, max) {
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const rl = `rl:${prefix}:${(await sha256(`${ip}|${new Date().toISOString().slice(0, 13)}`)).slice(0, 24)}`;
+  const n = Number(await env.REPORTS.get(rl)) || 0;
+  if (n >= max) return true;
+  await env.REPORTS.put(rl, String(n + 1), { expirationTtl: 3600 });
+  return false;
+}
+
+async function subscribe(request, env) {
+  if (!env.REPORTS) return json({ error: "Sign-ups aren't switched on yet. Please try again soon." }, 503);
+  const p = await body(request);
+  if (p.website || !(Number(p.elapsed_ms) >= 2000)) return json({ ok: true });   // bots: store nothing
+  const email = String(p.email || "").trim();
+  if (!EMAIL_RE.test(email)) throw httpError("Please check your email address.", 400);
+  const regions = [...new Set((Array.isArray(p.regions) ? p.regions : []).map(String)
+    .filter((r) => /^[a-z][a-z-]{1,30}$/.test(r)))].slice(0, 12);
+  if (!regions.length) throw httpError("Please pick at least one area.", 400);
+  if (await rateLimited(env, request, "nl", SUBSCRIBES_PER_HOUR)) {
+    throw httpError("That's a lot of sign-ups from here. Please try again in an hour.", 429);
+  }
+  const key = `nl:${await sha256(email.toLowerCase())}`;
+  const old = await env.REPORTS.getWithMetadata(key);
+  const now = new Date().toISOString();
+  const meta = { e: email.slice(0, 254), r: regions, at: (old.metadata && old.metadata.at) || now, up: now };
+  await env.REPORTS.put(key, "1", { metadata: meta });
+  return json({ ok: true, updated: !!old.metadata });
+}
+
+async function unsubscribe(request, env) {
+  if (!env.REPORTS) return json({ ok: true });
+  const p = await body(request);
+  const email = String(p.email || "").trim().toLowerCase();
+  if (!EMAIL_RE.test(email)) throw httpError("Please check your email address.", 400);
+  if (await rateLimited(env, request, "nl", SUBSCRIBES_PER_HOUR)) {
+    throw httpError("Please try again in an hour.", 429);
+  }
+  // the same answer whether or not the address was on the list
+  await env.REPORTS.delete(`nl:${await sha256(email)}`);
+  return json({ ok: true });
+}
+
+async function listSubscribers(env) {
+  if (!env.REPORTS) return { configured: false, items: [] };
+  const items = [];
+  let cursor;
+  do {
+    const page = await env.REPORTS.list({ prefix: "nl:", cursor });
+    for (const k of page.keys) {
+      const m = k.metadata || {};
+      if (m.e) items.push({ email: m.e, regions: m.r || [], signed_up: m.at || "", updated: m.up || "" });
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  items.sort((a, b) => a.signed_up.localeCompare(b.signed_up));
+  return { configured: true, items };
+}
+
+async function removeSubscribers(env, p) {
+  if (!env.REPORTS) return { removed: 0 };
+  const emails = (Array.isArray(p.emails) ? p.emails : []).map((e) => String(e).trim().toLowerCase())
+    .filter((e) => EMAIL_RE.test(e)).slice(0, 1000);
+  for (const e of emails) await env.REPORTS.delete(`nl:${await sha256(e)}`);
+  return { removed: emails.length };
+}
+
 async function submitEvent(request, env) {
   if (!env.REPORTS) return json({ error: "Submissions aren't switched on yet. Please try again soon." }, 503);
   const p = await body(request);

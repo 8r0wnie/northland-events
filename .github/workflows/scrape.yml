@@ -100,6 +100,7 @@ jobs:
           # events.json (scraper/views.py); events.json stays the full record.
           # highlights_seen.json is the slideshow's rotation memory (views.py)
           # archive/ is the long-term ledger (scraper/archive.py): only ever grows
+          # site/events/ (town pages) + data/sitemap.txt are for search engines (scraper/seo.py)
           DATA="site/data/events.json site/data/events_public.json site/data/search.json site/data/tabling.json site/data/ev
                 site/data/highlights_seen.json
                 site/data/review_queue.json site/data/decisions.csv
@@ -108,7 +109,8 @@ jobs:
                 site/data/category_learning.json
                 scraper/output/last_run.json scraper/output/source_cache.json
                 scraper/output/source_history.json
-                archive"
+                archive
+                site/events site/data/sitemap.txt"
           git add $DATA sources/sources.yaml
           git diff --staged --quiet && { echo "no changes"; exit 0; }
           MSG="data: refresh events $(date -u +%Y-%m-%d)"

@@ -574,3 +574,49 @@ calendar (`site/index.html`).
 
 **Not backed up**, like the rest of the KV inbox (§12): senders' addresses
 must not go in the repo.
+
+## 14. Google and the newsletter — code DONE (2026-12-11)
+
+**Search engines.** Every upcoming event has its own page
+(`/event/<fingerprint>/<slug>`, rendered by the Worker, `worker/pages.js`),
+and every town has one (`/events/<town>`, written by `scraper/seo.py`).
+`/sitemap.xml` lists them all and `/robots.txt` points to it. Google finds
+these on its own over time. To speed it up and see what it indexed (owner, one
+time, free):
+1. Go to [Google Search Console](https://search.google.com/search-console) →
+   **Add property** → **URL prefix** → `https://northland-events.cbrown21.workers.dev/`.
+2. Verify with **HTML file**: download Google's `google<code>.html`, put it in
+   `site/`, commit and push. Wait for the deploy, then press **Verify**. Keep
+   the file.
+3. **Sitemaps** → enter `sitemap.xml` → **Submit**.
+4. Check **Pages** and **Enhancements → Events** after a few days.
+
+When the calendar moves to a PBS North address, add that address as a new
+property and submit its sitemap. The pages use whatever address they're
+served from, so no code changes.
+
+**Newsletter.** Staff login → **Newsletter**:
+1. Pick a region and dates, then use "Pick for me" and adjust: tick or untick,
+   ★ to feature.
+2. Use **Copy for pasting** and paste into the newsletter editor, or **Copy
+   HTML code** for an HTML block.
+3. "Link to the calendar at" sets the address the links use. Change it when
+   the calendar has its PBS North address.
+
+**Sign-ups** ("Events by email" on the calendar, `POST /api/subscribe`) are
+kept in the KV namespace (`nl:*` keys) only:
+- never in the repo, the weekly backups, or the scrape;
+- the address and chosen regions only;
+- one key per address, so signing up again updates the regions.
+
+The admin sees counts on the Newsletter page and downloads a CSV, filtered by
+region or "signed up since", to import into the newsletter software. The
+newsletter software sends the email and handles unsubscribes. The calendar's
+own "unsubscribe here" (`POST /api/unsubscribe`) and the page's **Remove
+addresses** only take an address off this list. Remove it in the newsletter
+software too.
+
+The sign-up text names no business (Rule 3): "We use your address only to send
+this email." If PBS North's privacy policy needs the sender named, that's an
+owner decision.
+

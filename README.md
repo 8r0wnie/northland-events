@@ -13,6 +13,11 @@ Northwest Wisconsin, and Ironwood, MI.
   an event with a button on the calendar, and organizers email one. Each lands
   in the owner's inbox on `/admin`, and the next scrape puts its event in the
   review queue. It publishes only when the owner approves it.
+- **Findable on Google**: every event has its own page (`/event/…`) with
+  structured event data, every town has a page (`/events/<town>`), and
+  `/sitemap.xml` lists them all (`worker/pages.js`, `scraper/seo.py`).
+- **Newsletter**: "Events by email" sign-ups by region, and a staff page that
+  builds a region's newsletter to paste into the newsletter software.
 - **Admin** (`/admin`): review queue, community reports, submitted events, annual events, and the source list with
   trusted, source and potential tiers. It's backed by a small Cloudflare
   Worker API (`worker/`) that commits the owner's decisions to this repo.

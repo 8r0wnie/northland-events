@@ -221,6 +221,9 @@
   .report .msg.bad { color: var(--no); }
   .report .thanks { color: var(--ok); font-weight: 600; }
   #submit .report { margin-top: 0; padding-top: 0; border-top: none; }
+  .report fieldset.regions { border: none; padding: 0; margin: 10px 0 0; }
+  .report fieldset.regions legend { color: var(--muted); font-size: 14px; padding: 0; margin-bottom: 3px; }
+  .report fieldset.regions label.inline { margin: 4px 0; color: var(--ink); }
   #submit .report h3 { font-size: 22px; }
   #submit .req { color: var(--no); }
   .card button.close { position: absolute; top: 10px; right: 12px; width: 36px; height: 36px; border: none; background: none;
@@ -304,6 +307,7 @@
     </div>
     <span class="sep" aria-hidden="true"></span>
     <button type="button" class="linkbtn open-submit" id="open-submit">Don't see your event?</button>
+    <button type="button" class="linkbtn open-email">Events by email</button>
     <!-- category key: always on screen, in every view; a click filters to that category -->
     <div class="legend" id="legend" role="group" aria-label="Categories"></div>
   </div>
@@ -325,6 +329,7 @@
     </div>
   </div>
   <button type="button" class="linkbtn open-submit submit-alt">Don't see your event?</button>
+  <button type="button" class="linkbtn open-email submit-alt">Events by email</button>
   <form class="date-panel" id="date-panel" hidden>
     <label>From <input type="date" id="from" required></label>
     <label>To <input type="date" id="to"></label>
@@ -344,6 +349,8 @@
   </div>
   <p class="meta" id="stamp"></p>
   <!-- owner decision 2026-12-11: the staff tools are reached from here (staff.js) -->
+  <!-- plain links search engines can follow (scraper/seo.py writes events/) -->
+  <p class="meta"><a href="events/">Browse events by town</a></p>
   <p class="meta staff-login"><a href="admin.html">Staff login</a></p>
 </main>
 
@@ -358,6 +365,7 @@
 </div></dialog>
 
 <script src="search_terms.js"></script>
+<script src="regions.js"></script>
 <script>
 const CAT_LABELS = {
   "music":"Music","arts":"Arts & Theater","family":"Family","food-drink":"Food & Drink",
@@ -644,6 +652,10 @@ function renderDetail(ev, state) {
     a.rel = 'noopener'; a.textContent = 'Event details ↗'; actions.appendChild(a);
   }
   if (state !== 'loading') actions.appendChild(addToCalendar(ev));
+  // the event's own page (worker/pages.js): shareable, and what search engines index
+  const pg = document.createElement('a'); pg.className = 'src'; pg.target = '_blank'; pg.rel = 'noopener';
+  pg.href = 'event/' + encodeURIComponent(ev.fingerprint) + '/' + pageSlug(ev.title);
+  pg.textContent = 'Share this event ↗'; actions.appendChild(pg);
   if (actions.firstChild) b.appendChild(actions);
   const src = document.createElement('div'); src.className = 'meta';
   const list = (ev.sources || []).map(s => typeof s === 'string' ? s : s.name).filter(Boolean);
@@ -756,6 +768,72 @@ function reportForm(ev) {
     }
   };
   setTimeout(() => kindSel.focus(), 0);
+  return f;
+}
+
+// same rule as worker/pages.js and scraper/seo.py `slug`
+function pageSlug(t) {
+  return (String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+    .slice(0, 60).replace(/-+$/, '')) || 'event';
+}
+
+// ── "Events by email": a weekly email of events (/api/subscribe) ─────────────
+// Stored privately (Cloudflare KV); the owner imports the list into the
+// newsletter software, which sends it (docs/DEPLOY.md §14).
+function emailForm(mode = 'join') {
+  const opened = Date.now();
+  const f = document.createElement('form'); f.className = 'report'; f.noValidate = true;
+  const R = (window.Regions && Regions.REGIONS) || [];
+  if (mode === 'join') {
+    f.innerHTML = `
+      <h3 id="submit-h">Events by email</h3>
+      <p class="meta" style="margin-top:0">A weekly email with highlights from the calendar. Pick the areas you'd like to hear about.</p>
+      <label for="em-email">Your email <span class="req">*</span></label>
+      <input id="em-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+      <fieldset class="regions"><legend>Areas <span class="req">*</span></legend>
+        ${R.map(r => `<label class="inline"><input type="checkbox" name="region" value="${r.id}"> ${escHtml(r.name)}</label>`).join('')}
+      </fieldset>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="send" type="submit">Sign me up</button>
+      <div class="msg" role="status"></div>
+      <p class="meta">We use your address only to send this email. Every email has an unsubscribe link, or <button type="button" class="linkbtn" data-unsub style="font-size:inherit;padding:0">unsubscribe here</button>.</p>`;
+  } else {
+    f.innerHTML = `
+      <h3 id="submit-h">Unsubscribe</h3>
+      <label for="em-email">Your email</label>
+      <input id="em-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+      <button class="send" type="submit">Unsubscribe</button>
+      <div class="msg" role="status"></div>`;
+  }
+  const msg = f.querySelector('.msg');
+  const bad = (text, el) => { msg.className = 'msg bad'; msg.textContent = text; if (el) el.focus(); };
+  const un = f.querySelector('[data-unsub]');
+  if (un) un.onclick = () => f.replaceWith(emailForm('leave'));
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const email = f.elements.email.value.trim();
+    if (!email || !f.elements.email.checkValidity()) return bad("That email address doesn't look right.", f.elements.email);
+    const regions = [...f.querySelectorAll('input[name=region]:checked')].map(x => x.value);
+    if (mode === 'join' && !regions.length) return bad('Please pick at least one area.');
+    const btn = f.querySelector('.send'); btn.disabled = true;
+    msg.className = 'msg'; msg.textContent = 'Sending…';
+    try {
+      const r = await fetch(mode === 'join' ? '/api/subscribe' : '/api/unsubscribe', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, regions, website: f.elements.website ? f.elements.website.value : '',
+                               elapsed_ms: Date.now() - opened }) });
+      let data = {}; try { data = await r.json(); } catch {}
+      if (!r.ok) throw new Error(data.error || `Something went wrong (${r.status}).`);
+      const done = document.createElement('div'); done.className = 'report';
+      done.innerHTML = mode === 'join'
+        ? `<h3>You're signed up</h3><p class="thanks">${data.updated ? "We've updated your areas." : "Thanks! Look for the weekly events email."}</p>`
+        : `<h3>Done</h3><p class="thanks">That address won't get the events email any more.</p>`;
+      f.replaceWith(done);
+    } catch (err) {
+      bad(err.message); btn.disabled = false;
+    }
+  };
+  setTimeout(() => f.elements.email.focus(), 0);
   return f;
 }
 
@@ -1154,9 +1232,13 @@ function resetAll() {
 
 // clicks: the list, the highlight, the empty-state reset and "Show all upcoming"
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-fp], [data-reset], [data-range], [data-view], [data-cat], [data-day], [data-hl], .open-submit');
+  const t = e.target.closest('[data-fp], [data-reset], [data-range], [data-view], [data-cat], [data-day], [data-hl], .open-submit, .open-email');
   if (!t) return;
-  if (t.classList.contains('open-submit')) {
+  if (t.classList.contains('open-email')) {
+    const body = $('submit-body');
+    body.innerHTML = ''; body.appendChild(emailForm()); showNear(submitDlg, t);
+  }
+  else if (t.classList.contains('open-submit')) {
     const body = $('submit-body');
     body.innerHTML = ''; body.appendChild(submitForm()); showNear(submitDlg, t);
   }

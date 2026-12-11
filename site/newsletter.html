@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Northland Events — Newsletter builder</title>
+<link rel="stylesheet" href="theme.css">
+<script src="staff.js"></script>
+<script src="regions.js"></script>
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 var(--font); }
+  .wrap { max-width:1180px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-size:20px; margin:0 0 2px; } h2 { font-size:16px; margin:22px 0 8px; }
+  .sub { color:var(--muted); font-size:13px; margin:0 0 18px; }
+  #lock { max-width:340px; margin:14vh auto 0; text-align:center; }
+  .btn { font:inherit; cursor:pointer; border:none; border-radius:8px; padding:8px 14px;
+    background:var(--accent); color:var(--accent-ink); font-weight:600; }
+  .btn.secondary { background:var(--panel); color:var(--accent); border:1px solid var(--accent); }
+  .btn:disabled { opacity:.5; cursor:default; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:end; }
+  .controls label { display:flex; flex-direction:column; font-size:13px; color:var(--muted); gap:3px; }
+  select, input[type=date], input[type=number], input[type=text], textarea {
+    font:inherit; font-size:14px; padding:6px 8px; border:1px solid var(--line); border-radius:8px;
+    background:var(--panel); color:var(--ink); }
+  textarea { width:100%; }
+  .presets button { margin-right:4px; }
+  .cols { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,640px); gap:18px; margin-top:16px; }
+  @media (max-width: 980px) { .cols { grid-template-columns: 1fr; } }
+  .cand { max-height:70vh; overflow:auto; }
+  .cand .day { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.05em;
+    color:var(--muted); margin:12px 0 4px; }
+  .row { display:flex; gap:8px; align-items:flex-start; padding:5px 0; border-bottom:1px solid var(--line); font-size:14px; }
+  .row .t { flex:1; min-width:0; } .row .m { color:var(--muted); font-size:12px; }
+  .row .star { cursor:pointer; border:none; background:none; font-size:18px; line-height:1; color:var(--line); padding:0 2px; }
+  .row .star.on { color:#E0A800; }
+  .row.picked .t b { color:var(--accent); }
+  iframe { width:100%; height:70vh; border:1px solid var(--line); border-radius:10px; background:#fff; }
+  .copybar { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; align-items:center; }
+  .ok { color:var(--ok); font-size:13px; } .bad { color:var(--no); font-size:13px; }
+  table.counts { border-collapse:collapse; font-size:14px; margin:6px 0 10px; }
+  table.counts td { padding:2px 14px 2px 0; } table.counts td:last-child { text-align:right; font-variant-numeric:tabular-nums; }
+  .help { color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<div id="lock"><p>Checking your staff login…</p></div>
+<div class="wrap" id="app" hidden>
+  <h1>Newsletter builder</h1>
+  <p class="sub">Pick a region and dates, adjust the picks, then copy the result into your newsletter software. Links go to each event's page on the calendar.</p>
+
+  <div class="panel">
+    <div class="controls">
+      <label>Region <select id="region"></select></label>
+      <span class="presets"><span class="help">Dates:</span>
+        <button class="btn secondary" data-preset="weekend">This weekend</button>
+        <button class="btn secondary" data-preset="7">Next 7 days</button>
+        <button class="btn secondary" data-preset="14">Next 14 days</button></span>
+      <label>From <input type="date" id="from"></label>
+      <label>To <input type="date" id="to"></label>
+      <label>How many <input type="number" id="count" min="3" max="60" value="12" style="width:5em"></label>
+      <button class="btn" id="pick">Pick for me</button>
+    </div>
+    <div class="controls" style="margin-top:10px">
+      <label style="flex:1 1 320px">Heading <input type="text" id="heading" maxlength="120"></label>
+      <label style="flex:1 1 220px">Link to the calendar at <input type="text" id="base" maxlength="120"></label>
+    </div>
+    <label class="help" style="display:block;margin-top:10px">Intro (optional)
+      <textarea id="intro" rows="2" maxlength="600"></textarea></label>
+  </div>
+
+  <div class="cols">
+    <div class="panel">
+      <h2 style="margin-top:0">Events <span class="help" id="cand-count"></span></h2>
+      <p class="help" style="margin-top:0">Tick to include. ★ shows an event large, with its picture. "Pick for me" favors events several sites list, with pictures, across categories and towns, and leaves out meetings and daily repeats.</p>
+      <div class="cand" id="cand"></div>
+    </div>
+    <div>
+      <div class="copybar">
+        <button class="btn" id="copy-rich">Copy for pasting</button>
+        <button class="btn secondary" id="copy-html">Copy HTML code</button>
+        <button class="btn secondary" id="copy-text">Copy plain text</button>
+        <button class="btn secondary" id="download">Download .html</button>
+        <span id="copy-msg" role="status"></span>
+      </div>
+      <p class="help" style="margin:0 0 8px">"Copy for pasting" works in most email editors (Mailchimp, Constant Contact, Gmail). If yours has an HTML or code block, use "Copy HTML code". Pictures load from the organizers' websites.</p>
+      <iframe id="preview" title="Newsletter preview"></iframe>
+    </div>
+  </div>
+
+  <div class="panel" id="subs" hidden style="margin-top:22px">
+    <h2 style="margin-top:0">Sign-ups from the calendar</h2>
+    <p class="help" style="margin-top:0">People who used "Events by email" on the calendar. Download the list and import it into your newsletter software; that's where emails are sent from and where unsubscribes are handled. The addresses are kept privately (never in the public repository).</p>
+    <div id="subs-body">Loading…</div>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+// same rule as worker/pages.js and scraper/seo.py `slug`
+const slug = (t) => (String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60).replace(/-+$/, "")) || "event";
+const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const dayOf = (s) => new Date(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+const longDay = (s) => { const d = dayOf(s); return `${WD[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}`; };
+function clock(s) {
+  if (!s || s.length < 16) return "";
+  const h = +s.slice(11, 13), m = +s.slice(14, 16);
+  return `${h % 12 || 12}${m ? ":" + String(m).padStart(2, "0") : ""} ${h < 12 ? "AM" : "PM"}`;
+}
+function whenText(e) {
+  if (e.all_day || !clock(e.start)) return longDay(e.start);
+  const t = e.times && e.times.length > 1 ? e.times.join(" · ") : clock(e.start) +
+    (e.end && e.end.slice(0, 10) === e.start.slice(0, 10) && e.end > e.start ? `–${clock(e.end)}` : "");
+  return `${longDay(e.start)} · ${t}`;
+}
+const place = (e) => {
+  const v = e.venue || "", c = e.city || e.area || "";
+  return v && c && v.toLowerCase().includes(c.toLowerCase()) ? v : [v, c].filter(Boolean).join(", ");
+};
+const norm = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+const MEETING = /\b(meeting|board|council|commission|committee|caucus|hearing|work session|closed)\b/i;
+
+let DATA = null, SHARDS = "ev", HL = new Set();
+let PICKED = new Set(), STAR = new Set(), FULL = new Map(), CANDS = [];
+let ROLE = "", PASS = "";
+
+Staff.require("newsletter.html").then(async (r) => {
+  ROLE = r; PASS = Staff.key(r);
+  $("lock").hidden = true; $("app").hidden = false;
+  Staff.nav("newsletter", r);
+  await start();
+  if (r === "admin") loadSubs();
+});
+
+async function start() {
+  const res = await fetch("data/events_public.json");
+  DATA = await res.json();
+  SHARDS = DATA.shards || "ev";
+  HL = new Set((DATA.highlights || []).map((h) => h.fingerprint));
+  const sel = $("region");
+  sel.innerHTML = `<option value="">All regions</option>` +
+    Regions.REGIONS.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join("");
+  $("base").value = location.origin;
+  for (const b of document.querySelectorAll("[data-preset]")) b.onclick = () => { preset(b.dataset.preset); autoPick(); };
+  for (const id of ["region", "from", "to"]) $(id).onchange = () => { if (id === "region") headingDefault(); autoPick(); };
+  $("count").onchange = autoPick;
+  $("pick").onclick = autoPick;
+  for (const id of ["heading", "intro", "base"]) $(id).oninput = render;
+  $("copy-rich").onclick = copyRich; $("copy-html").onclick = () => copyText(buildHtml(), "HTML code copied.");
+  $("copy-text").onclick = () => copyText(buildText(), "Plain text copied.");
+  $("download").onclick = download;
+  preset("weekend");
+  autoPick();
+}
+
+function preset(p) {
+  const t = new Date(); t.setHours(0, 0, 0, 0);
+  let from = new Date(t), to = new Date(t);
+  if (p === "weekend") {
+    const dow = t.getDay();                       // the coming Fri–Sun (or the rest of this one)
+    const toFri = dow === 0 ? 0 : (5 - dow + 7) % 7;
+    from.setDate(t.getDate() + (dow === 6 || dow === 0 ? 0 : toFri));
+    to = new Date(from); to.setDate(from.getDate() + (from.getDay() === 5 ? 2 : from.getDay() === 6 ? 1 : 0));
+  } else {
+    to.setDate(t.getDate() + Number(p) - 1);
+  }
+  $("from").value = iso(from); $("to").value = iso(to);
+  headingDefault();
+}
+
+function headingDefault() {
+  const r = $("region").value, from = $("from").value, to = $("to").value;
+  const where = r ? Regions.name(r) : "the Northland";
+  const span = from === to ? longDay(from) : `${longDay(from)} – ${longDay(to)}`;
+  $("heading").value = `Events in ${where}: ${span}`;
+}
+
+function candidates() {
+  const r = $("region").value, from = $("from").value, to = $("to").value;
+  return (DATA.events || []).filter((e) => {
+    const sd = e.start.slice(0, 10), ld = (e.end || e.start).slice(0, 10);
+    if (ld < from || sd > to) return false;
+    return !r || Regions.regionOf(e.area) === r;
+  }).sort((a, b) => a.start.localeCompare(b.start));
+}
+
+function autoPick() {
+  CANDS = candidates();
+  const n = Math.max(3, Math.min(60, Number($("count").value) || 12));
+  const titleCount = new Map();
+  for (const e of CANDS) titleCount.set(norm(e.title), (titleCount.get(norm(e.title)) || 0) + 1);
+  const score = (e) => {
+    const srcs = (e.sources || []).length;
+    let s = 3 * Math.min(srcs, 4) + (HL.has(e.fingerprint) ? 6 : 0) + (e.all_day ? 0 : 1);
+    if (MEETING.test(e.title)) s -= 20;
+    if ((titleCount.get(norm(e.title)) || 0) > 2) s -= 4;     // a daily or nightly repeat
+    if (e.category === "other") s -= 1;
+    return s;
+  };
+  const ranked = CANDS.map((e) => [score(e), e]).filter(([s]) => s > -10).sort((a, b) => b[0] - a[0]);
+  const perCat = new Map(), perArea = new Map(), titles = new Set();
+  const capCat = Math.max(3, Math.ceil(n / 3)), capArea = $("region").value ? Math.ceil(n / 2) : Math.max(2, Math.ceil(n / 5));
+  PICKED = new Set(); STAR = new Set();
+  for (const pass of [0, 1]) {                    // second pass relaxes the spread caps
+    for (const [, e] of ranked) {
+      if (PICKED.size >= n) break;
+      if (PICKED.has(e.fingerprint) || titles.has(norm(e.title))) continue;
+      if (!pass && ((perCat.get(e.category) || 0) >= capCat || (perArea.get(e.area) || 0) >= capArea)) continue;
+      PICKED.add(e.fingerprint); titles.add(norm(e.title));
+      perCat.set(e.category, (perCat.get(e.category) || 0) + 1);
+      perArea.set(e.area, (perArea.get(e.area) || 0) + 1);
+    }
+  }
+  drawCandidates();
+  loadFull().then(() => {
+    // star the two best picks that have a picture
+    const withImg = ranked.map(([, e]) => e).filter((e) => PICKED.has(e.fingerprint) && imgOf(e));
+    STAR = new Set(withImg.slice(0, 2).map((e) => e.fingerprint));
+    drawCandidates(); render();
+  });
+  render();
+}
+
+async function loadFull() {
+  const keys = new Set([...PICKED].map((fp) => fp.slice(0, 2)));
+  await Promise.all([...keys].map(async (k) => {
+    if (FULL.has("shard:" + k)) return;
+    try {
+      const d = await (await fetch(`data/${SHARDS}/${k}.json`)).json();
+      for (const e of d.events || []) FULL.set(e.fingerprint, e);
+      FULL.set("shard:" + k, true);
+    } catch {}
+  }));
+}
+const full = (e) => FULL.get(e.fingerprint) || e;
+const imgOf = (e) => { const i = full(e).image || ""; return /^https:\/\//.test(i) ? i : ""; };
+
+function drawCandidates() {
+  $("cand-count").textContent = `${PICKED.size} picked of ${CANDS.length}`;
+  let day = "", out = "";
+  for (const e of CANDS) {
+    const d = e.start.slice(0, 10);
+    if (d !== day) { day = d; out += `<div class="day">${esc(longDay(d))}</div>`; }
+    const on = PICKED.has(e.fingerprint), star = STAR.has(e.fingerprint);
+    const srcs = (e.sources || []).length;
+    out += `<div class="row${on ? " picked" : ""}">
+      <input type="checkbox" data-fp="${e.fingerprint}" ${on ? "checked" : ""} aria-label="Include ${esc(e.title)}">
+      <button class="star${star ? " on" : ""}" data-star="${e.fingerprint}" title="Feature (large, with picture)">★</button>
+      <div class="t"><b>${esc(e.title)}</b><div class="m">${esc(whenText(e).split(" · ").slice(1).join(" · ") || "All day")} · ${esc(place(e))}${srcs > 1 ? ` · ${srcs} sources` : ""}${HL.has(e.fingerprint) ? " · highlight" : ""}</div></div></div>`;
+  }
+  $("cand").innerHTML = out || `<p class="help">No events in these dates for this region.</p>`;
+  for (const c of $("cand").querySelectorAll("input[data-fp]")) c.onchange = async () => {
+    c.checked ? PICKED.add(c.dataset.fp) : (PICKED.delete(c.dataset.fp), STAR.delete(c.dataset.fp));
+    await loadFull(); drawCandidates(); render();
+  };
+  for (const s of $("cand").querySelectorAll("[data-star]")) s.onclick = async () => {
+    const fp = s.dataset.star;
+    STAR.has(fp) ? STAR.delete(fp) : (STAR.add(fp), PICKED.add(fp));
+    await loadFull(); drawCandidates(); render();
+  };
+}
+
+function picks() { return CANDS.filter((e) => PICKED.has(e.fingerprint)).map(full); }
+function link(e) {
+  const base = ($("base").value || location.origin).replace(/\/+$/, "");
+  return `${base}/event/${e.fingerprint}/${slug(e.title)}?utm_source=newsletter&utm_medium=email&utm_campaign=${$("from").value}`;
+}
+function blurb(e, max = 220) {
+  const d = String(e.description || "").replace(/\s+/g, " ").trim();
+  if (d.length <= max) return d;
+  const cut = d.slice(0, max), dot = cut.lastIndexOf(". ");
+  return dot > 80 ? cut.slice(0, dot + 1) : cut.replace(/\s+\S*$/, "") + "…";
+}
+
+// email-safe HTML: tables and inline styles only
+const C = { ink: "#0A145A", muted: "#4B5385", line: "#D8DBEE", link: "#2638C4" };
+const FONT = "Arial, Helvetica, sans-serif";
+function buildHtml() {
+  const evs = picks(), base = ($("base").value || location.origin).replace(/\/+$/, "");
+  const featured = evs.filter((e) => STAR.has(e.fingerprint) && imgOf(e));
+  const rest = evs.filter((e) => !featured.includes(e));
+  const rows = [];
+  rows.push(`<tr><td style="padding:0 0 10px;font-family:${FONT};color:${C.ink}">
+    <h1 style="margin:0 0 6px;font-size:24px;line-height:1.25;font-family:${FONT};color:${C.ink}">${esc($("heading").value)}</h1>
+    ${$("intro").value.trim() ? `<p style="margin:0;font-size:16px;line-height:1.5">${esc($("intro").value.trim())}</p>` : ""}</td></tr>`);
+  for (const e of featured) {
+    rows.push(`<tr><td style="padding:14px 0;border-top:1px solid ${C.line};font-family:${FONT};color:${C.ink}">
+      <a href="${esc(link(e))}"><img src="${esc(imgOf(e))}" width="600" alt="${esc(e.title)}" style="display:block;width:100%;max-width:600px;height:auto;border:0;border-radius:6px"></a>
+      <h2 style="margin:12px 0 4px;font-size:20px;line-height:1.3;font-family:${FONT}"><a href="${esc(link(e))}" style="color:${C.link};text-decoration:none">${esc(e.title)}</a></h2>
+      <p style="margin:0;font-size:15px;font-weight:bold">${esc(whenText(e))}</p>
+      <p style="margin:2px 0 0;font-size:15px;color:${C.muted}">${esc(place(e))}</p>
+      ${blurb(e) ? `<p style="margin:8px 0 0;font-size:15px;line-height:1.5">${esc(blurb(e))} <a href="${esc(link(e))}" style="color:${C.link}">Details</a></p>` : ""}</td></tr>`);
+  }
+  let day = "";
+  for (const e of rest) {
+    const d = e.start.slice(0, 10);
+    if (d !== day) {
+      day = d;
+      rows.push(`<tr><td style="padding:16px 0 4px;border-top:1px solid ${C.line};font-family:${FONT};font-size:13px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:${C.muted}">${esc(longDay(d))}</td></tr>`);
+    }
+    const img = imgOf(e);
+    const text = `<a href="${esc(link(e))}" style="color:${C.link};text-decoration:none;font-size:17px;font-weight:bold">${esc(e.title)}</a>
+      <div style="font-size:14px;margin-top:2px">${esc(whenText(e).split(" · ").slice(1).join(" · ") || "All day")}${place(e) ? ` · <span style="color:${C.muted}">${esc(place(e))}</span>` : ""}</div>
+      ${blurb(e, 160) ? `<div style="font-size:14px;line-height:1.45;margin-top:4px">${esc(blurb(e, 160))}</div>` : ""}`;
+    rows.push(`<tr><td style="padding:8px 0;font-family:${FONT};color:${C.ink}">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td valign="top" style="font-family:${FONT};color:${C.ink}">${text}</td>
+      ${img ? `<td valign="top" width="110" style="padding-left:12px"><a href="${esc(link(e))}"><img src="${esc(img)}" width="110" alt="" style="display:block;width:110px;height:auto;border:0;border-radius:4px"></a></td>` : ""}
+      </tr></table></td></tr>`);
+  }
+  const r = $("region").value, region = Regions.REGIONS.find((x) => x.id === r);
+  rows.push(`<tr><td style="padding:16px 0 0;border-top:1px solid ${C.line};font-family:${FONT};font-size:15px;color:${C.ink}">
+    See everything happening${region ? ` in ${esc(region.name)}` : " across the region"} on the <a href="${esc(base)}/?utm_source=newsletter&amp;utm_medium=email" style="color:${C.link}">Northland Events calendar</a>, or <a href="${esc(base)}/events/?utm_source=newsletter&amp;utm_medium=email" style="color:${C.link}">browse by town</a>. Plans change: check with the organizer before you go.</td></tr>`);
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;margin:0 auto">\n${rows.join("\n")}\n</table>`;
+}
+
+function buildText() {
+  const evs = picks(), base = ($("base").value || location.origin).replace(/\/+$/, "");
+  const out = [$("heading").value, ""];
+  if ($("intro").value.trim()) out.push($("intro").value.trim(), "");
+  let day = "";
+  for (const e of [...evs].sort((a, b) => a.start.localeCompare(b.start))) {
+    const d = e.start.slice(0, 10);
+    if (d !== day) { day = d; out.push(longDay(d).toUpperCase(), ""); }
+    out.push(e.title, [whenText(e).split(" · ").slice(1).join(" · ") || "All day", place(e)].filter(Boolean).join(" · "));
+    if (blurb(e, 160)) out.push(blurb(e, 160));
+    out.push(link(e), "");
+  }
+  out.push(`See everything on the Northland Events calendar: ${base}/`);
+  return out.join("\n");
+}
+
+function render() {
+  const doc = `<!doctype html><html><body style="margin:0;padding:20px;background:#ffffff">${buildHtml()}</body></html>`;
+  $("preview").srcdoc = doc;
+}
+
+function say(text, ok = true) { const m = $("copy-msg"); m.className = ok ? "ok" : "bad"; m.textContent = text; }
+async function copyText(text, done) {
+  try { await navigator.clipboard.writeText(text); say(done); }
+  catch { say("Couldn't copy. Try Download instead.", false); }
+}
+async function copyRich() {
+  const html = buildHtml(), text = buildText();
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      "text/html": new Blob([html], { type: "text/html" }),
+      "text/plain": new Blob([text], { type: "text/plain" }) })]);
+    say("Copied. Paste it into your newsletter editor.");
+  } catch {
+    // older browsers: select the rendered preview and copy it
+    try {
+      const d = $("preview").contentDocument, sel = d.getSelection(), range = d.createRange();
+      range.selectNodeContents(d.body); sel.removeAllRanges(); sel.addRange(range);
+      d.execCommand("copy"); sel.removeAllRanges(); say("Copied. Paste it into your newsletter editor.");
+    } catch { say("Couldn't copy. Try Download instead.", false); }
+  }
+}
+function download() {
+  const doc = `<!doctype html><html><head><meta charset="utf-8"><title>${esc($("heading").value)}</title></head><body style="margin:0;padding:20px">${buildHtml()}</body></html>`;
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([doc], { type: "text/html" }));
+  a.download = `northland-events-${$("from").value}.html`; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+// ── sign-ups (admin only: the Worker checks the password) ─────────────────
+let SUBS = [];
+async function loadSubs() {
+  $("subs").hidden = false;
+  try {
+    const r = await fetch("/api/subscribers", { headers: { "X-Admin-Key": PASS } });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || r.status);
+    if (!d.configured) { $("subs-body").textContent = "Sign-ups aren't switched on (no KV namespace)."; return; }
+    SUBS = d.items || [];
+    drawSubs();
+  } catch (err) { $("subs-body").innerHTML = `<span class="bad">Couldn't load sign-ups: ${esc(err.message)}</span>`; }
+}
+function drawSubs() {
+  const counts = new Map();
+  for (const s of SUBS) for (const r of s.regions) counts.set(r, (counts.get(r) || 0) + 1);
+  const rows = Regions.REGIONS.map((r) => `<tr><td>${esc(r.name)}</td><td>${counts.get(r.id) || 0}</td></tr>`).join("");
+  $("subs-body").innerHTML = `<p><b>${SUBS.length}</b> ${SUBS.length === 1 ? "address" : "addresses"} signed up.</p>
+    <table class="counts">${rows}</table>
+    <div class="controls">
+      <label>Region <select id="sub-region"><option value="">Everyone</option>${Regions.REGIONS.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join("")}</select></label>
+      <label>Signed up since <input type="date" id="sub-since"></label>
+      <button class="btn" id="sub-csv">Download CSV</button>
+    </div>
+    <h2>Remove addresses</h2>
+    <p class="help" style="margin-top:0">For someone who asks to be taken off. One address per line. Remove them in your newsletter software too.</p>
+    <textarea id="sub-remove" rows="3"></textarea>
+    <div class="copybar"><button class="btn secondary" id="sub-remove-btn">Remove</button><span id="sub-msg" role="status"></span></div>`;
+  $("sub-csv").onclick = () => {
+    const r = $("sub-region").value, since = $("sub-since").value;
+    const list = SUBS.filter((s) => (!r || s.regions.includes(r)) && (!since || s.signed_up.slice(0, 10) >= since));
+    const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
+    const csv = ["email,regions,signed_up", ...list.map((s) =>
+      [s.email, s.regions.map((x) => Regions.name(x)).join("; "), s.signed_up.slice(0, 10)].map(q).join(","))].join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+    a.download = `newsletter-signups${r ? "-" + r : ""}${since ? "-since-" + since : ""}.csv`; a.click();
+  };
+  $("sub-remove-btn").onclick = async () => {
+    const emails = $("sub-remove").value.split(/[\s,;]+/).filter(Boolean);
+    if (!emails.length) return;
+    const r = await fetch("/api/subscribers/remove", { method: "POST",
+      headers: { "Content-Type": "application/json", "X-Admin-Key": PASS }, body: JSON.stringify({ emails }) });
+    const d = await r.json().catch(() => ({}));
+    $("sub-msg").className = r.ok ? "ok" : "bad";
+    $("sub-msg").textContent = r.ok ? `Removed ${d.removed}.` : (d.error || "Couldn't remove.");
+    if (r.ok) loadSubs();
+  };
+}
+</script>
+</body>
+</html>

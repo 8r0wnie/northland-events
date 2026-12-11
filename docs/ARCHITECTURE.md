@@ -141,6 +141,9 @@ before collapsing, so the trend stays comparable. Tests:
 | `site/data/category_learning.json` | `scrape` (`feedback.build_learning`) | `admin.html` | yes | learned rules, near-misses, most common mistakes; regenerated |
 | KV `REPORTS` (Cloudflare) | `POST /api/report` | `admin.html` via `/api/reports` | never in git | open reports `open:<id>`; resolved `done:<id>` expire after 180 days |
 | KV `REPORTS`, `sub:*` keys | `POST /api/submit` (`index.html`, "Don't see your event?"), `POST /api/inbound` and the Worker's `email()` handler (emailed press releases, `kind: "email"`) | `admin.html` via `/api/submissions`; the scrape via `GET /api/inbox/feed` (`community-inbox` source, adapter `inbox`) | never in git | `sub:open:<id>`; filed (`added` / `declined`) `sub:done:<id>` expire after 365 days. The scrape turns open and `added` items into review-queue events (tier *potential*); `declined` ones drop out. The feed has no names or addresses (`docs/DEPLOY.md` §5, §13) |
+| KV `REPORTS`, `nl:*` keys | `POST /api/subscribe` / `/api/unsubscribe` (`index.html`, "Events by email") | `newsletter.html` via `GET /api/subscribers` (admin) | never in git, not in backups | one key per address, `nl:<sha256(lowercased address)>`; address, regions and dates in the key's metadata. The owner exports a CSV into the newsletter software (`docs/DEPLOY.md` §14) |
+| `site/events/<town>.html`, `site/events/index.html` | `scrape` (`seo.py`) | search engines, people (`/events/<town>`) | yes | one plain HTML page per town with events in the next 60 days; regenerated, pages for towns with nothing coming up are removed |
+| `site/data/sitemap.txt` | `scrape` (`seo.py`) | Worker → `/sitemap.xml` | yes | one site path per line: the calendar, town pages, every upcoming event page |
 | KV `REPORTS`, `tfb:*` keys | `POST /api/tabling-feedback` (`tabling.html`) | `admin.html` via `/api/tabling-feedback` | never in git | team ratings of tabling picks: `tfb:open:<id>`; marked read `tfb:read:<id>` kept for good (no expiry, since 2026-12-11): the training data for the tabling ranking |
 | `scraper/output/source_history.json` | `scrape` | `scrape` (auto-promotion) | yes | per source, last 14 runs: events, queued, carried. The full run log is `archive/source_runs/` |
 | `archive/events/<YYYY-MM>.jsonl` | `scrape` (`archive.record_events`) | `insights.py` | yes | **never trimmed**: every event ever published or queued, one line each, with first/last seen and changes ("Long-term archive" below) |
@@ -575,11 +578,45 @@ it with `tabling.html` ("Best match first").
 | `review.html` | — | redirect to `admin` | — |
 | `tabling.html` | owner + PBS North team | `tabling.json` (fallback `events.json`) | staff login (admin or team passphrase), `noindex` |
 | `recurring.html` | owner | `recurring_events.json`, `scrape_stats_history.json` | staff login (admin), `noindex` |
+| `newsletter.html` | owner + PBS North team | `events_public.json`, shards for the picked events; sign-ups via `GET /api/subscribers` | staff login (admin or team); the sign-up list is admin-only (checked by the Worker), `noindex` |
+| `/event/<fp>/<slug>` | public, search engines | the event's shard (Worker, `worker/pages.js`) | none |
+| `events/<town>.html`, `events/index.html` | public, search engines | written by `seo.py` | none |
 
-**Staff login (2026-12-11).** `site/staff.js` gives the three staff pages one
+**Search engines (2026-12-11).** The calendar is a JavaScript app inside a
+Google Sites frame, so search engines saw no events. Three things fix that:
+- Event pages. `GET /event/<fingerprint>/<slug>` is rendered by the Worker
+  from the event's shard. It's plain HTML with schema.org `Event` JSON-LD
+  (start/end with the Central offset, place, image, free offers) and Open
+  Graph tags for link previews. A wrong or missing slug gets a 301 to the
+  canonical address; a past or unknown event gets a `noindex` 404. About 8,000
+  static files would come too close to the 20,000-asset free limit, so these
+  aren't files.
+- Town pages, written by `seo.py` each scrape.
+- `/sitemap.xml` (from `data/sitemap.txt`, with the request's origin) and
+  `/robots.txt` (which keeps out `/api/` and the staff pages).
+
+`index.html` links to the town pages ("Browse events by town"), and each
+pop-up has "Share this event". The slug rule (`seo.slug`, `pages.js slug`,
+`pageSlug` in the pages) must stay the same; `test_seo.py` checks it.
+
+**Newsletter (2026-12-11).**
+- `newsletter.html` picks events for a region (`site/regions.js`, ten regions
+  over the areas) and a date range.
+  - "Pick for me" ranks by how many sites list the event, highlights, start
+    time and category; it skips meetings and daily repeats, and spreads picks
+    across categories and towns.
+  - Starred events show large, with their picture.
+- Output is email-safe HTML (tables, inline styles): copy it as formatted text
+  or as HTML code, copy plain text, or download it. Links go to the event
+  pages with `utm_source=newsletter`.
+- Sign-ups come from "Events by email" on the calendar (`/api/subscribe`) and
+  are exported as CSV for the newsletter software, which sends the emails.
+
+
+**Staff login (2026-12-11).** `site/staff.js` gives the staff pages one
 login (on `admin.html`), a shared menu and logout. The admin password, checked
-by the Worker's `/api/login`, opens all three. The tabling team's passphrase
-(a client-side SHA-256, `TEAM_HASH`) opens `tabling.html` only. A page opened
+by the Worker's `/api/login`, opens all of them. The tabling team's passphrase
+(a client-side SHA-256, `TEAM_HASH`) opens `tabling.html` and `newsletter.html`. A page opened
 without a login goes to `admin.html?next=<page>`. Logins last for the
 browser tab (`sessionStorage`). The tabling and trends pages keep casual
 viewers out, not determined ones: their JSON files are public. Passphrases

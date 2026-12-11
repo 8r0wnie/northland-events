@@ -157,7 +157,7 @@ python main.py backfill [--years 2]      # past years -> event_history.json only
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
 python insights.py [lead|withdrawn|sources|areas|reliability]   # what the archive/ ledger shows
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py && python tests/test_search_terms.py && python tests/test_archive.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py && python tests/test_search_terms.py && python tests/test_archive.py && python tests/test_seo.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -388,6 +388,24 @@ The exception is a few `midnight` events that really start at 12 AM.
   Most are summer fairs and sites read only by `posts`. `explore-minnesota`
   was the exception; it's now blocked (below). See `docs/ARCHITECTURE.md`, "Long-term
   archive".
+- **Search engines and the newsletter (2026-12-11, owner: "Google not finding
+  this is the biggest problem").**
+  - Every event has its own page, `/event/<fingerprint>/<slug>`. The Worker
+    renders it from the event's shard, with schema.org Event JSON-LD and Open
+    Graph tags (`worker/pages.js`).
+  - `scraper/seo.py` writes a page per town (`site/events/<town>.html`) and
+    `site/data/sitemap.txt`. The Worker serves `/sitemap.xml` and `/robots.txt`.
+  - The public page has "Events by email" (sign-ups go to KV `nl:*`, never the
+    repo), a "Share this event" link in each pop-up, and "Browse events by
+    town" in the footer.
+  - `newsletter.html` (staff) builds a region's newsletter (copy as formatted
+    text, HTML or plain text) and exports the sign-ups as CSV.
+  - Regions: `site/regions.js`. A new area belongs in a region there;
+    `test_seo.py` prints any area left out.
+  - Owner to do: verify the site in Google Search Console and submit the
+    sitemap (`docs/DEPLOY.md` §14).
+  - The slug rule exists three times: `seo.py`, `pages.js` and the pages. The
+    test checks Python against the Worker.
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one
   `ev/<xx>.json` shard per opened event, and the Worker reads one shard per
   report (`scraper/views.py`). `events.json` is still the full record and the
@@ -414,8 +432,9 @@ The exception is a few `midnight` events that really start at 12 AM.
 - **Staff login (2026-12-11):** `admin.html` is the login screen for every
   staff page, and `site/staff.js` holds the roles and the shared menu.
   - The admin password (Worker secret, checked by `/api/login`) opens Review &
-    sources, Annual events & trends and Tabling.
-  - The PBS North team's tabling passphrase opens Tabling only.
+    sources, Annual events & trends, Tabling and Newsletter.
+  - The PBS North team's tabling passphrase opens Tabling and Newsletter. The
+    newsletter's sign-up list is admin-only, and the Worker checks that.
   - A staff page opened without a login goes to `admin.html?next=<page>`.
   - The old `recurring.html` passphrase is retired.
   - The tabling passphrase's hash is in `staff.js` (`TEAM_HASH`) **and**

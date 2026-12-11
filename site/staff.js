@@ -5,12 +5,13 @@
 //   admin.html      Review & sources (the login screen too)
 //   recurring.html  Annual events & trends
 //   tabling.html    PBS North tabling list
+//   newsletter.html Newsletter builder (sign-up list: admin only, checked by the Worker)
 //
 // Two roles, chosen by which password is typed on admin.html:
 //   admin  the ADMIN_PASSWORD Worker secret (checked by POST /api/login):
 //          every page.
 //   team   the PBS North tabling team's passphrase (TEAM_HASH below, same
-//          value as TABLING_PASS_HASH in worker/index.js): the tabling page only.
+//          value as TABLING_PASS_HASH in worker/index.js): Tabling and Newsletter.
 // Both stay in sessionStorage for this browser tab. The data files are public
 // (the repo is public), so this keeps the tools out of casual view; the admin
 // API itself is checked on the server.
@@ -23,6 +24,7 @@
     { id: "admin", href: "admin.html", label: "Review & sources", roles: ["admin"] },
     { id: "recurring", href: "recurring.html", label: "Annual events & trends", roles: ["admin"] },
     { id: "tabling", href: "tabling.html", label: "Tabling", roles: ["admin", "team"] },
+    { id: "newsletter", href: "newsletter.html", label: "Newsletter", roles: ["admin", "team"] },
   ];
 
   const get = (k) => { try { return sessionStorage.getItem(k) || ""; } catch { return ""; } };

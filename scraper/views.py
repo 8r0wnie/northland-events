@@ -16,6 +16,8 @@ download and parse all of it. Since 2026-12-07 the scrape also writes:
   (series share one text). The calendar fetches it the first time someone
   types a search, so the first page load stays small (2026-12-10).
 - `tabling.json`: the full record of the tabling candidates, for tabling.html.
+- `../events/*.html` and `sitemap.txt`: town pages and the sitemap list for
+  search engines (seo.py), written only when `data_dir` sits in the site folder.
 - `highlights` inside `events_public.json`: up to 6 "Regional highlights" for
   the calendar's slideshow, each with the event's own image (see
   `pick_highlights`). The owner can pin or hide picks in `site/featured.json`.
@@ -212,6 +214,12 @@ def write_views(data_dir: Path, published: list[dict], generated: str, today: da
     for key, evs in shards.items():
         (sd / f"{key}.json").write_text(json.dumps({"generated": generated, "events": evs}, **compact),
                                         encoding="utf-8")
+
+    # town pages + sitemap list for search engines (seo.py), only into a real
+    # site folder (tests write views into a bare temp folder)
+    if (data_dir.parent / "index.html").exists():
+        from seo import write_seo
+        write_seo(data_dir.parent, published, today)
 
     tabling = [e for e in published if e.get("tabling")]
     (data_dir / "tabling.json").write_text(
