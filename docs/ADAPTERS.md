@@ -342,7 +342,7 @@ place comes before the time ("Pioneer Park Apartments, Ironwood, 9 to 9:30
 a.m.; ...") the text before the time is used. Towns are Gogebic County MI
 and Iron County WI plus evvnt's DMA list. Ontonagon County and Vilas County
 towns are dropped. EST/EDT times (Ontonagon is on Eastern time) move back an
-hour. 12-step meetings are dropped by `main.NOT_PUBLIC` (Rule 15). Tests:
+hour. 12-step meetings and support groups are dropped by `main.NOT_PUBLIC` (Rule 15). Tests:
 `tests/test_media.py`.
 
 ### `ovationtix` — OvationTix / AudienceView · browser

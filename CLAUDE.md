@@ -130,9 +130,10 @@ findings go in that entry's `notes:` field, not in docs.
     AKA, et al, Estate of, State of <state>) or a named court proceeding, so
     games ("Esko vs Proctor") stay.
 
-15. **No 12-step meetings, owner decision 2026-12-11.** Al-Anon, Alateen, AA,
-    NA and other "... Anonymous" or 12-step meetings never publish, from any
-    source. `main.NOT_PUBLIC` drops them by title.
+15. **No 12-step meetings or support groups, owner decisions 2026-12-11.**
+    Al-Anon, Alateen, AA, NA and other "... Anonymous" or 12-step meetings,
+    and every support group (SMART Recovery, grief, caregiver, DOVE), never
+    publish, from any source. `main.NOT_PUBLIC` drops them by title.
 
 ## Working on the scraper
 

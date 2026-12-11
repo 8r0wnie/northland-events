@@ -227,7 +227,9 @@ def test_globe_story_links():
 def test_twelve_step_filter():
     import main
     for t in ("Never Had It So Good AA Open Meeting", "Harbortown AA",
-              "Never Had It So Good AA Open Big Book Study", "Al-Anon Family Group"):
+              "Never Had It So Good AA Open Big Book Study", "Al-Anon Family Group",
+              "SMART Recovery meeting", "DOVE Support Group", "Grief Support Group",
+              "Caregiver Support Meeting"):
         assert main.NOT_PUBLIC.search(t), t
     for t in ("Klassic Kruisers Car Club", "AAU Volleyball", "Banana Split Social"):
         assert not main.NOT_PUBLIC.search(t), t

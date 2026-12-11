@@ -136,9 +136,8 @@ Checked and left out:
 
 The **Daily Globe**'s Community Calendar story is a regular day-by-day list
 (about 15–20 items a day), read by `dailyglobe` since 2026-12-11, once the
-owner ruled that 12-step meetings never publish (Rule 15). Food pantry
-hours, lodge and VFW meetings and other support groups (SMART Recovery,
-DOVE) still come through.
+owner ruled that 12-step meetings and support groups never publish
+(Rule 15). Food pantry hours and lodge and VFW meetings still come through.
 
 **Colleges (2026-12-08).** Every college and university in the DMA was
 surveyed. All are `category: college` (`colleges.py`; `docs/ARCHITECTURE.md`,

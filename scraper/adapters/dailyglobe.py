@@ -23,7 +23,7 @@ EST/EDT (Ontonagon County is on Eastern time) move back an hour.
 
 Out-of-DMA towns the Globe also covers (Ontonagon County, Vilas County) are
 dropped; an item whose town isn't recognised is kept (the paper is local).
-12-step meetings are dropped by main.NOT_PUBLIC (Rule 15).
+12-step meetings and support groups are dropped by main.NOT_PUBLIC (Rule 15).
 robots.txt asks for Crawl-delay: 10; a run is 1 section page + 2 stories.
 """
 from __future__ import annotations

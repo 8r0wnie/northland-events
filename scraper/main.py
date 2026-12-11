@@ -111,7 +111,11 @@ NOT_PUBLIC = re.compile(
     r"|\bal-?anon\b|\bala-?teen\b|\bnar-?anon\b|\b12[- ]step\b|\btwelve[- ]step\b"
     r"|\b(?:alcoholics|narcotics|overeaters|gamblers|cocaine|debtors|sex(?:ual)? addicts|emotions)\s+anonymous\b"
     r"|\b(?:AA|NA)\s+(?:open\s+|closed\s+)?(?:meetings?|groups?|big book)\b|\b(?:AA|NA)\s*$"
-    r"|\bbig book study\b", re.I)
+    r"|\bbig book study\b"
+    # ...and every support group (owner, 2026-12-11): SMART Recovery, grief,
+    # DOVE, caregiver groups
+    r"|\bsupport (?:groups?|meetings?|circles?)\b|\bsmart recovery\b|\brecovery (?:meetings?|groups?)\b",
+    re.I)
 
 FREQUENT_MIN_COUNT = 20    # same title this often in the window ≈ weekly or more
 FREQUENT_SERIES_DAYS = 60   # ...then show only its next 60 days (rolling)
