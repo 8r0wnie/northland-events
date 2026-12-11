@@ -196,7 +196,7 @@ Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
 `squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `grove`,
-`socast`, `duluthreader`, `geodir`, `dailyglobe`, `inbox`, `posts`. Adapters that drive a headless browser, and
+`socast`, `duluthreader`, `geodir`, `dailyglobe`, `calstory`, `inbox`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -343,7 +343,10 @@ The exception is a few `midnight` events that really start at 12 AM.
   WVCB, WTIP and the Ironwood Daily Globe (`dailyglobe`). Details and the left-out list:
   `docs/SOURCES.md`. `adapters.base.in_dma` drops out-of-area venues for
   regional media. WTIP and the Daily Globe list Al-Anon/AA meetings, and
-  Rule 15 drops them.
+  Rule 15 drops them. Batch 2 (same day, 28 more checked): ARAC, Sax-Zim
+  Bog, Red Cliff, WPR (`coverage: wide`), plus the Superior Telegram, Pine
+  Journal and Ely Echo calendar stories (`calstory`) and Pine Knot News
+  (`dailyglobe`). About 100 events in the window.
 - Explore Minnesota answers one search call per page load. The adapter makes
   exactly one call per run. Don't loop it.
 - **Data split (2026-12-07):** the calendar loads `events_public.json` and one

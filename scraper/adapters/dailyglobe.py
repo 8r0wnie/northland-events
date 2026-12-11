@@ -50,7 +50,7 @@ _RANGE_AP = re.compile(_ONE + r"\s*(?:-|–|to)\s*" + _ONE, re.I)
 _SINGLE_AP = re.compile(_ONE, re.I)
 # a sentence ends at ". " unless the word before is an abbreviation
 _ABBR = {"st", "ave", "rd", "dr", "ln", "hwy", "mt", "e", "w", "n", "s",
-         "co", "ft", "no", "jr", "sr", "u", "p"}
+         "co", "ft", "no", "jr", "sr", "u", "p", "mr", "mrs", "ms", "rev", "sgt", "lt", "capt", "i"}
 
 # Towns the Globe covers. In the DMA: Gogebic County MI and Iron County WI.
 _IN = {t: "MI" for t in ("ironwood township", "ironwood", "bessemer", "wakefield",
@@ -60,8 +60,11 @@ _IN.update({t: "WI" for t in ("hurley", "mercer", "montreal", "pence", "saxon",
 def _more_towns() -> None:
     """Other DMA towns the Globe mentions (Ashland, Washburn...): evvnt's list."""
     from adapters.evvnt import _TOWN_STATE
+    from adapters.exploremn import DMA_TOWNS
     for t, st in _TOWN_STATE.items():
         _IN.setdefault(t, st)
+    for t in DMA_TOWNS:                 # Minnesota towns (Pine Knot: Cloquet, Carlton...)
+        _IN.setdefault(t, "MN")
 
 
 _more_towns()
@@ -154,12 +157,23 @@ def place_of(text: str) -> tuple[str, str, str, bool]:
     if not state and re.search(r"\bWis\b\.?", place):
         state = "WI"
     venue = re.sub(r",?\s*Wis\.?$", "", place).strip(" ,")
-    venue = re.sub(r"^(?:located\s+(?:at\s+)?|from\s+)", "", venue, flags=re.I)
+    venue = re.sub(r"^(?:located\s+(?:at\s+)?|from\s+|at\s+(?:the\s+)?)", "", venue, flags=re.I)
+    if re.match(r"^(?:the\s+)?(?:first|second|third|fourth|last|every|each)\b|^\w+days\b", venue, re.I):
+        venue = ""     # "the third Wednesday of the month", "Mondays": a schedule, not a place
     if re.match(r"^\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}", venue) or venue in (")", "("):
         venue = ""     # a phone number, not a place
     if city and venue.lower().endswith(", " + city.lower()):
         venue = venue[: -len(city) - 2]
     return venue, city, state, True
+
+
+def plain_title(text: str) -> str:
+    """The words before an item's time: 'Community lunch at the Cloquet VFW.
+    Social hour ' -> 'Community lunch at the Cloquet VFW'; 'Holiday tea ' -> 'Holiday tea'."""
+    t = first_sentence(text).strip()
+    t = re.sub(r"\s*(?:,|\bis\b|\bare\b|\bfrom\b|\bat\b|\bstarting\b|\bbegins?\b)\s*$", "", t, flags=re.I).strip(" ,;:-")
+    t = re.sub(r"\s*(?:,|\bis\b|\bfrom\b)\s*$", "", t, flags=re.I).strip(" ,;:-")
+    return t if 3 <= len(t) <= 120 else ""
 
 
 def parse_story(html: str, story_date: date, url: str) -> list[Event]:
@@ -172,11 +186,31 @@ def parse_story(html: str, story_date: date, url: str) -> list[Event]:
     for p in box.css("p"):
         strong = p.css_first("strong")
         whole = clean_text(p.text())
-        if not strong or not whole:
+        if not whole:
             continue
         whole = re.sub(r"\b([ap])\.\s?m\b(?:\s?\.)?", r"\1.m.", whole)    # "a.m .", "a.m ;"
-        head = clean_text(strong.text())
-        rest = clean_text(whole[len(head):]) if whole.startswith(head) else ""
+        if not strong:
+            # Pine Knot: plain paragraphs. "FRIDAY, DEC. 11" is a heading;
+            # an item is "Title 7 p.m., place. Details": the title is the
+            # text before the time.
+            m = _DAY.match(whole)
+            if m and len(whole) <= 30:
+                day = _md(m[1], m[2], story_date) or day
+                section = ""
+                continue
+            if day is None:
+                continue
+            _, _, a0, _ = find_time(whole)
+            if a0 <= 0:
+                continue
+            head = plain_title(whole[:a0])
+            if not head:
+                continue
+            rest = whole[a0:]
+            head, rest = head, rest
+        else:
+            head = clean_text(strong.text())
+            rest = clean_text(whole[len(head):]) if whole.startswith(head) else ""
         if not rest.strip(" .,"):
             # heading paragraph
             m = _DAY.match(head)
@@ -257,6 +291,11 @@ class DailyGlobeAdapter:
         r = fetch.get(section)
         if r is None:
             return AdapterResult(self.name, ok=False, detail="section page failed")
+        if "/page/" in section:
+            # one standing calendar page, replaced each week (Pine Knot News)
+            events = tag_from_source(parse_story(r.text, date.today(), section), source)
+            return AdapterResult(self.name, events=events, ok=bool(events),
+                                 detail=f"{len(events)} items from the calendar page")
         links = story_links(r.text)[:STORIES]
         events: list[Event] = []
         for d, url in links:

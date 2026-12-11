@@ -55,6 +55,7 @@ from .duluthreader import DuluthReaderAdapter
 from .geodir import GeoDirAdapter
 from .dailyglobe import DailyGlobeAdapter
 from .inbox import InboxAdapter
+from .calstory import CalStoryAdapter
 
 GENERIC: list[Adapter] = [
     TribeEventsAdapter(),      # one API call, unambiguous when present
@@ -120,6 +121,7 @@ BY_PLATFORM: dict[str, Adapter] = {
     "geodir": GeoDirAdapter(),
     "dailyglobe": DailyGlobeAdapter(),
     "inbox": InboxAdapter(),
+    "calstory": CalStoryAdapter(),
 }
 
 __all__ = ["Adapter", "AdapterResult", "GENERIC", "BY_PLATFORM"]

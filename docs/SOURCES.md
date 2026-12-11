@@ -26,7 +26,7 @@ from `scraper/`.
 | `trust` | legacy `high`/`low` override, used only when `tier` is blank |
 | `refresh` | `relay` = the site refuses GitHub's datacenter IPs; CI fetches it through the site's Cloudflare Worker (`docs/DEPLOY.md` §10). `local` = legacy owner-PC refresh, unused |
 | `relay_hosts` | extra hosts to relay for a `refresh: relay` source, comma list (e.g. its ticketing API) |
-| `coverage` | `wide` (any category, since 2026-12-11) = the calendar reaches beyond the DMA (WPR, Northern Wilds, LSS). `main.py` drops events whose town is outside it (`adapters.base.in_dma`) and keeps events that name no town. For news sources read by `posts`: `local` = a TV station that covers only the DMA, so a story naming no place gets `area`. Blank = regional media (KAXE): an item must name a DMA town |
+| `coverage` | `wide` (any category, since 2026-12-11) = the calendar reaches beyond the DMA (WPR, Northern Wilds, LSS). `main.py` drops events whose town is outside it (`adapters.base.in_dma`) and keeps events that name no town (such events aren't filed under `area`, and a town in the address counts: `adapters.base.town_from_address`). For news sources read by `posts`: `local` = a TV station that covers only the DMA, so a story naming no place gets `area`. Blank = regional media (KAXE): an item must name a DMA town |
 | `inferred_ok` | `yes` = the owner opted this prose source in on `/admin` ("Text-read: publish"): its clean text-read events publish without review (`docs/ARCHITECTURE.md`, Verification). Owner-only; never set it in code |
 | `timefix` | per-site time correction an adapter applies. `utc-wall` = the site publishes local time as if it were UTC (jsonld) |
 | `notes` | triage findings, dated (e.g. "Triaged 2026-09: …") |
@@ -123,6 +123,11 @@ calendars (owner: "if they have calendars, I want that data"). All are
 | Hometown Focus (Iron Range weekly) | `hometown-focus` | `geodir`: one REST call | ~56 |
 | Ironwood Daily Globe | `ironwood-daily-globe` | `dailyglobe`: the weekly Community Calendar story | ~70 |
 | WTIP (Cook County community radio) | `wtip-calendar` | `ics`: Events Manager `/events.ics` | ~50 |
+| Superior Telegram | `superior-telegram-calendar` | `calstory`: the biweekly Community Calendar story | ~30 |
+| Cloquet Pine Journal | `pine-journal-calendar` | `calstory`: same Forum layout, bold label = title | ~20 |
+| Pine Knot News (Cloquet) | `pine-knot-news` | `dailyglobe`: the standing Community Events Calendar page | ~20 |
+| Ely Echo | `ely-echo` | `calstory`: the weekly community calendar article | ~5 |
+| WPR (northern + northwestern regions) | `wpr-events` | `tribe` with `?categories=`, `coverage: wide` | ~1 |
 
 Checked and left out:
 - **Townsquare Duluth** (B105, Kool 101.7, Mix 108): no calendars. `posts` on
@@ -133,6 +138,28 @@ Checked and left out:
   everything but the homepage.
 - **WXPR** (Rhinelander) mostly covers areas outside the DMA.
 - **KUMD** and **WELY** didn't answer.
+
+**Batch 2 (2026-12-11).** The owner asked to try every organization not yet
+tried. 28 more were checked:
+- **Active (8):** Arrowhead Regional Arts Council (its Google Calendar),
+  Friends of Sax-Zim Bog (`tribe`, nothing posted yet), Red Cliff Band
+  (`posts`, to review), and the media rows above.
+- **`no-calendar` (13):** Sugarloaf Cove, Men as Peacemakers, PAVSA,
+  Lutheran Social Service, Rotary Club of Duluth, Bad River Band, Mentor
+  North, Loaves and Fishes, Union Gospel Mission, Timberjay, International
+  Falls Journal, Northeastern Minnesotans for Wilderness and Girl Scouts River
+  Valleys (both mostly Twin Cities).
+- **`todo` (3):** Hawk Ridge (calendar empty in winter; revisit in April),
+  Northern Wilds and Lake Superior Magazine (each needs its own parser).
+- **Other statuses:**
+  - Ruby's Pantry is `closed`: it shut down on 2026-04-01.
+  - Grand Rapids Herald-Review is a `duplicate`: its evvnt feed is mostly the
+    Mesabi Tribune's.
+  - The Voyageurs Area Council (Scouting) and the Iron County Miner are
+    `blocked` (HTTP 403).
+- **Left out:** Leech Lake and KOJB are in the Bemidji market. Moose Lake
+  Star-Gazette and Lake County News-Chronicle have no findable site. Essentia
+  and St. Luke's foundations have no events page.
 
 The **Daily Globe**'s Community Calendar story is a regular day-by-day list
 (about 15–20 items a day), read by `dailyglobe` since 2026-12-11, once the

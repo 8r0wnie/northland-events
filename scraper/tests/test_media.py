@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from adapters import grove, socast, duluthreader, geodir, dailyglobe  # noqa: E402
+from adapters import grove, socast, duluthreader, geodir, dailyglobe, calstory  # noqa: E402
 from adapters.base import in_dma  # noqa: E402
 
 TODAY = date(2026, 12, 11)
@@ -233,6 +233,98 @@ def test_twelve_step_filter():
         assert main.NOT_PUBLIC.search(t), t
     for t in ("Klassic Kruisers Car Club", "AAU Volleyball", "Banana Split Social"):
         assert not main.NOT_PUBLIC.search(t), t
+
+
+def test_town_from_address():
+    from adapters.base import town_from_address
+    assert town_from_address("Milwaukee Art Museum, 700 N Art Museum Dr, Milwaukee, WI 53202") == ("Milwaukee", "WI", "53202")
+    assert town_from_address("Thorpe Langley Auditorium, 1710 Weeks Ave, Superior, 54880, United States") == ("Superior", "", "54880")
+    assert town_from_address("Rhinelander, WI") == ("Rhinelander", "WI", "")
+    assert town_from_address("Duluth Depot, 506 W Michigan St, Duluth, MN 55802-1586") == ("Duluth", "MN", "55802")
+    assert town_from_address("Wauwatosa Presbyterian Church") == ("", "", "")
+    assert town_from_address("Virtual") == ("", "", "")
+
+
+def test_wide_source_keeps_no_area_town():
+    from adapters.base import tag_from_source
+    from models import Event
+    from registry import Source
+    s = Source(id="wpr-events", name="WPR", url="", events_url="", category="news", state="WI",
+               area="Superior", platform="tribe", status="active", coverage="wide")
+    e = tag_from_source([Event(source_id="", title="Choral concert", start=datetime(2026, 12, 20, 19))], s)[0]
+    assert e.city == ""          # not filed under Superior: main's DMA check must see no town
+
+
+FORUM = """<div class="RichTextArticleBody"><h2>Saturday, Dec. 5</h2>
+<p><b>Superior: </b>A craft fair is 9 a.m. to 3 p.m. at the Douglas County Historical Society, 1101 John Ave.</p>
+<p><b>Superior: </b>Pianist<b> </b>Alex Sandor gives a Christmas concert at 3 p.m. at United Presbyterian Church, 229 N. 28th St.</p>
+<p><span>ADVERTISEMENT</span></p>
+<h2>Monday, Dec. 7</h2>
+<p><b>Superior:</b> Hard Hat Happy Hour is 4-6 p.m. at Cedar Lounge. Officials talk about the bridge.</p>
+<p><b>Gordon:</b> Transportation officials give an update at 9 a.m. at 1401 Tower Ave. Refreshments provided.</p>
+<h2>Wednesday, Jan. 6</h2>
+<p><b>Lake Nebagamon:</b> Santa and Mrs. Claus visit the auditorium from 4-6 p.m.</p>
+<p><b>Amnicon:</b> The old Brule Heritage Society holds a holiday gathering at 6 p.m. at Amnicon Town Hall.</p></div>"""
+
+PINEJOURNAL = """<div class="RichTextArticleBody"><h2>Wednesday, Dec. 9</h2>
+<p><b>Adult craft,</b> 4-6 p.m., Cloquet Public Library. Make a snowflake wall-hanging.</p>
+<h2>Sunday, Dec. 13</h2>
+<p><b>Lake Superior Youth Chorus,</b> 2 p.m., Moose Lake Community School auditorium. Tickets $20.</p>
+<p><b>Arrowhead Bookmobile,</b> 1:15-1:45 p.m. at Silver Brook Town Hall, Wrenshall; 2:30-3:15 p.m. in Kettle River.</p></div>"""
+
+ECHO = """<p><b>Open skating </b>will start on Tuesday, Dec. 1 at the Ely Ice Arena and runs through March 2.</p>
+<p><b>Ely for Ely Leadership Workshop </b>by Boundary Waters Connect will take place on Saturday, Dec. 5 at the Grand Ely Lodge from 10 a.m. to 3 p.m.</p>
+<p><b>Kids Christmas Workshop </b>will be held at Grace Lutheran Church in Ely on Sunday, Dec. 6 from 1-3:30 p.m.</p>"""
+
+PINEKNOT = """<div class="c-box"><P>FRIDAY, DEC. 11</P>
+<P>Tom Cawcutt Christmas concert 7 p.m., Our Savior's Lutheran Church, <a href='x'>Cloquet</a>. Doors open 6 p.m.</P>
+<P>SATURDAY, DEC. 12</P>
+<P>Holiday tea 1-3 p.m. at the Historic Scott House, 1321 County Road 4, Carlton. Tickets: $30.</P>
+<P>Tinker Kids 4-5 p.m. the third Wednesday of the month.</P></div>"""
+
+
+def test_calstory_forum():
+    ev = {e.title: e for e in calstory.parse_forum(FORUM, date(2026, 12, 5), "u")}
+    c = ev["Craft fair"]
+    assert c.start == datetime(2026, 12, 5, 9) and c.end == datetime(2026, 12, 5, 15)
+    assert c.venue == "Douglas County Historical Society, 1101 John Ave" and c.city == "Superior" and c.state == "WI"
+    p = ev["Pianist Alex Sandor gives a Christmas concert"]
+    assert p.start.hour == 15 and p.venue == "United Presbyterian Church, 229 N. 28th St"
+    h = ev["Hard Hat Happy Hour"]
+    assert h.start == datetime(2026, 12, 7, 16) and h.end == datetime(2026, 12, 7, 18) and h.venue == "Cedar Lounge"
+    t = ev["Transportation officials give an update"]
+    assert t.venue == "1401 Tower Ave" and t.city == "Gordon"
+    s = ev["Santa and Mrs. Claus visit the auditorium"]
+    assert s.start == datetime(2027, 1, 6, 16)          # January rolls into next year
+    assert ev["The old Brule Heritage Society holds a holiday gathering"].city == "Amnicon"   # a town we don't list
+
+
+def test_calstory_title_labels():
+    ev = {e.title: e for e in calstory.parse_forum(PINEJOURNAL, date(2026, 12, 5), "u")}
+    a = ev["Adult craft"]                                # Pine Journal: the bold label is the title
+    assert a.start == datetime(2026, 12, 9, 16) and a.venue == "Cloquet Public Library" and a.city == "Cloquet"
+    y = ev["Lake Superior Youth Chorus"]                 # not the town of Superior
+    assert y.city == "Moose Lake" and y.state == "MN"
+    b = ev["Arrowhead Bookmobile"]
+    assert b.venue == "Silver Brook Town Hall" and b.city == "Wrenshall" and b.end == datetime(2026, 12, 13, 13, 45)
+
+
+def test_calstory_boldlead():
+    ev = {e.title: e for e in calstory.parse_boldlead(ECHO, date(2026, 12, 3), "u")}
+    assert "Open skating" not in ev                      # started Dec. 1: an ongoing program
+    w = ev["Ely for Ely Leadership Workshop"]
+    assert w.start == datetime(2026, 12, 5, 10) and w.end == datetime(2026, 12, 5, 15) and w.venue == "Grand Ely Lodge"
+    k = ev["Kids Christmas Workshop"]
+    assert k.start == datetime(2026, 12, 6, 13) and k.end == datetime(2026, 12, 6, 15, 30) and k.city == "Ely"
+
+
+def test_pineknot_plain_paragraphs():
+    ev = {e.title: e for e in dailyglobe.parse_story(PINEKNOT, date(2026, 12, 11), "u")}
+    t = ev["Tom Cawcutt Christmas concert"]
+    assert t.start == datetime(2026, 12, 11, 19) and t.venue == "Our Savior's Lutheran Church" and t.city == "Cloquet"
+    h = ev["Holiday tea"]
+    assert h.start == datetime(2026, 12, 12, 13) and h.venue.startswith("Historic Scott House") and h.city == "Carlton"
+    assert ev["Tinker Kids"].venue == ""                 # a schedule, not a place
 
 
 if __name__ == "__main__":

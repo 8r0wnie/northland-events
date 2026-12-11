@@ -321,6 +321,27 @@ offset, and the address comes as `street`, `city`, `region` and `zip`. The
 site answers fast repeat requests with HTTP 429, so keep it to one call. The
 theme's `logo-background` placeholder image is skipped. Tests: `tests/test_media.py`.
 
+### `calstory` — newspapers' community calendar stories
+Added 2026-12-11. The adapter follows the newest 2 story links on
+`events_url`. Two layouts:
+- **Forum Communications** (Superior Telegram, Pine Journal: `topics/events`
+  → `/news/local/community-calendar-...`). `.RichTextArticleBody` holds `<h2>`
+  day headings ("Saturday, Dec. 5"; read in document order) and paragraphs
+  that start with a bold label. If most labels in a story are known towns
+  (Telegram), the label is the town. The title then comes from the prose: "A
+  craft fair is 9 a.m. ..." → "Craft fair", or the words before the time.
+  The place is "at …" up to the sentence end, a `;`, a time, or "Ave.
+  Refreshments". Otherwise (Pine Journal) the label is the title and the place
+  follows the time, as in `dailyglobe`.
+- **Bold-lead** (Ely Echo: homepage → `/article/NNNN,...community-calendar...`).
+  `<p><b>Title</b> prose</p>`, and the paragraph's first date
+  (`posts.find_dates`) is the day. An item whose first date has already
+  passed is an ongoing program and is skipped.
+
+Times come from `dailyglobe.find_time`. The reference date is the story's
+`article:published_time`. Forum asks for Crawl-delay 10, so a run is 3
+requests. Tests: `tests/test_media.py`.
+
 ### `inbox` — community inbox (submissions + emailed press releases)
 Added 2026-12-11 for the `community-inbox` source (tier *potential*, so
 everything goes to review). Reads `GET /api/inbox/feed` on the Worker with
@@ -358,7 +379,13 @@ place comes before the time ("Pioneer Park Apartments, Ironwood, 9 to 9:30
 a.m.; ...") the text before the time is used. Towns are Gogebic County MI
 and Iron County WI plus evvnt's DMA list. Ontonagon County and Vilas County
 towns are dropped. EST/EDT times (Ontonagon is on Eastern time) move back an
-hour. 12-step meetings and support groups are dropped by `main.NOT_PUBLIC` (Rule 15). Tests:
+hour. 12-step meetings and support groups are dropped by `main.NOT_PUBLIC` (Rule 15).
+**Pine Knot News** (same CMS) uses it too. Its `events_url` is a standing
+`/page/community-events-calendar/105.html`, read directly with today as the
+reference date. Its paragraphs have no bold. A plain paragraph like "FRIDAY,
+DEC. 11" is a day heading, and an item's title is the text before its time
+(`plain_title`). A venue that is a schedule ("the third Wednesday of the
+month") is dropped. Tests:
 `tests/test_media.py`.
 
 ### `ovationtix` — OvationTix / AudienceView · browser

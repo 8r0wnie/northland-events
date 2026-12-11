@@ -28,7 +28,7 @@ except (AttributeError, ValueError):
 import fetch
 from registry import load_sources, Source
 from adapters import GENERIC, BY_PLATFORM
-from adapters.base import in_dma
+from adapters.base import in_dma, town_from_address
 from models import Event, truncate_desc, is_court_case
 from verify import group_events, classify, review_reason, load_decisions
 from collapse import collapse_repeats
@@ -189,7 +189,15 @@ def cmd_scrape(args) -> None:
         if s.coverage == "wide":
             # statewide/regional calendars (WPR, Northern Wilds, LSS): keep
             # events in DMA towns, or that name no town at all
-            inside = [e for e in events if in_dma(e.city, e.state)]
+            inside = []
+            for e in events:
+                city, state, zip_code = e.city, e.state, ""
+                if not city:      # a feed's LOCATION: "Venue, 700 N Art Museum Dr, Milwaukee, WI 53202"
+                    city, state, zip_code = town_from_address(e.address or e.venue)
+                if in_dma(city, state if city else "", zip_code):
+                    if city and not e.city:
+                        e.city = city
+                    inside.append(e)
             if len(inside) < len(events):
                 detail += f"  [{len(events) - len(inside)} outside the DMA dropped]"
             events = inside
