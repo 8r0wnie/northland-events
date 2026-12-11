@@ -64,6 +64,16 @@
 //        Central wall time with TZID=America/Chicago and a VTIMEZONE block.
 //   POST /api/relay  (scraper only; auth = an in-progress Actions run, not the
 //        passphrase) -> fetch one URL from Cloudflare for a `refresh: relay` host
+//   GET  /api/inbox/feed  (scraper only; same run auth) -> {items:[...]}: open and
+//        "added" submissions and emails, without names or email addresses, for
+//        the `inbox` adapter (community-inbox source → review queue)
+//   POST /api/inbound {from, subject, text, html?, date?, attachments?} or
+//        {messages:[...]}  (header X-Inbound-Key = INBOUND_SECRET secret)
+//        -> an emailed press release into the inbox as sub:open:<id>, kind
+//        "email". Used by scripts/gmail_forwarder.gs. Max 10 a sender a day.
+//
+// Email handler: `email(message)` takes mail from Cloudflare Email Routing
+// (when a domain is set up, docs/DEPLOY.md §13) into the same inbox.
 
 const DECISIONS = "moderation/decisions.csv";
 const ANNUAL = "moderation/annual_decisions.csv";
@@ -110,6 +120,11 @@ export default {
     }
   },
 
+  // Cloudflare Email Routing → emailed press releases (docs/DEPLOY.md §13)
+  async email(message, env, ctx) {
+    await receiveEmail(message, env);
+  },
+
   // Daily scrape trigger (owner, 2026-12-08): GitHub's own schedule is
   // best-effort and ran 13 hours late on 2026-12-07, then skipped 2026-12-08.
   // Cloudflare Cron Triggers fire on time. wrangler.toml fires at 08:20 and
@@ -136,6 +151,10 @@ async function api(request, env, url) {
   // the scraper's relay authenticates differently (a live GitHub Actions run)
   // and uses that run's token, so it works without the admin secrets
   if (url.pathname === "/api/relay" && request.method === "POST") return relay(request, env);
+  // the scrape reading the submissions/email inbox: same run-token auth
+  if (url.pathname === "/api/inbox/feed" && request.method === "GET") return inboxFeed(request, env);
+  // emailed press releases from the Gmail forwarder: INBOUND_SECRET
+  if (url.pathname === "/api/inbound" && request.method === "POST") return inboundEmail(request, env);
   // community "Report a problem": public, so it never touches GitHub
   if (url.pathname === "/api/report" && request.method === "POST") return report(request, env, url);
   // PBS North team feedback on tabling picks: gated by the tabling page's passphrase
@@ -827,6 +846,167 @@ async function resolveSubmissions(env, payload) {
     count++;
   }
   return { ok: true, count };
+}
+
+// ── emailed press releases (2026-12-11) ──────────────────────────────────────
+// Organizers email an event or a press release; it joins the same KV inbox as
+// "Don't see your event?" (sub:open:<id>, kind "email") and shows on /admin →
+// Submitted events. Two ways in, both free:
+//   1. Cloudflare Email Routing → this Worker's `email` handler (needs a
+//      domain on Cloudflare; docs/DEPLOY.md §13).
+//   2. A Gmail inbox + scripts/gmail_forwarder.gs (Apps Script), which posts
+//      each new message to POST /api/inbound with X-Inbound-Key = the
+//      INBOUND_SECRET Worker secret.
+// The daily scrape reads the inbox through GET /api/inbox/feed (an
+// in-progress Actions run, like the relay) and its `inbox` source turns each
+// message into review-queue candidates. Nothing publishes until the owner
+// approves it in the review queue (sources.yaml: community-inbox is
+// tier potential). Senders' addresses stay in KV and never reach the repo.
+const EMAILS_PER_SENDER_DAY = 10;
+const EMAIL_TEXT_MAX = 20000;
+
+async function storeEmail(env, m) {
+  if (!env.REPORTS) throw httpError("the REPORTS KV namespace isn't bound", 503);
+  const from = clip(m.from, 200).toLowerCase();
+  const subject = clip(m.subject, 300) || "(no subject)";
+  let text = clipNote(m.text, EMAIL_TEXT_MAX);
+  if (text.length < 20 && m.html) text = clipNote(htmlToText(m.html), EMAIL_TEXT_MAX);
+  if (!from || text.length < 20) return { ok: false, reason: "empty" };
+  const day = new Date().toISOString().slice(0, 10);
+  const rl = `rl:mail:${(await sha256(`${from}|${day}`)).slice(0, 24)}`;
+  const n = Number(await env.REPORTS.get(rl)) || 0;
+  if (n >= EMAILS_PER_SENDER_DAY) return { ok: false, reason: "rate" };
+  await env.REPORTS.put(rl, String(n + 1), { expirationTtl: 86400 });
+  const at = new Date().toISOString();
+  const id = `${at.replace(/[-:.TZ]/g, "").slice(0, 14)}-${crypto.randomUUID().slice(0, 8)}`;
+  const rec = {
+    id, at, kind: "email", title: subject, subject, from, text,
+    sent: clip(m.date, 60), attachments: (m.attachments || []).slice(0, 10).map((a) => clip(a, 120)),
+    // the form's fields, so /admin can show it like a submission
+    date: "", city: "", description: text.slice(0, 2000), contact: from,
+  };
+  await env.REPORTS.put(`sub:open:${id}`, JSON.stringify(rec), { metadata: { date: "", title: subject.slice(0, 60) } });
+  return { ok: true, id };
+}
+
+async function inboundEmail(request, env) {
+  const key = request.headers.get("X-Inbound-Key") || "";
+  if (!env.INBOUND_SECRET || key.length < 16) return json({ error: "inbound: not configured" }, 401);
+  const [a, b] = await Promise.all([sha256(key), sha256(env.INBOUND_SECRET)]);
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  if (diff) return json({ error: "inbound: wrong key" }, 401);
+  const p = await body(request);
+  const items = Array.isArray(p.messages) ? p.messages.slice(0, 50) : [p];
+  const out = [];
+  for (const m of items) out.push(await storeEmail(env, m));
+  return json({ ok: true, results: out });
+}
+
+// Cloudflare Email Routing hands us the raw message (RFC 822).
+async function receiveEmail(message, env) {
+  const raw = await new Response(message.raw).arrayBuffer();
+  const parsed = parseMime(new TextDecoder("latin1").decode(raw));
+  const res = await storeEmail(env, {
+    from: message.from, subject: decodeWords(message.headers.get("subject") || ""),
+    date: message.headers.get("date") || "", text: parsed.text, html: parsed.html,
+    attachments: parsed.attachments,
+  });
+  if (!res.ok && res.reason === "rate") message.setReject("Too many messages today; please try tomorrow.");
+}
+
+// A small MIME reader: enough for text/plain or text/html bodies, nested
+// multiparts, base64 and quoted-printable, and RFC 2047 headers.
+function parseMime(src) {
+  const out = { text: "", html: "", attachments: [] };
+  walk(src);
+  return out;
+  function walk(part) {
+    const cut = part.search(/\r?\n\r?\n/);
+    const head = cut < 0 ? part : part.slice(0, cut);
+    const bodyText = cut < 0 ? "" : part.slice(cut).replace(/^\r?\n\r?\n/, "");
+    const headers = {};
+    for (const line of head.replace(/\r?\n[ \t]+/g, " ").split(/\r?\n/)) {
+      const i = line.indexOf(":");
+      if (i > 0) headers[line.slice(0, i).trim().toLowerCase()] = line.slice(i + 1).trim();
+    }
+    const ctype = (headers["content-type"] || "text/plain").toLowerCase();
+    const disp = (headers["content-disposition"] || "").toLowerCase();
+    const boundary = /boundary="?([^";]+)"?/i.exec(headers["content-type"] || "");
+    if (ctype.startsWith("multipart/") && boundary) {
+      const parts = bodyText.split("--" + boundary[1]);
+      for (const p of parts.slice(1)) {
+        if (p.startsWith("--")) break;
+        walk(p.replace(/^\r?\n/, ""));
+      }
+      return;
+    }
+    const name = /filename\*?="?([^";]+)"?/i.exec(headers["content-disposition"] || "")
+      || /name="?([^";]+)"?/i.exec(headers["content-type"] || "");
+    if (disp.startsWith("attachment") || (!ctype.startsWith("text/") && name)) {
+      out.attachments.push(decodeWords(name ? name[1] : ctype));
+      return;
+    }
+    const charset = (/charset="?([^";]+)"?/i.exec(ctype) || [, "utf-8"])[1];
+    const enc = (headers["content-transfer-encoding"] || "").toLowerCase();
+    let bytes;
+    if (enc === "base64") {
+      try { bytes = Uint8Array.from(atob(bodyText.replace(/\s+/g, "")), (c) => c.charCodeAt(0)); }
+      catch { bytes = latin1Bytes(bodyText); }
+    } else if (enc === "quoted-printable") {
+      bytes = latin1Bytes(bodyText.replace(/=\r?\n/g, "").replace(/=([0-9A-F]{2})/gi,
+        (_, h) => String.fromCharCode(parseInt(h, 16))));
+    } else {
+      bytes = latin1Bytes(bodyText);
+    }
+    let text;
+    try { text = new TextDecoder(charset).decode(bytes); } catch { text = new TextDecoder("utf-8").decode(bytes); }
+    if (ctype.startsWith("text/html")) { if (!out.html) out.html = text; }
+    else if (ctype.startsWith("text/plain")) { if (!out.text) out.text = text; }
+  }
+}
+
+function latin1Bytes(s) {
+  return Uint8Array.from(s, (c) => c.charCodeAt(0) & 0xff);
+}
+
+function decodeWords(s) {
+  return String(s || "").replace(/=\?([^?]+)\?([BQ])\?([^?]*)\?=/gi, (_, cs, mode, data) => {
+    let bytes;
+    if (mode.toUpperCase() === "B") {
+      try { bytes = Uint8Array.from(atob(data), (c) => c.charCodeAt(0)); } catch { return data; }
+    } else {
+      bytes = latin1Bytes(data.replace(/_/g, " ").replace(/=([0-9A-F]{2})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))));
+    }
+    try { return new TextDecoder(cs).decode(bytes); } catch { return data; }
+  });
+}
+
+function htmlToText(html) {
+  return String(html || "")
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<br\s*\/?>|<\/(p|div|li|h[1-6]|tr)>/gi, "\n")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"').replace(/&#39;|&rsquo;/g, "'")
+    .replace(/[ \t]+/g, " ").replace(/\n\s*\n+/g, "\n\n").trim();
+}
+
+// The scrape's view of the inbox: open items and ones the owner marked added,
+// never declined ones, and never names or email addresses.
+async function inboxFeed(request, env) {
+  const ok = env.RELAY_DEV === "1"
+    || await verifyRun(env, request.headers.get("X-Relay-Run"), request.headers.get("X-Relay-Token"));
+  if (!ok) return json({ error: "inbox: not an in-progress run of this repo" }, 401);
+  if (!env.REPORTS) return json({ items: [] });
+  const [open, done] = await Promise.all([kvJsonByPrefix(env, "sub:open:", 1000), kvJsonByPrefix(env, "sub:done:", 1000)]);
+  const scrub = (t) => String(t || "").replace(/[^\s@<>()]+@[^\s@<>()]+\.[a-z]{2,}/gi, "[email]");
+  const items = [...open, ...done.filter((r) => r.decision === "added")].map((r) => (r.kind === "email"
+    ? { id: r.id, kind: "email", at: r.at, sent: r.sent, subject: scrub(r.subject), text: scrub(r.text) }
+    : { id: r.id, kind: "form", at: r.at, title: r.title, date: r.date, end_date: r.end_date,
+        start: r.start, end: r.end, all_day: r.all_day, venue: r.venue, city: r.city, state: r.state,
+        url: r.url, description: scrub(r.description), category: r.category }));
+  return json({ items });
 }
 
 // ── "Add to calendar" .ics (2026-12-10) ──────────────────────────────────────

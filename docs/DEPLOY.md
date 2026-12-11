@@ -201,7 +201,7 @@ If you ever want a page for the review queue too, repeat with
 (mark it unlisted in the site's nav, or don't add it to the menu — it's still
 passphrase-gated).
 
-## 5. Manual events (Facebook-only, word-of-mouth) — submission form DONE, publishing later
+## 5. Manual events (Facebook-only, word-of-mouth) — submission form DONE, publishing via review DONE
 
 **"Don't see your event?" (since 2026-12-07).** A button beside the filters
 on the public calendar opens a form with these fields:
@@ -217,8 +217,18 @@ Name, date, town and description are required. The form posts to
 and marks it **Handled / added** or **Not a fit** (`sub:done:<id>`, kept 365
 days).
 
-**Nothing is published automatically.** For now, add the event, or the
-source it came from, yourself. Names and emails never reach the repo.
+**Publishing (since 2026-12-11).** The daily scrape reads the inbox through
+`GET /api/inbox/feed` (scraper only: an in-progress Actions run, the same
+check as the relay). The `community-inbox` source (adapter `inbox`, tier
+*potential*) turns each submission into an event, and each emailed press
+release (§13) into the events it describes. Every one of them goes to the
+**Review** tab and publishes only when the owner approves it there.
+- **Not a fit** takes an item out of the feed, so it leaves the review queue
+  on the next run.
+- **Handled** files the card and keeps the event in the feed. An approved
+  event stays published until its date passes.
+- The feed never carries names or email addresses (addresses in the text
+  become "[email]"). Only the event fields reach `review_queue.json`.
 
 The Worker's checks:
 - The date must be today or later, and within 2 years.
@@ -227,10 +237,7 @@ The Worker's checks:
 - A honeypot field, and a form sent in under 4 s, are dropped silently.
 - At most 5 submissions per visitor per hour (`SUBMITS_PER_HOUR`).
 
-**Still planned:** an "Add to calendar" button on the admin card that commits
-the event to a file the scraper publishes (a `manual` source, like the
-original Google Form → Sheet idea below). With it, submitted events wouldn't
-need hand entry. The original idea:
+The original idea, before the inbox, was:
 
 1. Google Form with fields: Title, Date, Start time, End time, Venue, City,
    Category, Description, Link.
@@ -515,3 +522,43 @@ decisions).
 `northland-reports`, §11). Reporters' notes and emails must never go in the
 repo or its public releases (Rule 12). Resolved reports already live on as
 `moderation/corrections.csv`.
+
+## 13. Emailed press releases — code DONE (2026-12-11), address not set up yet
+
+Organizers can email an event or a press release. Each message joins the
+same KV inbox as the "Don't see your event?" form (`sub:open:<id>`, `kind:
+"email"`) and shows on `/admin` → **Submitted events** with its sender, text
+and attachment names. The next scrape reads the event(s) out of the text with
+the `posts` reader (`inferred`) into the **Review** tab (§5). Attachments
+(PDF flyers) aren't read. Open the email when the text says "see attached".
+Each sender is limited to 10 messages a day.
+
+There are two ways in, both free. Pick one:
+
+**A. Cloudflare Email Routing (needs a domain on Cloudflare).** If a domain
+is ever added to the Cloudflare account (e.g. for the PBS North move):
+1. Dashboard → the domain → Email → Email Routing → enable it.
+2. Routes → Custom address, e.g. `events@<domain>` → action **Send to a
+   Worker** → `northland-events`.
+3. The Worker's `email()` handler stores each message. No secret is needed.
+
+**B. A Gmail address + Apps Script (works today, no domain).**
+1. Make a dedicated free Gmail account for submissions, so the owner's own
+   address is never published.
+2. Create a long random secret and set it as the Worker secret
+   `INBOUND_SECRET`: Cloudflare dashboard → Worker → Settings → Variables
+   and Secrets.
+3. In that Gmail account, open script.google.com → New project, and paste in
+   `scripts/gmail_forwarder.gs`.
+4. Project Settings → Script properties:
+   - `INBOUND_URL` = `https://northland-events.cbrown21.workers.dev/api/inbound`
+   - `INBOUND_SECRET` = the same secret.
+5. Triggers → Add trigger → `forwardNewMail`, time-driven, every 10
+   minutes. Approve the Gmail and external-request permissions once.
+6. Each forwarded thread gets the Gmail label `sent-to-calendar`.
+
+Then publish the address: add it next to "Don't see your event?" on the
+calendar (`site/index.html`).
+
+**Not backed up**, like the rest of the KV inbox (§12): senders' addresses
+must not go in the repo.

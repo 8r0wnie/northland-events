@@ -192,7 +192,7 @@
 
   <!-- SUBMISSIONS ------------------------------------------------------- -->
   <section id="tab-submissions" hidden>
-    <p class="note">Events people sent with <b>Don't see your event?</b> on the public calendar, soonest first. Nothing here is published automatically. Check the event, add it (or the source it came from) yourself, then mark it <b>Handled</b>, or <b>Not a fit</b> if it doesn't belong. Names and emails stay private in Cloudflare and are never committed. Filed submissions are kept a year.</p>
+    <p class="note">Events people sent with <b>Don't see your event?</b> and emailed press releases, soonest first. The next scrape reads each one into the <b>Review</b> tab (events from emails are read out of the text), and it publishes only when you approve it there. Mark it <b>Handled</b> once you've dealt with it, or <b>Not a fit</b> to take it out of the review queue for good. Names and email addresses stay private in Cloudflare and are never committed. Filed items are kept a year.</p>
     <div class="err" id="sub-setup" hidden></div>
     <div class="filters">
       <input id="sub-q" type="search" placeholder="Search name, town, description">
@@ -786,8 +786,25 @@ function subWhen(r) {
   if (!r.all_day && r.start) s += ` · ${t(r.start)}${r.end ? `–${t(r.end)}` : ""}`;
   return s;
 }
+function mailCard(r, st, filed) {
+  const text = String(r.text || r.description || "");
+  return `<div class="card ${st === "added" ? "approve" : st === "declined" ? "reject" : ""}" data-sub="${esc(r.id)}">
+    <div class="when">Emailed ${esc(new Date(r.at).toLocaleString())}</div>
+    <h3>${esc(r.subject || r.title)}</h3>
+    <div><span class="tag">Email / press release</span>
+      ${(r.attachments || []).map((a) => `<span class="tag" title="Attachments aren't read; open the email to see it">📎 ${esc(a)}</span>`).join("")}
+      ${filed ? `<span class="tag">${r.decision === "added" ? "Handled" : "Not a fit"} ${esc(new Date(r.resolved_at).toLocaleDateString())}</span>` : ""}</div>
+    <div class="desc" style="white-space:pre-wrap;max-height:16em;overflow:auto">${esc(text.slice(0, 6000))}</div>
+    <div class="rep"><div class="who">From <a href="mailto:${esc(r.from)}?subject=${encodeURIComponent("Re: " + (r.subject || ""))}">${esc(r.from)}</a></div></div>
+    ${filed ? "" : `<div class="acts" style="margin-top:8px">
+      <button data-sd="added" class="${st === "added" ? "on-yes" : ""}">Handled</button>
+      <button data-sd="declined" class="${st === "declined" ? "on-no" : ""}">Not a fit</button>
+      <button data-sd="">Undecided</button></div>`}
+  </div>`;
+}
 function subCard(r) {
   const st = P.subs.get(r.id) || r.decision || "";
+  if (r.kind === "email") return mailCard(r, st, !!r.resolved_at);
   const filed = !!r.resolved_at;
   return `<div class="card ${st === "added" ? "approve" : st === "declined" ? "reject" : ""}" data-sub="${esc(r.id)}">
     <div class="when">${esc(subWhen(r))}</div>
@@ -809,8 +826,8 @@ function renderSubmissions() {
   $("sub-setup").textContent = S.subs.configured ? "" : "Submissions aren't switched on yet: the Worker has no REPORTS storage. See docs/DEPLOY.md §11.";
   const q = $("sub-q").value.trim().toLowerCase();
   const rows = [...S.subs.open, ...($("sub-show-done").checked ? S.subs.done : [])]
-    .filter((r) => !q || `${r.title} ${r.venue} ${r.city} ${r.description} ${r.name}`.toLowerCase().includes(q))
-    .sort((a, b) => !!a.resolved_at - !!b.resolved_at || a.date.localeCompare(b.date) || a.at.localeCompare(b.at));
+    .filter((r) => !q || `${r.title} ${r.venue} ${r.city} ${r.description} ${r.name} ${r.from || ""}`.toLowerCase().includes(q))
+    .sort((a, b) => !!a.resolved_at - !!b.resolved_at || (a.date || "9").localeCompare(b.date || "9") || a.at.localeCompare(b.at));
   $("n-subs").textContent = S.subs.open.length || "";
   $("sub-list").innerHTML = rows.length ? rows.map(subCard).join("") : `<div class="empty">No submitted events waiting.</div>`;
 }

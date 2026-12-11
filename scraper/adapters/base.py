@@ -14,6 +14,9 @@ class AdapterResult:
     events: list[Event] = field(default_factory=list)
     ok: bool = False
     detail: str = ""
+    # True when an empty result is the truth (the inbox after the owner declined
+    # everything): main must not carry yesterday's cached events forward
+    empty_is_real: bool = False
 
 
 class Adapter(Protocol):

@@ -9,9 +9,10 @@ Northwest Wisconsin, and Ironwood, MI.
 - **Report a problem**: every event has a link for visitors to flag a wrong
   date, category or place. The owner reviews reports on `/admin`, and
   accepted category fixes teach the categorizer.
-- **Don't see your event?**: a button on the calendar where visitors can send
-  in an event. It goes to the owner's inbox on `/admin` and publishes nothing
-  by itself.
+- **Don't see your event?** and **emailed press releases**: visitors send in
+  an event with a button on the calendar, and organizers email one. Each lands
+  in the owner's inbox on `/admin`, and the next scrape puts its event in the
+  review queue. It publishes only when the owner approves it.
 - **Admin** (`/admin`): review queue, community reports, submitted events, annual events, and the source list with
   trusted, source and potential tiers. It's backed by a small Cloudflare
   Worker API (`worker/`) that commits the owner's decisions to this repo.
@@ -68,12 +69,12 @@ One entry per site. Key fields:
 
 ## Adapters (`scraper/adapters/`)
 
-42 adapters. Generic chain, tried in order: `tribe`, `weblink`, `civicplus`,
+43 adapters. Generic chain, tried in order: `tribe`, `weblink`, `civicplus`,
 `revize`, `mycalendar`, `webcalendar`, `govoffice`, `heygov`, `jsonld`,
 `microdata`, `simplecalendar`, `ics`, `chamberorganizer`, `chambermaster`.
 Pin-only via `platform:`: `simpleview`, `tribehtml`, `allevents`, `sidearm`,
 `ovationtix`, `decc`, `eventscalendar`, `spektrix`, `birkie`, `northhouse`,
-`eventbrite`, `dpcalendar`, `exploremn`, `squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `grove`, `socast`, `duluthreader`, `geodir`, `dailyglobe`, and `posts`.
+`eventbrite`, `dpcalendar`, `exploremn`, `squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `grove`, `socast`, `duluthreader`, `geodir`, `dailyglobe`, `inbox`, and `posts`.
 `posts` infers events from news posts and page text, and those events are
 reviewed before they publish.
 
@@ -90,5 +91,5 @@ reviewed before they publish.
 
 Public data only. No credentialed logins (incl. Facebook/Instagram), no IP or
 fingerprint rotation to defeat blocks. Per-domain crawl delay is 2s. Events the
-scraper can't reach come in through the calendar's "Don't see your event?" form, and
-the owner adds them by hand for now. Publishing them straight from `/admin` is planned.
+scraper can't reach come in through the calendar's "Don't see your event?" form or by
+email, and publish once the owner approves them in the review queue.

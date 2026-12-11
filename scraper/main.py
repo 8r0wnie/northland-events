@@ -83,6 +83,9 @@ def audience_filter(s: Source, events: list[Event]) -> tuple[list[Event], int]:
     return events, 0
 
 
+EMPTY_IS_REAL = "[empty is real: cache not carried]"
+
+
 def scrape_source(source: Source) -> tuple[list[Event], str]:
     errors = []
     for adapter in adapters_for(source):
@@ -94,6 +97,8 @@ def scrape_source(source: Source) -> tuple[list[Event], str]:
             continue
         if result.ok and result.events:
             return result.events, f"{adapter.name}: {result.detail}"
+        if result.ok and result.empty_is_real:
+            return [], f"{adapter.name}: {result.detail} {EMPTY_IS_REAL}"
         if result.detail and not result.ok:
             errors.append(f"{adapter.name}: {result.detail}")
     return [], "no adapter produced events" + (f" ({'; '.join(errors)})" if errors else "")
@@ -193,6 +198,8 @@ def cmd_scrape(args) -> None:
         if events:
             cache[s.id] = {"when": now.isoformat(timespec="seconds"),
                            "events": [e.to_dict() for e in events]}
+        elif EMPTY_IS_REAL in detail:
+            cache.pop(s.id, None)
         else:
             stale = cache.get(s.id)
             age_days = _age_days(stale) if stale else 999

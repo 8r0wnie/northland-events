@@ -457,3 +457,10 @@ sources:
   - {id: chequamegon-humane, name: "Chequamegon Humane Association", url: "https://www.chequamegonhumane.org", events_url: "", category: venue, state: WI, area: "Ashland", platform: "", status: todo, notes: "Added 2026-12-11. The guessed domain doesn't resolve; find the organization's real site."}
   - {id: brick-ministries, name: "The BRICK Ministries", url: "https://thebrickcares.org", events_url: "", category: venue, state: WI, area: "Ashland", platform: "", status: no-calendar, notes: "Checked 2026-12-11: now thebrickcares.org; no events page."}
   - {id: northwoods-humane, name: "Northwoods Humane Society", url: "https://northwoodshumanesociety.org", events_url: "https://northwoodshumanesociety.org/events/", category: venue, state: WI, area: "Hayward", platform: "posts", status: active, notes: "Added 2026-12-11. Domain unverified."}
+
+  # ─────────────── Community inbox (2026-12-11): submissions + emailed press releases ───────────────
+  # Not a website: the Worker's KV inbox ("Don't see your event?" form and emailed press
+  # releases, docs/DEPLOY.md §5 and §13), read by the inbox adapter from CI only. Tier
+  # potential: every event goes to the review queue and publishes only when the owner
+  # approves it. Owner may change the tier on /admin.
+  - {id: community-inbox, name: "Community inbox (submitted events + emailed press releases)", url: "https://northland-events.cbrown21.workers.dev", events_url: "", category: aggregator, state: MN, area: "", platform: "inbox", status: active, tier: potential, notes: "Added 2026-12-11. GET /api/inbox/feed (Actions-run auth, like the relay). Form submissions are structured; emails are read by posts (inferred). Declined items leave the feed and so the review queue. Empty from a local run: the feed answers CI only."}

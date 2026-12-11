@@ -96,7 +96,10 @@ _SIGNAL = re.compile(
     r"exhibit\w*|gallery|art|craft|bazaar|sale|auction|powwow|pow wow|ceremony|"
     r"clean-?up|bingo|trivia|tour|hike|fishing derby|derby|rodeo|tractor|car show|"
     r"carnival|rummage|book club|lecture|talk|presentation|celebration|gathering|"
-    r"join us|all are welcome|everyone is welcome|free admission|tickets?)\b", re.I)
+    r"join us|all are welcome|everyone is welcome|free admission|tickets?|"
+    # donation drives (owner's example, 2026-12-11); a bare "drive" is a street
+    r"(?:coat|food|toy|blood|book|clothing|clothes|donation|supply|supplies|diaper|"
+    r"mitten|sock|pet food|canned food|school supply) drives?|open to the public)\b", re.I)
 # real month names only: "Julebyen 2026" and "Marquette" are not months
 _MONTH_WORD = (r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
                r"sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?")

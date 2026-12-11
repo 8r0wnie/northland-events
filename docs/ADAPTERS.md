@@ -321,6 +321,22 @@ offset, and the address comes as `street`, `city`, `region` and `zip`. The
 site answers fast repeat requests with HTTP 429, so keep it to one call. The
 theme's `logo-background` placeholder image is skipped. Tests: `tests/test_media.py`.
 
+### `inbox` — community inbox (submissions + emailed press releases)
+Added 2026-12-11 for the `community-inbox` source (tier *potential*, so
+everything goes to review). Reads `GET /api/inbox/feed` on the Worker with
+the relay's Actions-run auth (`RELAY_RUN`/`RELAY_TOKEN`; the URL is
+`RELAY_URL` with `/api/relay` → `/api/inbox/feed`, or `INBOX_URL`). Outside
+CI it returns nothing and main carries the cache, as for any failure.
+- A form submission becomes one event as given (not inferred).
+- An email goes through `posts._from_post`: the subject is the title
+  (without "Fwd:", "Press release:" or a trailing date) and the body is the
+  text, so the events are `inferred`. The first link in the text becomes the
+  event URL. The town is "in <Town>", or else any DMA town in the text.
+
+A feed that answered with no items sets `AdapterResult.empty_is_real`, so
+declined items aren't revived from the cache. Tests: `tests/test_inbox.py`.
+Worker side: `docs/DEPLOY.md` §5 and §13.
+
 ### `dailyglobe` — Ironwood Daily Globe weekly Community Calendar story
 Added 2026-12-11. The Globe has no calendar, only a "Community Calendar" story
 each Thursday, linked from `/section/calendar` as

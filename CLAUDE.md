@@ -151,7 +151,7 @@ python main.py refresh-local             # `refresh: local` sources -> cache onl
 python main.py backfill [--years 2]      # past years -> event_history.json only (normally via CI, see docs/DEPLOY.md §7)
 python srcedit.py <id> key=value ...     # edit one sources.yaml entry, keeps comments
 python quality.py                        # scan published events for known data-quality bugs
-python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py   # regression tests (also run in CI)
+python tests/test_posts.py && python tests/test_tiers.py && python tests/test_descriptions.py && python tests/test_series.py && python tests/test_feedback.py && python tests/test_collapse.py && python tests/test_visitduluth.py && python tests/test_recurrence.py && python tests/test_schools.py && python tests/test_fetch.py && python tests/test_bound.py && python tests/test_categories.py && python tests/test_tabling.py && python tests/test_views.py && python tests/test_colleges.py && python tests/test_media.py && python tests/test_inbox.py   # regression tests (also run in CI)
 cd ../site && python -m http.server 8000 # preview http://localhost:8000
 ```
 
@@ -196,7 +196,7 @@ Pin-only (set `platform:` in `sources.yaml`): `simpleview`, `tribehtml`,
 `allevents`, `sidearm`, `ovationtix`, `decc`, `eventscalendar`, `spektrix`,
 `birkie`, `northhouse`, `eventbrite`, `dpcalendar`, `exploremn`,
 `squarespace`, `nps`, `evvnt`, `agile`, `visitduluth`, `bound`, `watersmeet`, `presto`, `lsc`, `grove`,
-`socast`, `duluthreader`, `geodir`, `dailyglobe`, `posts`. Adapters that drive a headless browser, and
+`socast`, `duluthreader`, `geodir`, `dailyglobe`, `inbox`, `posts`. Adapters that drive a headless browser, and
 the `posts` text-inference fallback, must stay pin-only. `platform:` can
 chain adapters, e.g. `govoffice,posts`. Every active source is pinned.
 
@@ -242,10 +242,12 @@ The exception is a few `midnight` events that really start at 12 AM.
 
 ## Planned
 
-- **Publish submitted events from `/admin`.** The "Don't see your event?" form
-  and inbox shipped 2026-12-07 (KV `sub:*`). It lets owner-approved submissions
-  publish through a `manual` source instead of hand entry (`docs/DEPLOY.md` §5).
-  Like reports (Rule 12), a submission changes nothing until the owner acts.
+- **Emailed press releases: pick the address.** The code shipped 2026-12-11.
+  Submissions and emails go through the KV inbox, the `community-inbox` source
+  (tier *potential*) and the review queue, and publish only when the owner
+  approves them (`docs/DEPLOY.md` §5, §13). Still to do: the owner chooses
+  Gmail + Apps Script or Cloudflare Email Routing, sets it up, and the address
+  goes on the calendar page.
 - **Meta Graph API organizer opt-in** for Facebook-only Pages: an
   owner-approved Meta developer app plus app review. See `docs/SOURCES.md`
   (Facebook). Not started; needs the owner's account.
