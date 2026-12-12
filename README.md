@@ -17,7 +17,8 @@ Northwest Wisconsin, and Ironwood, MI.
   structured event data, every town has a page (`/events/<town>`), and
   `/sitemap.xml` lists them all (`worker/pages.js`, `scraper/seo.py`).
 - **Newsletter**: "Events by email" sign-ups by region, and a staff page that
-  builds a region's newsletter to paste into the newsletter software.
+  builds a region's newsletter to paste into the newsletter software. (The
+  sign-up buttons are hidden until launch.)
 - **Admin** (`/admin`): review queue, community reports, submitted events, annual events, and the source list with
   trusted, source and potential tiers. It's backed by a small Cloudflare
   Worker API (`worker/`) that commits the owner's decisions to this repo.

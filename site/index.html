@@ -49,6 +49,9 @@
              margin: 8px -20px 0; padding: 14px 20px; background: #fff; border-bottom: 1px solid transparent; }
   .toolbar.stuck { border-bottom-color: var(--line); box-shadow: 0 6px 14px -10px rgba(10,20,90,.35); }
   .submit-alt { display: none; }
+  /* "Events by email" buttons hidden until the owner launches the newsletter (2026-12-12).
+     Everything behind them works; delete this line to show them. */
+  .open-email { display: none !important; }
   .search { position: relative; flex: 1 1 300px; min-width: 0; }
   .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px;
                 color: var(--ink); pointer-events: none; }

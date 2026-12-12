@@ -398,6 +398,9 @@ The exception is a few `midnight` events that really start at 12 AM.
   - The public page has "Events by email" (sign-ups go to KV `nl:*`, never the
     repo), a "Share this event" link in each pop-up, and "Browse events by
     town" in the footer.
+  - **The "Events by email" buttons are hidden (owner, 2026-12-12)** until the
+    newsletter launches: one CSS line in `index.html` (`.open-email`). The form,
+    `/api/subscribe` and the staff side all still work. Delete that line to launch.
   - `newsletter.html` (staff) builds a region's newsletter (copy as formatted
     text, HTML or plain text) and exports the sign-ups as CSV.
   - Regions: `site/regions.js`. A new area belongs in a region there;

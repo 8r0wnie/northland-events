@@ -624,6 +624,10 @@ with `SITE_URL` set). Google doesn't use IndexNow.
 3. "Link to the calendar at" sets the address the links use. Change it when
    the calendar has its PBS North address.
 
+**Launching sign-ups:** the "Events by email" buttons are hidden (owner,
+2026-12-12) by one CSS rule in `site/index.html` (`.open-email { display: none
+!important; }`). Delete it and push to show them; nothing else changes.
+
 **Sign-ups** ("Events by email" on the calendar, `POST /api/subscribe`) are
 kept in the KV namespace (`nl:*` keys) only:
 - never in the repo, the weekly backups, or the scrape;
