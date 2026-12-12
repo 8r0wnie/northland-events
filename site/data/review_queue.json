@@ -1,38 +1,38 @@
 {
-  "generated": "2026-12-11T20:36:40Z",
-  "count": 22,
+  "generated": "2026-12-12T10:26:57Z",
+  "count": 53,
   "events": [
     {
-      "key": "41197e904cd379f5",
+      "key": "770b5265f463fcd5",
       "reason": "read from page text",
       "source_ids": [
-        "ironwood-daily-globe"
+        "kaxe-events-up-north"
       ],
       "sources": [
         {
-          "name": "Ironwood Daily Globe community calendar",
-          "url": "https://www.yourdailyglobe.com/section/calendar"
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
         }
       ],
-      "title": "14 (and at Iron County fire stations",
-      "start": "2026-12-12T08:00:00",
+      "title": "Mesabi Symphony Orchestra's Christmas Spectacular",
+      "start": "2026-12-11T19:00:00",
       "end": null,
       "all_day": false,
       "times": [],
-      "venue": "",
-      "city": "Hurley",
-      "area": "Hurley",
-      "category": "community",
+      "venue": "Rock Ridge High School",
+      "city": "Virginia",
+      "area": "Virginia",
+      "category": "music",
       "price": "",
-      "description": "From 8 a.m. to noon). Call Stacy Ofstad at 715-561-3266 or 715-292-9912, or contact your local Fire Chief. Wakefield\u2019s Winter Wonderlights, 5 to 9 p.m. daily until Dec. 31, free drive-through Christmas lights event at Sunday Lake Campground, with a decorated walking path in E...",
+      "description": "7 p.m. at Rock Ridge High School in Virginia",
       "image": "",
       "source": {
-        "name": "Ironwood Daily Globe community calendar",
-        "url": "https://www.yourdailyglobe.com/section/calendar"
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
       }
     },
     {
-      "key": "483f3df9d94ae6ed",
+      "key": "23d407dd66c7e741",
       "reason": "read from page text",
       "source_ids": [
         "ironwood-chamber"
@@ -43,8 +43,66 @@
           "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "Gingerbread House Building Event",
-      "start": "2026-12-12T10:00:00",
+      "title": "Holiday Makers Market",
+      "start": "2026-12-12T11:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
+      "price": "",
+      "description": "December 12 @ 11:00 am",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "4afe7a4efeecdd32",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Free Christmas Concert",
+      "start": "2026-12-12T13:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "music",
+      "price": "",
+      "description": "December 12 @ 1:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "b10dd120d4d0b291",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Lake Gogebic Volunteer Fire Department Fundraiser for Mark and Clayton",
+      "start": "2026-12-12T14:00:00",
       "end": null,
       "all_day": false,
       "times": [],
@@ -53,7 +111,7 @@
       "area": "Ironwood",
       "category": "community",
       "price": "",
-      "description": "December 12 @ 10:00 am",
+      "description": "December 12 @ 2:00 pm",
       "image": "",
       "source": {
         "name": "Ironwood Area Chamber",
@@ -61,48 +119,19 @@
       }
     },
     {
-      "key": "89726f871e4a1ffe",
+      "key": "ce485aae15128782",
       "reason": "read from page text",
       "source_ids": [
-        "chum-duluth"
+        "ursa-minor"
       ],
       "sources": [
         {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
         }
       ],
-      "title": "Multiple Dates",
-      "start": "2026-12-17T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Multiple Dates Thu, Dec 17 Walk-In Clinic / Damiano Center Dec 17, 2026, 8:30 AM \u2013 11:00 AM Damiano Center, 206 W 4th St, Duluth, MN 55806, USA Free medical services at Chum's Drop-In on the 3rd floor of the Damiano. Receive things such as wound care, blood pressure checks, urgent care needs, and basic medical care and advice in a confidential, free, and informal environment. No appointment needed. Staffed by professional medical providers.",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "fb96343d8ff490c9",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "Walk-In Clinic / Damiano Center",
-      "start": "2026-12-17T08:30:00",
+      "title": "Live: Gabriel Douglas",
+      "start": "2026-12-12T19:00:00",
       "end": null,
       "all_day": false,
       "times": [],
@@ -111,533 +140,1403 @@
       "area": "Duluth",
       "category": "community",
       "price": "",
-      "description": "Multiple Dates Thu, Dec 17 Walk-In Clinic / Damiano Center Dec 17, 2026, 8:30 AM \u2013 11:00 AM Damiano Center, 206 W 4th St, Duluth, MN 55806, USA Free medical services at Chum's Drop-In on the 3rd floor of the Damiano. Receive things such as wound care, blood pressure checks, urgent care needs, and basic medical care and advice in a confidential, free, and informal environment. No appointment needed. Staffed by professional medical providers.",
+      "description": "December 12 @ 7:00 PM \u2013 9:00 PM",
       "image": "",
       "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
-      "key": "1d56faa083393d19",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "Member Congregation Event",
-      "start": "2026-12-19T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Member Congregation Event Sat, Dec 19 A Solstice Night / St Andrew's By-The-Lake Dec 19, 2026, 6:30 PM \u2013 8:00 PM St Andrew's By-The-Lake, 2802 Minnesota Ave, Duluth, MN 55802, USA Music by Water Cat to benefit Safe Haven\u2026",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "d72a8090d3a403fd",
-      "reason": "read from page text",
-      "source_ids": [
-        "safe-haven-duluth"
-      ],
-      "sources": [
-        {
-          "name": "Safe Haven Shelter & Resource Center",
-          "url": "https://www.safehavenshelter.org/get-involved/events"
-        }
-      ],
-      "title": "Take action with us. Attend, learn, and make a difference.",
-      "start": "2026-12-19T09:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Saturday, December 19, 2026 | 9AM",
-      "image": "",
-      "source": {
-        "name": "Safe Haven Shelter & Resource Center",
-        "url": "https://www.safehavenshelter.org/get-involved/events"
-      }
-    },
-    {
-      "key": "460d40c0515f90b7",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-        }
-      ],
-      "title": "Virginia Market Square indoor market",
-      "start": "2026-12-19T10:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Cupoletti Park",
-      "city": "Virginia",
-      "area": "Virginia",
-      "category": "community",
-      "price": "",
-      "description": "10 a.m.-3 p.m. in the Cupoletti Park building on Silver Lake",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-      }
-    },
-    {
-      "key": "44366c355221976e",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-        }
-      ],
-      "title": "Northland MUFON meeting",
-      "start": "2026-12-19T14:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "VFW Post 1720",
-      "city": "Grand Rapids",
-      "area": "Grand Rapids",
-      "category": "community",
-      "price": "",
-      "description": "2-4:30 p.m. at VFW Post 1720 in Grand Rapids",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-      }
-    },
-    {
-      "key": "1fc25528234f7a90",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "A Solstice Night / St Andrew's By-The-Lake",
-      "start": "2026-12-19T18:30:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "holiday",
-      "price": "",
-      "description": "Member Congregation Event Sat, Dec 19 A Solstice Night / St Andrew's By-The-Lake Dec 19, 2026, 6:30 PM \u2013 8:00 PM St Andrew's By-The-Lake, 2802 Minnesota Ave, Duluth, MN 55802, USA Music by Water Cat to benefit Safe Haven\u2026",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "3fda8a9f14d9998c",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "Chum Event",
-      "start": "2026-12-21T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Chum Event Mon, Dec 21 2026 Homeless Memorial Vigil / Duluth City Hall Dec 21, 2026, 4:30 PM \u2013 7:00 PM Duluth City Hall, 411 W 1st St, Duluth, MN 55802, USA Homeless Memorial Vigil honors those who have passed away while experiencing homelessness this past year. Those who would like to march to City Hall are encouraged to arrive by 4:30pm at the Chum Food Shelf. Event includes music, light refreshments, and community speakers.",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "6e2da3bfc8caeba3",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "Even January 3",
-      "start": "2026-12-27T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "7063ba66dd671524",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "Odd January 10",
-      "start": "2027-01-03T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "44d3b889419af697",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "Even January 17",
-      "start": "2027-01-10T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "f11dcb7603a0ad67",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "Odd January 24",
-      "start": "2027-01-17T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "5f9d9dc05b5d1610",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "Even January 31",
-      "start": "2027-01-24T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "34be8525e7e68319",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "CALENDAR PARKING REGULATIONS",
-      "start": "2027-01-31T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "Calendar Parking for December & January: December 6 - Odd December 13 - Even December 20 - Odd December 27 - Even January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31...",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "2619736ef1be71e7",
-      "reason": "read from page text",
-      "source_ids": [
-        "hoyt-lakes-mn"
-      ],
-      "sources": [
-        {
-          "name": "City of Hoyt Lakes",
-          "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-        }
-      ],
-      "title": "Calendar Parking for December & January:",
-      "start": "2027-01-31T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Hoyt Lakes",
-      "area": "Hoyt Lakes",
-      "category": "community",
-      "price": "",
-      "description": "January 3 - Odd January 10 - Even January 17 - Odd January 24 - Even January 31 - Odd",
-      "image": "",
-      "source": {
-        "name": "City of Hoyt Lakes",
-        "url": "https://hoytlakesmn.gov/html/city-departments/calendar-parking.html"
-      }
-    },
-    {
-      "key": "aeb13bcc154f6a30",
-      "reason": "read from page text",
-      "source_ids": [
-        "damiano-center"
-      ],
-      "sources": [
-        {
-          "name": "Damiano Center",
-          "url": "https://www.damianocenter.org/community-kitchen"
-        }
-      ],
-      "title": "Community Kitchen",
-      "start": "2027-03-15T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "On March 15, 1982, the Community Kitchen was the Damiano Center's founding program. This is currently the largest on-site meal program in Northeastern Minnesota, serving sixteen meals each week.",
-      "image": "",
-      "source": {
-        "name": "Damiano Center",
-        "url": "https://www.damianocenter.org/community-kitchen"
-      }
-    },
-    {
-      "key": "1f28835ef69800f1",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "Chum Event",
-      "start": "2027-06-26T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Chum Event Sat, Jun 26 2027 Rhubarb Festival / Asbury United Methodist Church Jun 26, 2027, 9:00 AM \u2013 3:00 PM Asbury United Methodist Church, 6822 Grand Ave, Duluth, MN 55807, USA Rhubarb for a Compassionate Duluth! The 22nd Annual Rhubarb Festival will be on June 26th, 2027. For more information, please visit chumduluth.org.",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "83f3c643b54ea0b7",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "Rhubarb Festival / Asbury United Methodist Church",
-      "start": "2027-06-26T09:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Chum Event Sat, Jun 26 2027 Rhubarb Festival / Asbury United Methodist Church Jun 26, 2027, 9:00 AM \u2013 3:00 PM Asbury United Methodist Church, 6822 Grand Ave, Duluth, MN 55807, USA Rhubarb for a Compassionate Duluth! The 22nd Annual Rhubarb Festival will be on June 26th, 2027. For more information, please visit chumduluth.org.",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "d5d945643cb0e289",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "22nd Annual Rhubarb Festival",
-      "start": "2027-06-26T15:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Chum Event Sat, Jun 26 2027 Rhubarb Festival / Asbury United Methodist Church Jun 26, 2027, 9:00 AM \u2013 3:00 PM Asbury United Methodist Church, 6822 Grand Ave, Duluth, MN 55807, USA Rhubarb for a Compassionate Duluth! The 22nd Annual Rhubarb Festival will be on June 26th, 2027. For more information, please visit chumduluth.org.",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "5018ab819726bcdf",
+      "key": "9ccf144c75fdc7ea",
       "reason": "single source, not yet corroborated",
       "source_ids": [
-        "mesabi-tribune-events"
+        "wtip-calendar"
       ],
       "sources": [
         {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/winter-warm-up-spiel/"
         }
       ],
-      "title": "Ted Hajnasiewicz \"Musician\": The Treasures at BlueFin",
-      "start": "2027-06-28T20:00:00",
-      "end": "2027-06-29T00:00:00",
+      "title": "Winter Warm-Up Spiel",
+      "start": "2026-12-13T10:30:00",
+      "end": "2026-12-13T16:30:00",
       "all_day": false,
       "times": [],
-      "venue": "Bluefin Grille",
-      "city": "Tofte",
-      "area": "Iron Range",
-      "category": "music",
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
       "price": "",
-      "description": "Driven to write the perfect song, Minneapolis-born singer/songwriter Ted Hajnasiewicz (Hi-Nah-SHEV-Its) performs with a magnetizing honesty and reflective tone that speaks to the very essence of the human spirit. Ted is a prolific writer that enjoys co-writing in various styles. He loves singing solo, with his rock and roll band HebbaJebba, or with his partner Doyle Turner in the International Treasures. He also likes short walks on the beach - long walks are too long.",
+      "description": "Cook County Curling Club invites you to enjoy a day of curling! This one-day bonspiel is open to all skill levels. Curling, lunch, and dessert are provided. Everyone registers as an individual, and teams are randomly formed.",
       "image": "",
       "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/winter-warm-up-spiel/"
+      }
+    },
+    {
+      "key": "254a683fb9a88f53",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+        }
+      ],
+      "title": "Reif Dance The Nutcracker",
+      "start": "2026-12-13T14:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Reif Center",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "arts",
+      "price": "",
+      "description": "Reif Dance presents The Nutcracker - 2 p.m. at the Reif Center in Grand Rapids",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
+      }
+    },
+    {
+      "key": "9720d403f34643c1",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grand-marais-film-society-december-showing/"
+        }
+      ],
+      "title": "Grand Marais Film Society December Showing",
+      "start": "2026-12-13T14:00:00",
+      "end": "2026-12-13T15:50:00",
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Film Society will be showing a 2026 family-friendly crime film on Sunday, December 13th at 2 PM at the Arrowhead Center for the Arts. The movie features a woolly caper, a great mystery, and many talking sheep, and is rated PG. Attendees are invited to wear their finest wool sweaters for a pre-show sweater show! More information, including the name of the film, is available at gmfilmsociety.simpletix.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grand-marais-film-society-december-showing/"
+      }
+    },
+    {
+      "key": "7dc34dfde7cd5899",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Survey Staff Delivering Door Hangers Starting",
+      "start": "2026-12-14T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Survey Staff Delivering Door Hangers Starting December 14",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "dcfda2f09f2f22e5",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/cook-county-higher-education-class-become-a-better-iphone-user/"
+        }
+      ],
+      "title": "Cook County Higher Education Class: \"Become a Better iPhone User\"",
+      "start": "2026-12-14T12:00:00",
+      "end": "2026-12-14T13:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "education",
+      "price": "",
+      "description": "Cook County Higher Education is providing the class \"Become a Better iPhone and iPad User: Hidden Features You'll Actually Use\" on December 14 from Noon to 1 PM over Zoom. Participants can learn tips for improving productivity, privacy, and customization for their Apple devices.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/cook-county-higher-education-class-become-a-better-iphone-user/"
+      }
+    },
+    {
+      "key": "9f43c333607aacb1",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/open-curling-2-2026-12-15/"
+        }
+      ],
+      "title": "Open Curling",
+      "start": "2026-12-15T18:00:00",
+      "end": "2026-12-15T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Tuesday night open curling is for anyone who is interested in practicing their curling skills, or learning curling for the first time! Experienced curlers will be there to teach you everything you need to know to get comfortable on the ice and learn the basics of the game. All equipment is provided- please bring clean tennis shoes.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/open-curling-2-2026-12-15/"
+      }
+    },
+    {
+      "key": "65e601e415a08596",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/alpha-consumer-at-north-shore-winery-december-15-16/"
+        }
+      ],
+      "title": "Alpha Consumer at North Shore Winery, December 15 & 16",
+      "start": "2026-12-15T18:00:00",
+      "end": "2026-12-16T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "North Shore Winery",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "music",
+      "price": "",
+      "description": "The North Shore Music Association presents An Evening with the trio Alpha Consumer at North Shore Winery on Tuesday, December 15, and Wednesday, December 16. Doors open at 6 PM at the concert starts at 7 - more information and tickets are available at\u2026",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/alpha-consumer-at-north-shore-winery-december-15-16/"
+      }
+    },
+    {
+      "key": "0fa9bba4ff1e6f32",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15/"
+        }
+      ],
+      "title": "Lutsen Township meeting",
+      "start": "2026-12-15T19:00:00",
+      "end": "2026-12-15T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Lutsen Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15/"
+      }
+    },
+    {
+      "key": "6653bb17e61ed846",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/cook-county-maple-producers-gathering/"
+        }
+      ],
+      "title": "Cook County Maple Producers Gathering",
+      "start": "2026-12-17T13:00:00",
+      "end": "2026-12-17T15:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "other",
+      "price": "",
+      "description": "Local maple syrup producers are invited to gather for a peer connection and information sharing event at the Cook County Community Center on Thursday, December 17th from 1:00 to 3:30 PM.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/cook-county-maple-producers-gathering/"
+      }
+    },
+    {
+      "key": "e20010e25135c76b",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/north-shore-swing-band-holiday-show-with-wtip-live-broadcast/"
+        }
+      ],
+      "title": "North Shore Swing Band Holiday Show with WTIP Live Broadcast",
+      "start": "2026-12-17T18:30:00",
+      "end": "2026-12-17T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Up Yonder",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "music",
+      "price": "",
+      "description": "The North Shore Swing Band will perform a Holiday Show at Up Yonder on Thursday, December 17th, from 6:30 - 8:30 PM. All are welcome; the concert is free. The performance will simultaneously broadcast live on WTIP.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/north-shore-swing-band-holiday-show-with-wtip-live-broadcast/"
+      }
+    },
+    {
+      "key": "beddd3c192e60d1a",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/wise-holiday-party-and-annual-meeting/"
+        }
+      ],
+      "title": "WISE Holiday Party and Annual Meeting",
+      "start": "2026-12-18T18:00:00",
+      "end": "2026-12-18T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "holiday",
+      "price": "",
+      "description": "WISE is hosting their holiday party and annual meeting from 6-8 PM on Friday, December 18th, at the Community Center Log Cabin. A short membership meeting will be followed by a White Elephant gift exchange and games. Food and beverages are provided; all are welcome.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/wise-holiday-party-and-annual-meeting/"
+      }
+    },
+    {
+      "key": "74dd08904ea156fa",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/2026-annual-audubon-christmas-bird-count/"
+        }
+      ],
+      "title": "2026 Annual Audubon Christmas Bird Count",
+      "start": "2026-12-19T08:00:00",
+      "end": "2026-12-19T16:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "holiday",
+      "price": "",
+      "description": "Both bird feeder-watchers and walking/driving birders are needed for the 2026 Audubon Christmas Bird Count (CBC). The count will be held Saturday, December 19. Volunteers can cover as much or as little ground as they'd like, and the Count is open to birders of all skill levels! The first Minnesota CBCs were conducted on Christmas Day in 1905 and have tallied over 8.5 million birds of 201 species. You can contact Jeremy Ridlbauer at sundew@boreal.org or 218-370-0733 for more information or to volunteer!",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/2026-annual-audubon-christmas-bird-count/"
+      }
+    },
+    {
+      "key": "92ba8b935591b0e6",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats/"
+        }
+      ],
+      "title": "Restore and Reset: Seasonal Yoga Mini-Retreats",
+      "start": "2026-12-20T13:00:00",
+      "end": "2026-12-20T15:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Sonja Saunders and Amanda Hand are hosting Restore and Reset, a series of seasonal two-hour workshops that include time for reflection, intention-setting, and a 75-minute yoga practice that's suitable for all ability levels. The first session will be just before the winter solstice, on Sunday December 20th, from 1 to 3 PM. For more information or to pre-register, go to lakesuperiorymca.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats/"
+      }
+    },
+    {
+      "key": "3d50c9df20e591f8",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/reframe-aging-monthly-roundtable-2026-12-21/"
+        }
+      ],
+      "title": "Reframe Aging Monthly Roundtable",
+      "start": "2026-12-21T12:15:00",
+      "end": "2026-12-21T13:45:00",
+      "all_day": false,
+      "times": [],
+      "venue": "The Hub",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "other",
+      "price": "",
+      "description": "Care Partners of Cook County hosts a reframe aging monthly roundtable on the third Monday of each month from 12:15 to 1:45 pm at The Hub. A specially-selected book of the month serves as a springboard for the discussion. More information is available at carepartnersofcookcounty.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/reframe-aging-monthly-roundtable-2026-12-21/"
+      }
+    },
+    {
+      "key": "26363a73844e0c95",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grief-group-2-2026-05-18-2026-06-15-2026-07-20-2026-08-17-2026-09-21-2026-10-19-2026-11-16-2026-12-21/"
+        }
+      ],
+      "title": "Grief Group",
+      "start": "2026-12-21T17:00:00",
+      "end": "2026-12-21T18:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Care Partners of Cook County",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "other",
+      "price": "",
+      "description": "Care Partners of Cook County is hosting a grief group on the 3rd Monday of each month at the Care Partners office from 5 to 6:30 pm. Care Partners Executive Director Julie Wilson will facilitate the gatherings. No registration is required. More information at carepartnersofcookcounty.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grief-group-2-2026-05-18-2026-06-15-2026-07-20-2026-08-17-2026-09-21-2026-10-19-2026-11-16-2026-12-21/"
+      }
+    },
+    {
+      "key": "cdc5aca271dffdae",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22/"
+        }
+      ],
+      "title": "Regular Meeting of the Board of Commissioners",
+      "start": "2026-12-22T08:30:00",
+      "end": "2026-12-22T08:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Courthouse",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22/"
+      }
+    },
+    {
+      "key": "f890c79911ffdb73",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/mobile-food-pantry-program-2026-09-23-2026-10-28-2026-11-25-2026-12-23/"
+        }
+      ],
+      "title": "Mobile Food Pantry Program",
+      "start": "2026-12-23T11:30:00",
+      "end": "2026-12-23T14:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "other",
+      "price": "",
+      "description": "Second Harvest Northland\u2019s Mobile Food Pantry Program will be in Cook County on the fourth Wednesday of each month, at the Grand Portage Community Center from 11:30 am to noon and at the Cook County Community Center from 1:30 to 2 pm.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/mobile-food-pantry-program-2026-09-23-2026-10-28-2026-11-25-2026-12-23/"
+      }
+    },
+    {
+      "key": "ce3c28c6f2534dba",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06/"
+        }
+      ],
+      "title": "Grand Marais City Council Meeting",
+      "start": "2027-01-06T18:30:00",
+      "end": "2027-01-06T18:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais City Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06/"
+      }
+    },
+    {
+      "key": "f1d055f156ae7aed",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12/"
+        }
+      ],
+      "title": "Schroeder Township meeting",
+      "start": "2027-01-12T19:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Schroeder Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12/"
+      }
+    },
+    {
+      "key": "6d8129fb6baaaf90",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14/"
+        }
+      ],
+      "title": "Tofte Township meeting",
+      "start": "2027-01-14T19:00:00",
+      "end": "2027-01-14T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Tofte Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14/"
+      }
+    },
+    {
+      "key": "29abef5762733863",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/bingo-8/"
+        }
+      ],
+      "title": "BINGO",
+      "start": "2027-01-15T18:00:00",
+      "end": "2027-01-15T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Up Yonder",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The American Legion Unit 413 hosts BINGO Friday, January 15th at Up Yonder, 6-8 pm. All are welcome.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/bingo-8/"
+      }
+    },
+    {
+      "key": "e388dbbf989646ee",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19/"
+        }
+      ],
+      "title": "Lutsen Township meeting",
+      "start": "2027-01-19T19:00:00",
+      "end": "2027-01-19T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Lutsen Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19/"
+      }
+    },
+    {
+      "key": "dfa1e282d1a04321",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-01-26/"
+        }
+      ],
+      "title": "Regular Meeting of the Board of Commissioners",
+      "start": "2027-01-26T08:30:00",
+      "end": "2027-01-26T08:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Courthouse",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-01-26/"
+      }
+    },
+    {
+      "key": "b3126f4b6f6db333",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Spring Spearing Meeting set for",
+      "start": "2027-01-30T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Spring Spearing Meeting set for January 30",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "6be65004aaf06c39",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-03/"
+        }
+      ],
+      "title": "Grand Marais City Council Meeting",
+      "start": "2027-02-03T18:30:00",
+      "end": "2027-02-03T18:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais City Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-03/"
+      }
+    },
+    {
+      "key": "4d73d83bf0a39f8f",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Local Food Box Giveaway Set For",
+      "start": "2027-02-06T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Local Food Box Giveaway Set For February 6; Open To All Red Cliff Tribal Members",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "b3cea4f12b73ddb6",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Local Food Box Giveaway set for",
+      "start": "2027-02-07T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Local Food Box Giveaway set for February 7",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "fcdd8effafe14947",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09/"
+        }
+      ],
+      "title": "Schroeder Township meeting",
+      "start": "2027-02-09T19:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Schroeder Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09/"
+      }
+    },
+    {
+      "key": "7e510e553fd14985",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Spring Spearing Meeting Set For",
+      "start": "2027-02-10T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Spring Spearing Meeting Set For February 10",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "a0c0428707e0b134",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11/"
+        }
+      ],
+      "title": "Tofte Township meeting",
+      "start": "2027-02-11T19:00:00",
+      "end": "2027-02-11T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Tofte Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11/"
+      }
+    },
+    {
+      "key": "192504f2dd7df4a1",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Weekly Language Table Returns",
+      "start": "2027-02-12T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Weekly Language Table Returns February 12",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "9b1f3e89ab384ff7",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16/"
+        }
+      ],
+      "title": "Lutsen Township meeting",
+      "start": "2027-02-16T19:00:00",
+      "end": "2027-02-16T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Lutsen Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16/"
+      }
+    },
+    {
+      "key": "0571f6e4c516cf1b",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Biboon Gabeshiwin Set For",
+      "start": "2027-02-17T00:00:00",
+      "end": "2027-02-20T00:00:00",
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Biboon Gabeshiwin Set For February 17-20",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "dac4db0dcd963464",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/bingo-7/"
+        }
+      ],
+      "title": "BINGO",
+      "start": "2027-02-19T17:00:00",
+      "end": "2027-02-19T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Up Yonder",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The American Legion Unit 413 hosts BINGO Friday, February 19th at Up Yonder, 5-7 pm. All are welcome.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/bingo-7/"
+      }
+    },
+    {
+      "key": "1a714abc2c754dde",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Vaccination Clinic Set For",
+      "start": "2027-02-23T00:00:00",
+      "end": "2027-02-24T00:00:00",
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Vaccination Clinic Set For February 23 & 24",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "fe5fa46f3c325f0e",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-26-2027-02-23/"
+        }
+      ],
+      "title": "Regular Meeting of the Board of Commissioners",
+      "start": "2027-02-23T08:30:00",
+      "end": "2027-02-23T08:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Courthouse",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-26-2027-02-23/"
+      }
+    },
+    {
+      "key": "4a0748612c423fd1",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-03-2027-03-03/"
+        }
+      ],
+      "title": "Grand Marais City Council Meeting",
+      "start": "2027-03-03T18:30:00",
+      "end": "2027-03-03T18:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais City Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-03-2027-03-03/"
+      }
+    },
+    {
+      "key": "dd2ff6cfbe5e61cb",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-2027-03-09/"
+        }
+      ],
+      "title": "Schroeder Township meeting",
+      "start": "2027-03-09T19:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Schroeder Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-2027-03-09/"
+      }
+    },
+    {
+      "key": "8a00caa719588789",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
+        }
+      ],
+      "title": "Tofte Township meeting",
+      "start": "2027-03-11T19:00:00",
+      "end": "2027-03-11T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Tofte Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
+      }
+    },
+    {
+      "key": "f55be5cbc3483d73",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Community Gathering & Annual Report Address Set For",
+      "start": "2027-03-12T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Community Gathering & Annual Report Address Set For March 12",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "c900425fc0cfffcb",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Sugarbush Family Day Set For",
+      "start": "2027-03-14T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "family",
+      "price": "",
+      "description": "Sugarbush Family Day Set For March 14",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "559c25a803554cdd",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
+        }
+      ],
+      "title": "Lutsen Township meeting",
+      "start": "2027-03-16T19:00:00",
+      "end": "2027-03-16T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Lutsen Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
+      }
+    },
+    {
+      "key": "908a855c74509bbe",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/bingo-9/"
+        }
+      ],
+      "title": "BINGO",
+      "start": "2027-03-19T18:00:00",
+      "end": "2027-03-19T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Up Yonder",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The American Legion Unit 413 hosts BINGO Friday, March 19th at Up Yonder, 6-8 pm. All are welcome.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/bingo-9/"
+      }
+    },
+    {
+      "key": "7840bfd0107df482",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
+        }
+      ],
+      "title": "Restore and Reset: Seasonal Yoga Mini-Retreats",
+      "start": "2027-03-21T13:00:00",
+      "end": "2027-03-21T15:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community YMCA",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Sonja Saunders and Amanda Hand are hosting Restore and Reset, a series of seasonal two-hour workshops that include time for reflection, intention-setting, and a 75-minute yoga practice that's suitable for all ability levels. This second session will be just after the Spring Equinox, on Sunday, March 21st, from 1 to 3 PM. For more information or to pre-register, go to lakesuperiorymca.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
+      }
+    },
+    {
+      "key": "c9aeddc99e0bd4fb",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
+        }
+      ],
+      "title": "Regular Meeting of the Board of Commissioners",
+      "start": "2027-03-23T08:30:00",
+      "end": "2027-03-23T08:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Courthouse",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
+      }
+    },
+    {
+      "key": "48da4bd16e080555",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Sugarbush Family Day Rescheduled For",
+      "start": "2027-03-28T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "family",
+      "price": "",
+      "description": "Sugarbush Family Day Rescheduled For March 28",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "196834150e05af3e",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Brief Water Pressure Fluctuations",
+      "start": "2027-04-06T00:00:00",
+      "end": "2027-04-07T00:00:00",
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Water Leak Testing Scheduled For April 6 & April 7 - Brief Water Pressure Fluctuations",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "836c6d569f4372c5",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
+        }
+      ],
+      "title": "Grand Marais City Council Meeting",
+      "start": "2027-04-07T18:30:00",
+      "end": "2027-04-07T18:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais City Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
       }
     }
   ]

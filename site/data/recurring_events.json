@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T20:36:41",
+  "generated": "2026-12-12T10:27:01",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2446,6 +2446,30 @@
       "owner_decision": "confirm"
     },
     {
+      "key": "red light rally parade|ironwood",
+      "title": "Red Light Rally Parade",
+      "venue": "Downtown Hurley",
+      "city": "Hurley",
+      "area": "Ironwood",
+      "category": "community",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2026-12-11",
+      "last_url": "https://www.yourdailyglobe.com/story/2026/12/10/calendar/community-calendar/21105.html",
+      "predicted_next": "2027-12-11",
+      "predicted_rule": "every December 11",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "boozy bake off|ironwood",
       "title": "8th Annual Boozy Bake-Off",
       "venue": "Yukon 51",
@@ -2559,10 +2583,10 @@
       "occurrence_count": 4,
       "claimed_annual_number": null,
       "signal_reasons": [],
-      "last_date": "2027-02-03",
-      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-03/",
-      "predicted_next": "2028-02-02",
-      "predicted_rule": "1st Wednesday of February",
+      "last_date": "2027-02-10",
+      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-10/",
+      "predicted_next": "2028-02-09",
+      "predicted_rule": "2nd Wednesday of February",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -7111,6 +7135,30 @@
       "owner_decision": ""
     },
     {
+      "key": "artisan holiday market|bayfield county",
+      "title": "Annual Artisan Holiday Market",
+      "venue": "Spooner Round House",
+      "city": "Bayfield",
+      "area": "Bayfield County",
+      "category": "holiday",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-11",
+      "last_url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=9843",
+      "predicted_next": "2027-12-10",
+      "predicted_rule": "2nd Friday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "old fashioneds holiday party|duluth",
       "title": "Old Fashioneds Annual Holiday Party 2026",
       "venue": "Kitchi Gammi Club",
@@ -7327,6 +7375,30 @@
       "owner_decision": ""
     },
     {
+      "key": "iron county fire association christmas for kids toy drive drop off|ironwood",
+      "title": "Iron County Fire Association Annual Christmas for Kids Toy Drive Drop-Off",
+      "venue": "collecting donated items at the fire stations of Hurley, Kimball, Mercer, Montreal, Oma, Saxon, Springstead and Upson",
+      "city": "Upson",
+      "area": "Ironwood",
+      "category": "family",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-12",
+      "last_url": "https://www.yourdailyglobe.com/story/2026/12/10/calendar/community-calendar/21105.html",
+      "predicted_next": "2027-12-11",
+      "predicted_rule": "2nd Saturday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "spartan hockey pancake breakfast|superior",
       "title": "30th Annual Spartan Hockey Pancake Breakfast",
       "venue": "2600 Catlin Avenue, Superior, WI, United States, Wisconsin 54880",
@@ -7375,6 +7447,30 @@
       "owner_decision": ""
     },
     {
+      "key": "chequamegon area choir concert series|ashland",
+      "title": "The 54th Annual Chequamegon Area Choir Concert Series",
+      "venue": "St. Louis Catholic Church",
+      "city": "Washburn",
+      "area": "Ashland",
+      "category": "music",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 54,
+      "signal_reasons": [
+        "title says \"54th Annual\""
+      ],
+      "last_date": "2026-12-13",
+      "last_url": "https://wvcb.org/event/the-54th-annual-chequamegon-area-choir-concert-series-2/",
+      "predicted_next": "2027-12-12",
+      "predicted_rule": "2nd Sunday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "iron county fire association christmas for kids toy drive|ironwood",
       "title": "Iron County Fire Association Annual Christmas for Kids Toy Drive",
       "venue": "Donation Locations",
@@ -7415,6 +7511,30 @@
       ],
       "last_date": "2026-12-16",
       "last_url": "https://www.hometownfocus.us/events/united-states/minnesota/hoyt-lakes/christmas/annual-christmas-party-and-santa-drive-by/",
+      "predicted_next": "2027-12-15",
+      "predicted_rule": "3rd Wednesday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "cooper elementary school s holiday concert|superior",
+      "title": "Cooper Elementary School\u2019s annual holiday concert",
+      "venue": "",
+      "city": "Superior",
+      "area": "Superior",
+      "category": "music",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-16",
+      "last_url": "https://www.superiortelegram.com/news/local/community-calendar-dec-5-18-2026",
       "predicted_next": "2027-12-15",
       "predicted_rule": "3rd Wednesday of December",
       "evidence": [
@@ -7831,6 +7951,30 @@
       "owner_decision": ""
     },
     {
+      "key": "first winter festival at depot|duluth",
+      "title": "First Annual Winter Festival at The Depot",
+      "venue": "St. Louis County Depot",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-01-30",
+      "last_url": "https://allevents.in/duluth/first-annual-winter-festival-at-the-depot/200031275716438",
+      "predicted_next": "2028-01-29",
+      "predicted_rule": "last Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "duluth st louis county at capitol days grand reception|duluth",
       "title": "30th Annual Duluth & St. Louis County at the Capitol Days - Grand Reception",
       "venue": "InterContinental St. Paul Riverfront Hotel - Great River Ballroom",
@@ -8161,6 +8305,30 @@
       "last_url": "https://www.cloquet.com/event-details/annual-golf-outing",
       "predicted_next": "2028-06-12",
       "predicted_rule": "2nd Monday of June",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "rhubarb festival|duluth",
+      "title": "22nd Annual Rhubarb Festival",
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 22,
+      "signal_reasons": [
+        "title says \"22nd Annual\""
+      ],
+      "last_date": "2027-06-26",
+      "last_url": "https://www.chumduluth.org/events",
+      "predicted_next": "2028-06-24",
+      "predicted_rule": "4th Saturday of June",
       "evidence": [
         "scrape"
       ],
