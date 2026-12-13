@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:27:00Z",
+ "generated": "2026-12-13T10:29:49Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -20,15 +20,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Densest single calendar in the region. Priority 1.",
-   "last_events": 374,
+   "last_events": 339,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 400,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 400,
@@ -64,6 +58,12 @@
      "events": 374,
      "queued": 0,
      "carried": true
+    },
+    {
+     "date": "2026-12-13",
+     "events": 339,
+     "queued": 0,
+     "carried": true
     }
    ]
   },
@@ -82,15 +82,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "CVB. Custom WP theme since ~2026-12-02 (Tribe REST now 404s): visitduluth adapter reads /wp-json/visit/v1/events (cards) + /wp-json/visit/v1/calendar (series dates) + detail JSON-LD. ~145 events, ~165 requests a run.",
-   "last_events": 260,
+   "last_events": 245,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 268,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 263,
@@ -124,6 +118,12 @@
     {
      "date": "2026-12-12",
      "events": 260,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 245,
      "queued": 0,
      "carried": false
     }
@@ -229,12 +229,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 4,
      "queued": 0,
@@ -266,6 +260,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 3,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 3,
      "queued": 0,
      "carried": false
@@ -306,15 +306,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-11: community events calendar for Iron County WI + Gogebic County MI; the City of Ironwood's 'Events' link points here. Tribe REST.",
-   "last_events": 164,
+   "last_events": 148,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 198,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 185,
@@ -350,6 +344,12 @@
      "events": 164,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 148,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -368,15 +368,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-11: Aitkin County tourism calendar (Tribe REST); the county government site links its events here.",
-   "last_events": 6,
+   "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 12,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 12,
@@ -412,6 +406,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -430,15 +430,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: system-wide Google Calendar on /events/ - programs touring member libraries (Babbitt, Calumet, Cook, Ely, ...). Staff-only items dropped by main.NOT_PUBLIC.",
-   "last_events": 18,
+   "last_events": 17,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 26,
@@ -472,6 +466,12 @@
     {
      "date": "2026-12-12",
      "events": 18,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 17,
      "queued": 0,
      "carried": false
     }
@@ -511,15 +511,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: grandmaraismn.com is now a parked domain (redirects to a domain-sale page); Visit Grand Marais became Visit Cook County, Simpleview.",
-   "last_events": 55,
+   "last_events": 52,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 55,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 55,
@@ -553,6 +547,12 @@
     {
      "date": "2026-12-12",
      "events": 55,
+     "queued": 0,
+     "carried": true
+    },
+    {
+     "date": "2026-12-13",
+     "events": 52,
      "queued": 0,
      "carried": true
     }
@@ -592,15 +592,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: Adams Publishing evvnt community calendar - organizer-submitted listings (~500, mostly Duluth + Iron Range). Aggregator/low-trust: unmatched events go to review. Hibbing Daily Tribune (7092) shares the same pool, so not added.",
-   "last_events": 330,
+   "last_events": 321,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 340,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 339,
@@ -636,6 +630,12 @@
      "events": 330,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 321,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -657,12 +657,6 @@
    "last_events": 20,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 18,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 19,
@@ -698,6 +692,12 @@
      "events": 20,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 20,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -716,15 +716,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: Northern Community Radio weekly roundup (day headings over Title - time at Venue items). Covers far beyond the DMA, so category news makes posts keep only items naming a DMA town. Inferred: goes to review.",
-   "last_events": 11,
-   "last_queued": 2,
+   "last_events": 9,
+   "last_queued": 1,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 12,
@@ -760,6 +754,12 @@
      "events": 11,
      "queued": 2,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 9,
+     "queued": 1,
+     "carried": false
     }
    ]
   },
@@ -778,15 +778,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-05 (owner OK): weekly prose list of viewer-submitted events, 'Weekday, Month D - Title. Details', ranges as 'Friday, December 4 - Saturday, December 5 - Title'. ~20 events/week. Text-read, so reviewed unless a second site agrees.",
-   "last_events": 5,
+   "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 13,
-     "queued": 5,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 9,
@@ -822,6 +816,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -843,12 +843,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 1,
-     "carried": true
-    },
     {
      "date": "2026-12-07",
      "events": 1,
@@ -884,6 +878,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -905,12 +905,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 1,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 1,
@@ -943,6 +937,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -990,7 +990,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Grove/Brightspot list, 10 a page (~15 pages); detail pages give city/state.",
-   "last_events": 72,
+   "last_events": 66,
    "last_queued": 0,
    "runs": [
     {
@@ -1002,6 +1002,12 @@
     {
      "date": "2026-12-12",
      "events": 72,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 66,
      "queued": 0,
      "carried": false
     }
@@ -1033,6 +1039,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1068,6 +1080,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1086,7 +1104,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. ~60 a page, ~5 pages; robots Crawl-delay 10. No descriptions (detail pages skipped).",
-   "last_events": 189,
+   "last_events": 156,
    "last_queued": 0,
    "runs": [
     {
@@ -1098,6 +1116,12 @@
     {
      "date": "2026-12-12",
      "events": 189,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 156,
      "queued": 0,
      "carried": false
     }
@@ -1118,7 +1142,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. The Events Calendar (tribe), 27 events. robots.txt Crawl-delay (fetch honours it; capped at 30 s).",
-   "last_events": 26,
+   "last_events": 24,
    "last_queued": 0,
    "runs": [
     {
@@ -1130,6 +1154,12 @@
     {
      "date": "2026-12-12",
      "events": 26,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 24,
      "queued": 0,
      "carried": false
     }
@@ -1150,7 +1180,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. No event calendar: a weekly 'Community Calendar' story (Thursdays) listed at /section/calendar. dailyglobe reads the newest 2 stories: day headings, then 'Title, time, place. Details.' items (~80 a week; Gogebic + Iron County, out-of-DMA Ontonagon/Vilas items dropped; 12-step meetings and support groups dropped by Rule 15). robots Crawl-delay 10 (3 requests a run).",
-   "last_events": 66,
+   "last_events": 60,
    "last_queued": 0,
    "runs": [
     {
@@ -1162,6 +1192,12 @@
     {
      "date": "2026-12-12",
      "events": 66,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 60,
      "queued": 0,
      "carried": false
     }
@@ -1220,7 +1256,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. GeoDirectory REST /wp-json/geodir/v2/events (one call, ~56 events, reader-submitted). The site 429s fast repeat requests.",
-   "last_events": 52,
+   "last_events": 40,
    "last_queued": 0,
    "runs": [
     {
@@ -1232,6 +1268,12 @@
     {
      "date": "2026-12-12",
      "events": 52,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 40,
      "queued": 0,
      "carried": false
     }
@@ -1275,12 +1317,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 18,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 18,
      "queued": 0,
@@ -1312,6 +1348,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 23,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 23,
      "queued": 0,
      "carried": false
@@ -1337,12 +1379,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -1374,6 +1410,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1399,12 +1441,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 3,
      "queued": 0,
@@ -1439,6 +1475,12 @@
      "events": 2,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 2,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1457,15 +1499,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 20,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 21,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 21,
@@ -1501,6 +1537,12 @@
      "events": 20,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 18,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1522,12 +1564,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 3,
-     "queued": 0,
-     "carried": true
-    },
     {
      "date": "2026-12-07",
      "events": 3,
@@ -1560,6 +1596,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1585,12 +1627,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 1,
      "queued": 0,
@@ -1625,6 +1661,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1643,15 +1685,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: moved off Simpleview to WordPress Modern Events Calendar; site iCal feed /?mec-ical-feed=1.",
-   "last_events": 337,
+   "last_events": 340,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 340,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 349,
@@ -1685,6 +1721,12 @@
     {
      "date": "2026-12-12",
      "events": 337,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 340,
      "queued": 0,
      "carried": false
     }
@@ -1728,12 +1770,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -1765,6 +1801,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1809,12 +1851,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 5,
      "queued": 0,
@@ -1849,6 +1885,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 6,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1870,12 +1912,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -1908,6 +1944,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1933,12 +1975,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -1970,6 +2006,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2014,12 +2056,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -2051,6 +2087,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2091,15 +2133,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 141,
+   "last_events": 135,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 135,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 122,
@@ -2135,6 +2171,12 @@
      "events": 141,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 135,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2153,15 +2195,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "WordPress lsvr-events; JSON-LD on detail pages",
-   "last_events": 2,
+   "last_events": 1,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 1,
@@ -2197,6 +2233,12 @@
      "events": 2,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2215,15 +2257,9 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Triaged 2026-10-11: WP Simple Calendar (Google-backed) on /calendar-of-events/. 2026-10-12: CI gets HTTP 401, locally 123 events; relay candidate (needs owner OK).",
-   "last_events": 98,
+   "last_events": 90,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 99,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 97,
@@ -2259,6 +2295,12 @@
      "events": 98,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 90,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2280,12 +2322,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -2321,6 +2357,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2339,15 +2381,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: no machine-readable calendar; events inferred from page/news text (go to review).",
-   "last_events": 6,
+   "last_events": 7,
    "last_queued": 3,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 5,
-     "queued": 3,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 2,
@@ -2383,6 +2419,12 @@
      "events": 6,
      "queued": 3,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 7,
+     "queued": 3,
+     "carried": false
     }
    ]
   },
@@ -2404,12 +2446,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -2442,6 +2478,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2467,12 +2509,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -2504,6 +2540,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2529,12 +2571,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 44,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 44,
      "queued": 0,
@@ -2569,6 +2605,12 @@
      "events": 44,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 44,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2587,15 +2629,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 12,
+   "last_events": 11,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 8,
@@ -2631,6 +2667,12 @@
      "events": 12,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 11,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2652,12 +2694,6 @@
    "last_events": 9,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 11,
@@ -2693,6 +2729,12 @@
      "events": 9,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 9,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2714,12 +2756,6 @@
    "last_events": 8,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 12,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 12,
@@ -2755,6 +2791,12 @@
      "events": 8,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 8,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2776,12 +2818,6 @@
    "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 6,
@@ -2817,6 +2853,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2838,12 +2880,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -2879,6 +2915,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2900,12 +2942,6 @@
    "last_events": 144,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 146,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 149,
@@ -2941,6 +2977,12 @@
      "events": 144,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 144,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2962,12 +3004,6 @@
    "last_events": 31,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 32,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 32,
@@ -3003,6 +3039,12 @@
      "events": 31,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 31,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3024,12 +3066,6 @@
    "last_events": 2,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 8,
@@ -3065,6 +3101,12 @@
      "events": 2,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 2,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3086,12 +3128,6 @@
    "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 12,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 11,
@@ -3127,6 +3163,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3148,12 +3190,6 @@
    "last_events": 493,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 489,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 497,
@@ -3189,6 +3225,12 @@
      "events": 493,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 493,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3210,12 +3252,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -3248,6 +3284,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3273,12 +3315,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -3310,6 +3346,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3335,12 +3377,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -3375,6 +3411,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3396,12 +3438,6 @@
    "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 5,
@@ -3437,6 +3473,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3458,12 +3500,6 @@
    "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 5,
@@ -3496,6 +3532,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 6,
      "queued": 0,
      "carried": false
@@ -3540,12 +3582,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 7,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 7,
      "queued": 0,
@@ -3580,6 +3616,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3601,12 +3643,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -3639,6 +3675,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3664,12 +3706,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -3701,6 +3737,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3722,15 +3764,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 37,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 36,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 37,
@@ -3764,6 +3800,12 @@
     {
      "date": "2026-12-12",
      "events": 37,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 36,
      "queued": 0,
      "carried": false
     }
@@ -3788,12 +3830,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -3825,6 +3861,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3850,12 +3892,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 1,
      "queued": 0,
@@ -3887,6 +3923,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -3912,12 +3954,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -3952,6 +3988,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3973,12 +4015,6 @@
    "last_events": 115,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 118,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 118,
@@ -4014,6 +4050,12 @@
      "events": 115,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 115,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4035,12 +4077,6 @@
    "last_events": 63,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 73,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 73,
@@ -4073,6 +4109,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 63,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 63,
      "queued": 0,
      "carried": false
@@ -4117,12 +4159,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 75,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 75,
      "queued": 0,
@@ -4157,6 +4193,12 @@
      "events": 85,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 85,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4178,12 +4220,6 @@
    "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 6,
@@ -4216,6 +4252,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 6,
      "queued": 0,
      "carried": false
@@ -4241,12 +4283,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -4278,6 +4314,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4303,12 +4345,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -4343,6 +4379,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4364,12 +4406,6 @@
    "last_events": 60,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 65,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 65,
@@ -4405,6 +4441,12 @@
      "events": 60,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 60,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4426,12 +4468,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -4467,6 +4503,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4488,12 +4530,6 @@
    "last_events": 9,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 13,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 13,
@@ -4529,6 +4565,12 @@
      "events": 9,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 9,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4550,12 +4592,6 @@
    "last_events": 1,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 1,
@@ -4588,6 +4624,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -4613,12 +4655,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -4650,6 +4686,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4675,12 +4717,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -4712,6 +4748,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4756,12 +4798,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 4,
      "queued": 0,
@@ -4796,6 +4832,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4817,12 +4859,6 @@
    "last_events": 4,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 6,
@@ -4858,6 +4894,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4879,12 +4921,6 @@
    "last_events": 17,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 17,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 17,
@@ -4917,6 +4953,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 17,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 17,
      "queued": 0,
      "carried": false
@@ -4942,12 +4984,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 2,
      "queued": 0,
@@ -4979,6 +5015,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -5004,12 +5046,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 39,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 39,
      "queued": 0,
@@ -5044,6 +5080,12 @@
      "events": 39,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 39,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5065,12 +5107,6 @@
    "last_events": 4,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 8,
@@ -5106,6 +5142,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5127,12 +5169,6 @@
    "last_events": 2,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 2,
@@ -5165,6 +5201,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -5190,12 +5232,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 1,
      "queued": 0,
@@ -5230,6 +5266,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5248,15 +5290,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 68,
+   "last_events": 56,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 85,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 83,
@@ -5292,6 +5328,12 @@
      "events": 68,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 56,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5310,15 +5352,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Weebly homepage embeds a Google Calendar (legacy www.google.com/calendar/embed URL).",
-   "last_events": 79,
+   "last_events": 78,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 80,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 80,
@@ -5354,6 +5390,12 @@
      "events": 79,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 78,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5375,12 +5417,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -5413,6 +5449,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5438,12 +5480,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -5475,6 +5511,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5500,12 +5542,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -5540,6 +5576,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5561,12 +5603,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 2,
@@ -5602,6 +5638,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5623,12 +5665,6 @@
    "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 6,
@@ -5664,6 +5700,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5685,12 +5727,6 @@
    "last_events": 17,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 16,
@@ -5726,6 +5762,12 @@
      "events": 17,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 17,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5744,15 +5786,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: washburncounty.org is the county TOURISM site (Simpleview), not the county government.",
-   "last_events": 30,
+   "last_events": 42,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 48,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 48,
@@ -5788,6 +5824,12 @@
      "events": 30,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 42,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5809,12 +5851,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -5847,6 +5883,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5872,12 +5914,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 2,
      "queued": 0,
@@ -5909,6 +5945,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -5934,12 +5976,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -5971,6 +6007,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5996,12 +6038,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 7,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 7,
      "queued": 0,
@@ -6033,6 +6069,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 6,
      "queued": 0,
      "carried": false
@@ -6058,12 +6100,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 4,
      "queued": 0,
@@ -6095,6 +6131,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 4,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 4,
      "queued": 0,
      "carried": false
@@ -6135,15 +6177,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 243,
+   "last_events": 238,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 243,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 245,
@@ -6179,6 +6215,12 @@
      "events": 243,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 238,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6197,15 +6239,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 44,
+   "last_events": 142,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 162,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 160,
@@ -6241,6 +6277,12 @@
      "events": 44,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 142,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6259,15 +6301,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 36,
+   "last_events": 27,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 32,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 38,
@@ -6303,6 +6339,12 @@
      "events": 36,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 27,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6321,15 +6363,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 17,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 18,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 17,
@@ -6365,6 +6401,12 @@
      "events": 17,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 12,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6383,15 +6425,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 10,
+   "last_events": 9,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 12,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 13,
@@ -6427,6 +6463,12 @@
      "events": 10,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 9,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6445,15 +6487,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 38,
+   "last_events": 24,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 34,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 36,
@@ -6489,6 +6525,12 @@
      "events": 38,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 24,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6507,15 +6549,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 15,
+   "last_events": 10,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 15,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 19,
@@ -6551,6 +6587,12 @@
      "events": 15,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 10,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6569,15 +6611,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 7,
+   "last_events": 4,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 6,
@@ -6613,6 +6649,12 @@
      "events": 7,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6634,12 +6676,6 @@
    "last_events": 10,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 10,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 12,
@@ -6675,6 +6711,12 @@
      "events": 10,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 10,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6693,15 +6735,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 70,
+   "last_events": 62,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 68,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 68,
@@ -6737,6 +6773,12 @@
      "events": 70,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 62,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6758,12 +6800,6 @@
    "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 3,
@@ -6799,6 +6835,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6817,15 +6859,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 39,
+   "last_events": 28,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 32,
@@ -6861,6 +6897,12 @@
      "events": 39,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 28,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6879,15 +6921,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 16,
+   "last_events": 14,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 15,
@@ -6923,6 +6959,12 @@
      "events": 16,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 14,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6941,15 +6983,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 30,
+   "last_events": 17,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 33,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 34,
@@ -6985,6 +7021,12 @@
      "events": 30,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 17,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7003,15 +7045,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 14,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 15,
@@ -7047,6 +7083,12 @@
      "events": 14,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 12,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7065,15 +7107,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 10,
+   "last_events": 7,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 13,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 13,
@@ -7109,6 +7145,12 @@
      "events": 10,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 7,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7127,15 +7169,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 18,
+   "last_events": 14,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 9,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 9,
@@ -7171,6 +7207,12 @@
      "events": 18,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 14,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7189,15 +7231,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 10,
+   "last_events": 7,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 11,
@@ -7233,6 +7269,12 @@
      "events": 10,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 7,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7251,15 +7293,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 12,
+   "last_events": 9,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 14,
@@ -7295,6 +7331,12 @@
      "events": 12,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 9,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7316,12 +7358,6 @@
    "last_events": 68,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 47,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 69,
@@ -7357,6 +7393,12 @@
      "events": 68,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 68,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7375,15 +7417,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "D-III athletics.",
-   "last_events": 104,
+   "last_events": 103,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 95,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 95,
@@ -7419,6 +7455,12 @@
      "events": 104,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 103,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7437,15 +7479,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "D-III incl. hockey at Mars Lakeview Arena.",
-   "last_events": 84,
+   "last_events": 81,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 80,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 82,
@@ -7481,6 +7517,12 @@
      "events": 84,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 81,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7499,7 +7541,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. LiveWhale calendar. Its 'Open to the Public' category feed (~40 of ~500 events): planetarium, theatre, concerts, lectures, Tweed. The full feed is mostly student-club events. Athletics come from umd-bulldogs.",
-   "last_events": 56,
+   "last_events": 54,
    "last_queued": 0,
    "runs": [
     {
@@ -7531,6 +7573,12 @@
      "events": 56,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 54,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7549,7 +7597,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. Trumba calendar 'CSSmaster' (spud on css.edu/about/events). ~90 events, mostly grad-program info sessions and academic dates, which colleges.py drops; the ics adapter drops ones whose Trumba field says not open to the public.",
-   "last_events": 8,
+   "last_events": 7,
    "last_queued": 0,
    "runs": [
     {
@@ -7579,6 +7627,12 @@
     {
      "date": "2026-12-12",
      "events": 8,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 7,
      "queued": 0,
      "carried": false
     }
@@ -7631,6 +7685,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7649,7 +7709,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. Events Calendar REST, few events (campus visit days, holiday celebration). No athletics site found.",
-   "last_events": 1,
+   "last_events": 0,
    "last_queued": 0,
    "runs": [
     {
@@ -7681,6 +7741,12 @@
      "events": 1,
      "queued": 0,
      "carried": true
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7731,6 +7797,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7749,7 +7821,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. Events Calendar REST with 740+ events; the events_url query asks for category open-to-the-public and drops athletic-event (uws-yellowjackets has those). Leaves concerts, recitals, theatre, LiveWell community programs, powwow, continuing-ed workshops.",
-   "last_events": 86,
+   "last_events": 84,
    "last_queued": 0,
    "runs": [
     {
@@ -7781,6 +7853,12 @@
      "events": 86,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 84,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7799,7 +7877,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. PrestoSports composite iCal, home games only. robots.txt Crawl-delay 10.",
-   "last_events": 20,
+   "last_events": 19,
    "last_queued": 0,
    "runs": [
     {
@@ -7831,6 +7909,12 @@
      "events": 20,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 19,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7849,7 +7933,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. PrestoSports composite iCal, home games only.",
-   "last_events": 37,
+   "last_events": 35,
    "last_queued": 0,
    "runs": [
     {
@@ -7879,6 +7963,12 @@
     {
      "date": "2026-12-12",
      "events": 37,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 35,
      "queued": 0,
      "carried": false
     }
@@ -7931,6 +8021,12 @@
      "events": 19,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 19,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7949,7 +8045,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-08. PrestoSports composite iCal, home games only.",
-   "last_events": 29,
+   "last_events": 28,
    "last_queued": 0,
    "runs": [
     {
@@ -7979,6 +8075,12 @@
     {
      "date": "2026-12-12",
      "events": 29,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 28,
      "queued": 0,
      "carried": false
     }
@@ -8028,6 +8130,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 19,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 19,
      "queued": 0,
      "carried": false
@@ -8097,6 +8205,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -8194,15 +8308,9 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "OvationTix client 35679 = Duluth Playhouse; covers NorShor + Playhouse productions.",
-   "last_events": 30,
+   "last_events": 29,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 33,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 32,
@@ -8238,6 +8346,12 @@
      "events": 30,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 29,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8259,12 +8373,6 @@
    "last_events": 54,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 55,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 55,
@@ -8300,6 +8408,12 @@
      "events": 54,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 54,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8318,15 +8432,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 6,
+   "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 7,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 7,
@@ -8362,6 +8470,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8383,12 +8497,6 @@
    "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 4,
@@ -8424,6 +8532,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8445,12 +8559,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -8483,6 +8591,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -8508,12 +8622,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 7,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 7,
      "queued": 0,
@@ -8545,6 +8653,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 7,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 7,
      "queued": 0,
      "carried": false
@@ -8570,12 +8684,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 12,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 12,
      "queued": 0,
@@ -8610,6 +8718,12 @@
      "events": 14,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 14,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8628,15 +8742,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Lincoln Park taproom.",
-   "last_events": 16,
+   "last_events": 15,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 20,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 20,
@@ -8672,6 +8780,12 @@
      "events": 16,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 15,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8690,15 +8804,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 124,
+   "last_events": 122,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 115,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 115,
@@ -8734,6 +8842,12 @@
      "events": 124,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 122,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8755,12 +8869,6 @@
    "last_events": 27,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 20,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 20,
@@ -8796,6 +8904,12 @@
      "events": 27,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 27,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8818,12 +8932,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -8855,6 +8963,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -8876,15 +8990,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "WordPress calendar \u2014 needs generic-WP adapter. AMSOIL Arena / Symphony Hall / William A. Irvin.",
-   "last_events": 42,
+   "last_events": 41,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 42,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 42,
@@ -8918,6 +9026,12 @@
     {
      "date": "2026-12-12",
      "events": 42,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 41,
      "queued": 0,
      "carried": false
     }
@@ -8961,12 +9075,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -9001,6 +9109,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9019,15 +9133,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: WP Simple Calendar renders events server-side.",
-   "last_events": 55,
+   "last_events": 53,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 56,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 57,
@@ -9063,6 +9171,12 @@
      "events": 55,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 53,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9081,15 +9195,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: no machine-readable calendar; events inferred from page/news text (go to review).",
-   "last_events": 14,
+   "last_events": 13,
    "last_queued": 1,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 16,
@@ -9123,6 +9231,12 @@
     {
      "date": "2026-12-12",
      "events": 14,
+     "queued": 1,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 13,
      "queued": 1,
      "carried": false
     }
@@ -9166,12 +9280,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 54,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 55,
      "queued": 0,
@@ -9206,6 +9314,12 @@
      "events": 51,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 51,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9227,12 +9341,6 @@
    "last_events": 1,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -9268,6 +9376,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9286,15 +9400,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Wix widget gone; concerts via Eventbrite organizer 42879398303 (Cedar Lounge).",
-   "last_events": 19,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 19,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 19,
@@ -9330,6 +9438,12 @@
      "events": 19,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 18,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9351,12 +9465,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -9392,6 +9500,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9413,12 +9527,6 @@
    "last_events": 7,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 10,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 10,
@@ -9454,6 +9562,12 @@
      "events": 7,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 7,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9475,12 +9589,6 @@
    "last_events": 2,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 2,
@@ -9513,6 +9621,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -9538,12 +9652,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -9575,6 +9683,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9600,12 +9714,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -9637,6 +9745,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9662,12 +9776,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -9699,6 +9807,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9743,12 +9857,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -9780,6 +9888,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9824,12 +9938,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -9861,6 +9969,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9886,12 +10000,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -9923,6 +10031,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9948,12 +10062,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 1,
      "queued": 0,
@@ -9985,6 +10093,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10010,12 +10124,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -10047,6 +10155,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10072,12 +10186,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -10109,6 +10217,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -10134,12 +10248,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -10174,6 +10282,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -10195,12 +10309,6 @@
    "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 3,
@@ -10236,6 +10344,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": true
     }
    ]
   },
@@ -10292,15 +10406,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-11: community calendar for Iron County WI (WordPress Modern Events Calendar; its iCal feed is disabled). JSON-LD times are stored as UTC then offset (10 am shows as 05:00-05:00), corrected by timefix utc-wall. Covers the Iron County Fair and Heritage Days.",
-   "last_events": 42,
+   "last_events": 30,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 67,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 68,
@@ -10334,6 +10442,12 @@
     {
      "date": "2026-12-12",
      "events": 42,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 30,
      "queued": 0,
      "carried": false
     }
@@ -10411,15 +10525,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: calendar moved to /events/; Tribe REST closed, JSON-LD on page; quiet off-season. 2026-10-12: CI 403 on /events/ but the rendered JSON-LD path works; its 3 events are past (off-season). 2026-12-07: JSON-LD publishes wall time labelled +00:00 (Holiday Camp 9 am showed as 3 AM) -> timefix: utc-wall.",
-   "last_events": 7,
+   "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 5,
@@ -10455,6 +10563,12 @@
      "events": 7,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 6,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -10476,12 +10590,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 0,
@@ -10514,6 +10622,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10539,12 +10653,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 8,
      "queued": 0,
@@ -10576,6 +10684,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 8,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 8,
      "queued": 0,
      "carried": false
@@ -10601,12 +10715,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 5,
      "queued": 0,
@@ -10638,6 +10746,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 5,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 5,
      "queued": 0,
      "carried": false
@@ -10663,12 +10777,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 3,
      "queued": 0,
@@ -10700,6 +10808,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 3,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 3,
      "queued": 0,
      "carried": false
@@ -10763,12 +10877,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -10800,6 +10908,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10825,12 +10939,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -10862,6 +10970,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10887,12 +11001,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-06",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-07",
      "events": 0,
      "queued": 0,
@@ -10927,6 +11035,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -10948,12 +11062,6 @@
    "last_events": 41,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-06",
-     "events": 42,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-07",
      "events": 44,
@@ -10986,6 +11094,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 41,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 41,
      "queued": 0,
      "carried": false
@@ -11045,6 +11159,12 @@
      "events": 38,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 38,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11098,6 +11218,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 52,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 52,
      "queued": 0,
      "carried": false
@@ -11157,6 +11283,12 @@
      "events": 154,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 154,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11175,7 +11307,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. rSchoolToday iCal feed with LOCATION on games.",
-   "last_events": 137,
+   "last_events": 136,
    "last_queued": 0,
    "runs": [
     {
@@ -11211,6 +11343,12 @@
     {
      "date": "2026-12-12",
      "events": 137,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 136,
      "queued": 0,
      "carried": false
     }
@@ -11266,6 +11404,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 74,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 74,
      "queued": 0,
      "carried": false
@@ -11325,6 +11469,12 @@
      "events": 13,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 13,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11378,6 +11528,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 17,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 17,
      "queued": 0,
      "carried": false
@@ -11437,6 +11593,12 @@
      "events": 70,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 70,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11455,7 +11617,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. SharpSchool iCal: concerts, board meetings, no-school days.",
-   "last_events": 27,
+   "last_events": 26,
    "last_queued": 0,
    "runs": [
     {
@@ -11491,6 +11653,12 @@
     {
      "date": "2026-12-12",
      "events": 27,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 26,
      "queued": 0,
      "carried": false
     }
@@ -11546,6 +11714,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -11605,6 +11779,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11658,6 +11838,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -11717,6 +11903,12 @@
      "events": 45,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 45,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11770,6 +11962,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 19,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 19,
      "queued": 0,
      "carried": false
@@ -11829,6 +12027,12 @@
      "events": 17,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 17,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11847,7 +12051,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. lightatorch.info/home/calendars/ embeds three public Google Calendars; this is the main district one (the other two hold ACT dates and almost nothing).",
-   "last_events": 25,
+   "last_events": 26,
    "last_queued": 0,
    "runs": [
     {
@@ -11883,6 +12087,12 @@
     {
      "date": "2026-12-12",
      "events": 25,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 26,
      "queued": 0,
      "carried": false
     }
@@ -11938,6 +12148,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 46,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 46,
      "queued": 0,
      "carried": false
@@ -12016,6 +12232,12 @@
      "events": 32,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 32,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12069,6 +12291,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -12128,6 +12356,12 @@
      "events": 11,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 11,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12181,6 +12415,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 11,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 11,
      "queued": 0,
      "carried": false
@@ -12240,6 +12480,12 @@
      "events": 2,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 2,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12293,6 +12539,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 41,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 41,
      "queued": 0,
      "carried": false
@@ -12352,6 +12604,12 @@
      "events": 34,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 34,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12405,6 +12663,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 43,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 43,
      "queued": 0,
      "carried": false
@@ -12464,6 +12728,12 @@
      "events": 20,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 20,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12517,6 +12787,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 43,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 43,
      "queued": 0,
      "carried": false
@@ -12576,6 +12852,12 @@
      "events": 34,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 34,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12629,6 +12911,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 58,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 58,
      "queued": 0,
      "carried": false
@@ -12688,6 +12976,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12741,6 +13035,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 17,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 17,
      "queued": 0,
      "carried": false
@@ -12838,6 +13138,12 @@
      "events": 84,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 84,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12891,6 +13197,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 3,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 3,
      "queued": 0,
      "carried": false
@@ -12969,7 +13281,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: watersmeetschool.org (the k12.mi.us host has a bad certificate). Home-made PHP month calendar (calendar.php?cmonth=&cyear=), read by the one-site watersmeet adapter; entries are sentences ('Varsity boys b-ball game at home vs. Chassell').",
-   "last_events": 21,
+   "last_events": 20,
    "last_queued": 0,
    "runs": [
     {
@@ -13005,6 +13317,12 @@
     {
      "date": "2026-12-12",
      "events": 21,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 20,
      "queued": 0,
      "carried": false
     }
@@ -13060,6 +13378,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 29,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 29,
      "queued": 0,
      "carried": false
@@ -13119,7 +13443,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: nw-tigers.org/District/1289-Calendar.html embeds this public Google Calendar (an import of the district's Bound feed). Used as the school's own published calendar under the owner's school exception (Rule 13).",
-   "last_events": 118,
+   "last_events": 116,
    "last_queued": 0,
    "runs": [
     {
@@ -13155,6 +13479,12 @@
     {
      "date": "2026-12-12",
      "events": 118,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 116,
      "queued": 0,
      "carried": false
     }
@@ -13210,6 +13540,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 16,
      "queued": 0,
      "carried": false
@@ -13269,6 +13605,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13322,6 +13664,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 6,
      "queued": 0,
      "carried": false
@@ -13381,6 +13729,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13399,7 +13753,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 27116) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 74,
+   "last_events": 73,
    "last_queued": 0,
    "runs": [
     {
@@ -13435,6 +13789,12 @@
     {
      "date": "2026-12-12",
      "events": 74,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 73,
      "queued": 0,
      "carried": false
     }
@@ -13493,6 +13853,12 @@
      "events": 29,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 29,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13511,7 +13877,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 9770) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 86,
+   "last_events": 85,
    "last_queued": 0,
    "runs": [
     {
@@ -13547,6 +13913,12 @@
     {
      "date": "2026-12-12",
      "events": 86,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 85,
      "queued": 0,
      "carried": false
     }
@@ -13605,6 +13977,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13623,7 +14001,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 2847) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 23,
+   "last_events": 22,
    "last_queued": 0,
    "runs": [
     {
@@ -13659,6 +14037,12 @@
     {
      "date": "2026-12-12",
      "events": 23,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 22,
      "queued": 0,
      "carried": false
     }
@@ -13714,6 +14098,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 17,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 17,
      "queued": 0,
      "carried": false
@@ -13773,6 +14163,12 @@
      "events": 15,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 15,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13829,6 +14225,12 @@
      "events": 15,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 15,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13847,7 +14249,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 4286) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 37,
+   "last_events": 35,
    "last_queued": 0,
    "runs": [
     {
@@ -13883,6 +14285,12 @@
     {
      "date": "2026-12-12",
      "events": 37,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 35,
      "queued": 0,
      "carried": false
     }
@@ -13941,6 +14349,12 @@
      "events": 39,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 39,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13959,7 +14373,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 23846) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 42,
+   "last_events": 41,
    "last_queued": 0,
    "runs": [
     {
@@ -13997,6 +14411,12 @@
      "events": 42,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 41,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14015,7 +14435,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 7028) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 76,
+   "last_events": 75,
    "last_queued": 0,
    "runs": [
     {
@@ -14051,6 +14471,12 @@
     {
      "date": "2026-12-12",
      "events": 76,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 75,
      "queued": 0,
      "carried": false
     }
@@ -14106,6 +14532,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 14,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 14,
      "queued": 0,
      "carried": false
@@ -14165,6 +14597,12 @@
      "events": 61,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 61,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14218,6 +14656,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -14277,6 +14721,12 @@
      "events": 9,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 9,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14330,6 +14780,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 41,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 41,
      "queued": 0,
      "carried": false
@@ -14389,6 +14845,12 @@
      "events": 28,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 28,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14407,7 +14869,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/grandrapids. District events calendar: none usable found (2026-12-06).",
-   "last_events": 35,
+   "last_events": 34,
    "last_queued": 0,
    "runs": [
     {
@@ -14443,6 +14905,12 @@
     {
      "date": "2026-12-12",
      "events": 35,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 34,
      "queued": 0,
      "carried": false
     }
@@ -14498,6 +14966,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -14557,6 +15031,12 @@
      "events": 35,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 35,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14610,6 +15090,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 39,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 39,
      "queued": 0,
      "carried": false
@@ -14669,6 +15155,12 @@
      "events": 69,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 69,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14722,6 +15214,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 16,
      "queued": 0,
      "carried": false
@@ -14781,6 +15279,12 @@
      "events": 39,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 39,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14799,7 +15303,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Edlio subscription feed /apps/events/ical/?id=0 (~1,500 entries incl. games).",
-   "last_events": 82,
+   "last_events": 83,
    "last_queued": 0,
    "runs": [
     {
@@ -14837,6 +15341,12 @@
      "events": 82,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 83,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14855,7 +15365,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Edlio subscription feed /apps/events/ical/?id=0. Athletics: Bound (pending).",
-   "last_events": 30,
+   "last_events": 29,
    "last_queued": 0,
    "runs": [
     {
@@ -14891,6 +15401,12 @@
     {
      "date": "2026-12-12",
      "events": 30,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 29,
      "queued": 0,
      "carried": false
     }
@@ -14946,6 +15462,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -15005,6 +15527,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15023,7 +15551,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/superior. The district calendar (superior-schools-wi) has no games.",
-   "last_events": 49,
+   "last_events": 48,
    "last_queued": 0,
    "runs": [
     {
@@ -15059,6 +15587,12 @@
     {
      "date": "2026-12-12",
      "events": 49,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 48,
      "queued": 0,
      "carried": false
     }
@@ -15117,6 +15651,12 @@
      "events": 23,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 23,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15135,7 +15675,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/rockridge. The district calendar (rock-ridge-isd2909) has no games.",
-   "last_events": 41,
+   "last_events": 32,
    "last_queued": 0,
    "runs": [
     {
@@ -15171,6 +15711,12 @@
     {
      "date": "2026-12-12",
      "events": 41,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 32,
      "queued": 0,
      "carried": false
     }
@@ -15226,6 +15772,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 22,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 22,
      "queued": 0,
      "carried": false
@@ -15285,6 +15837,12 @@
      "events": 19,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 19,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15338,6 +15896,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 31,
      "queued": 0,
      "carried": false
@@ -15397,6 +15961,12 @@
      "events": 30,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 30,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15450,6 +16020,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 35,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 35,
      "queued": 0,
      "carried": false
@@ -15509,6 +16085,12 @@
      "events": 24,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 24,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15565,6 +16147,12 @@
      "events": 25,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 25,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15583,7 +16171,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/cloquet. The district calendar (cloquet-isd94) has no games.",
-   "last_events": 27,
+   "last_events": 26,
    "last_queued": 0,
    "runs": [
     {
@@ -15619,6 +16207,12 @@
     {
      "date": "2026-12-12",
      "events": 27,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 26,
      "queued": 0,
      "carried": false
     }
@@ -15639,7 +16233,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/mooselake. The district calendar (moose-lake-isd97) has no games.",
-   "last_events": 28,
+   "last_events": 27,
    "last_queued": 0,
    "runs": [
     {
@@ -15675,6 +16269,12 @@
     {
      "date": "2026-12-12",
      "events": 28,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 27,
      "queued": 0,
      "carried": false
     }
@@ -15730,6 +16330,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 25,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 25,
      "queued": 0,
      "carried": false
@@ -15789,6 +16395,12 @@
      "events": 19,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 19,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15842,6 +16454,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 11,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 11,
      "queued": 0,
      "carried": false
@@ -15901,6 +16519,12 @@
      "events": 55,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 55,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15957,6 +16581,12 @@
      "events": 37,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 37,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15975,7 +16605,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/pinecity. The district calendar (pine-city-isd578) has no games.",
-   "last_events": 55,
+   "last_events": 53,
    "last_queued": 0,
    "runs": [
     {
@@ -16011,6 +16641,12 @@
     {
      "date": "2026-12-12",
      "events": 55,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 53,
      "queued": 0,
      "carried": false
     }
@@ -16066,6 +16702,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 16,
      "queued": 0,
      "carried": false
@@ -16125,6 +16767,12 @@
      "events": 16,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 16,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16181,6 +16829,12 @@
      "events": 11,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 11,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16199,7 +16853,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: mn/schools/rushcity. The district calendar (rush-city-isd139) has no games.",
-   "last_events": 23,
+   "last_events": 22,
    "last_queued": 0,
    "runs": [
     {
@@ -16235,6 +16889,12 @@
     {
      "date": "2026-12-12",
      "events": 23,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 22,
      "queued": 0,
      "carried": false
     }
@@ -16290,6 +16950,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 33,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 33,
      "queued": 0,
      "carried": false
@@ -16349,6 +17015,12 @@
      "events": 8,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 8,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16402,6 +17074,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -16461,6 +17139,12 @@
      "events": 29,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 29,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16514,6 +17198,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 42,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 42,
      "queued": 0,
      "carried": false
@@ -16573,6 +17263,12 @@
      "events": 28,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 28,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16629,6 +17325,12 @@
      "events": 35,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 35,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16647,7 +17349,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Bound (gobound.com) athletics: home varsity games only, from Bound's school events API (robots.txt disallows /api/; covered by the owner's school exception, Rule 13). One request per run at Bound's Crawl-delay 10. Bound school: wi/schools/birchwood. Added 2026-12-06 with the school sources.",
-   "last_events": 13,
+   "last_events": 11,
    "last_queued": 0,
    "runs": [
     {
@@ -16683,6 +17385,12 @@
     {
      "date": "2026-12-12",
      "events": 13,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 11,
      "queued": 0,
      "carried": false
     }
@@ -16831,6 +17539,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16863,6 +17577,12 @@
      "events": 9,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 9,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16892,6 +17612,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -17022,6 +17748,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17051,6 +17783,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -17186,7 +17924,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11.",
-   "last_events": 4,
+   "last_events": 5,
    "last_queued": 0,
    "runs": [
     {
@@ -17198,6 +17936,12 @@
     {
      "date": "2026-12-12",
      "events": 4,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 5,
      "queued": 0,
      "carried": false
     }
@@ -17218,7 +17962,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Mostly classes; check for community events.",
-   "last_events": 138,
+   "last_events": 139,
    "last_queued": 0,
    "runs": [
     {
@@ -17230,6 +17974,12 @@
     {
      "date": "2026-12-12",
      "events": 138,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 139,
      "queued": 0,
      "carried": false
     }
@@ -17261,6 +18011,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -17312,6 +18068,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -17461,6 +18223,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17550,6 +18318,12 @@
      "events": 66,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 66,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17601,6 +18375,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17630,6 +18410,12 @@
     },
     {
      "date": "2026-12-12",
+     "events": 44,
+     "queued": 35,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 44,
      "queued": 35,
      "carried": false
@@ -17722,6 +18508,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17745,6 +18537,12 @@
    "runs": [
     {
      "date": "2026-12-12",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -17793,6 +18591,12 @@
      "events": 26,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 26,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17819,6 +18623,12 @@
      "events": 26,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 26,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17837,12 +18647,18 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11 (Explore Minnesota gap). Same MNHS endpoint: Christmas at the Lighthouse, Keepers Tours, Santa (35 showings on 2026-12-11).",
-   "last_events": 31,
+   "last_events": 27,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-12",
      "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 27,
      "queued": 0,
      "carried": false
     }
@@ -17901,12 +18717,18 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Squarespace site with an embedded Google Calendar (ics reads it, ~20 events: arts events across the region, plus ARAC CLOSED days that NOT_PUBLIC drops).",
-   "last_events": 16,
+   "last_events": 15,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-12",
      "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 15,
      "queued": 0,
      "carried": false
     }
@@ -18144,6 +18966,12 @@
      "events": 12,
      "queued": 12,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 12,
+     "queued": 12,
+     "carried": false
     }
    ]
   },
@@ -18208,6 +19036,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -18226,12 +19060,18 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Same CMS as the Daily Globe; one standing Community Events Calendar page replaced weekly (day headings, 'Title 7 p.m., place.' paragraphs). ~20 items a week. robots Crawl-delay 10.",
-   "last_events": 20,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-12",
      "events": 20,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -18252,12 +19092,18 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Biweekly 'Community Calendar' story (Forum Communications): h2 day headings, '<b>Town:</b> prose' items, ~45 a story. calstory reads the newest 2. robots Crawl-delay 10.",
-   "last_events": 27,
+   "last_events": 34,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-12",
      "events": 27,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 34,
      "queued": 0,
      "carried": false
     }
@@ -18278,12 +19124,18 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Biweekly 'Community calendar' story, same Forum layout as the Superior Telegram. calstory reads the newest 2. robots Crawl-delay 10.",
-   "last_events": 21,
+   "last_events": 27,
    "last_queued": 0,
    "runs": [
     {
      "date": "2026-12-12",
      "events": 21,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 27,
      "queued": 0,
      "carried": false
     }
@@ -18304,7 +19156,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Weekly 'Ely Echo community calendar' article linked from the homepage: bold title + prose with the date. calstory reads the newest 2.",
-   "last_events": 3,
+   "last_events": 2,
    "last_queued": 0,
    "runs": [
     {
@@ -18312,6 +19164,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-13",
+     "events": 2,
+     "queued": 0,
+     "carried": true
     }
    ]
   },

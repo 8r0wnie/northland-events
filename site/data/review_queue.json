@@ -1,125 +1,9 @@
 {
-  "generated": "2026-12-12T10:26:57Z",
-  "count": 53,
+  "generated": "2026-12-13T10:29:46Z",
+  "count": 52,
   "events": [
     {
-      "key": "770b5265f463fcd5",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
-        }
-      ],
-      "title": "Mesabi Symphony Orchestra's Christmas Spectacular",
-      "start": "2026-12-11T19:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Rock Ridge High School",
-      "city": "Virginia",
-      "area": "Virginia",
-      "category": "music",
-      "price": "",
-      "description": "7 p.m. at Rock Ridge High School in Virginia",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
-      }
-    },
-    {
-      "key": "23d407dd66c7e741",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Holiday Makers Market",
-      "start": "2026-12-12T11:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "holiday",
-      "price": "",
-      "description": "December 12 @ 11:00 am",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "4afe7a4efeecdd32",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Free Christmas Concert",
-      "start": "2026-12-12T13:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "music",
-      "price": "",
-      "description": "December 12 @ 1:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "b10dd120d4d0b291",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Lake Gogebic Volunteer Fire Department Fundraiser for Mark and Clayton",
-      "start": "2026-12-12T14:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "December 12 @ 2:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "ce485aae15128782",
+      "key": "eb249971c928851f",
       "reason": "read from page text",
       "source_ids": [
         "ursa-minor"
@@ -130,8 +14,8 @@
           "url": "https://ursaminorbrewing.com/events/"
         }
       ],
-      "title": "Live: Gabriel Douglas",
-      "start": "2026-12-12T19:00:00",
+      "title": "Live: Landscapes",
+      "start": "2026-12-12T23:00:00",
       "end": null,
       "all_day": false,
       "times": [],
@@ -140,11 +24,40 @@
       "area": "Duluth",
       "category": "community",
       "price": "",
-      "description": "December 12 @ 7:00 PM \u2013 9:00 PM",
+      "description": "December 12 @ 11:00 PM \u2013 4:00 PM",
       "image": "",
       "source": {
         "name": "Ursa Minor Brewing",
         "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "03fa1b23ff40b2fb",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Frosty and Friends Pancake Breakfast",
+      "start": "2026-12-13T08:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "food-drink",
+      "price": "",
+      "description": "December 13 @ 8:00 am",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -235,6 +148,35 @@
       }
     },
     {
+      "key": "4334cf267532de74",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Soup and Sandwich Supper",
+      "start": "2026-12-13T15:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "food-drink",
+      "price": "",
+      "description": "December 13 @ 3:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
       "key": "7dc34dfde7cd5899",
       "reason": "read from page text",
       "source_ids": [
@@ -293,32 +235,32 @@
       }
     },
     {
-      "key": "9f43c333607aacb1",
-      "reason": "single source, not yet corroborated",
+      "key": "edb01df1ebf380fe",
+      "reason": "read from page text",
       "source_ids": [
-        "wtip-calendar"
+        "ironwood-chamber"
       ],
       "sources": [
         {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/open-curling-2-2026-12-15/"
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "Open Curling",
-      "start": "2026-12-15T18:00:00",
-      "end": "2026-12-15T20:00:00",
+      "title": "Community Christmas BINGO Night",
+      "start": "2026-12-14T16:00:00",
+      "end": null,
       "all_day": false,
       "times": [],
-      "venue": "Cook County Curling Club",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "sports-rec",
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
       "price": "",
-      "description": "Tuesday night open curling is for anyone who is interested in practicing their curling skills, or learning curling for the first time! Experienced curlers will be there to teach you everything you need to know to get comfortable on the ice and learn the basics of the game. All equipment is provided- please bring clean tennis shoes.",
+      "description": "December 14 @ 4:00 pm",
       "image": "",
       "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/open-curling-2-2026-12-15/"
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -348,6 +290,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/alpha-consumer-at-north-shore-winery-december-15-16/"
+      }
+    },
+    {
+      "key": "9f43c333607aacb1",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/open-curling-2-2026-12-15/"
+        }
+      ],
+      "title": "Open Curling",
+      "start": "2026-12-15T18:00:00",
+      "end": "2026-12-15T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Tuesday night open curling is for anyone who is interested in practicing their curling skills, or learning curling for the first time! Experienced curlers will be there to teach you everything you need to know to get comfortable on the ice and learn the basics of the game. All equipment is provided- please bring clean tennis shoes.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/open-curling-2-2026-12-15/"
       }
     },
     {
@@ -435,35 +406,6 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/north-shore-swing-band-holiday-show-with-wtip-live-broadcast/"
-      }
-    },
-    {
-      "key": "beddd3c192e60d1a",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/wise-holiday-party-and-annual-meeting/"
-        }
-      ],
-      "title": "WISE Holiday Party and Annual Meeting",
-      "start": "2026-12-18T18:00:00",
-      "end": "2026-12-18T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Community Center",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "holiday",
-      "price": "",
-      "description": "WISE is hosting their holiday party and annual meeting from 6-8 PM on Friday, December 18th, at the Community Center Log Cabin. A short membership meeting will be followed by a White Elephant gift exchange and games. Food and beverages are provided; all are welcome.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/wise-holiday-party-and-annual-meeting/"
       }
     },
     {
@@ -1537,6 +1479,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
+      }
+    },
+    {
+      "key": "1329e4ba0334cda9",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
+        }
+      ],
+      "title": "Tofte Township meeting",
+      "start": "2027-04-08T19:00:00",
+      "end": "2027-04-08T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Tofte Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
       }
     }
   ]

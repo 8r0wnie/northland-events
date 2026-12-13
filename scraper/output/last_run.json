@@ -1,17 +1,17 @@
 {
-  "when": "2026-12-12T10:26:57Z",
-  "raw": 9100,
-  "merged": 7829,
-  "published": 7773,
-  "queued": 53,
-  "vanished": 21,
+  "when": "2026-12-13T10:29:46Z",
+  "raw": 8889,
+  "merged": 7701,
+  "published": 7646,
+  "queued": 52,
+  "vanished": 24,
   "verification": {
-    "confirmed": 7603,
-    "multi_source": 635,
-    "trusted_single": 6968,
-    "reviewed_in": 170,
+    "confirmed": 7485,
+    "multi_source": 602,
+    "trusted_single": 6883,
+    "reviewed_in": 161,
     "reviewed_out": 3,
-    "queued": 53,
+    "queued": 52,
     "corrected": 0,
     "hidden": 0,
     "learned_category": 0,
@@ -21,12 +21,12 @@
     {
       "source": "perfect-duluth-day",
       "detail": "no adapter produced events (tribehtml: feed unreachable)  [carried forward from 2026-12-10]",
-      "events": 374
+      "events": 339
     },
     {
       "source": "visit-duluth",
-      "detail": "visitduluth: 128 events \u2192 362 dates (128 detail pages)",
-      "events": 260
+      "detail": "visitduluth: 120 events \u2192 363 dates (120 detail pages)",
+      "events": 245
     },
     {
       "source": "north-shore-visitor",
@@ -35,28 +35,28 @@
     },
     {
       "source": "felivelife",
-      "detail": "tribe: 198 events",
-      "events": 164
+      "detail": "tribe: 182 events",
+      "events": 148
     },
     {
       "source": "naturally-better-here",
-      "detail": "tribe: 12 events",
-      "events": 6
+      "detail": "tribe: 11 events",
+      "events": 5
     },
     {
       "source": "arrowhead-library-system",
-      "detail": "ics: 24 events from 1 Google calendar(s)",
-      "events": 18
+      "detail": "ics: 23 events from 1 Google calendar(s)",
+      "events": 17
     },
     {
       "source": "grand-marais-mn",
       "detail": "no adapter produced events (simpleview: browser error: Page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigatin)  [carried forward from 2026-12-10]",
-      "events": 55
+      "events": 52
     },
     {
       "source": "mesabi-tribune-events",
-      "detail": "evvnt: 386 events (publisher 7093, 394 listings)",
-      "events": 330
+      "detail": "evvnt: 377 events (publisher 7093, 384 listings)",
+      "events": 321
     },
     {
       "source": "apg-wisconsin-events",
@@ -65,13 +65,13 @@
     },
     {
       "source": "kaxe-events-up-north",
-      "detail": "posts: 11 inferred events from 17 docs",
-      "events": 11
+      "detail": "posts: 9 inferred events from 17 docs",
+      "events": 9
     },
     {
       "source": "wdio-community-events",
-      "detail": "posts: 5 inferred events from 31 docs",
-      "events": 5
+      "detail": "posts: 4 inferred events from 31 docs",
+      "events": 3
     },
     {
       "source": "wdio-news",
@@ -85,8 +85,8 @@
     },
     {
       "source": "the-north-1033",
-      "detail": "grove: 116 events (138 listings on 14 pages, 28 detail pages, 0 outside the DMA, 22 past their run)",
-      "events": 72
+      "detail": "grove: 112 events (133 listings on 14 pages, 27 detail pages, 0 outside the DMA, 21 past their run)",
+      "events": 66
     },
     {
       "source": "kaxe-community-calendar",
@@ -95,28 +95,28 @@
     },
     {
       "source": "midwest-radio",
-      "detail": "socast: 5 events (29 listings from 8 stations, 24 outside the DMA)",
+      "detail": "socast: 5 events (27 listings from 8 stations, 22 outside the DMA)",
       "events": 5
     },
     {
       "source": "duluth-reader",
-      "detail": "duluthreader: 189 events from 5 pages",
-      "events": 189
+      "detail": "duluthreader: 156 events from 5 pages",
+      "events": 156
     },
     {
       "source": "wvcb-ashland",
-      "detail": "tribe: 26 events",
-      "events": 26
+      "detail": "tribe: 24 events",
+      "events": 24
     },
     {
       "source": "ironwood-daily-globe",
       "detail": "dailyglobe: 184 items from 2 stories",
-      "events": 66
+      "events": 60
     },
     {
       "source": "hometown-focus",
-      "detail": "geodir: 52 events (52 listings, 0 outside the DMA)",
-      "events": 52
+      "detail": "geodir: 40 events (40 listings, 0 outside the DMA)",
+      "events": 40
     },
     {
       "source": "duluth-chamber",
@@ -136,7 +136,7 @@
     {
       "source": "superior-chamber",
       "detail": "chambermaster: 30 events via https://superiorchamber.org",
-      "events": 20
+      "events": 18
     },
     {
       "source": "laurentian-chamber",
@@ -150,8 +150,8 @@
     },
     {
       "source": "ely-chamber",
-      "detail": "ics: 344 events from https://ely.org/?mec-ical-feed=1",
-      "events": 337
+      "detail": "ics: 347 events from https://ely.org/?mec-ical-feed=1",
+      "events": 340
     },
     {
       "source": "elc-chamber",
@@ -180,18 +180,18 @@
     },
     {
       "source": "bayfield-chamber",
-      "detail": "simpleview: 143 events (3 pages, 50/50 event pages)",
-      "events": 141
+      "detail": "simpleview: 137 events (2 pages, 44/44 event pages)",
+      "events": 135
     },
     {
       "source": "visit-ashland",
-      "detail": "jsonld: 4 events (rendered)",
-      "events": 2
+      "detail": "jsonld: 3 events (rendered)",
+      "events": 1
     },
     {
       "source": "hayward-chamber",
       "detail": "simplecalendar: 164 events",
-      "events": 98
+      "events": 90
     },
     {
       "source": "spooner-chamber",
@@ -200,8 +200,8 @@
     },
     {
       "source": "ironwood-chamber",
-      "detail": "posts: 6 inferred events from 26 docs",
-      "events": 6
+      "detail": "posts: 7 inferred events from 26 docs",
+      "events": 7
     },
     {
       "source": "stlouis-county-mn",
@@ -220,8 +220,8 @@
     },
     {
       "source": "proctor-mn",
-      "detail": "tribe: 18 events",
-      "events": 12
+      "detail": "tribe: 17 events",
+      "events": 11
     },
     {
       "source": "virginia-mn",
@@ -265,7 +265,7 @@
     },
     {
       "source": "babbitt-mn",
-      "detail": "dpcalendar: 892 events from 10 calendar(s)",
+      "detail": "dpcalendar: 888 events from 10 calendar(s)",
       "events": 493
     },
     {
@@ -311,7 +311,7 @@
     {
       "source": "cromwell-mn",
       "detail": "revize: 60 events (webspace cromwellmn)",
-      "events": 37
+      "events": 36
     },
     {
       "source": "wrenshall-mn",
@@ -430,13 +430,13 @@
     },
     {
       "source": "bayfield-county-wi",
-      "detail": "civicplus: 68 events",
-      "events": 68
+      "detail": "civicplus: 56 events",
+      "events": 56
     },
     {
       "source": "bayfield-city-wi",
-      "detail": "ics: 79 events from 1 Google calendar(s)",
-      "events": 79
+      "detail": "ics: 78 events from 1 Google calendar(s)",
+      "events": 78
     },
     {
       "source": "washburn-wi",
@@ -470,8 +470,8 @@
     },
     {
       "source": "washburn-county-wi",
-      "detail": "simpleview: 30 events (2 pages, 24/24 event pages)",
-      "events": 30
+      "detail": "simpleview: 42 events (2 pages, 24/24 event pages)",
+      "events": 42
     },
     {
       "source": "spooner-wi",
@@ -485,7 +485,7 @@
     },
     {
       "source": "hayward-wi",
-      "detail": "no adapter produced events (posts: 0 inferred events from 1 docs)",
+      "detail": "no adapter produced events (posts: page unreachable)",
       "events": 0
     },
     {
@@ -500,53 +500,53 @@
     },
     {
       "source": "allevents-duluth",
-      "detail": "allevents: 243 events (193 timed, 243 with descriptions)",
-      "events": 243
+      "detail": "allevents: 238 events (200 timed, 238 with descriptions)",
+      "events": 238
     },
     {
       "source": "allevents-superior",
-      "detail": "allevents: 45 events (36 timed, 45 with descriptions)",
-      "events": 44
+      "detail": "allevents: 143 events (115 timed, 143 with descriptions)",
+      "events": 142
     },
     {
       "source": "allevents-cloquet",
-      "detail": "allevents: 36 events (24 timed, 36 with descriptions)",
-      "events": 36
+      "detail": "allevents: 27 events (22 timed, 27 with descriptions)",
+      "events": 27
     },
     {
       "source": "allevents-hibbing",
-      "detail": "allevents: 17 events (16 timed, 17 with descriptions)",
-      "events": 17
+      "detail": "allevents: 12 events (12 timed, 12 with descriptions)",
+      "events": 12
     },
     {
       "source": "allevents-grand-rapids",
+      "detail": "allevents: 9 events (9 timed, 9 with descriptions)",
+      "events": 9
+    },
+    {
+      "source": "allevents-two-harbors",
+      "detail": "allevents: 24 events (21 timed, 24 with descriptions)",
+      "events": 24
+    },
+    {
+      "source": "allevents-ashland",
       "detail": "allevents: 10 events (10 timed, 10 with descriptions)",
       "events": 10
     },
     {
-      "source": "allevents-two-harbors",
-      "detail": "allevents: 38 events (27 timed, 38 with descriptions)",
-      "events": 38
-    },
-    {
-      "source": "allevents-ashland",
-      "detail": "allevents: 15 events (14 timed, 15 with descriptions)",
-      "events": 15
-    },
-    {
       "source": "allevents-intl-falls",
-      "detail": "allevents: 7 events (6 timed, 7 with descriptions)",
-      "events": 7
+      "detail": "allevents: 4 events (4 timed, 4 with descriptions)",
+      "events": 4
     },
     {
       "source": "allevents-virginia",
-      "detail": "allevents: 10 events (8 timed, 10 with descriptions)",
+      "detail": "allevents: 10 events (9 timed, 10 with descriptions)",
       "events": 10
     },
     {
       "source": "allevents-ely",
-      "detail": "allevents: 70 events (59 timed, 70 with descriptions)",
-      "events": 70
+      "detail": "allevents: 62 events (56 timed, 62 with descriptions)",
+      "events": 62
     },
     {
       "source": "allevents-grand-marais",
@@ -555,43 +555,43 @@
     },
     {
       "source": "allevents-hayward",
-      "detail": "allevents: 40 events (29 timed, 40 with descriptions)",
-      "events": 39
+      "detail": "allevents: 28 events (25 timed, 28 with descriptions)",
+      "events": 28
     },
     {
       "source": "allevents-ironwood",
-      "detail": "allevents: 16 events (15 timed, 16 with descriptions)",
-      "events": 16
-    },
-    {
-      "source": "allevents-spooner",
-      "detail": "allevents: 31 events (21 timed, 31 with descriptions)",
-      "events": 30
-    },
-    {
-      "source": "allevents-silver-bay",
-      "detail": "allevents: 14 events (9 timed, 14 with descriptions)",
+      "detail": "allevents: 14 events (13 timed, 14 with descriptions)",
       "events": 14
     },
     {
+      "source": "allevents-spooner",
+      "detail": "allevents: 17 events (17 timed, 17 with descriptions)",
+      "events": 17
+    },
+    {
+      "source": "allevents-silver-bay",
+      "detail": "allevents: 12 events (9 timed, 12 with descriptions)",
+      "events": 12
+    },
+    {
       "source": "allevents-moose-lake",
-      "detail": "allevents: 10 events (9 timed, 10 with descriptions)",
-      "events": 10
+      "detail": "allevents: 7 events (7 timed, 7 with descriptions)",
+      "events": 7
     },
     {
       "source": "allevents-aitkin",
-      "detail": "allevents: 18 events (14 timed, 18 with descriptions)",
-      "events": 18
+      "detail": "allevents: 14 events (14 timed, 14 with descriptions)",
+      "events": 14
     },
     {
       "source": "allevents-hinckley",
-      "detail": "allevents: 10 events (9 timed, 10 with descriptions)",
-      "events": 10
+      "detail": "allevents: 7 events (7 timed, 7 with descriptions)",
+      "events": 7
     },
     {
       "source": "allevents-washburn",
-      "detail": "allevents: 12 events (9 timed, 12 with descriptions)",
-      "events": 12
+      "detail": "allevents: 9 events (6 timed, 9 with descriptions)",
+      "events": 9
     },
     {
       "source": "umd-bulldogs",
@@ -600,23 +600,23 @@
     },
     {
       "source": "uws-yellowjackets",
-      "detail": "sidearm: 105 home/neutral events  [college filter dropped 1]",
-      "events": 104
+      "detail": "sidearm: 104 home/neutral events  [college filter dropped 1]",
+      "events": 103
     },
     {
       "source": "css-saints",
-      "detail": "sidearm: 85 home/neutral events  [college filter dropped 1]",
-      "events": 84
+      "detail": "sidearm: 84 home/neutral events  [college filter dropped 1]",
+      "events": 81
     },
     {
       "source": "umd-events",
-      "detail": "ics: 60 events from https://calendar.d.umn.edu/live/ical/events/category/Open%20to%20the%20Public  [college filter dropped 4]",
-      "events": 56
+      "detail": "ics: 58 events from https://calendar.d.umn.edu/live/ical/events/category/Open%20to%20the%20Public  [college filter dropped 4]",
+      "events": 54
     },
     {
       "source": "css-events",
-      "detail": "ics: 67 events from https://www.trumba.com/calendars/CSSmaster.ics  [college filter dropped 59]",
-      "events": 8
+      "detail": "ics: 66 events from https://www.trumba.com/calendars/CSSmaster.ics  [college filter dropped 59]",
+      "events": 7
     },
     {
       "source": "lsc-events",
@@ -625,8 +625,8 @@
     },
     {
       "source": "fdltcc-events",
-      "detail": "tribe: 4 events  [college filter dropped 4]  [carried forward from 2026-12-11]",
-      "events": 1
+      "detail": "tribe: 4 events  [college filter dropped 4]",
+      "events": 0
     },
     {
       "source": "pine-tech-events",
@@ -635,43 +635,43 @@
     },
     {
       "source": "uws-events",
-      "detail": "tribe: 126 events  [college filter dropped 11]",
-      "events": 86
+      "detail": "tribe: 123 events  [college filter dropped 11]",
+      "events": 84
     },
     {
       "source": "mn-north-hibbing-athletics",
-      "detail": "presto: 20 home games of 41",
-      "events": 20
+      "detail": "presto: 19 home games of 40",
+      "events": 19
     },
     {
       "source": "mn-north-itasca-athletics",
-      "detail": "presto: 37 home games of 102",
-      "events": 37
+      "detail": "presto: 35 home games of 100",
+      "events": 35
     },
     {
       "source": "mn-north-mesabi-athletics",
-      "detail": "presto: 19 home games of 42",
+      "detail": "presto: 19 home games of 40",
       "events": 19
     },
     {
       "source": "mn-north-rainy-river-athletics",
-      "detail": "presto: 35 home games of 84  [college filter dropped 6]",
-      "events": 29
+      "detail": "presto: 34 home games of 83  [college filter dropped 6]",
+      "events": 28
     },
     {
       "source": "mn-north-vermilion-athletics",
-      "detail": "presto: 19 home games of 57",
+      "detail": "presto: 19 home games of 55",
       "events": 19
     },
     {
       "source": "gogebic-athletics",
-      "detail": "presto: 15 home games of 33",
+      "detail": "presto: 15 home games of 31",
       "events": 15
     },
     {
       "source": "norshor-playhouse",
-      "detail": "ovationtix: 47 performances",
-      "events": 30
+      "detail": "ovationtix: 46 performances",
+      "events": 29
     },
     {
       "source": "reif-center",
@@ -680,8 +680,8 @@
     },
     {
       "source": "sacred-heart",
-      "detail": "tribe: 6 events",
-      "events": 6
+      "detail": "tribe: 5 events",
+      "events": 5
     },
     {
       "source": "minnesota-ballet",
@@ -705,13 +705,13 @@
     },
     {
       "source": "wild-state-cider",
-      "detail": "tribe: 16 events",
-      "events": 16
+      "detail": "tribe: 15 events",
+      "events": 15
     },
     {
       "source": "castle-danger",
-      "detail": "tribe: 218 events",
-      "events": 124
+      "detail": "tribe: 215 events",
+      "events": 122
     },
     {
       "source": "zeitgeist",
@@ -725,8 +725,8 @@
     },
     {
       "source": "decc",
-      "detail": "decc: 42 events",
-      "events": 42
+      "detail": "decc: 41 events",
+      "events": 41
     },
     {
       "source": "clyde-iron",
@@ -735,13 +735,13 @@
     },
     {
       "source": "bent-paddle",
-      "detail": "simplecalendar: 55 events",
-      "events": 55
+      "detail": "simplecalendar: 53 events",
+      "events": 53
     },
     {
       "source": "ursa-minor",
-      "detail": "posts: 14 inferred events from 7 docs",
-      "events": 14
+      "detail": "posts: 13 inferred events from 7 docs",
+      "events": 13
     },
     {
       "source": "duluth-cider",
@@ -755,8 +755,8 @@
     },
     {
       "source": "earth-rider",
-      "detail": "eventbrite: 19 events (organizer 42879398303)",
-      "events": 19
+      "detail": "eventbrite: 18 events (organizer 42879398303)",
+      "events": 18
     },
     {
       "source": "arrowhead-arts",
@@ -825,18 +825,18 @@
     },
     {
       "source": "ashland-county-fair",
-      "detail": "jsonld: 3 events",
+      "detail": "no adapter produced events (jsonld: fetch failed)  [carried forward from 2026-12-12]",
       "events": 3
     },
     {
       "source": "hurley-area-chamber",
-      "detail": "jsonld: 42 events",
-      "events": 42
+      "detail": "jsonld: 30 events",
+      "events": 30
     },
     {
       "source": "spirit-mountain",
-      "detail": "jsonld: 7 events",
-      "events": 7
+      "detail": "jsonld: 6 events",
+      "events": 6
     },
     {
       "source": "mt-ashwabay",
@@ -890,13 +890,13 @@
     },
     {
       "source": "spooner-schools-wi",
-      "detail": "ics: 664 events from https://www.spooner.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=905153&categoryids=all&categoryids2=all&facultyflag=0  [school filter dropped 451]",
+      "detail": "ics: 663 events from https://www.spooner.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=905153&categoryids=all&categoryids2=all&facultyflag=0  [school filter dropped 450]",
       "events": 154
     },
     {
       "source": "shell-lake-schools-wi",
-      "detail": "ics: 541 events from https://www.shelllake.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=855111&categoryids=all&categoryids2=all&facultyflag=0  [school filter dropped 404]",
-      "events": 137
+      "detail": "ics: 539 events from https://www.shelllake.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=855111&categoryids=all&categoryids2=all&facultyflag=0  [school filter dropped 403]",
+      "events": 136
     },
     {
       "source": "solon-springs-schools-wi",
@@ -915,13 +915,13 @@
     },
     {
       "source": "cromwell-wright-isd95",
-      "detail": "ics: 185 events from https://www.isd95.org/ICalendarHandler?calendarId=72161  [school filter dropped 115]",
+      "detail": "ics: 178 events from https://www.isd95.org/ICalendarHandler?calendarId=72161  [school filter dropped 108]",
       "events": 70
     },
     {
       "source": "east-central-isd2580",
-      "detail": "ics: 145 events from https://www.eastcentral.k12.mn.us/ICalendarHandler?calendarId=659551  [school filter dropped 118]",
-      "events": 27
+      "detail": "ics: 144 events from https://www.eastcentral.k12.mn.us/ICalendarHandler?calendarId=659551  [school filter dropped 118]",
+      "events": 26
     },
     {
       "source": "rock-ridge-isd2909",
@@ -940,12 +940,12 @@
     },
     {
       "source": "assumption-hibbing",
-      "detail": "ics: 120 events from https://assumptionhibbing.org/icalendar1.ics  [school filter dropped 75]",
+      "detail": "ics: 119 events from https://assumptionhibbing.org/icalendar1.ics  [school filter dropped 74]",
       "events": 45
     },
     {
       "source": "drummond-schools-wi",
-      "detail": "ics: 37 events from https://calendar.google.com/calendar/ical/dasd.k12.wi.us_t709jm51qf70420i29skomkhi0%40group.calendar.google.com/public/basic.ics  [school filter dropped 18]",
+      "detail": "ics: 38 events from https://calendar.google.com/calendar/ical/dasd.k12.wi.us_t709jm51qf70420i29skomkhi0%40group.calendar.google.com/public/basic.ics  [school filter dropped 19]",
       "events": 19
     },
     {
@@ -955,8 +955,8 @@
     },
     {
       "source": "butternut-schools-wi",
-      "detail": "ics: 44 events from https://calendar.google.com/calendar/ical/lightatorch.info_8jsj5j6pvafh9a9hv8jn39ls20%40group.calendar.google.com/public/basic.ics  [school filter dropped 19]",
-      "events": 25
+      "detail": "ics: 45 events from https://calendar.google.com/calendar/ical/lightatorch.info_8jsj5j6pvafh9a9hv8jn39ls20%40group.calendar.google.com/public/basic.ics  [school filter dropped 19]",
+      "events": 26
     },
     {
       "source": "mib-isd712",
@@ -965,7 +965,7 @@
     },
     {
       "source": "hinckley-finlayson-isd2165",
-      "detail": "bound: 32 home varsity events of 419 contests (browser)",
+      "detail": "bound: 32 home varsity events of 415 contests (browser)",
       "events": 32
     },
     {
@@ -980,7 +980,7 @@
     },
     {
       "source": "hill-city-isd2",
-      "detail": "bound: 11 home varsity events of 280 contests (browser)",
+      "detail": "bound: 11 home varsity events of 277 contests (browser)",
       "events": 11
     },
     {
@@ -990,17 +990,17 @@
     },
     {
       "source": "deer-river-isd317",
-      "detail": "bound: 41 home varsity events of 125 contests (browser)",
+      "detail": "bound: 41 home varsity events of 121 contests (browser)",
       "events": 41
     },
     {
       "source": "mesabi-east-isd2711",
-      "detail": "bound: 34 home varsity events of 125 contests (browser)",
+      "detail": "bound: 34 home varsity events of 122 contests (browser)",
       "events": 34
     },
     {
       "source": "lake-superior-isd381",
-      "detail": "bound: 43 home varsity events of 180 contests (browser)",
+      "detail": "bound: 43 home varsity events of 177 contests (browser)",
       "events": 43
     },
     {
@@ -1010,12 +1010,12 @@
     },
     {
       "source": "aitkin-isd1",
-      "detail": "bound: 43 home varsity events of 205 contests (browser)",
+      "detail": "bound: 43 home varsity events of 202 contests (browser)",
       "events": 43
     },
     {
       "source": "ely-isd696",
-      "detail": "bound: 34 home varsity events of 97 contests (browser)",
+      "detail": "bound: 34 home varsity events of 93 contests (browser)",
       "events": 34
     },
     {
@@ -1045,8 +1045,8 @@
     },
     {
       "source": "watersmeet-schools-mi",
-      "detail": "watersmeet: 71 events from 6 months  [school filter dropped 39]",
-      "events": 21
+      "detail": "watersmeet: 71 events from 6 months  [school filter dropped 38]",
+      "events": 20
     },
     {
       "source": "cathedral-school-superior",
@@ -1055,8 +1055,8 @@
     },
     {
       "source": "maple-northwestern-wi",
-      "detail": "ics: 406 events from https://calendar.google.com/calendar/ical/mhud00bpq24pp6oqts1259mooc8edscs%40import.calendar.google.com/public/basic.ics  [school filter dropped 288]",
-      "events": 118
+      "detail": "ics: 401 events from https://calendar.google.com/calendar/ical/mhud00bpq24pp6oqts1259mooc8edscs%40import.calendar.google.com/public/basic.ics  [school filter dropped 285]",
+      "events": 116
     },
     {
       "source": "hermantown-isd700",
@@ -1080,18 +1080,18 @@
     },
     {
       "source": "barnum-isd91",
-      "detail": "ics: 264 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/27116/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 190]",
-      "events": 74
+      "detail": "ics: 263 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/27116/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 190]",
+      "events": 73
     },
     {
       "source": "moose-lake-isd97",
-      "detail": "ics: 166 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/33840/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 137]",
+      "detail": "ics: 165 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/33840/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 136]",
       "events": 29
     },
     {
       "source": "chisholm-isd695",
-      "detail": "ics: 266 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/9770/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 180]",
-      "events": 86
+      "detail": "ics: 260 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/9770/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 175]",
+      "events": 85
     },
     {
       "source": "floodwood-isd698",
@@ -1100,8 +1100,8 @@
     },
     {
       "source": "cook-county-isd166",
-      "detail": "ics: 44 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/2847/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 21]",
-      "events": 23
+      "detail": "ics: 43 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/2847/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 21]",
+      "events": 22
     },
     {
       "source": "nashwauk-keewatin-isd319",
@@ -1120,8 +1120,8 @@
     },
     {
       "source": "willow-river-isd577",
-      "detail": "ics: 154 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/4286/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 117]",
-      "events": 37
+      "detail": "ics: 152 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/4286/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 117]",
+      "events": 35
     },
     {
       "source": "pine-city-isd578",
@@ -1130,17 +1130,17 @@
     },
     {
       "source": "mercer-schools-wi",
-      "detail": "ics: 98 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/23846/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 56]",
-      "events": 42
+      "detail": "ics: 97 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/23846/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 56]",
+      "events": 41
     },
     {
       "source": "winter-schools-wi",
-      "detail": "ics: 135 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/7028/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 50]",
-      "events": 76
+      "detail": "ics: 133 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/7028/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 50]",
+      "events": 75
     },
     {
       "source": "northwood-schools-wi",
-      "detail": "ics: 139 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/1484/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 125]",
+      "detail": "ics: 138 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/1484/cms/events/generate_ical?filter_ids&section_ids  [school filter dropped 124]",
       "events": 14
     },
     {
@@ -1170,8 +1170,8 @@
     },
     {
       "source": "grand-rapids-isd318",
-      "detail": "bound: 35 home varsity events of 128 contests (browser)",
-      "events": 35
+      "detail": "bound: 34 home varsity events of 122 contests (browser)",
+      "events": 34
     },
     {
       "source": "northland-isd118",
@@ -1180,7 +1180,7 @@
     },
     {
       "source": "marshall-school",
-      "detail": "ics: 168 events from https://www.marshallschool.org/calendar/calendar_990.ics  [school filter dropped 133]",
+      "detail": "ics: 166 events from https://www.marshallschool.org/calendar/calendar_990.ics  [school filter dropped 131]",
       "events": 35
     },
     {
@@ -1190,12 +1190,12 @@
     },
     {
       "source": "ashland-schools-wi",
-      "detail": "bound: 71 home varsity events of 458 contests (browser)  [school filter dropped 2]",
+      "detail": "bound: 71 home varsity events of 453 contests (browser)  [school filter dropped 2]",
       "events": 69
     },
     {
       "source": "washburn-schools-wi",
-      "detail": "bound: 16 home varsity events of 363 contests (browser)",
+      "detail": "bound: 16 home varsity events of 358 contests (browser)",
       "events": 16
     },
     {
@@ -1205,13 +1205,13 @@
     },
     {
       "source": "hurley-schools-wi",
-      "detail": "ics: 292 events from https://hurley.k12.wi.us/apps/events/ical/?id=0  [school filter dropped 210]",
-      "events": 82
+      "detail": "ics: 293 events from https://hurley.k12.wi.us/apps/events/ical/?id=0  [school filter dropped 210]",
+      "events": 83
     },
     {
       "source": "rush-city-isd139",
-      "detail": "ics: 51 events from https://www.rushcity.k12.mn.us/apps/events/ical/?id=0  [school filter dropped 21]",
-      "events": 30
+      "detail": "ics: 50 events from https://www.rushcity.k12.mn.us/apps/events/ical/?id=0  [school filter dropped 21]",
+      "events": 29
     },
     {
       "source": "st-thomas-aquinas-falls",
@@ -1225,18 +1225,18 @@
     },
     {
       "source": "superior-schools-wi-athletics",
-      "detail": "bound: 49 home varsity events of 148 contests (browser)",
-      "events": 49
+      "detail": "bound: 48 home varsity events of 145 contests (browser)",
+      "events": 48
     },
     {
       "source": "east-central-isd2580-athletics",
-      "detail": "bound: 23 home varsity events of 291 contests (browser)",
+      "detail": "bound: 23 home varsity events of 288 contests (browser)",
       "events": 23
     },
     {
       "source": "rock-ridge-isd2909-athletics",
-      "detail": "bound: 41 home varsity events of 136 contests (browser)",
-      "events": 41
+      "detail": "bound: 32 home varsity events of 122 contests (browser)",
+      "events": 32
     },
     {
       "source": "drummond-schools-wi-athletics",
@@ -1245,12 +1245,12 @@
     },
     {
       "source": "butternut-schools-wi-athletics",
-      "detail": "bound: 19 home varsity events of 74 contests (browser)",
+      "detail": "bound: 19 home varsity events of 73 contests (browser)",
       "events": 19
     },
     {
       "source": "greenway-isd316-athletics",
-      "detail": "bound: 32 home varsity events of 165 contests (browser)  [school filter dropped 1]",
+      "detail": "bound: 32 home varsity events of 160 contests (browser)  [school filter dropped 1]",
       "events": 31
     },
     {
@@ -1260,28 +1260,28 @@
     },
     {
       "source": "esko-isd99-athletics",
-      "detail": "bound: 35 home varsity events of 174 contests (browser)",
+      "detail": "bound: 35 home varsity events of 170 contests (browser)",
       "events": 35
     },
     {
       "source": "hermantown-isd700-athletics",
-      "detail": "bound: 24 home varsity events of 101 contests (browser)",
+      "detail": "bound: 24 home varsity events of 98 contests (browser)",
       "events": 24
     },
     {
       "source": "proctor-isd704-athletics",
-      "detail": "bound: 25 home varsity events of 123 contests (browser)",
+      "detail": "bound: 25 home varsity events of 119 contests (browser)",
       "events": 25
     },
     {
       "source": "cloquet-isd94-athletics",
-      "detail": "bound: 27 home varsity events of 128 contests (browser)",
-      "events": 27
+      "detail": "bound: 26 home varsity events of 123 contests (browser)",
+      "events": 26
     },
     {
       "source": "moose-lake-isd97-athletics",
-      "detail": "bound: 28 home varsity events of 118 contests (browser)",
-      "events": 28
+      "detail": "bound: 27 home varsity events of 117 contests (browser)",
+      "events": 27
     },
     {
       "source": "floodwood-isd698-athletics",
@@ -1290,17 +1290,17 @@
     },
     {
       "source": "cook-county-isd166-athletics",
-      "detail": "bound: 19 home varsity events of 150 contests (browser)",
+      "detail": "bound: 19 home varsity events of 149 contests (browser)",
       "events": 19
     },
     {
       "source": "nashwauk-keewatin-isd319-athletics",
-      "detail": "bound: 11 home varsity events of 125 contests (browser)",
+      "detail": "bound: 11 home varsity events of 121 contests (browser)",
       "events": 11
     },
     {
       "source": "intl-falls-isd361-athletics",
-      "detail": "bound: 55 home varsity events of 511 contests (browser)",
+      "detail": "bound: 55 home varsity events of 499 contests (browser)",
       "events": 55
     },
     {
@@ -1310,8 +1310,8 @@
     },
     {
       "source": "pine-city-isd578-athletics",
-      "detail": "bound: 55 home varsity events of 597 contests (browser)",
-      "events": 55
+      "detail": "bound: 53 home varsity events of 592 contests (browser)",
+      "events": 53
     },
     {
       "source": "mercer-schools-wi-athletics",
@@ -1320,22 +1320,22 @@
     },
     {
       "source": "hibbing-isd701-athletics",
-      "detail": "bound: 16 home varsity events of 103 contests (browser)",
+      "detail": "bound: 16 home varsity events of 99 contests (browser)",
       "events": 16
     },
     {
       "source": "northland-isd118-athletics",
-      "detail": "bound: 11 home varsity events of 137 contests (browser)",
+      "detail": "bound: 11 home varsity events of 135 contests (browser)",
       "events": 11
     },
     {
       "source": "rush-city-isd139-athletics",
-      "detail": "bound: 23 home varsity events of 329 contests (browser)",
-      "events": 23
+      "detail": "bound: 22 home varsity events of 325 contests (browser)",
+      "events": 22
     },
     {
       "source": "lake-superior-silverbay",
-      "detail": "bound: 33 home varsity events of 129 contests (browser)",
+      "detail": "bound: 33 home varsity events of 128 contests (browser)",
       "events": 33
     },
     {
@@ -1345,33 +1345,33 @@
     },
     {
       "source": "duluth-denfeld-athletics",
-      "detail": "bound: 15 home varsity events of 77 contests (browser)",
+      "detail": "bound: 15 home varsity events of 74 contests (browser)",
       "events": 15
     },
     {
       "source": "duluth-east-athletics",
-      "detail": "bound: 29 home varsity events of 86 contests (browser)",
+      "detail": "bound: 29 home varsity events of 80 contests (browser)",
       "events": 29
     },
     {
       "source": "stlouis-county-cherry-athletics",
-      "detail": "bound: 42 home varsity events of 237 contests (browser)",
+      "detail": "bound: 42 home varsity events of 233 contests (browser)",
       "events": 42
     },
     {
       "source": "stlouis-county-northwoods-athletics",
-      "detail": "bound: 28 home varsity events of 98 contests (browser)",
+      "detail": "bound: 28 home varsity events of 95 contests (browser)",
       "events": 28
     },
     {
       "source": "stlouis-county-southridge-athletics",
-      "detail": "bound: 35 home varsity events of 269 contests (browser)",
+      "detail": "bound: 35 home varsity events of 268 contests (browser)",
       "events": 35
     },
     {
       "source": "birchwood-schools-wi",
-      "detail": "bound: 13 home varsity events of 68 contests (browser)",
-      "events": 13
+      "detail": "bound: 11 home varsity events of 66 contests (browser)",
+      "events": 11
     },
     {
       "source": "second-harvest-northern-lakes",
@@ -1400,13 +1400,13 @@
     },
     {
       "source": "duluth-childrens-museum",
-      "detail": "jsonld: 6 events",
-      "events": 4
+      "detail": "jsonld: 7 events",
+      "events": 5
     },
     {
       "source": "duluth-folk-school",
-      "detail": "tribe: 208 events",
-      "events": 138
+      "detail": "tribe: 207 events",
+      "events": 139
     },
     {
       "source": "superior-hiking-trail",
@@ -1415,7 +1415,7 @@
     },
     {
       "source": "twin-ports-pride",
-      "detail": "jsonld: 18 events (rendered)",
+      "detail": "jsonld: 17 events (rendered)",
       "events": 0
     },
     {
@@ -1460,17 +1460,17 @@
     },
     {
       "source": "mnhs-split-rock",
-      "detail": "mnhs: 31 showings at Split Rock Lighthouse",
-      "events": 31
+      "detail": "mnhs: 27 showings at Split Rock Lighthouse",
+      "events": 27
     },
     {
       "source": "arrowhead-arts-council",
-      "detail": "ics: 20 events from 1 Google calendar(s)",
-      "events": 16
+      "detail": "ics: 19 events from 1 Google calendar(s)",
+      "events": 15
     },
     {
       "source": "red-cliff-band",
-      "detail": "posts: 13 inferred events from 7 docs",
+      "detail": "posts: 12 inferred events from 7 docs",
       "events": 12
     },
     {
@@ -1481,22 +1481,22 @@
     {
       "source": "pine-knot-news",
       "detail": "dailyglobe: 20 items from the calendar page",
-      "events": 20
+      "events": 18
     },
     {
       "source": "superior-telegram-calendar",
-      "detail": "calstory: 58 items from 2 Forum stories",
-      "events": 27
+      "detail": "calstory: 57 items from 2 Forum stories",
+      "events": 34
     },
     {
       "source": "pine-journal-calendar",
-      "detail": "calstory: 55 items from 2 Forum stories",
-      "events": 21
+      "detail": "calstory: 53 items from 2 Forum stories",
+      "events": 27
     },
     {
       "source": "ely-echo",
-      "detail": "calstory: 7 items from 1 Ely Echo stories",
-      "events": 3
+      "detail": "no adapter produced events (calstory: 0 items from 0 Forum stories)  [carried forward from 2026-12-12]",
+      "events": 2
     }
   ]
 }

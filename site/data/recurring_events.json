@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T10:27:01",
+  "generated": "2026-12-13T10:29:50",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2709,6 +2709,30 @@
       "last_url": "https://wolf-ridge.org/event/bird-banding-drop-in-20/",
       "predicted_next": "2028-06-07",
       "predicted_rule": "1st Wednesday of June",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "reif dance spring show|grand rapids",
+      "title": "Reif Dance: Spring Show",
+      "venue": "Wilcox Theater",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "arts",
+      "years_seen": [
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-06-11",
+      "last_url": "https://reifcenter.org/event/reif-dance-spring-show-2-2/2027-06-11/",
+      "predicted_next": "2028-06-09",
+      "predicted_rule": "2nd Friday of June",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -7399,6 +7423,30 @@
       "owner_decision": ""
     },
     {
+      "key": "bessemer public library s gingerbread house event|ironwood",
+      "title": "Bessemer Public Library\u2019s 15th Annual Gingerbread House Event",
+      "venue": "Bessemer City Auditorium",
+      "city": "Bessemer",
+      "area": "Ironwood",
+      "category": "family",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 15,
+      "signal_reasons": [
+        "title says \"15th Annual\""
+      ],
+      "last_date": "2026-12-12",
+      "last_url": "https://www.yourdailyglobe.com/story/2026/12/10/calendar/community-calendar/21105.html",
+      "predicted_next": "2027-12-11",
+      "predicted_rule": "2nd Saturday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "spartan hockey pancake breakfast|superior",
       "title": "30th Annual Spartan Hockey Pancake Breakfast",
       "venue": "2600 Catlin Avenue, Superior, WI, United States, Wisconsin 54880",
@@ -7534,7 +7582,31 @@
         "title says \"annual\""
       ],
       "last_date": "2026-12-16",
-      "last_url": "https://www.superiortelegram.com/news/local/community-calendar-dec-5-18-2026",
+      "last_url": "https://www.superiortelegram.com/news/local/community-calendar-dec-12-24",
+      "predicted_next": "2027-12-15",
+      "predicted_rule": "3rd Wednesday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "ni miikanaake chapter north country trail meeting|ironwood",
+      "title": "Ni-Miikanaake Chapter North Country Trail Annual Meeting",
+      "venue": "Cold Iron Brewing",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-16",
+      "last_url": "https://felivelife.org/event/ni-miikanaake-chapter-north-country-trail-annual-meeting/",
       "predicted_next": "2027-12-15",
       "predicted_rule": "3rd Wednesday of December",
       "evidence": [
