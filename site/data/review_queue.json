@@ -1,94 +1,7 @@
 {
-  "generated": "2026-12-13T10:29:46Z",
-  "count": 52,
+  "generated": "2026-12-14T10:27:38Z",
+  "count": 53,
   "events": [
-    {
-      "key": "eb249971c928851f",
-      "reason": "read from page text",
-      "source_ids": [
-        "ursa-minor"
-      ],
-      "sources": [
-        {
-          "name": "Ursa Minor Brewing",
-          "url": "https://ursaminorbrewing.com/events/"
-        }
-      ],
-      "title": "Live: Landscapes",
-      "start": "2026-12-12T23:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "December 12 @ 11:00 PM \u2013 4:00 PM",
-      "image": "",
-      "source": {
-        "name": "Ursa Minor Brewing",
-        "url": "https://ursaminorbrewing.com/events/"
-      }
-    },
-    {
-      "key": "03fa1b23ff40b2fb",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Frosty and Friends Pancake Breakfast",
-      "start": "2026-12-13T08:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "food-drink",
-      "price": "",
-      "description": "December 13 @ 8:00 am",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "9ccf144c75fdc7ea",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/winter-warm-up-spiel/"
-        }
-      ],
-      "title": "Winter Warm-Up Spiel",
-      "start": "2026-12-13T10:30:00",
-      "end": "2026-12-13T16:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Curling Club",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "sports-rec",
-      "price": "",
-      "description": "Cook County Curling Club invites you to enjoy a day of curling! This one-day bonspiel is open to all skill levels. Curling, lunch, and dessert are provided. Everyone registers as an individual, and teams are randomly formed.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/winter-warm-up-spiel/"
-      }
-    },
     {
       "key": "254a683fb9a88f53",
       "reason": "read from page text",
@@ -116,35 +29,6 @@
       "source": {
         "name": "KAXE Events Up North (weekly roundup)",
         "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
-      }
-    },
-    {
-      "key": "9720d403f34643c1",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/grand-marais-film-society-december-showing/"
-        }
-      ],
-      "title": "Grand Marais Film Society December Showing",
-      "start": "2026-12-13T14:00:00",
-      "end": "2026-12-13T15:50:00",
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "arts",
-      "price": "",
-      "description": "The Grand Marais Film Society will be showing a 2026 family-friendly crime film on Sunday, December 13th at 2 PM at the Arrowhead Center for the Arts. The movie features a woolly caper, a great mystery, and many talking sheep, and is rated PG. Attendees are invited to wear their finest wool sweaters for a pre-show sweater show! More information, including the name of the film, is available at gmfilmsociety.simpletix.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/grand-marais-film-society-december-showing/"
       }
     },
     {
@@ -264,35 +148,6 @@
       }
     },
     {
-      "key": "65e601e415a08596",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/alpha-consumer-at-north-shore-winery-december-15-16/"
-        }
-      ],
-      "title": "Alpha Consumer at North Shore Winery, December 15 & 16",
-      "start": "2026-12-15T18:00:00",
-      "end": "2026-12-16T20:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "North Shore Winery",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "music",
-      "price": "",
-      "description": "The North Shore Music Association presents An Evening with the trio Alpha Consumer at North Shore Winery on Tuesday, December 15, and Wednesday, December 16. Doors open at 6 PM at the concert starts at 7 - more information and tickets are available at\u2026",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/alpha-consumer-at-north-shore-winery-december-15-16/"
-      }
-    },
-    {
       "key": "9f43c333607aacb1",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -319,6 +174,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/open-curling-2-2026-12-15/"
+      }
+    },
+    {
+      "key": "65e601e415a08596",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/alpha-consumer-at-north-shore-winery-december-15-16/"
+        }
+      ],
+      "title": "Alpha Consumer at North Shore Winery, December 15 & 16",
+      "start": "2026-12-15T18:00:00",
+      "end": "2026-12-16T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "North Shore Winery",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "music",
+      "price": "",
+      "description": "The North Shore Music Association presents An Evening with the trio Alpha Consumer at North Shore Winery on Tuesday, December 15, and Wednesday, December 16. Doors open at 6 PM at the concert starts at 7 - more information and tickets are available at\u2026",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/alpha-consumer-at-north-shore-winery-december-15-16/"
       }
     },
     {
@@ -380,6 +264,35 @@
       }
     },
     {
+      "key": "bc28c02821126e3a",
+      "reason": "read from page text",
+      "source_ids": [
+        "northwoods-humane"
+      ],
+      "sources": [
+        {
+          "name": "Northwoods Humane Society",
+          "url": "https://northwoodshumanesociety.org/events/"
+        }
+      ],
+      "title": "NHS Holiday Volunteer",
+      "start": "2026-12-17T16:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "holiday",
+      "price": "",
+      "description": "December 17 \u2013 NHS Holiday Volunteer, Staff and Board party \u2013 Out of The Woods Winery \u2013 4 \u2013 6:30 pm",
+      "image": "",
+      "source": {
+        "name": "Northwoods Humane Society",
+        "url": "https://northwoodshumanesociety.org/events/"
+      }
+    },
+    {
       "key": "e20010e25135c76b",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -406,35 +319,6 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/north-shore-swing-band-holiday-show-with-wtip-live-broadcast/"
-      }
-    },
-    {
-      "key": "74dd08904ea156fa",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/2026-annual-audubon-christmas-bird-count/"
-        }
-      ],
-      "title": "2026 Annual Audubon Christmas Bird Count",
-      "start": "2026-12-19T08:00:00",
-      "end": "2026-12-19T16:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "holiday",
-      "price": "",
-      "description": "Both bird feeder-watchers and walking/driving birders are needed for the 2026 Audubon Christmas Bird Count (CBC). The count will be held Saturday, December 19. Volunteers can cover as much or as little ground as they'd like, and the Count is open to birders of all skill levels! The first Minnesota CBCs were conducted on Christmas Day in 1905 and have tallied over 8.5 million birds of 201 species. You can contact Jeremy Ridlbauer at sundew@boreal.org or 218-370-0733 for more information or to volunteer!",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/2026-annual-audubon-christmas-bird-count/"
       }
     },
     {
@@ -786,6 +670,35 @@
       }
     },
     {
+      "key": "c09bc9fd26e0fe24",
+      "reason": "read from page text",
+      "source_ids": [
+        "mcgregor-chamber"
+      ],
+      "sources": [
+        {
+          "name": "McGregor Area Chamber",
+          "url": "https://www.mcgregormn.com/events/"
+        }
+      ],
+      "title": "10:30 am Minnesota National Golf Course & Resort",
+      "start": "2027-01-31T10:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "McGregor",
+      "area": "McGregor",
+      "category": "sports-rec",
+      "price": "",
+      "description": "January 31, 2027 | 10:30 am Minnesota National Golf Course & Resort",
+      "image": "",
+      "source": {
+        "name": "McGregor Area Chamber",
+        "url": "https://www.mcgregormn.com/events/"
+      }
+    },
+    {
       "key": "6be65004aaf06c39",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1044,6 +957,35 @@
       "source": {
         "name": "Red Cliff Band of Lake Superior Chippewa",
         "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "44033146fc08d713",
+      "reason": "read from page text",
+      "source_ids": [
+        "northwoods-humane"
+      ],
+      "sources": [
+        {
+          "name": "Northwoods Humane Society",
+          "url": "https://northwoodshumanesociety.org/events/"
+        }
+      ],
+      "title": "Barkie Berkie",
+      "start": "2027-02-19T09:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "community",
+      "price": "",
+      "description": "February 19 \u2013 Barkie Berkie \u2013 9 a.m. to 12 noon \u2013 come to downtown Hayward and enjoy the dogs!",
+      "image": "",
+      "source": {
+        "name": "Northwoods Humane Society",
+        "url": "https://northwoodshumanesociety.org/events/"
       }
     },
     {
@@ -1508,6 +1450,93 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
+      }
+    },
+    {
+      "key": "175a7148b9543090",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-09-2027-04-13/"
+        }
+      ],
+      "title": "Schroeder Township meeting",
+      "start": "2027-04-13T19:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Schroeder Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-09-2027-04-13/"
+      }
+    },
+    {
+      "key": "c6f7f977a90ae8f6",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Eau Claire Express at Duluth Huskies",
+      "start": "2027-06-10T18:35:00",
+      "end": "2027-06-10T22:35:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Wade Stadium",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "803ec35f57bb61f9",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Wisconsin Rapids Rafters at Duluth Huskies",
+      "start": "2027-06-16T18:35:00",
+      "end": "2027-06-16T22:35:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Wade Stadium",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     }
   ]
