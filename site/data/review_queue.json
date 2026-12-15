@@ -1,123 +1,7 @@
 {
-  "generated": "2026-12-14T10:27:38Z",
-  "count": 53,
+  "generated": "2026-12-15T09:58:15Z",
+  "count": 57,
   "events": [
-    {
-      "key": "254a683fb9a88f53",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
-        }
-      ],
-      "title": "Reif Dance The Nutcracker",
-      "start": "2026-12-13T14:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Reif Center",
-      "city": "Grand Rapids",
-      "area": "Grand Rapids",
-      "category": "arts",
-      "price": "",
-      "description": "Reif Dance presents The Nutcracker - 2 p.m. at the Reif Center in Grand Rapids",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-04/events-up-north-dec-7-13-holiday-concerts-plays-events-galore"
-      }
-    },
-    {
-      "key": "4334cf267532de74",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Soup and Sandwich Supper",
-      "start": "2026-12-13T15:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "food-drink",
-      "price": "",
-      "description": "December 13 @ 3:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "7dc34dfde7cd5899",
-      "reason": "read from page text",
-      "source_ids": [
-        "red-cliff-band"
-      ],
-      "sources": [
-        {
-          "name": "Red Cliff Band of Lake Superior Chippewa",
-          "url": "https://www.redcliff-nsn.gov/newslist.php"
-        }
-      ],
-      "title": "Survey Staff Delivering Door Hangers Starting",
-      "start": "2026-12-14T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Bayfield",
-      "area": "Bayfield",
-      "category": "community",
-      "price": "",
-      "description": "Survey Staff Delivering Door Hangers Starting December 14",
-      "image": "",
-      "source": {
-        "name": "Red Cliff Band of Lake Superior Chippewa",
-        "url": "https://www.redcliff-nsn.gov/newslist.php"
-      }
-    },
-    {
-      "key": "dcfda2f09f2f22e5",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/cook-county-higher-education-class-become-a-better-iphone-user/"
-        }
-      ],
-      "title": "Cook County Higher Education Class: \"Become a Better iPhone User\"",
-      "start": "2026-12-14T12:00:00",
-      "end": "2026-12-14T13:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "education",
-      "price": "",
-      "description": "Cook County Higher Education is providing the class \"Become a Better iPhone and iPad User: Hidden Features You'll Actually Use\" on December 14 from Noon to 1 PM over Zoom. Participants can learn tips for improving productivity, privacy, and customization for their Apple devices.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/cook-county-higher-education-class-become-a-better-iphone-user/"
-      }
-    },
     {
       "key": "edb01df1ebf380fe",
       "reason": "read from page text",
@@ -141,6 +25,64 @@
       "category": "holiday",
       "price": "",
       "description": "December 14 @ 4:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "e3c76f187462aa5b",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Monday Evening Art Classes at Downtown Art Place",
+      "start": "2026-12-14T16:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "December 14 @ 4:30 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "b85af3d2a34dd1ff",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "BINGO Night at VFW Post 3673",
+      "start": "2026-12-14T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "December 14 @ 6:00 pm",
       "image": "",
       "source": {
         "name": "Ironwood Area Chamber",
@@ -235,6 +177,35 @@
       }
     },
     {
+      "key": "a95809fdc64b91ad",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-news"
+      ],
+      "sources": [
+        {
+          "name": "WDIO local news (feed)",
+          "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
+        }
+      ],
+      "title": "USPS Ground Advantage and First-Class Mail Dec",
+      "start": "2026-12-17T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "education",
+      "price": "",
+      "description": "USPS Ground Advantage and First-Class Mail",
+      "image": "",
+      "source": {
+        "name": "WDIO local news (feed)",
+        "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
+      }
+    },
+    {
       "key": "6653bb17e61ed846",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -319,6 +290,64 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/north-shore-swing-band-holiday-show-with-wtip-live-broadcast/"
+      }
+    },
+    {
+      "key": "fa5467803ccc6fcd",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-news"
+      ],
+      "sources": [
+        {
+          "name": "WDIO local news (feed)",
+          "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
+        }
+      ],
+      "title": "Priority Mail Dec",
+      "start": "2026-12-18T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Priority Mail",
+      "image": "",
+      "source": {
+        "name": "WDIO local news (feed)",
+        "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
+      }
+    },
+    {
+      "key": "52b76b24373e34c9",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-news"
+      ],
+      "sources": [
+        {
+          "name": "WDIO local news (feed)",
+          "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
+        }
+      ],
+      "title": "Priority Mail Express",
+      "start": "2026-12-19T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Priority Mail Express",
+      "image": "",
+      "source": {
+        "name": "WDIO local news (feed)",
+        "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
       }
     },
     {
@@ -1482,6 +1511,64 @@
       }
     },
     {
+      "key": "3453bcd24adf47f9",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/bingo-10/"
+        }
+      ],
+      "title": "BINGO",
+      "start": "2027-04-16T18:00:00",
+      "end": "2027-04-16T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Up Yonder",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The American Legion Unit 413 hosts BINGO Friday, April 16th at Up Yonder, 6-8 pm. All are welcome.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/bingo-10/"
+      }
+    },
+    {
+      "key": "cc216739f3da57d8",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16-2027-04-20/"
+        }
+      ],
+      "title": "Lutsen Township meeting",
+      "start": "2027-04-20T19:00:00",
+      "end": "2027-04-20T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Lutsen Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16-2027-04-20/"
+      }
+    },
+    {
       "key": "c6f7f977a90ae8f6",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1533,6 +1620,35 @@
       "category": "other",
       "price": "",
       "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "220dbc97e85305db",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Hallett Freedom 5K Run/Walk",
+      "start": "2027-07-02T18:00:00",
+      "end": "2027-07-02T21:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "470 8th Street NE",
+      "city": "Crosby",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Hallett Freedom 5K Run/Walk in Crosby MN Will be out and back on paved trail, water at halfway point. Bib Timed by Pickle Events Race Day T-Shirt Information * Guaranteed T-Shirt Deadline: Register by June 14th, 2027 to guarantee a T-shirt for race day. * Limited Supply: Registrations between June 15th \u2013 June 25th, 2027 will receive a T-shirt only while supplies last. * No Guarantee After June 26th, 2027: Participants registering after June 26th are not guaranteed a T-shirt for race day. * June 26th - July 2nd, 2027, are not guaranteed a T-shirt for race day. * Missed the Deadline?",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
