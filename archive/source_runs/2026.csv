@@ -13909,7 +13909,7 @@ date,source,events,queued,carried,detail
 2026-12-15,allevents-aitkin,17,0,,"allevents: 17 events (15 timed, 17 with descriptions)"
 2026-12-15,allevents-ashland,11,0,,"allevents: 11 events (10 timed, 11 with descriptions)"
 2026-12-15,allevents-cloquet,28,0,,"allevents: 28 events (20 timed, 28 with descriptions)"
-2026-12-15,allevents-duluth,237,0,,"allevents: 237 events (181 timed, 237 with descriptions)"
+2026-12-15,allevents-duluth,235,0,,"allevents: 235 events (180 timed, 235 with descriptions)"
 2026-12-15,allevents-ely,63,0,,"allevents: 63 events (55 timed, 63 with descriptions)"
 2026-12-15,allevents-grand-marais,3,0,,"allevents: 3 events (3 timed, 3 with descriptions)"
 2026-12-15,allevents-grand-rapids,11,0,,"allevents: 11 events (11 timed, 11 with descriptions)"
@@ -13920,7 +13920,7 @@ date,source,events,queued,carried,detail
 2026-12-15,allevents-ironwood,13,0,,"allevents: 13 events (13 timed, 13 with descriptions)"
 2026-12-15,allevents-moose-lake,9,0,,"allevents: 9 events (8 timed, 9 with descriptions)"
 2026-12-15,allevents-silver-bay,12,0,,"allevents: 12 events (8 timed, 12 with descriptions)"
-2026-12-15,allevents-spooner,22,0,,"allevents: 23 events (14 timed, 23 with descriptions)"
+2026-12-15,allevents-spooner,23,0,,"allevents: 24 events (15 timed, 24 with descriptions)"
 2026-12-15,allevents-superior,154,0,,"allevents: 155 events (115 timed, 155 with descriptions)"
 2026-12-15,allevents-two-harbors,34,0,,"allevents: 34 events (24 timed, 34 with descriptions)"
 2026-12-15,allevents-virginia,12,0,,"allevents: 12 events (11 timed, 12 with descriptions)"
@@ -14010,7 +14010,7 @@ date,source,events,queued,carried,detail
 2026-12-15,esko-isd99-athletics,35,0,,bound: 35 home varsity events of 169 contests (browser)
 2026-12-15,esko-township-mn,1,0,,heygov: 4 events
 2026-12-15,eveleth-mn,3,0,,govoffice: 8 events from 3 page(s)
-2026-12-15,fdltcc-events,0,0,,no adapter produced events (tribe: no Tribe API / no events)
+2026-12-15,fdltcc-events,0,0,,tribe: 4 events [college filter dropped 4]
 2026-12-15,felivelife,134,0,,tribe: 169 events
 2026-12-15,fitgers-brewhouse,7,0,,squarespace: 7 upcoming events
 2026-12-15,floodwood-isd698,0,0,,no adapter produced events (ics: 0 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/575/cms/events/generate_ical?filter_ids&section_ids)
@@ -14033,7 +14033,7 @@ date,source,events,queued,carried,detail
 2026-12-15,greenway-isd316-athletics,31,0,,bound: 32 home varsity events of 158 contests (browser) [school filter dropped 1]
 2026-12-15,gunflint-tavern,1,0,,ics: 1 events from 1 Google calendar(s)
 2026-12-15,harbor-city-intl,38,0,,ics: 58 events from https://www.harborcityschool.org/apps/events/ical/?id=0 [school filter dropped 20]
-2026-12-15,hayward-chamber,88,0,,simplecalendar: 169 events
+2026-12-15,hayward-chamber,87,0,,simplecalendar: 169 events
 2026-12-15,hayward-schools-wi,17,0,,ics: 65 events from https://www.hayward.k12.wi.us/ICalendarHandler?calendarId=429751 [school filter dropped 48]
 2026-12-15,hayward-wi,0,0,,no adapter produced events (posts: 0 inferred events from 1 docs)
 2026-12-15,head-of-the-lakes-fair,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
@@ -14056,8 +14056,8 @@ date,source,events,queued,carried,detail
 2026-12-15,international-falls-mn,57,0,,ics: 63 events from 1 Google calendar(s)
 2026-12-15,intl-falls-isd361,15,0,,ics: 36 events from https://calendar.google.com/calendar/ical/isd361.org_0p4h0tdf4qj4bcgj53smajn6lo%40group.calendar.google.com/public/basic.ics [school filter 
 2026-12-15,intl-falls-isd361-athletics,55,0,,bound: 55 home varsity events of 547 contests (browser)
-2026-12-15,ironwood-chamber,4,3,,posts: 5 inferred events from 26 docs
-2026-12-15,ironwood-daily-globe,44,0,,dailyglobe: 184 items from 2 stories
+2026-12-15,ironwood-chamber,1,1,,posts: 1 inferred events from 26 docs
+2026-12-15,ironwood-daily-globe,42,0,,dailyglobe: 184 items from 2 stories
 2026-12-15,ironwood-mi,4,0,,posts: 4 inferred events from 28 docs
 2026-12-15,ironwood-schools-mi,59,0,,ics: 193 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/7500/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 134
 2026-12-15,ironwood-theatre,0,0,,no adapter produced events (posts: 0 inferred events from 28 docs)
@@ -14076,7 +14076,7 @@ date,source,events,queued,carried,detail
 2026-12-15,lco-ojibwe-school,16,0,,bound: 16 home varsity events of 74 contests (browser)
 2026-12-15,littlefork-isd362,11,0,,ics: 15 events from https://calendar.google.com/calendar/ical/isd362.k12.mn.us_i0htqreou539kmvkp5ao8c37rk%40group.calendar.google.com/public/basic.ics [school f
 2026-12-15,littlefork-isd362-athletics,30,0,,bound: 30 home varsity events of 56 contests (browser)
-2026-12-15,ls-railroad-museum,7,0,1,no adapter produced events (tribe: no Tribe API / no events) [carried forward from 2026-12-14]
+2026-12-15,ls-railroad-museum,6,0,,tribe: 6 events
 2026-12-15,lsc-events,5,0,,lsc: 10 upcoming community events [college filter dropped 5]
 2026-12-15,maple-northwestern-wi,113,0,,ics: 396 events from https://calendar.google.com/calendar/ical/mhud00bpq24pp6oqts1259mooc8edscs%40import.calendar.google.com/public/basic.ics [school filter dro
 2026-12-15,marshall-school,35,0,,ics: 166 events from https://www.marshallschool.org/calendar/calendar_990.ics [school filter dropped 131]
@@ -14126,10 +14126,10 @@ date,source,events,queued,carried,detail
 2026-12-15,pine-county-mn,17,0,,revize: 18 events (webspace pinecounty)
 2026-12-15,pine-journal-calendar,18,0,,calstory: 53 items from 2 Forum stories
 2026-12-15,pine-knot-news,12,0,,dailyglobe: 20 items from the calendar page
-2026-12-15,pine-tech-events,3,0,1,no adapter produced events (tribe: no Tribe API / no events) [carried forward from 2026-12-14]
+2026-12-15,pine-tech-events,3,0,,tribe: 28 events [college filter dropped 25]
 2026-12-15,proctor-isd704,0,0,,no adapter produced events (ics: 0 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/32632/cms/events/generate_ical?filter_ids&section_ids
 2026-12-15,proctor-isd704-athletics,25,0,,bound: 25 home varsity events of 118 contests (browser)
-2026-12-15,proctor-mn,11,0,1,no adapter produced events (tribe: no Tribe API / no events) [carried forward from 2026-12-14]
+2026-12-15,proctor-mn,10,0,,tribe: 16 events
 2026-12-15,queen-of-peace-cloquet,0,0,,no adapter produced events (ics: 0 events from https://queenofpeaceschool.org/icalendar.ics)
 2026-12-15,red-cliff-band,11,11,,posts: 12 inferred events from 7 docs
 2026-12-15,reif-center,56,0,,tribe: 56 events
@@ -14159,7 +14159,7 @@ date,source,events,queued,carried,detail
 2026-12-15,stlouis-county-mn,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
 2026-12-15,stlouis-county-northwoods-athletics,28,0,,bound: 28 home varsity events of 93 contests (browser)
 2026-12-15,stlouis-county-southridge-athletics,35,0,,bound: 35 home varsity events of 258 contests (browser)
-2026-12-15,superior-chamber,17,0,,chambermaster: 31 events via https://superiorchamber.org
+2026-12-15,superior-chamber,18,0,,chambermaster: 32 events via https://superiorchamber.org
 2026-12-15,superior-hiking-trail,0,0,,jsonld: 3 events
 2026-12-15,superior-schools-wi,12,0,,ics: 12 events from https://www.superior.k12.wi.us/ICalendarHandler?calendarId=175403
 2026-12-15,superior-schools-wi-athletics,48,0,,bound: 48 home varsity events of 143 contests (browser)
@@ -14168,7 +14168,7 @@ date,source,events,queued,carried,detail
 2026-12-15,the-north-1033,93,0,,"grove: 145 events (164 listings on 17 pages, 36 detail pages, 0 outside the DMA, 19 past their run)"
 2026-12-15,tower-mn,0,0,,no adapter produced events (posts: 0 inferred events from 2 docs)
 2026-12-15,tower-soudan-history,5,0,,ics: 5 events from https://towersoudanhistory.com/events.ics
-2026-12-15,twin-ports-pride,0,0,,jsonld: 18 events (rendered)
+2026-12-15,twin-ports-pride,0,0,,jsonld: 17 events (rendered)
 2026-12-15,two-harbors-mn,113,0,,revize: 119 events (webspace twoharborsmn)
 2026-12-15,umd-bulldogs,80,0,,sidearm: 83 home/neutral events [college filter dropped 3]
 2026-12-15,umd-events,54,0,,ics: 57 events from https://calendar.d.umn.edu/live/ical/events/category/Open%20to%20the%20Public [college filter dropped 3]

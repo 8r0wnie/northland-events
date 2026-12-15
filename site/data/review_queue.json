@@ -1,94 +1,7 @@
 {
-  "generated": "2026-12-15T09:58:15Z",
-  "count": 57,
+  "generated": "2026-12-15T11:03:30Z",
+  "count": 55,
   "events": [
-    {
-      "key": "edb01df1ebf380fe",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Community Christmas BINGO Night",
-      "start": "2026-12-14T16:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "holiday",
-      "price": "",
-      "description": "December 14 @ 4:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "e3c76f187462aa5b",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Monday Evening Art Classes at Downtown Art Place",
-      "start": "2026-12-14T16:30:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "December 14 @ 4:30 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "b85af3d2a34dd1ff",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "BINGO Night at VFW Post 3673",
-      "start": "2026-12-14T18:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "December 14 @ 6:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
     {
       "key": "9f43c333607aacb1",
       "reason": "single source, not yet corroborated",
@@ -232,6 +145,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/cook-county-maple-producers-gathering/"
+      }
+    },
+    {
+      "key": "89c540f4f08f35fc",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "Story Time with the Lumberjacks",
+      "start": "2026-12-17T16:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "family",
+      "price": "",
+      "description": "December 17 @ 4:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {

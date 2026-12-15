@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T09:58:17Z",
+ "generated": "2026-12-15T11:03:33Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -1240,7 +1240,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. No event calendar: a weekly 'Community Calendar' story (Thursdays) listed at /section/calendar. dailyglobe reads the newest 2 stories: day headings, then 'Title, time, place. Details.' items (~80 a week; Gogebic + Iron County, out-of-DMA Ontonagon/Vilas items dropped; 12-step meetings and support groups dropped by Rule 15). robots Crawl-delay 10 (3 requests a run).",
-   "last_events": 44,
+   "last_events": 42,
    "last_queued": 0,
    "runs": [
     {
@@ -1269,7 +1269,7 @@
     },
     {
      "date": "2026-12-15",
-     "events": 44,
+     "events": 42,
      "queued": 0,
      "carried": false
     }
@@ -1583,7 +1583,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 17,
+   "last_events": 18,
    "last_queued": 0,
    "runs": [
     {
@@ -1624,7 +1624,7 @@
     },
     {
      "date": "2026-12-15",
-     "events": 17,
+     "events": 18,
      "queued": 0,
      "carried": false
     }
@@ -2341,7 +2341,7 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Triaged 2026-10-11: WP Simple Calendar (Google-backed) on /calendar-of-events/. 2026-10-12: CI gets HTTP 401, locally 123 events; relay candidate (needs owner OK).",
-   "last_events": 88,
+   "last_events": 87,
    "last_queued": 0,
    "runs": [
     {
@@ -2382,7 +2382,7 @@
     },
     {
      "date": "2026-12-15",
-     "events": 88,
+     "events": 87,
      "queued": 0,
      "carried": false
     }
@@ -2465,8 +2465,8 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: no machine-readable calendar; events inferred from page/news text (go to review).",
-   "last_events": 4,
-   "last_queued": 3,
+   "last_events": 1,
+   "last_queued": 1,
    "runs": [
     {
      "date": "2026-12-09",
@@ -2506,8 +2506,8 @@
     },
     {
      "date": "2026-12-15",
-     "events": 4,
-     "queued": 3,
+     "events": 1,
+     "queued": 1,
      "carried": false
     }
    ]
@@ -2713,7 +2713,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 11,
+   "last_events": 10,
    "last_queued": 0,
    "runs": [
     {
@@ -2754,9 +2754,9 @@
     },
     {
      "date": "2026-12-15",
-     "events": 11,
+     "events": 10,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -6261,7 +6261,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 237,
+   "last_events": 235,
    "last_queued": 0,
    "runs": [
     {
@@ -6302,7 +6302,7 @@
     },
     {
      "date": "2026-12-15",
-     "events": 237,
+     "events": 235,
      "queued": 0,
      "carried": false
     }
@@ -7067,7 +7067,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 22,
+   "last_events": 23,
    "last_queued": 0,
    "runs": [
     {
@@ -7108,7 +7108,7 @@
     },
     {
      "date": "2026-12-15",
-     "events": 22,
+     "events": 23,
      "queued": 0,
      "carried": false
     }
@@ -7916,7 +7916,7 @@
      "date": "2026-12-15",
      "events": 3,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },
@@ -8774,7 +8774,7 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Scenic railroad excursions.",
-   "last_events": 7,
+   "last_events": 6,
    "last_queued": 0,
    "runs": [
     {
@@ -8815,9 +8815,9 @@
     },
     {
      "date": "2026-12-15",
-     "events": 7,
+     "events": 6,
      "queued": 0,
-     "carried": true
+     "carried": false
     }
    ]
   },

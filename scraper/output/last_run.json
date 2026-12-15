@@ -1,17 +1,17 @@
 {
-  "when": "2026-12-15T09:58:15Z",
-  "raw": 8852,
-  "merged": 7667,
-  "published": 7607,
-  "queued": 57,
-  "vanished": 30,
+  "when": "2026-12-15T11:03:30Z",
+  "raw": 8844,
+  "merged": 7662,
+  "published": 7604,
+  "queued": 55,
+  "vanished": 31,
   "verification": {
-    "confirmed": 7451,
-    "multi_source": 599,
+    "confirmed": 7448,
+    "multi_source": 596,
     "trusted_single": 6852,
     "reviewed_in": 156,
     "reviewed_out": 3,
-    "queued": 57,
+    "queued": 55,
     "corrected": 0,
     "hidden": 0,
     "learned_category": 0,
@@ -111,7 +111,7 @@
     {
       "source": "ironwood-daily-globe",
       "detail": "dailyglobe: 184 items from 2 stories",
-      "events": 44
+      "events": 42
     },
     {
       "source": "hometown-focus",
@@ -135,8 +135,8 @@
     },
     {
       "source": "superior-chamber",
-      "detail": "chambermaster: 31 events via https://superiorchamber.org",
-      "events": 17
+      "detail": "chambermaster: 32 events via https://superiorchamber.org",
+      "events": 18
     },
     {
       "source": "laurentian-chamber",
@@ -191,7 +191,7 @@
     {
       "source": "hayward-chamber",
       "detail": "simplecalendar: 169 events",
-      "events": 88
+      "events": 87
     },
     {
       "source": "spooner-chamber",
@@ -200,8 +200,8 @@
     },
     {
       "source": "ironwood-chamber",
-      "detail": "posts: 5 inferred events from 26 docs",
-      "events": 4
+      "detail": "posts: 1 inferred events from 26 docs",
+      "events": 1
     },
     {
       "source": "stlouis-county-mn",
@@ -220,8 +220,8 @@
     },
     {
       "source": "proctor-mn",
-      "detail": "no adapter produced events (tribe: no Tribe API / no events)  [carried forward from 2026-12-14]",
-      "events": 11
+      "detail": "tribe: 16 events",
+      "events": 10
     },
     {
       "source": "virginia-mn",
@@ -500,8 +500,8 @@
     },
     {
       "source": "allevents-duluth",
-      "detail": "allevents: 237 events (181 timed, 237 with descriptions)",
-      "events": 237
+      "detail": "allevents: 235 events (180 timed, 235 with descriptions)",
+      "events": 235
     },
     {
       "source": "allevents-superior",
@@ -565,8 +565,8 @@
     },
     {
       "source": "allevents-spooner",
-      "detail": "allevents: 23 events (14 timed, 23 with descriptions)",
-      "events": 22
+      "detail": "allevents: 24 events (15 timed, 24 with descriptions)",
+      "events": 23
     },
     {
       "source": "allevents-silver-bay",
@@ -625,12 +625,12 @@
     },
     {
       "source": "fdltcc-events",
-      "detail": "no adapter produced events (tribe: no Tribe API / no events)",
+      "detail": "tribe: 4 events  [college filter dropped 4]",
       "events": 0
     },
     {
       "source": "pine-tech-events",
-      "detail": "no adapter produced events (tribe: no Tribe API / no events)  [carried forward from 2026-12-14]",
+      "detail": "tribe: 28 events  [college filter dropped 25]",
       "events": 3
     },
     {
@@ -695,8 +695,8 @@
     },
     {
       "source": "ls-railroad-museum",
-      "detail": "no adapter produced events (tribe: no Tribe API / no events)  [carried forward from 2026-12-14]",
-      "events": 7
+      "detail": "tribe: 6 events",
+      "events": 6
     },
     {
       "source": "mn-discovery-center",
@@ -1415,7 +1415,7 @@
     },
     {
       "source": "twin-ports-pride",
-      "detail": "jsonld: 18 events (rendered)",
+      "detail": "jsonld: 17 events (rendered)",
       "events": 0
     },
     {

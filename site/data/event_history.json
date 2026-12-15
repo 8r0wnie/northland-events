@@ -8181,17 +8181,17 @@
    "too_frequent": false
   },
   "writer s salon|duluth": {
-   "title": "Writer's Salon",
+   "title": "Writer\u2019s Salon",
    "venue": "Wussow's Concert Cafe",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "music",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-12-17",
-     "title": "Writer's Salon",
-     "source_count": 2,
-     "url": "https://allevents.in/duluth/writers-salon/200031253286540"
+     "title": "Writer\u2019s Salon",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/writers-salon-2/2026-12-17/"
     }
    },
    "too_frequent": true
@@ -13256,8 +13256,8 @@
     "2026": {
      "date": "2026-12-14",
      "title": "Trains and Toddlers",
-     "source_count": 2,
-     "url": "https://lsrm.org/event/trains-and-toddlers-december/"
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/trains-and-toddlers/2026-12-14/"
     },
     "2027": {
      "date": "2027-05-10",
@@ -46584,6 +46584,12 @@
      "title": "Drop-Off Workshop: kids in the kitchen",
      "source_count": 1,
      "url": "https://allevents.in/duluth/drop-off-workshop-kids-in-the-kitchen/200030770584638"
+    },
+    "2027": {
+     "date": "2027-02-12",
+     "title": "Drop-Off Workshop: kids in the kitchen",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/drop-off-workshop-kids-in-the-kitchen/200031296829307"
     }
    },
    "too_frequent": false
@@ -65334,7 +65340,7 @@
    "category": "food-drink",
    "occurrences": {
     "2026": {
-     "date": "2026-12-21",
+     "date": "2026-12-14",
      "title": "Men\u2019s Bible Study",
      "source_count": 1,
      "url": "https://allevents.in/duluth/mens-bible-study/200031047672453"
@@ -163342,7 +163348,7 @@
   },
   "girls varsity basketball vs barnum high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Barnum High School",
-   "venue": "5720 Marble Ave",
+   "venue": "5529 EMERALD AVE.",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -172275,7 +172281,7 @@
      "date": "2027-04-15",
      "title": "Boys Golf: Northwestern vs Ashland (Varsity)",
      "source_count": 2,
-     "url": "https://gobound.com/direct/comps/h20260926014249630ad494b601be64a/show"
+     "url": "https://gobound.com/direct/comps/h20260925125518796b959b0efb48b46/show"
     }
    },
    "too_frequent": false
@@ -207588,7 +207594,7 @@
     "2027": {
      "date": "2027-01-30",
      "title": "Natural Watercolor Making Workshop",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://duluthfolkschool.org/event/natural-watercolor-making-workshop-january-2027/"
     }
    },
@@ -212720,7 +212726,7 @@
     "2026": {
      "date": "2026-12-14",
      "title": "Ironwood Area Schools Middle School Holiday Concert",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/10/calendar/community-calendar/21105.html"
     }
    },
@@ -212834,6 +212840,22 @@
      "title": "DJ Bingo at The Shack",
      "source_count": 1,
      "url": "https://allevents.in/superior/dj-bingo-at-the-shack/200031295416802"
+    }
+   },
+   "too_frequent": false
+  },
+  "amery vs spooner varsity boys basketball wisconsin|spooner": {
+   "title": "Amery vs. Spooner | Varsity Boys Basketball Wisconsin",
+   "venue": "Spooner Area School District",
+   "city": "Spooner",
+   "area": "Spooner",
+   "category": "sports-rec",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-15",
+     "title": "Amery vs. Spooner | Varsity Boys Basketball Wisconsin",
+     "source_count": 2,
+     "url": "https://allevents.in/spooner/amery-vs-spooner-varsity-boys-basketball-wisconsin/200031296698749"
     }
    },
    "too_frequent": false
@@ -213208,22 +213230,6 @@
      "title": "Cookies, Cocoa & Cheers with PJ's Rescue at Tower Ave Country Club",
      "source_count": 1,
      "url": "https://allevents.in/superior/cookies-cocoa-and-cheers-with-pjs-rescue-at-tower-ave-country-club/200031293897130"
-    }
-   },
-   "too_frequent": false
-  },
-  "evening solstice prayer|duluth": {
-   "title": "Evening Solstice Prayer",
-   "venue": "1325 N 45th Ave E, Duluth, MN, United States, Minnesota 55804",
-   "city": "Duluth",
-   "area": "Duluth",
-   "category": "holiday",
-   "occurrences": {
-    "2026": {
-     "date": "2026-12-21",
-     "title": "Evening Solstice Prayer",
-     "source_count": 1,
-     "url": "https://allevents.in/duluth/evening-solstice-prayer/200031191355136"
     }
    },
    "too_frequent": false
@@ -213848,6 +213854,22 @@
      "title": "Community Dinner: Featuring Midnight Brownies",
      "source_count": 1,
      "url": "https://www.bayfield.org/event/community-dinner%3a-featuring-midnight-brownies/6164/"
+    }
+   },
+   "too_frequent": false
+  },
+  "drop off workshop drive in pj movie night|duluth": {
+   "title": "Drop-Off Workshop: drive-in pj movie night!",
+   "venue": "2125 West Superior Street, Duluth, MN, United States, Minnesota 55806",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-15",
+     "title": "Drop-Off Workshop: drive-in pj movie night!",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/drop-off-workshop-drive-in-pj-movie-night/200031296829612"
     }
    },
    "too_frequent": false

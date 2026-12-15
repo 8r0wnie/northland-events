@@ -2146,29 +2146,28 @@
  },
  {
   "date": "2026-12-15",
-  "raw": 8852,
-  "merged": 7667,
-  "published": 7607,
-  "queued": 57,
+  "raw": 8844,
+  "merged": 7662,
+  "published": 7604,
+  "queued": 55,
   "active_sources": 296,
   "categories": {
-   "other": 1032,
-   "community": 1882,
-   "family": 175,
-   "arts": 412,
-   "holiday": 331,
-   "sports-rec": 2463,
-   "education": 289,
-   "food-drink": 325,
-   "music": 698
+   "other": 1030,
+   "community": 1883,
+   "arts": 414,
+   "holiday": 329,
+   "sports-rec": 2462,
+   "education": 290,
+   "food-drink": 324,
+   "music": 697,
+   "family": 175
   },
   "areas": {
-   "Ironwood": 297,
-   "Hayward": 159,
+   "Ironwood": 295,
    "Duluth": 1495,
-   "Superior": 507,
+   "Superior": 508,
    "Cloquet": 114,
-   "Proctor": 35,
+   "Hayward": 158,
    "International Falls": 150,
    "Hibbing": 124,
    "Spooner": 165,
@@ -2229,6 +2228,7 @@
    "McGregor": 47,
    "Mountain Iron": 67,
    "Cable/Hayward": 8,
+   "Proctor": 34,
    "Washburn": 21,
    "Marengo": 1,
    "Nashwauk": 24,
@@ -2243,12 +2243,12 @@
    "Orr": 1
   },
   "verification": {
-   "confirmed": 7451,
+   "confirmed": 7448,
    "reviewed": 156
   },
-  "multi_source": 599,
-  "new_events": 245,
-  "vanished": 30,
+  "multi_source": 596,
+  "new_events": 246,
+  "vanished": 31,
   "expected": 13
  }
 ]

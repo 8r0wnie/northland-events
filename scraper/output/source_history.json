@@ -1284,7 +1284,7 @@
   },
   {
    "date": "2026-12-15",
-   "events": 17,
+   "events": 18,
    "queued": 0,
    "carried": false
   }
@@ -2230,7 +2230,7 @@
   },
   {
    "date": "2026-12-15",
-   "events": 88,
+   "events": 87,
    "queued": 0,
    "carried": false
   }
@@ -2402,8 +2402,8 @@
   },
   {
    "date": "2026-12-15",
-   "events": 4,
-   "queued": 3,
+   "events": 1,
+   "queued": 1,
    "carried": false
   }
  ],
@@ -2746,9 +2746,9 @@
   },
   {
    "date": "2026-12-15",
-   "events": 11,
+   "events": 10,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "virginia-mn": [
@@ -7562,7 +7562,7 @@
   },
   {
    "date": "2026-12-15",
-   "events": 237,
+   "events": 235,
    "queued": 0,
    "carried": false
   }
@@ -8680,7 +8680,7 @@
   },
   {
    "date": "2026-12-15",
-   "events": 22,
+   "events": 23,
    "queued": 0,
    "carried": false
   }
@@ -9884,9 +9884,9 @@
   },
   {
    "date": "2026-12-15",
-   "events": 7,
+   "events": 6,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "mn-discovery-center": [
@@ -18970,7 +18970,7 @@
    "date": "2026-12-15",
    "events": 3,
    "queued": 0,
-   "carried": true
+   "carried": false
   }
  ],
  "uws-events": [
@@ -19510,7 +19510,7 @@
   },
   {
    "date": "2026-12-15",
-   "events": 44,
+   "events": 42,
    "queued": 0,
    "carried": false
   }
