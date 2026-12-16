@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T11:03:33",
+  "generated": "2026-12-16T10:26:13",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -8603,6 +8603,58 @@
       ],
       "owner_decision": "",
       "status": "likely"
+    },
+    {
+      "key": "larosa spaghetti dinner|ironwood",
+      "title": "50th Annual LaRosa Spaghetti Dinner",
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "food-drink",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": 50,
+      "signal_reasons": [
+        "title says \"50th Annual\""
+      ],
+      "last_date": "2026-01-31",
+      "last_url": "https://felivelife.org/event/larosa-spaghetti-dinner/",
+      "predicted_next": "2027-01-30",
+      "predicted_rule": "last Saturday of January",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "confirmed"
+    },
+    {
+      "key": "light up night|ironwood",
+      "title": "16th Annual Light Up the Night",
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "holiday",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": 16,
+      "signal_reasons": [
+        "title says \"16th Annual\""
+      ],
+      "last_date": "2026-01-31",
+      "last_url": "https://felivelife.org/event/light-up-the-night/",
+      "predicted_next": "2027-01-30",
+      "predicted_rule": "last Saturday of January",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "confirmed"
     }
   ],
   "rejected": [
