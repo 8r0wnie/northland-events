@@ -1,36 +1,7 @@
 {
-  "generated": "2026-12-16T10:26:10Z",
-  "count": 78,
+  "generated": "2026-12-17T10:26:22Z",
+  "count": 83,
   "events": [
-    {
-      "key": "2a0573953a0c1b68",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-09-2026-12-16/"
-        }
-      ],
-      "title": "Northern Lotus Meditation",
-      "start": "2026-12-16T19:00:00",
-      "end": "2026-12-16T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Two Birds Healing Arts Center",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "arts",
-      "price": "",
-      "description": "Northern Lotus Meditation takes place on Wednesdays from 7 to 8 pm, with instruction in meditation and room manners at 6:45 pm, at Two Birds Healing Arts Center in Grand Marais.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-09-2026-12-16/"
-      }
-    },
     {
       "key": "a95809fdc64b91ad",
       "reason": "read from page text",
@@ -206,35 +177,6 @@
       }
     },
     {
-      "key": "a744634b3448f1bb",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/15/city-by-city-cook-eveleth-duluth/"
-        }
-      ],
-      "title": "Meeting is this",
-      "start": "2026-12-17T18:30:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Duluth City Hall",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Starting at 6:30p.m. at Duluth City Hall. The meeting will go over possible ATV route alternatives, starting is west Duluth and connecting to the Carlton County and southern St. Louis County ATV trail networks. The meeting will offer a presentation by project leaders followed by a questions and comments period. For those unable to attend the meeting, more information can be found HERE .",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/15/city-by-city-cook-eveleth-duluth/"
-      }
-    },
-    {
       "key": "fa5467803ccc6fcd",
       "reason": "read from page text",
       "source_ids": [
@@ -293,6 +235,35 @@
       }
     },
     {
+      "key": "308482f5be36446b",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/16/make-every-child-smile-toy-drive-set-dec-19-duluth/"
+        }
+      ],
+      "title": "Make Every Child Smile toy drive",
+      "start": "2026-12-19T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "Good Fellowship Community Center",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "The 2026 Make Every Child Smile Toy Drive is scheduled for noon to 2 p.m. Dec. 19 at Good Fellowship Community Center, 1242 88th Ave. W. in Duluth.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/16/make-every-child-smile-toy-drive-set-dec-19-duluth/"
+      }
+    },
+    {
       "key": "52b76b24373e34c9",
       "reason": "read from page text",
       "source_ids": [
@@ -322,35 +293,6 @@
       }
     },
     {
-      "key": "6d959b6dade9325f",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/15/city-by-city-cook-eveleth-duluth/"
-        }
-      ],
-      "title": "COOK, Minn.- Santa is",
-      "start": "2026-12-19T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Cook",
-      "area": "Cook",
-      "category": "holiday",
-      "price": "",
-      "description": ". He will be touring the community via fire truck and passing out candy canes while supplies last. Families are encouraged to stand outside and take photos as he passes by.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/15/city-by-city-cook-eveleth-duluth/"
-      }
-    },
-    {
       "key": "92ba8b935591b0e6",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -377,6 +319,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats/"
+      }
+    },
+    {
+      "key": "933bb25318c3e7aa",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-mi"
+      ],
+      "sources": [
+        {
+          "name": "City of Ironwood",
+          "url": "https://ironwoodmi.gov"
+        }
+      ],
+      "title": "Public Notice",
+      "start": "2026-12-21T00:00:00",
+      "end": "2026-12-24T00:00:00",
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "The garbage and recycling pickup for Monday, December 21st through Thursday, December 24th will run as normal. The garbage pickup for Friday, December 25th (Christmas Day) will be picked up on Saturday, December 26th.",
+      "image": "",
+      "source": {
+        "name": "City of Ironwood",
+        "url": "https://ironwoodmi.gov"
       }
     },
     {
@@ -438,7 +409,7 @@
       }
     },
     {
-      "key": "77341496365aa955",
+      "key": "120c857e52f91341",
       "reason": "single source, not yet corroborated",
       "source_ids": [
         "wtip-calendar"
@@ -446,12 +417,12 @@
       "sources": [
         {
           "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/the-good-harbor-hill-players-present-a-winter-solstice-shadow-puppet-show/"
+          "url": "https://wtip.org/events/winter-solstice-shadow-puppet-show-and-potluck/"
         }
       ],
-      "title": "The Good Harbor Hill Players Present: A Winter Solstice Shadow Puppet Show",
+      "title": "Winter Solstice Shadow Puppet Show and Potluck",
       "start": "2026-12-21T18:00:00",
-      "end": "2026-12-21T19:30:00",
+      "end": "2026-12-21T20:00:00",
       "all_day": false,
       "times": [],
       "venue": "North House Folk School",
@@ -459,11 +430,11 @@
       "area": "Grand Marais",
       "category": "family",
       "price": "",
-      "description": "The Good Harbor Hill Players Present: A Winter Solstice Shadow Puppet Show \"A Hare Apparent\" on Monday, December 21 at 6 PM at North House Folk School. The performance and bonfire are outdoors followed by an indoor potluck. Attendees who are staying for the potluck are encouraged to bring their own utensils and a dish to share.",
+      "description": "Monday, December 21st, is the Winter Solstice Shadow Puppet Show, an outdoor event featuring live music and puppetry at North House Folk School. The show starts at 6 PM and will be followed by a community potluck in the Blue Building, and an outdoor bonfire. All are welcome.",
       "image": "",
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/the-good-harbor-hill-players-present-a-winter-solstice-shadow-puppet-show/"
+        "url": "https://wtip.org/events/winter-solstice-shadow-puppet-show-and-potluck/"
       }
     },
     {
@@ -554,6 +525,93 @@
       }
     },
     {
+      "key": "1c8c98816cc666b4",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/christmas-eve-service-at-zoar-lutheran-church-in-tofte/"
+        }
+      ],
+      "title": "Christmas Eve Service at Zoar Lutheran Church in Tofte",
+      "start": "2026-12-24T17:30:00",
+      "end": "2026-12-24T18:15:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Zoar Lutheran Church",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "holiday",
+      "price": "",
+      "description": "Zoar Lutheran Church in Tofte is holding a Candle Light Christmas Eve service at 5:30 PM on December 24th.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/christmas-eve-service-at-zoar-lutheran-church-in-tofte/"
+      }
+    },
+    {
+      "key": "10c2f2a1d2e77413",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-mi"
+      ],
+      "sources": [
+        {
+          "name": "City of Ironwood",
+          "url": "https://ironwoodmi.gov"
+        }
+      ],
+      "title": "Public Notice",
+      "start": "2026-12-25T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "The garbage and recycling pickup for Monday, December 21st through Thursday, December 24th will run as normal. The garbage pickup for Friday, December 25th (Christmas Day) will be picked up on Saturday, December 26th.",
+      "image": "",
+      "source": {
+        "name": "City of Ironwood",
+        "url": "https://ironwoodmi.gov"
+      }
+    },
+    {
+      "key": "028134a691e5ecab",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-mi"
+      ],
+      "sources": [
+        {
+          "name": "City of Ironwood",
+          "url": "https://ironwoodmi.gov"
+        }
+      ],
+      "title": "Public Notice",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "The garbage and recycling pickup for Monday, December 21st through Thursday, December 24th will run as normal. The garbage pickup for Friday, December 25th (Christmas Day) will be picked up on Saturday, December 26th.",
+      "image": "",
+      "source": {
+        "name": "City of Ironwood",
+        "url": "https://ironwoodmi.gov"
+      }
+    },
+    {
       "key": "239157c82586b349",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -609,6 +667,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06/"
+      }
+    },
+    {
+      "key": "a6c3f226c7497354",
+      "reason": "read from page text",
+      "source_ids": [
+        "second-harvest-northern-lakes"
+      ],
+      "sources": [
+        {
+          "name": "Second Harvest Northern Lakes Food Bank",
+          "url": "https://secondharvestnorthland.org/get-involved/events/"
+        }
+      ],
+      "title": "220 NE 3rd Street, Grand Rapids, MN, 55744 Opening",
+      "start": "2027-01-11T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "220 NE 3rd Street, Grand Rapids, MN, 55744 Opening on January 11, 2027",
+      "image": "",
+      "source": {
+        "name": "Second Harvest Northern Lakes Food Bank",
+        "url": "https://secondharvestnorthland.org/get-involved/events/"
       }
     },
     {
@@ -1743,6 +1830,35 @@
       }
     },
     {
+      "key": "1ea1e36f87b59c72",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-07-2027-05-05/"
+        }
+      ],
+      "title": "Grand Marais City Council Meeting",
+      "start": "2027-05-05T18:30:00",
+      "end": "2027-05-05T18:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais City Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-07-2027-05-05/"
+      }
+    },
+    {
       "key": "5ea2b9e915a76091",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -2262,6 +2378,35 @@
       "source": {
         "name": "Adams Publishing Wisconsin Local Events (evvnt)",
         "url": "https://www.apg-wi.com"
+      }
+    },
+    {
+      "key": "ddaf66842c41cf7b",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Badlands Big Sticks at Duluth Huskies",
+      "start": "2027-07-04T13:05:00",
+      "end": "2027-07-04T17:05:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Wade Stadium",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     }
   ]

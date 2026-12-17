@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T10:26:13",
+  "generated": "2026-12-17T10:26:25",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2463,6 +2463,30 @@
       "last_url": "https://www.yourdailyglobe.com/story/2026/12/10/calendar/community-calendar/21105.html",
       "predicted_next": "2027-12-11",
       "predicted_rule": "every December 11",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "mt zion snocross national|ironwood",
+      "title": "Mt. Zion Snocross National",
+      "venue": "Mt. Zion Ski Hill",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2026-12-19",
+      "last_url": "https://felivelife.org/event/mt-zion-snocross-national-2/2026-12-19/",
+      "predicted_next": "2027-12-18",
+      "predicted_rule": "3rd Saturday of December",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -7596,7 +7620,7 @@
       "venue": "Cold Iron Brewing",
       "city": "Ironwood",
       "area": "Ironwood",
-      "category": "sports-rec",
+      "category": "community",
       "years_seen": [
         "2026"
       ],
@@ -7606,7 +7630,7 @@
         "title says \"annual\""
       ],
       "last_date": "2026-12-16",
-      "last_url": "https://felivelife.org/event/ni-miikanaake-chapter-north-country-trail-annual-meeting/",
+      "last_url": "https://www.yourdailyglobe.com/story/2026/12/10/calendar/community-calendar/21105.html",
       "predicted_next": "2027-12-15",
       "predicted_rule": "3rd Wednesday of December",
       "evidence": [
