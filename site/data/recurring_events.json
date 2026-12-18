@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:26:25",
+  "generated": "2026-12-18T10:36:01",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2715,31 +2715,6 @@
       "owner_decision": ""
     },
     {
-      "key": "bird banding drop in|finland",
-      "title": "Bird Banding Drop-In",
-      "venue": "Wolf Ridge Environmental Learning Center",
-      "city": "Finland",
-      "area": "Finland",
-      "category": "family",
-      "years_seen": [
-        "2025",
-        "2026",
-        "2027"
-      ],
-      "occurrence_count": 3,
-      "claimed_annual_number": null,
-      "signal_reasons": [],
-      "last_date": "2027-06-02",
-      "last_url": "https://wolf-ridge.org/event/bird-banding-drop-in-20/",
-      "predicted_next": "2028-06-07",
-      "predicted_rule": "1st Wednesday of June",
-      "evidence": [
-        "backfill-tribe",
-        "scrape"
-      ],
-      "owner_decision": ""
-    },
-    {
       "key": "reif dance spring show|grand rapids",
       "title": "Reif Dance: Spring Show",
       "venue": "Wilcox Theater",
@@ -2757,6 +2732,31 @@
       "last_url": "https://reifcenter.org/event/reif-dance-spring-show-2/2027-06-13/",
       "predicted_next": "2028-06-11",
       "predicted_rule": "2nd Sunday of June",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "bird banding drop in|finland",
+      "title": "Bird Banding Drop-In",
+      "venue": "Wolf Ridge Environmental Learning Center",
+      "city": "Finland",
+      "area": "Finland",
+      "category": "family",
+      "years_seen": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 3,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-06-16",
+      "last_url": "https://wolf-ridge.org/event/bird-banding-drop-in-19/",
+      "predicted_next": "2028-06-28",
+      "predicted_rule": "last Wednesday of June",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -7663,6 +7663,30 @@
       "owner_decision": ""
     },
     {
+      "key": "audubon christmas bird count postponed to sunday|grand marais",
+      "title": "2026 Annual Audubon Christmas Bird Count: Postponed to Sunday",
+      "venue": "Hunt Hill Audubon Sanctuary",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "holiday",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-18",
+      "last_url": "https://wtip.org/events/2026-annual-audubon-christmas-bird-count/",
+      "predicted_next": "2027-12-17",
+      "predicted_rule": "3rd Friday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "cookie buffet|moose lake",
       "title": "3rd Annual Cookie Buffet",
       "venue": "The Lakehaus Gifts and Goods",
@@ -7823,6 +7847,30 @@
       ],
       "last_date": "2026-12-20",
       "last_url": "https://duluthfolkschool.org/event/rachael-kilgour-annual-christmas-fundraiser-concert/",
+      "predicted_next": "2027-12-19",
+      "predicted_rule": "3rd Sunday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "veterans christmas appreciation luncheon|hayward",
+      "title": "Veterans' Annual Christmas Appreciation Luncheon",
+      "venue": "",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "food-drink",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-20",
+      "last_url": "https://haywardareachamber.com/calendar-of-events/",
       "predicted_next": "2027-12-19",
       "predicted_rule": "3rd Sunday of December",
       "evidence": [
@@ -8017,6 +8065,30 @@
       "last_url": "https://allevents.in/hayward/4th-annual-new-years-night-ride-2027/200031195812818",
       "predicted_next": "2028-01-01",
       "predicted_rule": "1st Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "first day hike|duluth",
+      "title": "Annual First Day Hike",
+      "venue": "Copper Falls State Park",
+      "city": "Mellen",
+      "area": "Duluth",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-01-01",
+      "last_url": "https://duluthreader.com/events/2027/01/01/151398-annual-first-day-hike",
+      "predicted_next": "2028-01-01",
+      "predicted_rule": "every January 1",
       "evidence": [
         "scrape"
       ],
