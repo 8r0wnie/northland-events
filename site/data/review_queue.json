@@ -1,65 +1,7 @@
 {
-  "generated": "2026-12-18T10:35:59Z",
+  "generated": "2026-12-19T10:38:13Z",
   "count": 84,
   "events": [
-    {
-      "key": "bc28c02821126e3a",
-      "reason": "read from page text",
-      "source_ids": [
-        "northwoods-humane"
-      ],
-      "sources": [
-        {
-          "name": "Northwoods Humane Society",
-          "url": "https://northwoodshumanesociety.org/events/"
-        }
-      ],
-      "title": "NHS Holiday Volunteer",
-      "start": "2026-12-17T16:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Hayward",
-      "area": "Hayward",
-      "category": "holiday",
-      "price": "",
-      "description": "December 17 \u2013 NHS Holiday Volunteer, Staff and Board party \u2013 Out of The Woods Winery \u2013 4 \u2013 6:30 pm",
-      "image": "",
-      "source": {
-        "name": "Northwoods Humane Society",
-        "url": "https://northwoodshumanesociety.org/events/"
-      }
-    },
-    {
-      "key": "fa5467803ccc6fcd",
-      "reason": "read from page text",
-      "source_ids": [
-        "wdio-news"
-      ],
-      "sources": [
-        {
-          "name": "WDIO local news (feed)",
-          "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
-        }
-      ],
-      "title": "Priority Mail Dec",
-      "start": "2026-12-18T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Priority Mail",
-      "image": "",
-      "source": {
-        "name": "WDIO local news (feed)",
-        "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
-      }
-    },
     {
       "key": "beddd3c192e60d1a",
       "reason": "single source, not yet corroborated",
@@ -87,35 +29,6 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/wise-holiday-party-and-annual-meeting/"
-      }
-    },
-    {
-      "key": "dbe169a2c012c9f2",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Music Bingo",
-      "start": "2026-12-18T20:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "music",
-      "price": "",
-      "description": "December 18 @ 8:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -232,6 +145,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/reframe-aging-monthly-roundtable-2026-12-21/"
+      }
+    },
+    {
+      "key": "cf8d302f9bf811b5",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-18/events-up-north-dec-21-jan-2-settling-into-winter-and-a-new-year"
+        }
+      ],
+      "title": "Final evening of Lights in the Pines",
+      "start": "2026-12-21T17:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Itasca County Fairgrounds",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "community",
+      "price": "",
+      "description": "5-8 p.m. at Itasca County Fairgrounds in Grand Rapids",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-18/events-up-north-dec-21-jan-2-settling-into-winter-and-a-new-year"
       }
     },
     {
@@ -1743,6 +1685,35 @@
       }
     },
     {
+      "key": "680832c1ddc16d57",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "A Beautiful Noise (Touring)",
+      "start": "2027-04-22T19:30:00",
+      "end": "2027-04-22T23:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "DECC Symphony Hall",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "music",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
       "key": "e4097b3619435c3f",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -2424,6 +2395,35 @@
       "title": "Badlands Big Sticks at Duluth Huskies",
       "start": "2027-07-04T13:05:00",
       "end": "2027-07-04T17:05:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Wade Stadium",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "cba91945e0d75ddb",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Wausau Woodchucks at Duluth Huskies",
+      "start": "2027-07-06T18:35:00",
+      "end": "2027-07-06T22:35:00",
       "all_day": false,
       "times": [],
       "venue": "Wade Stadium",

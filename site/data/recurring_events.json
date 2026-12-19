@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T10:36:01",
+  "generated": "2026-12-19T10:38:15",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -7879,6 +7879,30 @@
       "owner_decision": ""
     },
     {
+      "key": "flippin off alzheimer s silent auction and pinball tournament|duluth",
+      "title": "4th Annual Flippin Off Alzheimer's silent auction and pinball tournament",
+      "venue": "Yellow Bike Coffee",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 4,
+      "signal_reasons": [
+        "title says \"4th Annual\""
+      ],
+      "last_date": "2026-12-20",
+      "last_url": "https://allevents.in/duluth/4th-annual-flippin-off-alzheimers-silent-auction-and-pinball-tournament/200031321765935",
+      "predicted_next": "2027-12-19",
+      "predicted_rule": "3rd Sunday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "messiah singalong|duluth",
       "title": "The 44th Annual Messiah Singalong",
       "venue": "The College of St. Scholastica Mitchell Auditorium",
@@ -8111,6 +8135,30 @@
       ],
       "last_date": "2027-01-09",
       "last_url": "https://allevents.in/duluth/112th-annual-installation-of-officers/200031223127517",
+      "predicted_next": "2028-01-08",
+      "predicted_rule": "2nd Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "piedmont hockey jamboree|duluth",
+      "title": "Annual Piedmont Hockey Jamboree",
+      "venue": "2302 W 23rd St, Duluth, MN",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-01-09",
+      "last_url": "https://allevents.in/duluth/annual-piedmont-hockey-jamboree/200031272131102",
       "predicted_next": "2028-01-08",
       "predicted_rule": "2nd Saturday of January",
       "evidence": [
