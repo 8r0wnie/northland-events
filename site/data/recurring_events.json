@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:38:15",
+  "generated": "2026-12-20T10:30:09",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2607,10 +2607,10 @@
       "occurrence_count": 4,
       "claimed_annual_number": null,
       "signal_reasons": [],
-      "last_date": "2027-02-10",
-      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-10/",
-      "predicted_next": "2028-02-09",
-      "predicted_rule": "2nd Wednesday of February",
+      "last_date": "2027-02-17",
+      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-17/",
+      "predicted_next": "2028-02-16",
+      "predicted_rule": "3rd Wednesday of February",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -7880,7 +7880,7 @@
     },
     {
       "key": "flippin off alzheimer s silent auction and pinball tournament|duluth",
-      "title": "4th Annual Flippin Off Alzheimer's silent auction and pinball tournament",
+      "title": "4th Annual Flippin Off Alzheimer\u2019s silent auction and pinball tournament",
       "venue": "Yellow Bike Coffee",
       "city": "Duluth",
       "area": "Duluth",
@@ -7894,7 +7894,7 @@
         "title says \"4th Annual\""
       ],
       "last_date": "2026-12-20",
-      "last_url": "https://allevents.in/duluth/4th-annual-flippin-off-alzheimers-silent-auction-and-pinball-tournament/200031321765935",
+      "last_url": "https://visitduluth.com/event/4th-annual-flippin-off-alzheimers-silent-auction-and-pinball-tournament/",
       "predicted_next": "2027-12-19",
       "predicted_rule": "3rd Sunday of December",
       "evidence": [
@@ -8119,6 +8119,30 @@
       "owner_decision": ""
     },
     {
+      "key": "great skate|duluth",
+      "title": "Annual Great Skate",
+      "venue": "Portman Community Center",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-01-01",
+      "last_url": "https://duluthreader.com/events/2027/01/01/169119-annual-great-skate",
+      "predicted_next": "2028-01-01",
+      "predicted_rule": "every January 1",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "installation of officers|duluth",
       "title": "112th Annual Installation of Officers",
       "venue": "2118 W First St, Duluth, MN",
@@ -8159,6 +8183,30 @@
       ],
       "last_date": "2027-01-09",
       "last_url": "https://allevents.in/duluth/annual-piedmont-hockey-jamboree/200031272131102",
+      "predicted_next": "2028-01-08",
+      "predicted_rule": "2nd Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "second hunter s helmet|duluth",
+      "title": "The second Annual Hunter's Helmet!",
+      "venue": "401 N 44th Ave W, Duluth, MN, United States, Minnesota 55807",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "arts",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-01-09",
+      "last_url": "https://allevents.in/duluth/the-second-annual-hunters-helmet/200031327126210",
       "predicted_next": "2028-01-08",
       "predicted_rule": "2nd Saturday of January",
       "evidence": [

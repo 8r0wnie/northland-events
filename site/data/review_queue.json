@@ -1,63 +1,92 @@
 {
-  "generated": "2026-12-19T10:38:13Z",
-  "count": 84,
+  "generated": "2026-12-20T10:30:06Z",
+  "count": 93,
   "events": [
     {
-      "key": "beddd3c192e60d1a",
-      "reason": "single source, not yet corroborated",
+      "key": "cfa5e1b1a1b0f9d5",
+      "reason": "read from page text",
       "source_ids": [
-        "wtip-calendar"
+        "kaxe-events-up-north"
       ],
       "sources": [
         {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/wise-holiday-party-and-annual-meeting/"
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
         }
       ],
-      "title": "WISE Holiday Party and Annual Meeting",
-      "start": "2026-12-18T18:00:00",
-      "end": "2026-12-18T20:00:00",
+      "title": "Winter Lecture Series",
+      "start": "2026-12-19T13:00:00",
+      "end": null,
       "all_day": false,
       "times": [],
-      "venue": "Cook County Community Center",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "holiday",
+      "venue": "Forest History Center",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "education",
       "price": "",
-      "description": "WISE is hosting their holiday party and annual meeting from 6-8 PM on Friday, December 18th, at the Community Center Log Cabin. A short membership meeting will be followed by a White Elephant gift exchange and games. Food and beverages are provided; all are welcome.",
+      "description": "1 p.m. at the Forest History Center in Grand Rapids. Wilderness photographer Craig Blacklock will show images from his book SUPERIOR: A 50-Year Photographic Journey .",
       "image": "",
       "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/wise-holiday-party-and-annual-meeting/"
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
       }
     },
     {
-      "key": "52b76b24373e34c9",
+      "key": "1f6a596bc5a02b4e",
       "reason": "read from page text",
       "source_ids": [
-        "wdio-news"
+        "kaxe-events-up-north"
       ],
       "sources": [
         {
-          "name": "WDIO local news (feed)",
-          "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
         }
       ],
-      "title": "Priority Mail Express",
-      "start": "2026-12-19T00:00:00",
+      "title": "Itasca Orchestra presents \"Family Christmas with The Snowman \"",
+      "start": "2026-12-19T16:00:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
+      "venue": "Reif Center",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "music",
       "price": "",
-      "description": "Priority Mail Express",
+      "description": "4 p.m. at the Reif Center in Grand Rapids. Tickets .",
       "image": "",
       "source": {
-        "name": "WDIO local news (feed)",
-        "url": "https://www.wdio.com/top-stories/this-week-is-expected-to-be-the-busiest-for-shipping-christmas-gifts/"
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
+      }
+    },
+    {
+      "key": "6f110b31b012df1c",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-community-events"
+      ],
+      "sources": [
+        {
+          "name": "WDIO Northland Community Events",
+          "url": "https://www.wdio.com/community-events/"
+        }
+      ],
+      "title": "Christmas Coffee House concert",
+      "start": "2026-12-19T18:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Waters Edge Church",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "music",
+      "price": "",
+      "description": "Denfeld Solid Gold presents a Christmas Coffee House concert. It begins at 6:30 p.m. at the Waters Edge Church at 2202 W 3rd St. in Duluth. There will be photos with Santa, coffee, and other activities before music from the show choir, soloists, and potentially even their director. Tickets are $25 and support the choir\u2019s upcoming trip to Duluth\u2019s Sister City, V\u00e4xj\u00f6, Sweden.",
+      "image": "",
+      "source": {
+        "name": "WDIO Northland Community Events",
+        "url": "https://www.wdio.com/community-events/"
       }
     },
     {
@@ -206,6 +235,35 @@
       }
     },
     {
+      "key": "90597745b6c087a5",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "BINGO Night at VFW Post 3673",
+      "start": "2026-12-21T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "December 21 @ 6:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
       "key": "77341496365aa955",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -261,6 +319,64 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22/"
+      }
+    },
+    {
+      "key": "5eb7e61d8bb531d9",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "FREE Interactive Christmas Movie",
+      "start": "2026-12-22T17:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "arts",
+      "price": "",
+      "description": "December 22 @ 5:30 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "1d959a8c1edd4a30",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2026-12-22/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2026-12-22T18:00:00",
+      "end": "2026-12-22T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2026-12-22/"
       }
     },
     {
@@ -467,6 +583,35 @@
       }
     },
     {
+      "key": "53627eb1842d6b39",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2026-12-29/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2026-12-29T18:00:00",
+      "end": "2026-12-29T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2026-12-29/"
+      }
+    },
+    {
       "key": "239157c82586b349",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -493,6 +638,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-23-2026-12-30/"
+      }
+    },
+    {
+      "key": "f90f3e4b1a9bbc92",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-05/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-01-05T18:00:00",
+      "end": "2027-01-05T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-05/"
       }
     },
     {
@@ -551,6 +725,35 @@
       "source": {
         "name": "Second Harvest Northern Lakes Food Bank",
         "url": "https://secondharvestnorthland.org/get-involved/events/"
+      }
+    },
+    {
+      "key": "b658c52548bcb3b5",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-12/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-01-12T18:00:00",
+      "end": "2027-01-12T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-12/"
       }
     },
     {
@@ -641,6 +844,64 @@
       }
     },
     {
+      "key": "11179f8e62def1ac",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library/"
+        }
+      ],
+      "title": "Friday Night Reels at the Grand Marais Public Library",
+      "start": "2027-01-15T18:00:00",
+      "end": "2027-01-15T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais Public Library",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The January 15th film is \"It Was Just an Accident\" \u2014 a political thriller and dark comedy from acclaimed Iranian director Jafar Panahi, winner of the Palme d'Or at the Cannes Film Festival.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library/"
+      }
+    },
+    {
+      "key": "085cd028fe82b5ed",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-19/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-01-19T18:00:00",
+      "end": "2027-01-19T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-19/"
+      }
+    },
+    {
       "key": "e388dbbf989646ee",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -667,6 +928,64 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19/"
+      }
+    },
+    {
+      "key": "59f1c6a4129dfa1a",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-news"
+      ],
+      "sources": [
+        {
+          "name": "WDIO local news (feed)",
+          "url": "https://www.wdio.com/top-stories/duluth-art-institute-to-explore-humanity-through-art-in-2027/"
+        }
+      ],
+      "title": "Duluth Art Institute to explore humanity through art in 2027",
+      "start": "2027-01-21T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "They\u2019ll be starting with photographer Roger Gregoire, a 92-year-old with over 70 years of photography experience. The galleries will re-open with the new theme on January 21st.",
+      "image": "",
+      "source": {
+        "name": "WDIO local news (feed)",
+        "url": "https://www.wdio.com/top-stories/duluth-art-institute-to-explore-humanity-through-art-in-2027/"
+      }
+    },
+    {
+      "key": "f1d2395e1ebc122f",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-2/"
+        }
+      ],
+      "title": "Friday Night Reels at the Grand Marais Public Library",
+      "start": "2027-01-22T18:00:00",
+      "end": "2027-01-22T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais Public Library",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The January 22nd film is \"Secret Agent\" \u2014 Set in Brazil in 1977, this historical political thriller follows a former professor navigating political repression during the country's military dictatorship.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-2/"
       }
     },
     {
@@ -699,6 +1018,64 @@
       }
     },
     {
+      "key": "a099c08bb0a3d21c",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-26/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-01-26T18:00:00",
+      "end": "2027-01-26T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-01-26/"
+      }
+    },
+    {
+      "key": "4e0425b5e93307f5",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-3/"
+        }
+      ],
+      "title": "Friday Night Reels at the Grand Marais Public Library",
+      "start": "2027-01-29T18:00:00",
+      "end": "2027-01-29T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais Public Library",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The January 29th film is Perfect Days \u2014 a character study follows a Tokyo public restroom cleaner who finds beauty, purpose, and contentment in the everyday rhythms of life.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-3/"
+      }
+    },
+    {
       "key": "b3126f4b6f6db333",
       "reason": "read from page text",
       "source_ids": [
@@ -725,6 +1102,35 @@
       "source": {
         "name": "Red Cliff Band of Lake Superior Chippewa",
         "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "503fe0798a8b996d",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/second-annual-caribou-classic-ice-fishing-tournament/"
+        }
+      ],
+      "title": "Lutsen Trail Breakers 12th Annual Vintage Ride and Show",
+      "start": "2027-01-30T10:00:00",
+      "end": "2027-01-30T13:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cascade Lodge Restaurant",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Lutsen Trail Breakers Snowmobile Club is hosting the 12th annual vintage ride and show on January 30th at Cascade Lodge in Lutsen. Register starting at 10 AM for the vintage snowmobile show, and 20-mile fun run at noon.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/second-annual-caribou-classic-ice-fishing-tournament/"
       }
     },
     {
@@ -786,6 +1192,35 @@
       }
     },
     {
+      "key": "6431f4654876e3be",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-02/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-02-02T18:00:00",
+      "end": "2027-02-02T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-02/"
+      }
+    },
+    {
       "key": "6be65004aaf06c39",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -812,6 +1247,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-03/"
+      }
+    },
+    {
+      "key": "3acde550599df7a6",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-4/"
+        }
+      ],
+      "title": "Friday Night Reels at the Grand Marais Public Library",
+      "start": "2027-02-05T18:00:00",
+      "end": "2027-02-05T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais Public Library",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The February 5th film is \"My Neighbor Totoro\" \u2014 Hayao Miyazaki's animated classic follows two young sisters who discover magical forest spirits after moving to the countryside.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-4/"
       }
     },
     {
@@ -870,6 +1334,35 @@
       "source": {
         "name": "Red Cliff Band of Lake Superior Chippewa",
         "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "f09c05fa5404b2ef",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-09/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-02-09T18:00:00",
+      "end": "2027-02-09T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-09/"
       }
     },
     {
@@ -989,6 +1482,64 @@
       }
     },
     {
+      "key": "5ce8aaabcfe05eff",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-5/"
+        }
+      ],
+      "title": "Friday Night Reels at the Grand Marais Public Library",
+      "start": "2027-02-12T18:00:00",
+      "end": "2027-02-12T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais Public Library",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "music",
+      "price": "",
+      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The February 12th film is \"The Pianist\" \u2014 Roman Polanski's Oscar-winning biographical drama tells the true story of a Polish-Jewish pianist and Holocaust survivor.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-5/"
+      }
+    },
+    {
+      "key": "7dd8aada26a8bb9f",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-16/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-02-16T18:00:00",
+      "end": "2027-02-16T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-16/"
+      }
+    },
+    {
       "key": "9b1f3e89ab384ff7",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1047,35 +1598,6 @@
       }
     },
     {
-      "key": "44033146fc08d713",
-      "reason": "read from page text",
-      "source_ids": [
-        "northwoods-humane"
-      ],
-      "sources": [
-        {
-          "name": "Northwoods Humane Society",
-          "url": "https://northwoodshumanesociety.org/events/"
-        }
-      ],
-      "title": "Barkie Berkie",
-      "start": "2027-02-19T09:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Hayward",
-      "area": "Hayward",
-      "category": "community",
-      "price": "",
-      "description": "February 19 \u2013 Barkie Berkie \u2013 9 a.m. to 12 noon \u2013 come to downtown Hayward and enjoy the dogs!",
-      "image": "",
-      "source": {
-        "name": "Northwoods Humane Society",
-        "url": "https://northwoodshumanesociety.org/events/"
-      }
-    },
-    {
       "key": "dac4db0dcd963464",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1102,6 +1624,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/bingo-7/"
+      }
+    },
+    {
+      "key": "7ff252e89d2465db",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-6/"
+        }
+      ],
+      "title": "Friday Night Reels at the Grand Marais Public Library",
+      "start": "2027-02-19T18:00:00",
+      "end": "2027-02-19T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais Public Library",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The January 15th film is \"City Lights\" \u2014 Charlie Chaplin's silent comedy follows his iconic Tramp character as he tries to help a blind flower girl.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-6/"
       }
     },
     {
@@ -1163,6 +1714,64 @@
       }
     },
     {
+      "key": "e82345de49cf1895",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-23/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-02-23T18:00:00",
+      "end": "2027-02-23T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-23/"
+      }
+    },
+    {
+      "key": "cf5b6d433d597f3c",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-03-02/"
+        }
+      ],
+      "title": "Evening Open Curling with the Cook County Curling Club",
+      "start": "2027-03-02T18:00:00",
+      "end": "2027-03-02T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Curling Club",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-03-02/"
+      }
+    },
+    {
       "key": "4a0748612c423fd1",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1218,35 +1827,6 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-2027-03-09/"
-      }
-    },
-    {
-      "key": "8a00caa719588789",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
-        }
-      ],
-      "title": "Tofte Township meeting",
-      "start": "2027-03-11T19:00:00",
-      "end": "2027-03-11T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Tofte Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
       }
     },
     {
@@ -1308,119 +1888,61 @@
       }
     },
     {
-      "key": "559c25a803554cdd",
+      "key": "38351c34556f4a1d",
       "reason": "single source, not yet corroborated",
       "source_ids": [
-        "wtip-calendar"
+        "mesabi-tribune-events"
       ],
       "sources": [
         {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
         }
       ],
-      "title": "Lutsen Township meeting",
-      "start": "2027-03-16T19:00:00",
-      "end": "2027-03-16T19:00:00",
+      "title": "Women's Frozen Four Semifinals",
+      "start": "2027-03-21T12:00:00",
+      "end": "2027-03-21T16:00:00",
       "all_day": false,
       "times": [],
-      "venue": "Lutsen Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
+      "venue": "AMSOIL Arena",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
       "price": "",
-      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
+      "description": "PLEASE NOTE: The general admission area in the lower bowl is bleacher seating. In the upper bowl, the seats are chairbacks.",
       "image": "",
       "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
-      "key": "908a855c74509bbe",
+      "key": "2ff1171ab517d82a",
       "reason": "single source, not yet corroborated",
       "source_ids": [
-        "wtip-calendar"
+        "mesabi-tribune-events"
       ],
       "sources": [
         {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/bingo-9/"
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
         }
       ],
-      "title": "BINGO",
-      "start": "2027-03-19T18:00:00",
-      "end": "2027-03-19T20:00:00",
+      "title": "Women's Frozen Four National Championship",
+      "start": "2027-03-23T18:00:00",
+      "end": "2027-03-23T22:00:00",
       "all_day": false,
       "times": [],
-      "venue": "Up Yonder",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
+      "venue": "AMSOIL Arena",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
       "price": "",
-      "description": "The American Legion Unit 413 hosts BINGO Friday, March 19th at Up Yonder, 6-8 pm. All are welcome.",
+      "description": "PLEASE NOTE: The general admission area in the lower bowl is bleacher seating. In the upper bowl, the seats are chairbacks.",
       "image": "",
       "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/bingo-9/"
-      }
-    },
-    {
-      "key": "7840bfd0107df482",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
-        }
-      ],
-      "title": "Restore and Reset: Seasonal Yoga Mini-Retreats",
-      "start": "2027-03-21T13:00:00",
-      "end": "2027-03-21T15:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Community YMCA",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "sports-rec",
-      "price": "",
-      "description": "Sonja Saunders and Amanda Hand are hosting Restore and Reset, a series of seasonal two-hour workshops that include time for reflection, intention-setting, and a 75-minute yoga practice that's suitable for all ability levels. This second session will be just after the Spring Equinox, on Sunday, March 21st, from 1 to 3 PM. For more information or to pre-register, go to lakesuperiorymca.org.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
-      }
-    },
-    {
-      "key": "c9aeddc99e0bd4fb",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
-        }
-      ],
-      "title": "Regular Meeting of the Board of Commissioners",
-      "start": "2027-03-23T08:30:00",
-      "end": "2027-03-23T08:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Courthouse",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
@@ -1511,93 +2033,6 @@
       }
     },
     {
-      "key": "836c6d569f4372c5",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
-        }
-      ],
-      "title": "Grand Marais City Council Meeting",
-      "start": "2027-04-07T18:30:00",
-      "end": "2027-04-07T18:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Grand Marais City Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
-      }
-    },
-    {
-      "key": "1329e4ba0334cda9",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
-        }
-      ],
-      "title": "Tofte Township meeting",
-      "start": "2027-04-08T19:00:00",
-      "end": "2027-04-08T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Tofte Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
-      }
-    },
-    {
-      "key": "175a7148b9543090",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-09-2027-04-13/"
-        }
-      ],
-      "title": "Schroeder Township meeting",
-      "start": "2027-04-13T19:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Schroeder Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-09-2027-04-13/"
-      }
-    },
-    {
       "key": "273f9faf309d0c75",
       "reason": "read from page text",
       "source_ids": [
@@ -1627,64 +2062,6 @@
       }
     },
     {
-      "key": "3453bcd24adf47f9",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/bingo-10/"
-        }
-      ],
-      "title": "BINGO",
-      "start": "2027-04-16T18:00:00",
-      "end": "2027-04-16T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Up Yonder",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The American Legion Unit 413 hosts BINGO Friday, April 16th at Up Yonder, 6-8 pm. All are welcome.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/bingo-10/"
-      }
-    },
-    {
-      "key": "cc216739f3da57d8",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16-2027-04-20/"
-        }
-      ],
-      "title": "Lutsen Township meeting",
-      "start": "2027-04-20T19:00:00",
-      "end": "2027-04-20T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Lutsen Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16-2027-04-20/"
-      }
-    },
-    {
       "key": "680832c1ddc16d57",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1711,151 +2088,6 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "e4097b3619435c3f",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-04-27/"
-        }
-      ],
-      "title": "Regular Meeting of the Board of Commissioners",
-      "start": "2027-04-27T08:30:00",
-      "end": "2027-04-27T08:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Courthouse",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-04-27/"
-      }
-    },
-    {
-      "key": "1ea1e36f87b59c72",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-07-2027-05-05/"
-        }
-      ],
-      "title": "Grand Marais City Council Meeting",
-      "start": "2027-05-05T18:30:00",
-      "end": "2027-05-05T18:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Grand Marais City Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-07-2027-05-05/"
-      }
-    },
-    {
-      "key": "456d4e4dc3ae26bd",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-13-2027-05-11/"
-        }
-      ],
-      "title": "Schroeder Township meeting",
-      "start": "2027-05-11T19:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Schroeder Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-13-2027-05-11/"
-      }
-    },
-    {
-      "key": "8da59a7fcccc54f8",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-08-2027-05-13/"
-        }
-      ],
-      "title": "Tofte Township meeting",
-      "start": "2027-05-13T19:00:00",
-      "end": "2027-05-13T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Tofte Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-08-2027-05-13/"
-      }
-    },
-    {
-      "key": "2ff785d6af69e26f",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-20-2027-05-18/"
-        }
-      ],
-      "title": "Lutsen Township meeting",
-      "start": "2027-05-18T19:00:00",
-      "end": "2027-05-18T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Lutsen Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-20-2027-05-18/"
       }
     },
     {
@@ -2424,6 +2656,35 @@
       "title": "Wausau Woodchucks at Duluth Huskies",
       "start": "2027-07-06T18:35:00",
       "end": "2027-07-06T22:35:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Wade Stadium",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "9da41ed0e5c74185",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Wausau Woodchucks at Duluth Huskies",
+      "start": "2027-07-07T18:35:00",
+      "end": "2027-07-07T22:35:00",
       "all_day": false,
       "times": [],
       "venue": "Wade Stadium",
