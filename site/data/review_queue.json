@@ -1,94 +1,7 @@
 {
-  "generated": "2026-12-20T10:30:06Z",
-  "count": 93,
+  "generated": "2026-12-21T10:44:43Z",
+  "count": 96,
   "events": [
-    {
-      "key": "cfa5e1b1a1b0f9d5",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-        }
-      ],
-      "title": "Winter Lecture Series",
-      "start": "2026-12-19T13:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Forest History Center",
-      "city": "Grand Rapids",
-      "area": "Grand Rapids",
-      "category": "education",
-      "price": "",
-      "description": "1 p.m. at the Forest History Center in Grand Rapids. Wilderness photographer Craig Blacklock will show images from his book SUPERIOR: A 50-Year Photographic Journey .",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-      }
-    },
-    {
-      "key": "1f6a596bc5a02b4e",
-      "reason": "read from page text",
-      "source_ids": [
-        "kaxe-events-up-north"
-      ],
-      "sources": [
-        {
-          "name": "KAXE Events Up North (weekly roundup)",
-          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-        }
-      ],
-      "title": "Itasca Orchestra presents \"Family Christmas with The Snowman \"",
-      "start": "2026-12-19T16:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Reif Center",
-      "city": "Grand Rapids",
-      "area": "Grand Rapids",
-      "category": "music",
-      "price": "",
-      "description": "4 p.m. at the Reif Center in Grand Rapids. Tickets .",
-      "image": "",
-      "source": {
-        "name": "KAXE Events Up North (weekly roundup)",
-        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-11/events-up-north-dec-14-20-winter-markets-and-community-concerts"
-      }
-    },
-    {
-      "key": "6f110b31b012df1c",
-      "reason": "read from page text",
-      "source_ids": [
-        "wdio-community-events"
-      ],
-      "sources": [
-        {
-          "name": "WDIO Northland Community Events",
-          "url": "https://www.wdio.com/community-events/"
-        }
-      ],
-      "title": "Christmas Coffee House concert",
-      "start": "2026-12-19T18:30:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Waters Edge Church",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "music",
-      "price": "",
-      "description": "Denfeld Solid Gold presents a Christmas Coffee House concert. It begins at 6:30 p.m. at the Waters Edge Church at 2202 W 3rd St. in Duluth. There will be photos with Santa, coffee, and other activities before music from the show choir, soloists, and potentially even their director. Tickets are $25 and support the choir\u2019s upcoming trip to Duluth\u2019s Sister City, V\u00e4xj\u00f6, Sweden.",
-      "image": "",
-      "source": {
-        "name": "WDIO Northland Community Events",
-        "url": "https://www.wdio.com/community-events/"
-      }
-    },
     {
       "key": "92ba8b935591b0e6",
       "reason": "single source, not yet corroborated",
@@ -641,6 +554,180 @@
       }
     },
     {
+      "key": "fef0e49ad9347109",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+        }
+      ],
+      "title": "New York\u2019s minimum wage remains unchanged",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Though the governor has proposed a March increase.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+      }
+    },
+    {
+      "key": "19d29f6623ec2a77",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+        }
+      ],
+      "title": "Changes below take effect",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "And come from official state sources. It isn\u2019t a complete list, so check with the labor department in each state and any city where you have staff.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+      }
+    },
+    {
+      "key": "871e653e29ff6b1a",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+        }
+      ],
+      "title": "What changes",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "State by state",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+      }
+    },
+    {
+      "key": "cc7c211649196243",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+        }
+      ],
+      "title": "California generally prohibits terms that make workers pay fees or costs if they leave",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "California generally prohibits terms that make workers pay fees or costs if they leave, such as repaying training costs. There are some exceptions for retention bonuses and advanced paid time off, under Assembly Bill 1697 .",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+      }
+    },
+    {
+      "key": "2d9fdeadd900c8ce",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+        }
+      ],
+      "title": "Programs such as Maryland\u2019s paid leave start withholding",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": ".",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
+      }
+    },
+    {
+      "key": "91c09d52c93918ce",
+      "reason": "read from page text",
+      "source_ids": [
+        "kaxe-events-up-north"
+      ],
+      "sources": [
+        {
+          "name": "KAXE Events Up North (weekly roundup)",
+          "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-18/events-up-north-dec-21-jan-2-settling-into-winter-and-a-new-year"
+        }
+      ],
+      "title": "Winter Lecture Series",
+      "start": "2027-01-02T13:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "Forest History Center",
+      "city": "Grand Rapids",
+      "area": "Grand Rapids",
+      "category": "education",
+      "price": "",
+      "description": "1 p.m. at the Forest History Center in Grand Rapids. Sam Zimmerman will share paintings and stories from his book Walking My Ancestors' Path .",
+      "image": "",
+      "source": {
+        "name": "KAXE Events Up North (weekly roundup)",
+        "url": "https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2026-12-18/events-up-north-dec-21-jan-2-settling-into-winter-and-a-new-year"
+      }
+    },
+    {
       "key": "f90f3e4b1a9bbc92",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1160,35 +1247,6 @@
       "source": {
         "name": "McGregor Area Chamber",
         "url": "https://www.mcgregormn.com/events/"
-      }
-    },
-    {
-      "key": "21dd489a2ee874e4",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/18/retired-sled-dogs-keep-running-ely-kennel-adapts-winter-conditions/"
-        }
-      ],
-      "title": "How recent winters have varied",
-      "start": "2027-02-02T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Ely",
-      "area": "Ely",
-      "category": "community",
-      "price": "",
-      "description": "The airport had recorded 30.7 inches, compared with a normal 53.4 inches.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/18/retired-sled-dogs-keep-running-ely-kennel-adapts-winter-conditions/"
       }
     },
     {
@@ -2685,6 +2743,35 @@
       "title": "Wausau Woodchucks at Duluth Huskies",
       "start": "2027-07-07T18:35:00",
       "end": "2027-07-07T22:35:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Wade Stadium",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "cf2373638ed434ec",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Bismarck Larks at Duluth Huskies",
+      "start": "2027-07-08T18:35:00",
+      "end": "2027-07-08T22:35:00",
       "all_day": false,
       "times": [],
       "venue": "Wade Stadium",

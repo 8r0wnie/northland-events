@@ -15678,3 +15678,299 @@ date,source,events,queued,carried,detail
 2026-12-20,wvcb-ashland,16,0,,tribe: 16 events
 2026-12-20,ywca-duluth,2,0,,squarespace: 2 upcoming events
 2026-12-20,zeitgeist,26,0,1,no adapter produced events (agile: feed unavailable) [carried forward from 2026-12-19]
+2026-12-21,aitkin-county-fair,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
+2026-12-21,aitkin-county-mn,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
+2026-12-21,aitkin-isd1,41,0,,bound: 41 home varsity events of 211 contests
+2026-12-21,aitkin-mn,2,0,,govoffice: 5 events from 2 page(s)
+2026-12-21,allevents-aitkin,13,0,,"allevents: 13 events (10 timed, 13 with descriptions)"
+2026-12-21,allevents-ashland,7,0,,"allevents: 8 events (6 timed, 8 with descriptions)"
+2026-12-21,allevents-cloquet,18,0,,"allevents: 18 events (13 timed, 18 with descriptions)"
+2026-12-21,allevents-duluth,231,0,,"allevents: 232 events (183 timed, 231 with descriptions)"
+2026-12-21,allevents-ely,55,0,,"allevents: 55 events (45 timed, 55 with descriptions)"
+2026-12-21,allevents-grand-marais,3,0,,"allevents: 3 events (3 timed, 3 with descriptions)"
+2026-12-21,allevents-grand-rapids,7,0,,"allevents: 7 events (7 timed, 7 with descriptions)"
+2026-12-21,allevents-hayward,36,0,,"allevents: 37 events (27 timed, 37 with descriptions)"
+2026-12-21,allevents-hibbing,7,0,,"allevents: 7 events (7 timed, 7 with descriptions)"
+2026-12-21,allevents-hinckley,9,0,,"allevents: 9 events (9 timed, 9 with descriptions)"
+2026-12-21,allevents-intl-falls,7,0,,"allevents: 7 events (6 timed, 7 with descriptions)"
+2026-12-21,allevents-ironwood,10,0,,"allevents: 10 events (9 timed, 10 with descriptions)"
+2026-12-21,allevents-moose-lake,7,0,,"allevents: 7 events (6 timed, 7 with descriptions)"
+2026-12-21,allevents-silver-bay,10,0,,"allevents: 10 events (6 timed, 10 with descriptions)"
+2026-12-21,allevents-spooner,14,0,,"allevents: 15 events (9 timed, 15 with descriptions)"
+2026-12-21,allevents-superior,128,0,,"allevents: 129 events (101 timed, 129 with descriptions)"
+2026-12-21,allevents-two-harbors,22,0,,"allevents: 22 events (14 timed, 22 with descriptions)"
+2026-12-21,allevents-virginia,15,0,,"allevents: 15 events (13 timed, 15 with descriptions)"
+2026-12-21,allevents-washburn,5,0,,"allevents: 5 events (2 timed, 5 with descriptions)"
+2026-12-21,apg-wisconsin-events,21,1,,"evvnt: 25 events (publisher 7120, 28 listings)"
+2026-12-21,apostle-islands-nps,0,0,,"no adapter produced events (nps: 0 events (park apis, 0 records))"
+2026-12-21,arrowhead-arts,0,0,,no adapter produced events (squarespace: 0 upcoming events; posts: 0 inferred events from 2 docs)
+2026-12-21,arrowhead-arts-council,12,0,,ics: 16 events from 1 Google calendar(s)
+2026-12-21,arrowhead-library-system,10,0,1,no adapter produced events (ics: no usable ics feed) [carried forward from 2026-12-20]
+2026-12-21,ashland-city-wi,0,0,,no adapter produced events (civicplus: 0 events)
+2026-12-21,ashland-county-fair,1,0,1,no adapter produced events (jsonld: fetch failed) [carried forward from 2026-12-20]
+2026-12-21,ashland-county-wi,0,0,,no adapter produced events (posts: 0 inferred events from 4 docs)
+2026-12-21,ashland-schools-wi,68,0,,bound: 70 home varsity events of 431 contests [school filter dropped 2]
+2026-12-21,askov-rutabaga-fest,0,0,,no adapter produced events (civicplus: 0 events)
+2026-12-21,assumption-hibbing,39,0,,ics: 113 events from https://assumptionhibbing.org/icalendar1.ics [school filter dropped 74]
+2026-12-21,babbitt-mn,462,0,1,no adapter produced events (dpcalendar: no DPCalendar on page) [carried forward from 2026-12-20]
+2026-12-21,barnum-isd91,65,0,,ics: 241 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/27116/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 17
+2026-12-21,barnum-mn,0,0,,no adapter produced events (govoffice: no GovOffice events page; posts: 0 inferred events from 7 docs)
+2026-12-21,bayfield-chamber,167,0,,"simpleview: 167 events (4 pages, 77/77 event pages)"
+2026-12-21,bayfield-city-wi,76,0,,ics: 78 events from 1 Google calendar(s)
+2026-12-21,bayfield-county-wi,51,0,,civicplus: 51 events
+2026-12-21,bayfield-schools-wi,32,0,,ics: 106 events from https://www.bayfield.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=795329&categoryids=all&categoryids2=all&facultyflag=0 [school filter 
+2026-12-21,bayfront-park,1,0,,posts: 1 inferred events from 7 docs
+2026-12-21,bent-paddle,63,0,,simplecalendar: 64 events
+2026-12-21,bessemer-schools-mi,13,0,,ics: 46 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/12116/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 33]
+2026-12-21,big-top,0,0,,no adapter produced events (spektrix: 0 performances (client ashwabayalliance))
+2026-12-21,birch-grove-school,0,0,,no adapter produced events (tribe: no Tribe API / no events)
+2026-12-21,birchwood-schools-wi,11,0,,bound: 11 home varsity events of 62 contests
+2026-12-21,birkie,7,0,,birkie: 10 events
+2026-12-21,blacklist-brewing,0,0,,no adapter produced events (posts: 0 inferred events from 2 docs)
+2026-12-21,bovey-mn,0,0,,no adapter produced events (posts: page unreachable)
+2026-12-21,burnett-county-wi,1,0,,civicplus: 2 events
+2026-12-21,butternut-schools-wi,27,0,,ics: 46 events from https://calendar.google.com/calendar/ical/lightatorch.info_8jsj5j6pvafh9a9hv8jn39ls20%40group.calendar.google.com/public/basic.ics [school f
+2026-12-21,butternut-schools-wi-athletics,17,0,,bound: 17 home varsity events of 78 contests
+2026-12-21,cable-wi,0,0,,no adapter produced events (heygov: 0 events; posts: 0 inferred events from 1 docs)
+2026-12-21,carlton-county-fair,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
+2026-12-21,carlton-county-mn,3,0,,civicplus: 3 events
+2026-12-21,carlton-isd93,0,0,,ics: 1 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/13742/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 1]
+2026-12-21,carlton-mn,0,0,,no adapter produced events (posts: 0 inferred events from 5 docs)
+2026-12-21,castle-danger,151,0,1,no adapter produced events (tribe: not a Tribe site) [carried forward from 2026-12-20]
+2026-12-21,cathedral-school-superior,26,0,,ics: 36 events from 1 Google calendar(s) [school filter dropped 10]
+2026-12-21,chisholm-isd695,72,0,,ics: 230 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/9770/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 158
+2026-12-21,chisholm-mn,0,0,,no adapter produced events (govoffice: no GovOffice events page)
+2026-12-21,chum-duluth,7,2,,posts: 7 inferred events from 24 docs
+2026-12-21,cloquet-chamber,5,0,,jsonld: 5 events (rendered)
+2026-12-21,cloquet-isd94,4,0,,ics: 23 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20049/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 19]
+2026-12-21,cloquet-isd94-athletics,25,0,,bound: 25 home varsity events of 111 contests
+2026-12-21,clyde-iron,0,0,,no adapter produced events (posts: 0 inferred events from 25 docs)
+2026-12-21,community-inbox,0,0,,inbox: 0 events from 0 submissions + 0 emails [empty is real: cache not carried]
+2026-12-21,cook-county-historical,2,0,,squarespace: 3 upcoming events
+2026-12-21,cook-county-isd166,21,0,,ics: 42 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/2847/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 21]
+2026-12-21,cook-county-isd166-athletics,18,0,,bound: 18 home varsity events of 143 contests
+2026-12-21,cook-county-mn,76,0,,revize: 79 events (webspace cookcountymn)
+2026-12-21,cook-mn,0,0,,no adapter produced events (posts: 0 inferred events from 1 docs)
+2026-12-21,cromwell-mn,34,0,,revize: 59 events (webspace cromwellmn)
+2026-12-21,cromwell-wright-isd95,57,0,,ics: 158 events from https://www.isd95.org/ICalendarHandler?calendarId=72161 [school filter dropped 101]
+2026-12-21,css-events,17,0,,ics: 75 events from https://www.trumba.com/calendars/CSSmaster.ics [college filter dropped 58]
+2026-12-21,css-saints,80,0,,sidearm: 81 home/neutral events [college filter dropped 1]
+2026-12-21,damiano-center,1,0,,posts: 1 inferred events from 25 docs
+2026-12-21,decc,36,0,,decc: 37 events
+2026-12-21,deer-river-isd317,40,0,,bound: 40 home varsity events of 107 contests
+2026-12-21,deer-river-isd317-calendar,1,0,,ics: 20 events from https://calendar.google.com/calendar/ical/sbuser%40isd317.org/private-663cc50b46f9089e5954261532e4ca55/basic.ics [school filter dropped 19]
+2026-12-21,deer-river-mn,1,0,,posts: 1 inferred events from 2 docs
+2026-12-21,douglas-county-wi,3,0,,civicplus: 3 events
+2026-12-21,drummond-schools-wi,17,0,,ics: 35 events from https://calendar.google.com/calendar/ical/dasd.k12.wi.us_t709jm51qf70420i29skomkhi0%40group.calendar.google.com/public/basic.ics [school fil
+2026-12-21,drummond-schools-wi-athletics,19,0,,bound: 19 home varsity events of 62 contests
+2026-12-21,duluth-art-institute,0,0,,no adapter produced events (tribe: no Tribe API / no events)
+2026-12-21,duluth-chamber,24,0,,weblink: 25 events (tenant duluthmncoc)
+2026-12-21,duluth-childrens-museum,4,0,,jsonld: 6 events
+2026-12-21,duluth-cider,40,0,,simplecalendar: 45 events
+2026-12-21,duluth-denfeld-athletics,15,0,,bound: 15 home varsity events of 71 contests
+2026-12-21,duluth-east-athletics,24,0,,bound: 24 home varsity events of 80 contests
+2026-12-21,duluth-edison,2,0,,ics: 21 events from https://calendar.google.com/calendar/ical/duluthedison.com_fah8ib8puoalso0eq33b12ai0g%40group.calendar.google.com/public/basic.ics [school f
+2026-12-21,duluth-folk-school,138,0,,tribe: 207 events
+2026-12-21,duluth-isd709,40,0,,ics: 40 events from https://www.isd709.org/calendar/calendar_349.ics
+2026-12-21,duluth-mn,0,0,,no adapter produced events (webcalendar: no WebCalendar endpoint)
+2026-12-21,duluth-reader,155,0,,duluthreader: 157 events from 5 pages
+2026-12-21,earth-rider,16,0,,eventbrite: 16 events (organizer 42879398303)
+2026-12-21,east-central-isd2580,23,0,,ics: 129 events from https://www.eastcentral.k12.mn.us/ICalendarHandler?calendarId=659551 [school filter dropped 106]
+2026-12-21,east-central-isd2580-athletics,25,0,,bound: 25 home varsity events of 274 contests
+2026-12-21,elc-chamber,0,0,,no adapter produced events (microdata: no microdata; posts: 0 inferred events from 1 docs)
+2026-12-21,ely-chamber,348,0,,ics: 354 events from https://ely.org/?mec-ical-feed=1
+2026-12-21,ely-echo,0,0,,no adapter produced events (calstory: 0 items from 0 Forum stories)
+2026-12-21,ely-isd696,33,0,,bound: 33 home varsity events of 85 contests
+2026-12-21,ely-mn,146,0,,ics: 153 events from 1 Google calendar(s)
+2026-12-21,esko-isd99,18,0,,ics: 74 events from https://www.esko.k12.mn.us/api/v1/feed [school filter dropped 56]
+2026-12-21,esko-isd99-athletics,35,0,,bound: 35 home varsity events of 159 contests
+2026-12-21,esko-township-mn,0,0,,heygov: 4 events
+2026-12-21,eveleth-mn,3,0,,govoffice: 10 events from 3 page(s)
+2026-12-21,fdltcc-events,0,0,,no adapter produced events (tribe: not a Tribe site)
+2026-12-21,felivelife,125,0,,tribe: 160 events
+2026-12-21,fitgers-brewhouse,2,0,,squarespace: 2 upcoming events
+2026-12-21,floodwood-isd698,0,0,,no adapter produced events (ics: 0 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/575/cms/events/generate_ical?filter_ids&section_ids)
+2026-12-21,floodwood-isd698-athletics,23,0,,bound: 23 home varsity events of 90 contests
+2026-12-21,floodwood-mn,0,0,,no adapter produced events (govoffice: no GovOffice events page; posts: 0 inferred events from 7 docs)
+2026-12-21,fond-du-lac-band,34,0,,revize: 56 events (webspace fonddulac)
+2026-12-21,gilbert-mn,40,0,1,no adapter produced events (mycalendar: non-JSON response) [carried forward from 2026-12-20]
+2026-12-21,gogebic-athletics,15,0,,presto: 15 home games of 32
+2026-12-21,gogebic-county-mi,6,0,,revize: 10 events (old XML)
+2026-12-21,grand-marais-art-colony,102,0,,tribe: 102 events
+2026-12-21,grand-marais-city-mn,7,0,,ics: 7 events from 1 Google calendar(s)
+2026-12-21,grand-marais-mn,0,0,,no adapter produced events (simpleview: browser error: Page.goto: Timeout 40000ms exceeded. Call log: - navigatin)
+2026-12-21,grand-portage-mn,0,0,,no adapter produced events (posts: 0 inferred events from 2 docs)
+2026-12-21,grand-portage-nps,0,0,,"no adapter produced events (nps: 0 events (park grpo, 0 records))"
+2026-12-21,grand-rapids-bigfork,7,0,,bound: 7 home varsity events of 36 contests
+2026-12-21,grand-rapids-city-mn,5,0,,ics: 5 events from https://cityofgrandrapidsmn.com/calendar/ical/%2A/calendar.ics
+2026-12-21,grand-rapids-isd318,34,0,,bound: 34 home varsity events of 108 contests
+2026-12-21,grand-rapids-mn,4,0,1,no adapter produced events (tribe: no Tribe API / no events) [carried forward from 2026-12-20]
+2026-12-21,greenway-isd316,0,0,,no adapter produced events (ics: 0 events from https://calendar.google.com/calendar/ical/webmaster%40isd316.org/public/basic.ics)
+2026-12-21,greenway-isd316-athletics,31,0,,bound: 32 home varsity events of 145 contests [school filter dropped 1]
+2026-12-21,gunflint-tavern,3,0,,ics: 3 events from 1 Google calendar(s)
+2026-12-21,harbor-city-intl,34,0,,ics: 52 events from https://www.harborcityschool.org/apps/events/ical/?id=0 [school filter dropped 18]
+2026-12-21,hayward-chamber,55,0,,simplecalendar: 170 events
+2026-12-21,hayward-schools-wi,15,0,,ics: 58 events from https://www.hayward.k12.wi.us/ICalendarHandler?calendarId=429751 [school filter dropped 43]
+2026-12-21,hayward-wi,0,0,,no adapter produced events (posts: 0 inferred events from 1 docs)
+2026-12-21,head-of-the-lakes-fair,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
+2026-12-21,hermantown-chamber,0,0,,no adapter produced events (microdata: no microdata; posts: 0 inferred events from 1 docs)
+2026-12-21,hermantown-isd700,9,0,,ics: 21 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/6795/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 12]
+2026-12-21,hermantown-isd700-athletics,22,0,,bound: 22 home varsity events of 89 contests
+2026-12-21,hermantown-mn,46,0,,tribe: 46 events
+2026-12-21,hibbing-chamber,0,0,,chamberorganizer: 3 events (org HIBB)
+2026-12-21,hibbing-isd701,29,0,,ics: 37 events from https://www.isd701.org/calendar/calendar_349.ics [school filter dropped 8]
+2026-12-21,hibbing-isd701-athletics,16,0,,bound: 16 home varsity events of 88 contests
+2026-12-21,hibbing-mn,7,0,,civicplus: 7 events
+2026-12-21,hill-city-isd2,10,0,,bound: 10 home varsity events of 260 contests
+2026-12-21,hill-city-mn,3,0,,revize: 3 events (old XML)
+2026-12-21,hinckley-finlayson-isd2165,29,0,,bound: 29 home varsity events of 385 contests
+2026-12-21,hometown-focus,64,0,1,no adapter produced events (geodir crashed: AttributeError: 'NoneType' object has no attribute 'headers') [carried forward from 2026-12-20]
+2026-12-21,hoyt-lakes-mn,3,0,1,no adapter produced events (posts: 0 inferred events from 1 docs) [carried forward from 2026-12-20]
+2026-12-21,hurley-area-chamber,17,0,1,no adapter produced events (jsonld: fetch failed) [carried forward from 2026-12-20]
+2026-12-21,hurley-schools-wi,77,0,,ics: 334 events from https://hurley.k12.wi.us/apps/events/ical/?id=0 [school filter dropped 257]
+2026-12-21,ifalls-chamber,0,0,,no adapter produced events (chambermaster: no ChamberMaster MIC found; posts: 0 inferred events from 8 docs)
+2026-12-21,international-falls-mn,59,0,,ics: 66 events from 1 Google calendar(s)
+2026-12-21,intl-falls-isd361,7,0,,ics: 28 events from https://calendar.google.com/calendar/ical/isd361.org_0p4h0tdf4qj4bcgj53smajn6lo%40group.calendar.google.com/public/basic.ics [school filter 
+2026-12-21,intl-falls-isd361-athletics,51,0,,bound: 51 home varsity events of 486 contests
+2026-12-21,ironwood-chamber,4,2,,posts: 4 inferred events from 26 docs
+2026-12-21,ironwood-daily-globe,31,0,,dailyglobe: 152 items from 2 stories
+2026-12-21,ironwood-mi,7,3,,posts: 7 inferred events from 28 docs
+2026-12-21,ironwood-schools-mi,70,0,,ics: 242 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/7500/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 172
+2026-12-21,ironwood-theatre,0,0,,no adapter produced events (posts: 0 inferred events from 28 docs)
+2026-12-21,itasca-county-mn,0,0,,no adapter produced events (civicplus: 0 events; posts: 0 inferred events from 2 docs)
+2026-12-21,kaxe-community-calendar,0,0,,"grove: 5 events (5 listings on 1 pages, 5 detail pages, 0 outside the DMA, 0 past their run)"
+2026-12-21,kaxe-events-up-north,3,2,,posts: 3 inferred events from 17 docs
+2026-12-21,koochiching-county-fair,0,0,,no adapter produced events (civicplus: no CivicPlus calendar RSS)
+2026-12-21,koochiching-county-mn,0,0,,no adapter produced events (civicplus: no CivicPlus calendar RSS)
+2026-12-21,kootasca,1,0,,tribe: 1 events
+2026-12-21,lake-county-fair,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
+2026-12-21,lake-county-mn,0,0,,no adapter produced events (jsonld: fetch failed)
+2026-12-21,lake-superior-isd381,41,0,,bound: 41 home varsity events of 164 contests
+2026-12-21,lake-superior-silverbay,32,0,,bound: 32 home varsity events of 119 contests
+2026-12-21,lakeview-christian-academy,0,0,,no adapter produced events (bound: 0 home varsity events of 10 contests)
+2026-12-21,laurentian-chamber,0,0,,no adapter produced events (chambermaster: no ChamberMaster MIC found; posts: 0 inferred events from 1 docs)
+2026-12-21,lco-ojibwe-school,14,0,,bound: 14 home varsity events of 67 contests
+2026-12-21,littlefork-isd362,7,0,,ics: 10 events from https://calendar.google.com/calendar/ical/isd362.k12.mn.us_i0htqreou539kmvkp5ao8c37rk%40group.calendar.google.com/public/basic.ics [school f
+2026-12-21,littlefork-isd362-athletics,29,0,,bound: 29 home varsity events of 55 contests
+2026-12-21,ls-railroad-museum,6,0,1,no adapter produced events (tribe: not a Tribe site) [carried forward from 2026-12-20]
+2026-12-21,lsc-events,5,0,,lsc: 9 upcoming community events [college filter dropped 4]
+2026-12-21,maple-northwestern-wi,112,0,,ics: 379 events from https://calendar.google.com/calendar/ical/mhud00bpq24pp6oqts1259mooc8edscs%40import.calendar.google.com/public/basic.ics [school filter dro
+2026-12-21,marshall-school,38,0,,ics: 152 events from https://www.marshallschool.org/calendar/calendar_990.ics [school filter dropped 114]
+2026-12-21,mcgregor-chamber,1,1,,posts: 1 inferred events from 4 docs
+2026-12-21,mcgregor-isd4,15,0,,ics: 35 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/6029/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 20]
+2026-12-21,mcgregor-isd4-athletics,35,0,,bound: 35 home varsity events of 124 contests
+2026-12-21,mellen-schools-wi,45,0,,ics: 134 events from https://www.mellendiggers.org/pro/events_ical_subscribe.cfm?detailid=662883&categoryids=all&categoryids2=all&facultyflag=0 [school filter d
+2026-12-21,mercer-schools-wi,35,0,,ics: 87 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/23846/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 52]
+2026-12-21,mercer-schools-wi-athletics,14,0,,bound: 14 home varsity events of 33 contests
+2026-12-21,mesabi-east-isd2711,32,0,,bound: 32 home varsity events of 117 contests
+2026-12-21,mesabi-tribune-events,312,25,,"evvnt: 384 events (publisher 7093, 390 listings)"
+2026-12-21,mib-isd712,44,0,,ics: 142 events from https://calendar.google.com/calendar/ical/o84puf5d1a59ecght0foc06acjopdpgs%40import.calendar.google.com/public/basic.ics [school filter dro
+2026-12-21,midwest-radio,4,0,,"socast: 4 events (26 listings from 8 stations, 22 outside the DMA)"
+2026-12-21,minnesota-ballet,3,0,,tribe: 3 events
+2026-12-21,mn-discovery-center,12,0,1,no adapter produced events (tribe: not a Tribe site) [carried forward from 2026-12-20]
+2026-12-21,mn-north-hibbing-athletics,18,0,,presto: 18 home games of 39
+2026-12-21,mn-north-itasca-athletics,35,0,,presto: 35 home games of 101
+2026-12-21,mn-north-mesabi-athletics,18,0,,presto: 18 home games of 38
+2026-12-21,mn-north-rainy-river-athletics,27,0,,presto: 33 home games of 81 [college filter dropped 6]
+2026-12-21,mn-north-vermilion-athletics,19,0,,presto: 19 home games of 51
+2026-12-21,mnhs-forest-history,23,0,,mnhs: 23 showings at Forest History Center
+2026-12-21,mnhs-split-rock,19,0,,mnhs: 19 showings at Split Rock Lighthouse
+2026-12-21,moose-lake-isd97,27,0,,ics: 149 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/33840/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 12
+2026-12-21,moose-lake-isd97-athletics,29,0,,bound: 29 home varsity events of 104 contests
+2026-12-21,moose-lake-mn,0,0,,no adapter produced events (civicplus: no CivicPlus calendar RSS)
+2026-12-21,mountain-iron-mn,31,0,1,no adapter produced events (mycalendar: non-JSON response; posts: 0 inferred events from 1 docs) [carried forward from 2026-12-20]
+2026-12-21,mt-ashwabay,0,0,,no adapter produced events (posts: 0 inferred events from 4 docs)
+2026-12-21,nashwauk-keewatin-isd319,18,0,,ics: 28 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/596/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 10]
+2026-12-21,nashwauk-keewatin-isd319-athletics,11,0,,bound: 11 home varsity events of 112 contests
+2026-12-21,naturally-better-here,6,0,1,no adapter produced events (tribe: not a Tribe site) [carried forward from 2026-12-20]
+2026-12-21,nett-lake-school,1,0,,ics: 28 events from https://www.nettlakeschool.org/calendar-events/?ical=1 [school filter dropped 27]
+2026-12-21,norshor-playhouse,24,0,,ovationtix: 41 performances
+2026-12-21,north-house-folk-school,5,0,,northhouse: 86 events
+2026-12-21,north-shore-visitor,2,0,,ics: 2 events from https://northshorevisitor.com/events/?ical=1
+2026-12-21,northern-news-now,5,5,,posts: 5 inferred events from 50 docs
+2026-12-21,northland-isd118,1,0,,ics: 1 events from https://www.isd118.k12.mn.us/calendar/calendar_350.ics
+2026-12-21,northland-isd118-athletics,11,0,,bound: 11 home varsity events of 125 contests
+2026-12-21,northwood-schools-wi,14,0,,ics: 130 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/1484/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 116
+2026-12-21,northwoods-humane,0,0,,no adapter produced events (posts: 0 inferred events from 1 docs)
+2026-12-21,our-lady-of-the-lake-ashland,77,0,,ics: 90 events from https://calendar.google.com/calendar/ical/ourladycs.org_188f2ndd2db7ggooiiqg86g8jcstu%40resource.calendar.google.com/public/basic.ics [schoo
+2026-12-21,perfect-duluth-day,400,0,,tribehtml: 400 events (16 feed pages)
+2026-12-21,pine-city-chamber,0,0,,no adapter produced events (posts: 0 inferred events from 26 docs)
+2026-12-21,pine-city-isd578,37,0,,ics: 51 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/18459/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 14]
+2026-12-21,pine-city-isd578-athletics,48,0,,bound: 48 home varsity events of 546 contests
+2026-12-21,pine-city-mn,40,0,,ics: 44 events from 1 Google calendar(s)
+2026-12-21,pine-county-fair,0,0,,no adapter produced events (posts: 0 inferred events from 1 docs)
+2026-12-21,pine-county-mn,17,0,,revize: 17 events (webspace pinecounty)
+2026-12-21,pine-journal-calendar,16,0,,calstory: 46 items from 2 Forum stories
+2026-12-21,pine-knot-news,5,0,,dailyglobe: 10 items from the calendar page
+2026-12-21,pine-tech-events,3,0,1,no adapter produced events (tribe: not a Tribe site) [carried forward from 2026-12-20]
+2026-12-21,proctor-isd704,0,0,,no adapter produced events (ics: 0 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/32632/cms/events/generate_ical?filter_ids&section_ids
+2026-12-21,proctor-isd704-athletics,24,0,,bound: 24 home varsity events of 111 contests
+2026-12-21,proctor-mn,11,0,1,no adapter produced events (tribe: not a Tribe site) [carried forward from 2026-12-20]
+2026-12-21,queen-of-peace-cloquet,0,0,,no adapter produced events (ics: 0 events from https://queenofpeaceschool.org/icalendar.ics)
+2026-12-21,red-cliff-band,12,12,,posts: 12 inferred events from 7 docs
+2026-12-21,reif-center,50,0,1,no adapter produced events (tribe: no Tribe API / no events) [carried forward from 2026-12-20]
+2026-12-21,rock-ridge-isd2909,0,0,,no adapter produced events (ics: no usable ics feed)
+2026-12-21,rock-ridge-isd2909-athletics,27,0,,bound: 27 home varsity events of 110 contests
+2026-12-21,rush-city-isd139,26,0,,ics: 48 events from https://www.rushcity.k12.mn.us/apps/events/ical/?id=0 [school filter dropped 22]
+2026-12-21,rush-city-isd139-athletics,18,0,,bound: 18 home varsity events of 316 contests
+2026-12-21,sacred-heart,5,0,1,no adapter produced events (tribe: not a Tribe site) [carried forward from 2026-12-20]
+2026-12-21,safe-haven-duluth,0,0,,no adapter produced events (posts: 0 inferred events from 4 docs)
+2026-12-21,sandstone-mn,2,0,,posts: 2 inferred events from 7 docs
+2026-12-21,sawyer-county-wi,0,0,,no adapter produced events (civicplus: 0 events)
+2026-12-21,sax-zim-bog,26,0,1,no adapter produced events (datehead: 0 upcoming events) [carried forward from 2026-12-20]
+2026-12-21,second-harvest-northern-lakes,1,1,,posts: 1 inferred events from 26 docs
+2026-12-21,shell-lake-schools-wi,137,0,,ics: 513 events from https://www.shelllake.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=855111&categoryids=all&categoryids2=all&facultyflag=0 [school filter
+2026-12-21,silver-bay-mn,73,0,,revize: 82 events (webspace silverbaymn)
+2026-12-21,siren-wi,17,0,,ics: 17 events from 1 Google calendar(s)
+2026-12-21,solon-springs-schools-wi,65,0,,ics: 181 events from https://www.solonk12.net/pro/events_ical_subscribe.cfm?detailid=815228&categoryids=all&categoryids2=all&facultyflag=0 [school filter droppe
+2026-12-21,solon-springs-wi,0,0,,heygov: 1 events
+2026-12-21,south-shore-wi,35,0,,ics: 77 events from https://www.sshore.org/calendar/calendar_351.ics [school filter dropped 42]
+2026-12-21,spirit-mountain,5,0,,jsonld: 5 events
+2026-12-21,spooner-chamber,0,0,,no adapter produced events (tribe: no Tribe API / no events; ics: fetch failed; jsonld: 0 events (rendered))
+2026-12-21,spooner-schools-wi,148,0,,ics: 625 events from https://www.spooner.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=905153&categoryids=all&categoryids2=all&facultyflag=0 [school filter d
+2026-12-21,spooner-wi,0,0,,no adapter produced events (ics: fetch failed)
+2026-12-21,st-thomas-aquinas-falls,0,0,,no adapter produced events (ics: 0 events from https://56nlka.sites.ecatholic.com/icalendar.ics)
+2026-12-21,stella-maris-academy,57,0,,bound: 58 home varsity events of 171 contests [school filter dropped 1]
+2026-12-21,stlouis-county-cherry-athletics,43,0,,bound: 43 home varsity events of 221 contests
+2026-12-21,stlouis-county-mn,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
+2026-12-21,stlouis-county-northwoods-athletics,26,0,,bound: 26 home varsity events of 86 contests
+2026-12-21,stlouis-county-southridge-athletics,33,0,,bound: 33 home varsity events of 252 contests
+2026-12-21,superior-chamber,100,0,,chambermaster: 121 events via https://superiorchamber.org
+2026-12-21,superior-hiking-trail,0,0,,jsonld: 3 events
+2026-12-21,superior-schools-wi,13,0,,ics: 13 events from https://www.superior.k12.wi.us/ICalendarHandler?calendarId=175403
+2026-12-21,superior-schools-wi-athletics,42,0,,bound: 42 home varsity events of 133 contests
+2026-12-21,superior-telegram-calendar,14,0,,calstory: 45 items from 2 Forum stories
+2026-12-21,superior-wi,1,0,,civicplus: 1 events
+2026-12-21,the-north-1033,73,0,,"grove: 123 events (139 listings on 14 pages, 27 detail pages, 0 outside the DMA, 16 past their run)"
+2026-12-21,tower-mn,0,0,,no adapter produced events (posts: 0 inferred events from 1 docs)
+2026-12-21,tower-soudan-history,5,0,1,no adapter produced events (ics: no usable ics feed) [carried forward from 2026-12-20]
+2026-12-21,twin-ports-pride,0,0,,jsonld: 18 events (rendered)
+2026-12-21,two-harbors-mn,112,0,,revize: 120 events (webspace twoharborsmn)
+2026-12-21,umd-bulldogs,80,0,,sidearm: 83 home/neutral events [college filter dropped 3]
+2026-12-21,umd-events,53,0,,ics: 56 events from https://calendar.d.umn.edu/live/ical/events/category/Open%20to%20the%20Public [college filter dropped 3]
+2026-12-21,ursa-minor,6,0,,posts: 6 inferred events from 8 docs
+2026-12-21,uws-events,86,0,,tribe: 114 events [college filter dropped 11]
+2026-12-21,uws-yellowjackets,104,0,,sidearm: 104 home/neutral events
+2026-12-21,vermilion-country-school,15,0,,ics: 22 events from https://calendar.google.com/calendar/ical/vermilioncountry.org_chebllaii5f6dm2namrofr049g%40group.calendar.google.com/public/basic.ics [scho
+2026-12-21,virginia-mn,9,0,,revize: 9 events (old XML)
+2026-12-21,visit-ashland,0,0,,jsonld: 3 events (rendered)
+2026-12-21,visit-duluth,238,0,1,no adapter produced events (visitduluth: events API returned no cards) [carried forward from 2026-12-20]
+2026-12-21,voyageur-brewing,0,0,,no adapter produced events (posts: 0 inferred events from 1 docs)
+2026-12-21,voyageurs-nps,4,0,,"nps: 4 events (park voya, 4 records)"
+2026-12-21,wakefield-marenisco-mi,10,0,,ics: 21 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20777/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 11]
+2026-12-21,washburn-county-wi,41,0,,"simpleview: 41 events (2 pages, 24/24 event pages)"
+2026-12-21,washburn-schools-wi,16,0,,bound: 16 home varsity events of 314 contests
+2026-12-21,washburn-wi,0,0,,no adapter produced events (posts: 0 inferred events from 7 docs)
+2026-12-21,watersmeet-schools-mi,17,0,,watersmeet: 71 events from 6 months [school filter dropped 32]
+2026-12-21,wdio-community-events,0,0,,no adapter produced events (posts: 0 inferred events from 31 docs)
+2026-12-21,wdio-news,1,1,,posts: 1 inferred events from 24 docs
+2026-12-21,wild-state-cider,16,0,,tribe: 16 events
+2026-12-21,willow-river-isd577,32,0,,ics: 136 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/4286/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 104
+2026-12-21,winter-schools-wi,78,0,,ics: 127 events from https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/7028/cms/events/generate_ical?filter_ids&section_ids [school filter dropped 46]
+2026-12-21,wolf-ridge,6,0,,tribe: 6 events
+2026-12-21,wpr-events,1,0,,tribe: 1 events
+2026-12-21,wrenshall-mn,0,0,,no adapter produced events (posts: 0 inferred events from 2 docs)
+2026-12-21,wtip-calendar,45,41,1,no adapter produced events (ics: no usable ics feed) [carried forward from 2026-12-20]
+2026-12-21,wvcb-ashland,16,0,1,no adapter produced events (tribe: no Tribe API / no events) [carried forward from 2026-12-20]
+2026-12-21,ywca-duluth,2,0,,squarespace: 2 upcoming events
+2026-12-21,zeitgeist,26,0,,agile: 26 performances at venues matching 'teatro'

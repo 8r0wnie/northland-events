@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:30:09",
+  "generated": "2026-12-21T10:44:46",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -1419,29 +1419,6 @@
       "owner_decision": ""
     },
     {
-      "key": "north woods great lakes master naturalist biome course at wolf ridge|finland",
-      "title": "North Woods, Great Lakes Master Naturalist Biome Course at Wolf Ridge",
-      "venue": "Wolf Ridge Environmental Learning Center",
-      "city": "Finland",
-      "area": "Finland",
-      "category": "education",
-      "years_seen": [
-        "2025",
-        "2026"
-      ],
-      "occurrence_count": 2,
-      "claimed_annual_number": null,
-      "signal_reasons": [],
-      "last_date": "2026-08-16",
-      "last_url": "https://wolf-ridge.org/event/north-woods-great-lakes-master-naturalist-biome-course-at-wolf-ridge-2/",
-      "predicted_next": "2027-08-29",
-      "predicted_rule": "last Sunday of August",
-      "evidence": [
-        "backfill-tribe"
-      ],
-      "owner_decision": ""
-    },
-    {
       "key": "downtown ironwood ecology mural fest|ironwood",
       "title": "Downtown Ironwood Ecology Mural Fest",
       "venue": "City of Ironwood",
@@ -2708,6 +2685,31 @@
       "last_url": "https://visitduluth.com/event/duluth-homegrown-music-festival/",
       "predicted_next": "2028-05-07",
       "predicted_rule": "1st Sunday of May",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "north woods great lakes master naturalist biome course at wolf ridge|finland",
+      "title": "North Woods, Great Lakes Master Naturalist Biome Course at Wolf Ridge",
+      "venue": "Wolf Ridge Environmental Learning Center",
+      "city": "Finland",
+      "area": "Finland",
+      "category": "education",
+      "years_seen": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 3,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-06-13",
+      "last_url": "https://wolf-ridge.org/event/north-woods-great-lakes-master-naturalist-biome-course-at-wolf-ridge-4/",
+      "predicted_next": "2028-06-11",
+      "predicted_rule": "2nd Sunday of June",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -7783,30 +7785,6 @@
       "owner_decision": ""
     },
     {
-      "key": "winter solstice hot cocoa yoga|superior",
-      "title": "Annual Winter Solstice Hot Cocoa Yoga",
-      "venue": "1423 N 8th St, Ste 113, Superior, WI, United States, Wisconsin 54880",
-      "city": "Superior",
-      "area": "Superior",
-      "category": "sports-rec",
-      "years_seen": [
-        "2026"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": null,
-      "signal_reasons": [
-        "title says \"annual\""
-      ],
-      "last_date": "2026-12-20",
-      "last_url": "https://allevents.in/superior/annual-winter-solstice-hot-cocoa-yoga/200030732453343",
-      "predicted_next": "2027-12-19",
-      "predicted_rule": "3rd Sunday of December",
-      "evidence": [
-        "scrape"
-      ],
-      "owner_decision": ""
-    },
-    {
       "key": "yuletide drawl ward event at iron house|hibbing",
       "title": "Yuletide Drawl - 4th Annual WARD Event at The Iron House",
       "venue": "112 Howard St, Hibbing, MN, United States, Minnesota 55746",
@@ -7897,6 +7875,54 @@
       "last_url": "https://visitduluth.com/event/4th-annual-flippin-off-alzheimers-silent-auction-and-pinball-tournament/",
       "predicted_next": "2027-12-19",
       "predicted_rule": "3rd Sunday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "winter solstice hot cocoa yoga|superior",
+      "title": "Annual Winter Solstice Hot Cocoa Yoga",
+      "venue": "1423 N 8th St, Ste 113, Superior, WI, United States, Wisconsin 54880",
+      "city": "Superior",
+      "area": "Superior",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-12-21",
+      "last_url": "https://allevents.in/superior/annual-winter-solstice-hot-cocoa-yoga/200030732453343",
+      "predicted_next": "2027-12-20",
+      "predicted_rule": "3rd Monday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "christmas party sale|spooner",
+      "title": "5th Annual Christmas Party Sale",
+      "venue": "130 Walnut Street, Spooner, WI, United States, Wisconsin 54801",
+      "city": "Spooner",
+      "area": "Spooner",
+      "category": "holiday",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 5,
+      "signal_reasons": [
+        "title says \"5th Annual\""
+      ],
+      "last_date": "2026-12-21",
+      "last_url": "https://allevents.in/spooner/5th-annual-christmas-party-sale/200031341931529",
+      "predicted_next": "2027-12-20",
+      "predicted_rule": "3rd Monday of December",
       "evidence": [
         "scrape"
       ],
