@@ -1,65 +1,7 @@
 {
-  "generated": "2026-12-21T10:44:43Z",
-  "count": 96,
+  "generated": "2026-12-22T10:41:06Z",
+  "count": 94,
   "events": [
-    {
-      "key": "92ba8b935591b0e6",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats/"
-        }
-      ],
-      "title": "Restore and Reset: Seasonal Yoga Mini-Retreats",
-      "start": "2026-12-20T13:00:00",
-      "end": "2026-12-20T15:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "sports-rec",
-      "price": "",
-      "description": "Sonja Saunders and Amanda Hand are hosting Restore and Reset, a series of seasonal two-hour workshops that include time for reflection, intention-setting, and a 75-minute yoga practice that's suitable for all ability levels. The first session will be just before the winter solstice, on Sunday December 20th, from 1 to 3 PM. For more information or to pre-register, go to lakesuperiorymca.org.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats/"
-      }
-    },
-    {
-      "key": "933bb25318c3e7aa",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-mi"
-      ],
-      "sources": [
-        {
-          "name": "City of Ironwood",
-          "url": "https://ironwoodmi.gov"
-        }
-      ],
-      "title": "Public Notice",
-      "start": "2026-12-21T00:00:00",
-      "end": "2026-12-24T00:00:00",
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "The garbage and recycling pickup for Monday, December 21st through Thursday, December 24th will run as normal. The garbage pickup for Friday, December 25th (Christmas Day) will be picked up on Saturday, December 26th.",
-      "image": "",
-      "source": {
-        "name": "City of Ironwood",
-        "url": "https://ironwoodmi.gov"
-      }
-    },
     {
       "key": "3d50c9df20e591f8",
       "reason": "single source, not yet corroborated",
@@ -322,6 +264,35 @@
       }
     },
     {
+      "key": "cc46b404af472301",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/22/meals-wheels-moves-up-northland-deliveries-ahead-holiday-storm/"
+        }
+      ],
+      "title": "Meals on Wheels",
+      "start": "2026-12-23T11:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "With a winter storm approaching ahead of Christmas, Meals on Wheels is moving up deliveries in parts of northeastern Minnesota to help ensure older adults have food for the week. Cook County food pantries rescheduled Second Harvest Northland has also rescheduled its Dec. 23 mobile food pantries in Cook County because of the approaching winter weather.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/22/meals-wheels-moves-up-northland-deliveries-ahead-holiday-storm/"
+      }
+    },
+    {
       "key": "5d282d099e886f6e",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -551,151 +522,6 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-23-2026-12-30/"
-      }
-    },
-    {
-      "key": "fef0e49ad9347109",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-        }
-      ],
-      "title": "New York\u2019s minimum wage remains unchanged",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Though the governor has proposed a March increase.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-      }
-    },
-    {
-      "key": "19d29f6623ec2a77",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-        }
-      ],
-      "title": "Changes below take effect",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "And come from official state sources. It isn\u2019t a complete list, so check with the labor department in each state and any city where you have staff.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-      }
-    },
-    {
-      "key": "871e653e29ff6b1a",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-        }
-      ],
-      "title": "What changes",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "State by state",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-      }
-    },
-    {
-      "key": "cc7c211649196243",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-        }
-      ],
-      "title": "California generally prohibits terms that make workers pay fees or costs if they leave",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "California generally prohibits terms that make workers pay fees or costs if they leave, such as repaying training costs. There are some exceptions for retention bonuses and advanced paid time off, under Assembly Bill 1697 .",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-      }
-    },
-    {
-      "key": "2d9fdeadd900c8ce",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
-        }
-      ],
-      "title": "Programs such as Maryland\u2019s paid leave start withholding",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": ".",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/"
       }
     },
     {
@@ -1073,6 +899,64 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-2/"
+      }
+    },
+    {
+      "key": "814136fdc81c8e34",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Emma - Musical",
+      "start": "2027-01-23T19:30:00",
+      "end": "2027-01-23T23:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "NorShor Theatre",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "arts",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "d52611e5293f138c",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Emma - Play",
+      "start": "2027-01-24T14:00:00",
+      "end": "2027-01-24T18:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "NorShor Theatre",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "arts",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
@@ -2780,6 +2664,64 @@
       "category": "other",
       "price": "",
       "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "8a450877b05cbbb0",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Bismarck Larks at Duluth Huskies",
+      "start": "2027-07-09T18:35:00",
+      "end": "2027-07-09T22:35:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Wade Stadium",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "other",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "7184d951aa22dfac",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "The Fox Bikepacking Race",
+      "start": "2027-07-10T07:00:00",
+      "end": "2027-07-11T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "6866 Cramer Road",
+      "city": "Finland",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Fox is a two day stage race that features 60+ mile days through the heart of the North Shore wilds. The Fox will start in Finland, MN, on Saturday July 10. Riders will travel to Grand Marais for their overnight camping experience. On Sunday, riders will travel a different route back to Finland for the finish. The Fox is a timed event. Day 1: Finland to Grand Marais 62 miles: 4000 ft of climbing. Mostly well maintained gravel road. Dropping the final few paved miles into Grand Marais is a magical experience. Day 2: Grand Marais to Finland 70 miles: 2700 ft of climbing.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
