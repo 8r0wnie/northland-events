@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:41:08",
+  "generated": "2026-12-23T10:39:36",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -7977,6 +7977,30 @@
       "owner_decision": ""
     },
     {
+      "key": "salmela sisters winter cabaret|duluth",
+      "title": "4th Annual Salmela Sisters' Winter Cabaret",
+      "venue": "Zeitgeist Teatro",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "arts",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 4,
+      "signal_reasons": [
+        "title says \"4th Annual\""
+      ],
+      "last_date": "2026-12-26",
+      "last_url": "https://tickets.zeitgeistarts.com/websales/pages/info.aspx?evtinfo=978567~0ed0cf19-bf04-4da7-a1c7-b4f88121587d&",
+      "predicted_next": "2027-12-25",
+      "predicted_rule": "4th Saturday of December",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "antique collectibles live auction dec 26 nordic auction|duluth",
       "title": "58TH ANNUAL ANTIQUE/COLLECTIBLES LIVE AUCTION (DEC. 26) @NORDIC AUCTION",
       "venue": "2713 Courtland St, Duluth, MN, United States, Minnesota 55806",
@@ -7995,30 +8019,6 @@
       "last_url": "https://allevents.in/duluth/58th-annual-antique-collectibles-live-auction-dec-26-nordic-auction/200031243331205",
       "predicted_next": "2027-12-25",
       "predicted_rule": "4th Saturday of December",
-      "evidence": [
-        "scrape"
-      ],
-      "owner_decision": ""
-    },
-    {
-      "key": "salmela sisters winter cabaret|duluth",
-      "title": "4th Annual Salmela Sisters' Winter Cabaret",
-      "venue": "222 E Superior St, Duluth, MN, United States, Minnesota 55802",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "arts",
-      "years_seen": [
-        "2026"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": 4,
-      "signal_reasons": [
-        "title says \"4th Annual\""
-      ],
-      "last_date": "2026-12-22",
-      "last_url": "https://allevents.in/duluth/4th-annual-salmela-sisters-winter-cabaret/200031183177003",
-      "predicted_next": "2027-12-28",
-      "predicted_rule": "4th Tuesday of December",
       "evidence": [
         "scrape"
       ],
@@ -8305,6 +8305,30 @@
       ],
       "last_date": "2027-01-23",
       "last_url": "https://www.mesabitribune.com/local-events",
+      "predicted_next": "2028-01-22",
+      "predicted_rule": "4th Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "gun raffle at eagles|marengo",
+      "title": "5th Annual Gun Raffle at Eagles",
+      "venue": "",
+      "city": "Marengo",
+      "area": "Marengo",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 5,
+      "signal_reasons": [
+        "title says \"5th Annual\""
+      ],
+      "last_date": "2027-01-23",
+      "last_url": "https://ashlandcountyfair.com/events/5th-annual-gun-raffle-at-eagles/",
       "predicted_next": "2028-01-22",
       "predicted_rule": "4th Saturday of January",
       "evidence": [
@@ -8649,6 +8673,30 @@
       "owner_decision": ""
     },
     {
+      "key": "meeting|spooner",
+      "title": "Annual Meeting",
+      "venue": "",
+      "city": "Spooner",
+      "area": "Spooner",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-04-22",
+      "last_url": "https://www.spooner.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=905153&categoryids=all&categoryids2=all&facultyflag=0",
+      "predicted_next": "2028-04-27",
+      "predicted_rule": "4th Thursday of April",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "spooner school of dance recital|spooner",
       "title": "Spooner School of Dance 25th Annual Recital",
       "venue": "",
@@ -8940,6 +8988,54 @@
       "last_url": "https://felivelife.org/event/light-up-the-night/",
       "predicted_next": "2027-01-30",
       "predicted_rule": "last Saturday of January",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "confirmed"
+    },
+    {
+      "key": "midwest cat clowder|ironwood",
+      "title": "Midwest Cat Clowder 2025",
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "other",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2026-02-07",
+      "last_url": "https://felivelife.org/event/midwest-cat-clowder/",
+      "predicted_next": "2027-02-06",
+      "predicted_rule": "1st Saturday of February",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "confirmed"
+    },
+    {
+      "key": "palisade s midwinter festival|aitkin",
+      "title": "Palisade\u2019s MidWinter Festival",
+      "venue": "Palisade MN",
+      "city": "Palisade`",
+      "area": "Aitkin",
+      "category": "community",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2026-02-07",
+      "last_url": "https://naturallybetterhere.com/event/palisades-38th-annual-midwinter-festival/",
+      "predicted_next": "2027-02-06",
+      "predicted_rule": "1st Saturday of February",
       "evidence": [
         "backfill-tribe"
       ],
