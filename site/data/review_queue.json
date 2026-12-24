@@ -1,123 +1,7 @@
 {
-  "generated": "2026-12-23T10:39:34Z",
-  "count": 86,
+  "generated": "2026-12-24T10:29:41Z",
+  "count": 95,
   "events": [
-    {
-      "key": "1d959a8c1edd4a30",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2026-12-22/"
-        }
-      ],
-      "title": "Evening Open Curling with the Cook County Curling Club",
-      "start": "2026-12-22T18:00:00",
-      "end": "2026-12-22T20:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Curling Club",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "sports-rec",
-      "price": "",
-      "description": "The Cook County Curling Club invites everyone to try their hand at curling or hone their skills on Tuesday evenings through the winter at the Cook County Community Center. Sessions start at 6 PM, and complete training is available. For more information, you can just show up and introduce yourself, or email info@cookcountycurlingclub.org.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2026-12-22/"
-      }
-    },
-    {
-      "key": "f890c79911ffdb73",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/mobile-food-pantry-program-2026-09-23-2026-10-28-2026-11-25-2026-12-23/"
-        }
-      ],
-      "title": "Mobile Food Pantry Program",
-      "start": "2026-12-23T11:30:00",
-      "end": "2026-12-23T14:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "other",
-      "price": "",
-      "description": "Second Harvest Northland\u2019s Mobile Food Pantry Program will be in Cook County on the fourth Wednesday of each month, at the Grand Portage Community Center from 11:30 am to noon and at the Cook County Community Center from 1:30 to 2 pm.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/mobile-food-pantry-program-2026-09-23-2026-10-28-2026-11-25-2026-12-23/"
-      }
-    },
-    {
-      "key": "cc46b404af472301",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/22/meals-wheels-moves-up-northland-deliveries-ahead-holiday-storm/"
-        }
-      ],
-      "title": "Meals on Wheels",
-      "start": "2026-12-23T11:30:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "With a winter storm approaching ahead of Christmas, Meals on Wheels is moving up deliveries in parts of northeastern Minnesota to help ensure older adults have food for the week. Cook County food pantries rescheduled Second Harvest Northland has also rescheduled its Dec. 23 mobile food pantries in Cook County because of the approaching winter weather.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/22/meals-wheels-moves-up-northland-deliveries-ahead-holiday-storm/"
-      }
-    },
-    {
-      "key": "5d282d099e886f6e",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-16-2026-12-23/"
-        }
-      ],
-      "title": "Northern Lotus Meditation",
-      "start": "2026-12-23T19:00:00",
-      "end": "2026-12-23T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Two Birds Healing Arts Center",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "arts",
-      "price": "",
-      "description": "Northern Lotus Meditation takes place on Wednesdays from 7 to 8 pm, with instruction in meditation and room manners at 6:45 pm, at Two Birds Healing Arts Center in Grand Marais.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-16-2026-12-23/"
-      }
-    },
     {
       "key": "584154b8db7bc6d6",
       "reason": "read from page text",
@@ -174,6 +58,35 @@
       "source": {
         "name": "CHUM",
         "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "5df486e9c71234ea",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/christmas-eve-services-in-lutsen/"
+        }
+      ],
+      "title": "Christmas Eve Services in Lutsen",
+      "start": "2026-12-24T09:00:00",
+      "end": "2026-12-24T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Lutsen Lutheran Church",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "holiday",
+      "price": "",
+      "description": "The Lutsen Lutheran Church is hosting candlelit services on Christmas Eve, December 24th at both 9 AM and 5 PM.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/christmas-eve-services-in-lutsen/"
       }
     },
     {
@@ -264,6 +177,64 @@
       }
     },
     {
+      "key": "58f8198b48bd5e72",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "BINGO Night at VFW Post 3673",
+      "start": "2026-12-28T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "December 28 @ 6:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "2effcb83f68244fb",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/ecstatic-dance-grand-marais-soulstice-flow/"
+        }
+      ],
+      "title": "Ecstatic Dance Grand Marais: Soulstice Flow",
+      "start": "2026-12-28T19:00:00",
+      "end": "2026-12-28T20:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "Ecstatic Dance Grand Marais is hosting an event at the Cook County Community Center on Monday, December 28th at 7 PM. The event is a space for free-form movement without words. More information is available on their website, ecstaticdance.org, or their Facebook page.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/ecstatic-dance-grand-marais-soulstice-flow/"
+      }
+    },
+    {
       "key": "53627eb1842d6b39",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -319,6 +290,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-23-2026-12-30/"
+      }
+    },
+    {
+      "key": "5d1cc3ebfe12c7d8",
+      "reason": "read from page text",
+      "source_ids": [
+        "wdio-community-events"
+      ],
+      "sources": [
+        {
+          "name": "WDIO Northland Community Events",
+          "url": "https://www.wdio.com/top-stories/lake-superior-warriors-getting-ready-for-exhibition-games-in-moose-lake/"
+        }
+      ],
+      "title": "Lake Superior Warriors excited",
+      "start": "2027-01-02T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Moose Lake",
+      "area": "Moose Lake",
+      "category": "community",
+      "price": "",
+      "description": "The Lake Superior Warriors are now in their 8th season, and the team is hosting two exhibition games in Moose Lake on January 2nd.",
+      "image": "",
+      "source": {
+        "name": "WDIO Northland Community Events",
+        "url": "https://www.wdio.com/top-stories/lake-superior-warriors-getting-ready-for-exhibition-games-in-moose-lake/"
       }
     },
     {
@@ -580,6 +580,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library/"
+      }
+    },
+    {
+      "key": "65c66c630475a6e8",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/january-16th-screening-with-the-grand-marais-film-society/"
+        }
+      ],
+      "title": "January 16th Screening with the Grand Marais Film Society",
+      "start": "2027-01-16T18:00:00",
+      "end": "2027-01-16T20:55:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Arrowhead Center for the Arts",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Film Society is showing an epic film about an epic on Saturday, January 16 at 6 PM at the Arrowhead Center for the Arts. The film features a Trojan Horse, a cyclops, and a voyage back to Ithaca, and is rated R.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/january-16th-screening-with-the-grand-marais-film-society/"
       }
     },
     {
@@ -1047,6 +1076,35 @@
       }
     },
     {
+      "key": "8d013ebe99484126",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/23/trail-by-trail-ironwood-hermantown-duluth/"
+        }
+      ],
+      "title": "Trail by Trail: Ironwood, Hermantown, Duluth",
+      "start": "2027-02-06T11:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "IRONWOOD, Mich.- The Mt. Zion Snocross National has kicked off. There will be a club ride on Saturday, Feb. 6.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/23/trail-by-trail-ironwood-hermantown-duluth/"
+      }
+    },
+    {
       "key": "b3cea4f12b73ddb6",
       "reason": "read from page text",
       "source_ids": [
@@ -1366,35 +1424,6 @@
       }
     },
     {
-      "key": "7ff252e89d2465db",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-6/"
-        }
-      ],
-      "title": "Friday Night Reels at the Grand Marais Public Library",
-      "start": "2027-02-19T18:00:00",
-      "end": "2027-02-19T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Grand Marais Public Library",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "arts",
-      "price": "",
-      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The January 15th film is \"City Lights\" \u2014 Charlie Chaplin's silent comedy follows his iconic Tramp character as he tries to help a blind flower girl.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-6/"
-      }
-    },
-    {
       "key": "1a714abc2c754dde",
       "reason": "read from page text",
       "source_ids": [
@@ -1479,6 +1508,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/evening-open-curling-with-the-cook-county-curling-club-2027-02-23/"
+      }
+    },
+    {
+      "key": "3340dc4e9537e30a",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-6/"
+        }
+      ],
+      "title": "Friday Night Reels at the Grand Marais Public Library",
+      "start": "2027-02-26T18:00:00",
+      "end": "2027-02-26T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais Public Library",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "The Grand Marais Public Library invites adult audiences to a film at 6 PM on Fridays through the winter. The February 26th film is \"City Lights\" \u2014 Charlie Chaplin's silent comedy follows his iconic Tramp character as he tries to help a blind flower girl.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/friday-night-reels-at-the-grand-marais-public-library-6/"
       }
     },
     {
@@ -1569,6 +1627,35 @@
       }
     },
     {
+      "key": "8a00caa719588789",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
+        }
+      ],
+      "title": "Tofte Township meeting",
+      "start": "2027-03-11T19:00:00",
+      "end": "2027-03-11T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Tofte Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
+      }
+    },
+    {
       "key": "f55be5cbc3483d73",
       "reason": "read from page text",
       "source_ids": [
@@ -1627,6 +1714,64 @@
       }
     },
     {
+      "key": "559c25a803554cdd",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
+        }
+      ],
+      "title": "Lutsen Township meeting",
+      "start": "2027-03-16T19:00:00",
+      "end": "2027-03-16T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Lutsen Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
+      }
+    },
+    {
+      "key": "908a855c74509bbe",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/bingo-9/"
+        }
+      ],
+      "title": "BINGO",
+      "start": "2027-03-19T18:00:00",
+      "end": "2027-03-19T20:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Up Yonder",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The American Legion Unit 413 hosts BINGO Friday, March 19th at Up Yonder, 6-8 pm. All are welcome.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/bingo-9/"
+      }
+    },
+    {
       "key": "38351c34556f4a1d",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1653,6 +1798,64 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "7840bfd0107df482",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
+        }
+      ],
+      "title": "Restore and Reset: Seasonal Yoga Mini-Retreats",
+      "start": "2027-03-21T13:00:00",
+      "end": "2027-03-21T15:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community YMCA",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Sonja Saunders and Amanda Hand are hosting Restore and Reset, a series of seasonal two-hour workshops that include time for reflection, intention-setting, and a 75-minute yoga practice that's suitable for all ability levels. This second session will be just after the Spring Equinox, on Sunday, March 21st, from 1 to 3 PM. For more information or to pre-register, go to lakesuperiorymca.org.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
+      }
+    },
+    {
+      "key": "c9aeddc99e0bd4fb",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
+        }
+      ],
+      "title": "Regular Meeting of the Board of Commissioners",
+      "start": "2027-03-23T08:30:00",
+      "end": "2027-03-23T08:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Courthouse",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
       }
     },
     {
@@ -1769,6 +1972,64 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "836c6d569f4372c5",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
+        }
+      ],
+      "title": "Grand Marais City Council Meeting",
+      "start": "2027-04-07T18:30:00",
+      "end": "2027-04-07T18:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Grand Marais City Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
+      }
+    },
+    {
+      "key": "1329e4ba0334cda9",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
+        }
+      ],
+      "title": "Tofte Township meeting",
+      "start": "2027-04-08T19:00:00",
+      "end": "2027-04-08T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Tofte Town Hall",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "community",
+      "price": "",
+      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
       }
     },
     {

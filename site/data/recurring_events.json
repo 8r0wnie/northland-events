@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:39:36",
+  "generated": "2026-12-24T10:29:44",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -8145,30 +8145,6 @@
       "owner_decision": ""
     },
     {
-      "key": "great skate|duluth",
-      "title": "Annual Great Skate",
-      "venue": "Portman Community Center",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "sports-rec",
-      "years_seen": [
-        "2027"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": null,
-      "signal_reasons": [
-        "title says \"annual\""
-      ],
-      "last_date": "2027-01-01",
-      "last_url": "https://duluthreader.com/events/2027/01/01/169119-annual-great-skate",
-      "predicted_next": "2028-01-01",
-      "predicted_rule": "every January 1",
-      "evidence": [
-        "scrape"
-      ],
-      "owner_decision": ""
-    },
-    {
       "key": "alumni cookie party|duluth",
       "title": "3rd Annual Alumni Cookie Party!",
       "venue": "332 West Michigan St, Suite 300, Duluth, MN, United States, Minnesota 55802",
@@ -8595,6 +8571,30 @@
       "last_url": "https://www.mesabitribune.com/local-events",
       "predicted_next": "2028-03-04",
       "predicted_rule": "1st Saturday of March",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "skating recital saturday matinee|virginia",
+      "title": "Annual Skating Recital: Saturday Matinee",
+      "venue": "Iron Trail Motors Event Center",
+      "city": "Virginia",
+      "area": "Virginia",
+      "category": "music",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-04-03",
+      "last_url": "https://allevents.in/virginia/annual-skating-recital-saturday-matinee/200031363756752",
+      "predicted_next": "2028-04-01",
+      "predicted_rule": "1st Saturday of April",
       "evidence": [
         "scrape"
       ],
