@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:29:43Z",
+ "generated": "2026-12-25T10:30:56Z",
  "promote_rule": {
   "window": 7,
   "min_runs": 5
@@ -23,12 +23,6 @@
    "last_events": 400,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 400,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 400,
@@ -64,6 +58,12 @@
      "events": 400,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 400,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -82,15 +82,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "CVB. Custom WP theme since ~2026-12-02 (Tribe REST now 404s): visitduluth adapter reads /wp-json/visit/v1/events (cards) + /wp-json/visit/v1/calendar (series dates) + detail JSON-LD. ~145 events, ~165 requests a run.",
-   "last_events": 232,
+   "last_events": 229,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 250,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 241,
@@ -124,6 +118,12 @@
     {
      "date": "2026-12-24",
      "events": 232,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 229,
      "queued": 0,
      "carried": false
     }
@@ -229,12 +229,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 2,
      "queued": 0,
@@ -266,6 +260,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -306,15 +306,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-11: community events calendar for Iron County WI + Gogebic County MI; the City of Ironwood's 'Events' link points here. Tribe REST.",
-   "last_events": 133,
+   "last_events": 134,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 138,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 134,
@@ -350,6 +344,12 @@
      "events": 133,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 134,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -371,12 +371,6 @@
    "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 6,
@@ -409,6 +403,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 6,
      "queued": 0,
      "carried": false
@@ -434,12 +434,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 11,
      "queued": 0,
@@ -471,6 +465,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 11,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 11,
      "queued": 0,
      "carried": false
@@ -515,12 +515,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -552,6 +546,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -596,12 +596,6 @@
    "last_queued": 28,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 330,
-     "queued": 19,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 322,
      "queued": 21,
@@ -636,6 +630,12 @@
      "events": 314,
      "queued": 28,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 314,
+     "queued": 28,
+     "carried": false
     }
    ]
   },
@@ -657,12 +657,6 @@
    "last_events": 20,
    "last_queued": 1,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 22,
-     "queued": 1,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 22,
@@ -698,6 +692,12 @@
      "events": 20,
      "queued": 1,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 20,
+     "queued": 1,
+     "carried": false
     }
    ]
   },
@@ -719,12 +719,6 @@
    "last_events": 1,
    "last_queued": 1,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 7,
@@ -760,6 +754,12 @@
      "events": 1,
      "queued": 1,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 1,
+     "queued": 1,
+     "carried": false
     }
    ]
   },
@@ -778,15 +778,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-05 (owner OK): weekly prose list of viewer-submitted events, 'Weekday, Month D - Title. Details', ranges as 'Friday, December 4 - Saturday, December 5 - Title'. ~20 events/week. Text-read, so reviewed unless a second site agrees.",
-   "last_events": 3,
-   "last_queued": 1,
+   "last_events": 2,
+   "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -821,6 +815,12 @@
      "date": "2026-12-24",
      "events": 3,
      "queued": 1,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 2,
+     "queued": 0,
      "carried": false
     }
    ]
@@ -844,12 +844,6 @@
    "last_queued": 1,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 2,
-     "carried": true
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 1,
@@ -881,6 +875,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 1,
+     "carried": true
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 1,
      "carried": true
@@ -905,12 +905,6 @@
    "last_events": 1,
    "last_queued": 1,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 1,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 2,
@@ -943,6 +937,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 1,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 1,
      "carried": false
@@ -990,15 +990,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Grove/Brightspot list, 10 a page (~15 pages); detail pages give city/state.",
-   "last_events": 68,
+   "last_events": 65,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 87,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 82,
@@ -1034,6 +1028,12 @@
      "events": 68,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 65,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1055,12 +1055,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -1093,6 +1087,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1118,12 +1118,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 4,
      "queued": 0,
@@ -1158,6 +1152,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1176,15 +1176,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. ~60 a page, ~5 pages; robots Crawl-delay 10. No descriptions (detail pages skipped).",
-   "last_events": 160,
+   "last_events": 158,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 177,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 149,
@@ -1220,6 +1214,12 @@
      "events": 160,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 158,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1241,12 +1241,6 @@
    "last_events": 14,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 20,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 20,
@@ -1282,6 +1276,12 @@
      "events": 14,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 14,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1300,15 +1300,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. No event calendar: a weekly 'Community Calendar' story (Thursdays) listed at /section/calendar. dailyglobe reads the newest 2 stories: day headings, then 'Title, time, place. Details.' items (~80 a week; Gogebic + Iron County, out-of-DMA Ontonagon/Vilas items dropped; 12-step meetings and support groups dropped by Rule 15). robots Crawl-delay 10 (3 requests a run).",
-   "last_events": 46,
+   "last_events": 39,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 47,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 38,
@@ -1342,6 +1336,12 @@
     {
      "date": "2026-12-24",
      "events": 46,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 39,
      "queued": 0,
      "carried": false
     }
@@ -1404,12 +1404,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 79,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 75,
      "queued": 0,
@@ -1441,6 +1435,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 82,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 82,
      "queued": 0,
      "carried": false
@@ -1485,12 +1485,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 23,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 23,
      "queued": 0,
@@ -1522,6 +1516,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 24,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 24,
      "queued": 0,
      "carried": false
@@ -1547,12 +1547,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -1584,6 +1578,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1609,12 +1609,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 5,
      "queued": 0,
@@ -1649,6 +1643,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1670,12 +1670,6 @@
    "last_events": 100,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 100,
@@ -1711,6 +1705,12 @@
      "events": 100,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 100,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1732,12 +1732,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -1770,6 +1764,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -1795,12 +1795,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -1835,6 +1829,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -1853,15 +1853,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: moved off Simpleview to WordPress Modern Events Calendar; site iCal feed /?mec-ical-feed=1.",
-   "last_events": 297,
+   "last_events": 290,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 333,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 335,
@@ -1895,6 +1889,12 @@
     {
      "date": "2026-12-24",
      "events": 297,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 290,
      "queued": 0,
      "carried": false
     }
@@ -1938,12 +1938,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -1975,6 +1969,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2019,12 +2019,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 4,
      "queued": 0,
@@ -2056,6 +2050,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 4,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 4,
      "queued": 0,
      "carried": false
@@ -2081,12 +2081,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -2118,6 +2112,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2143,12 +2143,6 @@
    "last_queued": 1,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 1,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 1,
@@ -2180,6 +2174,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 1,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 1,
      "carried": false
@@ -2224,12 +2224,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -2261,6 +2255,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2301,15 +2301,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 196,
+   "last_events": 208,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 164,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 164,
@@ -2345,6 +2339,12 @@
      "events": 196,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 208,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2366,12 +2366,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 1,
@@ -2407,6 +2401,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2425,15 +2425,9 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Triaged 2026-10-11: WP Simple Calendar (Google-backed) on /calendar-of-events/. 2026-10-12: CI gets HTTP 401, locally 123 events; relay candidate (needs owner OK).",
-   "last_events": 47,
+   "last_events": 43,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 75,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 67,
@@ -2469,6 +2463,12 @@
      "events": 47,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 43,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2490,12 +2490,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -2531,6 +2525,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2549,15 +2549,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: no machine-readable calendar; events inferred from page/news text (go to review).",
-   "last_events": 1,
+   "last_events": 2,
    "last_queued": 1,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 1,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -2593,6 +2587,12 @@
      "events": 1,
      "queued": 1,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 2,
+     "queued": 1,
+     "carried": false
     }
    ]
   },
@@ -2614,12 +2614,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -2652,6 +2646,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -2677,12 +2677,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -2717,6 +2711,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2735,15 +2735,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 65,
+   "last_events": 64,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 45,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 46,
@@ -2779,6 +2773,12 @@
      "events": 65,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 64,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2800,12 +2800,6 @@
    "last_events": 8,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 11,
@@ -2838,6 +2832,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 8,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 8,
      "queued": 0,
      "carried": false
@@ -2863,12 +2863,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 9,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 9,
      "queued": 0,
@@ -2900,6 +2894,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 8,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 8,
      "queued": 0,
      "carried": false
@@ -2925,12 +2925,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 7,
      "queued": 0,
@@ -2965,6 +2959,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 6,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -2983,15 +2983,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 3,
+   "last_events": 4,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -3027,6 +3021,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3048,12 +3048,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -3089,6 +3083,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3107,15 +3107,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: moved to Google Calendar embed on /calendar.",
-   "last_events": 142,
+   "last_events": 140,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 144,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 145,
@@ -3151,6 +3145,12 @@
      "events": 142,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 140,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3172,12 +3172,6 @@
    "last_events": 31,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 31,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 31,
@@ -3213,6 +3207,12 @@
      "events": 31,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 31,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3234,12 +3234,6 @@
    "last_events": 39,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -3275,6 +3269,12 @@
      "events": 39,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 39,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3296,12 +3296,6 @@
    "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -3337,6 +3331,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3355,15 +3355,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Joomla DPCalendar (10 Google-backed calendars).",
-   "last_events": 462,
+   "last_events": 463,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 484,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 481,
@@ -3399,6 +3393,12 @@
      "events": 462,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 463,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3420,12 +3420,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -3458,6 +3452,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3483,12 +3483,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -3520,6 +3514,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3545,12 +3545,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -3582,6 +3576,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3607,12 +3607,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 5,
      "queued": 0,
@@ -3647,6 +3641,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -3668,12 +3668,6 @@
    "last_events": 2,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -3706,6 +3700,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -3750,12 +3750,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": true
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -3787,6 +3781,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3812,12 +3812,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -3849,6 +3843,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3874,12 +3874,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -3911,6 +3905,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -3936,12 +3936,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 37,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 35,
      "queued": 0,
@@ -3973,6 +3967,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 36,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 36,
      "queued": 0,
      "carried": false
@@ -3998,12 +3998,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4035,6 +4029,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4060,12 +4060,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4097,6 +4091,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4122,12 +4122,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4159,6 +4153,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4184,12 +4184,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 108,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 111,
      "queued": 0,
@@ -4224,6 +4218,12 @@
      "events": 112,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 112,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4245,12 +4245,6 @@
    "last_events": 71,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 69,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 70,
@@ -4283,6 +4277,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 71,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 71,
      "queued": 0,
      "carried": false
@@ -4323,15 +4323,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 76,
+   "last_events": 77,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 76,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 75,
@@ -4367,6 +4361,12 @@
      "events": 76,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 77,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -4388,12 +4388,6 @@
    "last_events": 7,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 7,
@@ -4426,6 +4420,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 7,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 7,
      "queued": 0,
      "carried": false
@@ -4451,12 +4451,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4488,6 +4482,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4513,12 +4513,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4550,6 +4544,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4571,15 +4571,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Google Calendar embed on the homepage.",
-   "last_events": 56,
+   "last_events": 58,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 57,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 57,
@@ -4613,6 +4607,12 @@
     {
      "date": "2026-12-24",
      "events": 56,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 58,
      "queued": 0,
      "carried": false
     }
@@ -4637,12 +4637,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4674,6 +4668,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4699,12 +4699,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 5,
      "queued": 0,
@@ -4736,6 +4730,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 18,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 18,
      "queued": 0,
      "carried": false
@@ -4761,12 +4761,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -4798,6 +4792,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -4823,12 +4823,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4860,6 +4854,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4885,12 +4885,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -4922,6 +4916,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -4966,12 +4966,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 3,
      "queued": 0,
@@ -5006,6 +5000,12 @@
      "events": 3,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 3,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5024,15 +5024,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "URL from appendix \u2014 verify (possible typo).",
-   "last_events": 1,
+   "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 2,
@@ -5068,6 +5062,12 @@
      "events": 1,
      "queued": 0,
      "carried": true
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5086,15 +5086,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Southern edge of DMA \u2014 triage scope.",
-   "last_events": 17,
+   "last_events": 16,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 17,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 17,
@@ -5128,6 +5122,12 @@
     {
      "date": "2026-12-24",
      "events": 17,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 16,
      "queued": 0,
      "carried": false
     }
@@ -5152,12 +5152,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 2,
      "queued": 0,
@@ -5192,6 +5186,12 @@
      "events": 2,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 2,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5213,12 +5213,6 @@
    "last_events": 39,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 38,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 38,
@@ -5254,6 +5248,12 @@
      "events": 39,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 39,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5275,12 +5275,6 @@
    "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -5316,6 +5310,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5337,12 +5337,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 1,
@@ -5378,6 +5372,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5399,12 +5399,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -5440,6 +5434,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5458,15 +5458,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 64,
+   "last_events": 59,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 61,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 61,
@@ -5502,6 +5496,12 @@
      "events": 64,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 59,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5523,12 +5523,6 @@
    "last_events": 81,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 77,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 77,
@@ -5564,6 +5558,12 @@
      "events": 81,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 81,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5585,12 +5585,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -5623,6 +5617,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5648,12 +5648,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -5685,6 +5679,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5710,12 +5710,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -5747,6 +5741,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5772,12 +5772,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -5809,6 +5803,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -5830,15 +5830,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Southern/western edge \u2014 triage scope.",
-   "last_events": 1,
+   "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 1,
@@ -5872,6 +5866,12 @@
     {
      "date": "2026-12-24",
      "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
      "queued": 0,
      "carried": false
     }
@@ -5896,12 +5896,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 17,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 17,
      "queued": 0,
@@ -5936,6 +5930,12 @@
      "events": 17,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 17,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -5954,15 +5954,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: washburncounty.org is the county TOURISM site (Simpleview), not the county government.",
-   "last_events": 39,
+   "last_events": 38,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 24,
@@ -5998,6 +5992,12 @@
      "events": 39,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 38,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6019,12 +6019,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -6057,6 +6051,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -6082,12 +6082,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -6119,6 +6113,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -6144,12 +6144,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -6181,6 +6175,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -6206,12 +6206,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 6,
      "queued": 0,
@@ -6243,6 +6237,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 6,
      "queued": 0,
      "carried": false
@@ -6268,12 +6268,6 @@
    "last_queued": 2,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 7,
-     "queued": 3,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 7,
      "queued": 3,
@@ -6305,6 +6299,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 6,
+     "queued": 2,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 6,
      "queued": 2,
      "carried": false
@@ -6345,15 +6345,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Aggregates public Facebook events; date only, no time.",
-   "last_events": 230,
+   "last_events": 231,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 230,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 230,
@@ -6389,6 +6383,12 @@
      "events": 230,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 231,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6407,15 +6407,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 128,
+   "last_events": 132,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 115,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 118,
@@ -6451,6 +6445,12 @@
      "events": 128,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 132,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6469,15 +6469,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 22,
+   "last_events": 20,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 22,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 17,
@@ -6513,6 +6507,12 @@
      "events": 22,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 20,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6531,15 +6531,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 11,
+   "last_events": 12,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 9,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 9,
@@ -6575,6 +6569,12 @@
      "events": 11,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 12,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6596,12 +6596,6 @@
    "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 7,
@@ -6637,6 +6631,12 @@
      "events": 5,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6655,15 +6655,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 19,
+   "last_events": 20,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 25,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 20,
@@ -6699,6 +6693,12 @@
      "events": 19,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 20,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6717,15 +6717,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 11,
+   "last_events": 10,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 8,
@@ -6761,6 +6755,12 @@
      "events": 11,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 10,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6782,12 +6782,6 @@
    "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 8,
@@ -6823,6 +6817,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 6,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6844,12 +6844,6 @@
    "last_events": 12,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 9,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 10,
@@ -6885,6 +6879,12 @@
      "events": 12,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 12,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6903,15 +6903,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 56,
+   "last_events": 59,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 54,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 53,
@@ -6947,6 +6941,12 @@
      "events": 56,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 59,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -6965,15 +6965,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 4,
+   "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 1,
@@ -7009,6 +7003,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7027,15 +7027,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 36,
+   "last_events": 38,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 30,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 32,
@@ -7071,6 +7065,12 @@
      "events": 36,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 38,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7092,12 +7092,6 @@
    "last_events": 12,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 13,
@@ -7133,6 +7127,12 @@
      "events": 12,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 12,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7151,15 +7151,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 9,
+   "last_events": 8,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 10,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 10,
@@ -7195,6 +7189,12 @@
      "events": 9,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 8,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7213,15 +7213,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 8,
+   "last_events": 9,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 6,
@@ -7257,6 +7251,12 @@
      "events": 8,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 9,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7275,15 +7275,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-10-12: public Facebook/Eventbrite events via allevents.in. Social/low-trust, so events go to the review queue.",
-   "last_events": 6,
+   "last_events": 5,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 7,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 8,
@@ -7319,6 +7313,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 5,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7340,12 +7340,6 @@
    "last_events": 13,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 13,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 12,
@@ -7381,6 +7375,12 @@
      "events": 13,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 13,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7402,12 +7402,6 @@
    "last_events": 11,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 7,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 8,
@@ -7443,6 +7437,12 @@
      "events": 11,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 11,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7464,12 +7464,6 @@
    "last_events": 7,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 7,
@@ -7505,6 +7499,12 @@
      "events": 7,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 7,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7526,12 +7526,6 @@
    "last_events": 80,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 80,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 80,
@@ -7564,6 +7558,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 80,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 80,
      "queued": 0,
      "carried": false
@@ -7589,12 +7589,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 104,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 104,
      "queued": 0,
@@ -7626,6 +7620,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 104,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 104,
      "queued": 0,
      "carried": false
@@ -7651,12 +7651,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 80,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 80,
      "queued": 0,
@@ -7691,6 +7685,12 @@
      "events": 80,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 80,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7712,12 +7712,6 @@
    "last_events": 70,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 62,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 61,
@@ -7753,6 +7747,12 @@
      "events": 70,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 70,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7774,12 +7774,6 @@
    "last_events": 17,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 17,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 17,
@@ -7812,6 +7806,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 17,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 17,
      "queued": 0,
      "carried": false
@@ -7837,12 +7837,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 5,
      "queued": 0,
@@ -7874,6 +7868,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 5,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 5,
      "queued": 0,
      "carried": false
@@ -7899,12 +7899,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -7939,6 +7933,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -7960,12 +7960,6 @@
    "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 3,
@@ -8001,6 +7995,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 6,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8022,12 +8022,6 @@
    "last_events": 97,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 89,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 89,
@@ -8063,6 +8057,12 @@
      "events": 97,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 97,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8084,12 +8084,6 @@
    "last_events": 18,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 19,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 18,
@@ -8122,6 +8116,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 18,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 18,
      "queued": 0,
      "carried": false
@@ -8147,12 +8147,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 35,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 35,
      "queued": 0,
@@ -8184,6 +8178,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 35,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 35,
      "queued": 0,
      "carried": false
@@ -8209,12 +8209,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 19,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 19,
      "queued": 0,
@@ -8246,6 +8240,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 18,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 18,
      "queued": 0,
      "carried": false
@@ -8271,12 +8271,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 28,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 27,
      "queued": 0,
@@ -8308,6 +8302,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 27,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 27,
      "queued": 0,
      "carried": false
@@ -8333,12 +8333,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 19,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 19,
      "queued": 0,
@@ -8370,6 +8364,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 19,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 19,
      "queued": 0,
      "carried": false
@@ -8414,12 +8414,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 15,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 15,
      "queued": 0,
@@ -8451,6 +8445,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -8552,12 +8552,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 27,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 26,
      "queued": 0,
@@ -8592,6 +8586,12 @@
      "events": 27,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 27,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8613,12 +8613,6 @@
    "last_events": 50,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 51,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 51,
@@ -8651,6 +8645,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 50,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 50,
      "queued": 0,
      "carried": false
@@ -8676,12 +8676,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 6,
      "queued": 0,
@@ -8713,6 +8707,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 5,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 5,
      "queued": 0,
      "carried": false
@@ -8738,12 +8738,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 3,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 3,
      "queued": 0,
@@ -8775,6 +8769,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 3,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 3,
      "queued": 0,
      "carried": false
@@ -8800,12 +8800,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -8837,6 +8831,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -8862,12 +8862,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 6,
      "queued": 0,
@@ -8899,6 +8893,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 6,
      "queued": 0,
      "carried": false
@@ -8924,12 +8924,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 12,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 12,
      "queued": 0,
@@ -8964,6 +8958,12 @@
      "events": 12,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 12,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -8985,12 +8985,6 @@
    "last_events": 14,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 16,
-     "queued": 0,
-     "carried": true
-    },
     {
      "date": "2026-12-19",
      "events": 17,
@@ -9026,6 +9020,12 @@
      "events": 14,
      "queued": 0,
      "carried": true
+    },
+    {
+     "date": "2026-12-25",
+     "events": 14,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9044,15 +9044,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "",
-   "last_events": 148,
+   "last_events": 146,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 157,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 156,
@@ -9088,6 +9082,12 @@
      "events": 148,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 146,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9109,12 +9109,6 @@
    "last_events": 26,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 27,
-     "queued": 0,
-     "carried": true
-    },
     {
      "date": "2026-12-19",
      "events": 26,
@@ -9147,6 +9141,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 26,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 26,
      "queued": 0,
      "carried": false
@@ -9172,12 +9172,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -9212,6 +9206,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9233,12 +9233,6 @@
    "last_events": 35,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 39,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 37,
@@ -9271,6 +9265,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 35,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 35,
      "queued": 0,
      "carried": false
@@ -9315,12 +9315,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -9355,6 +9349,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9373,15 +9373,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: WP Simple Calendar renders events server-side.",
-   "last_events": 68,
+   "last_events": 69,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 58,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 62,
@@ -9417,6 +9411,12 @@
      "events": 68,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 69,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9435,15 +9435,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: no machine-readable calendar; events inferred from page/news text (go to review).",
-   "last_events": 4,
+   "last_events": 3,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 7,
@@ -9477,6 +9471,12 @@
     {
      "date": "2026-12-24",
      "events": 4,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 3,
      "queued": 0,
      "carried": false
     }
@@ -9516,15 +9516,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: WP Simple Calendar renders events server-side (earlier note 'renders nothing' was wrong - there was no adapter).",
-   "last_events": 38,
+   "last_events": 36,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 43,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 42,
@@ -9560,6 +9554,12 @@
      "events": 38,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 36,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -9582,12 +9582,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -9619,6 +9613,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -9640,15 +9640,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-10-11: Wix widget gone; concerts via Eventbrite organizer 42879398303 (Cedar Lounge).",
-   "last_events": 16,
+   "last_events": 15,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 17,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 17,
@@ -9682,6 +9676,12 @@
     {
      "date": "2026-12-24",
      "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 15,
      "queued": 0,
      "carried": false
     }
@@ -9706,12 +9706,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -9743,6 +9737,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9768,12 +9768,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 3,
      "queued": 0,
@@ -9805,6 +9799,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -9830,12 +9830,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -9867,6 +9861,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 4,
+     "queued": 0,
+     "carried": true
+    },
+    {
+     "date": "2026-12-25",
      "events": 4,
      "queued": 0,
      "carried": true
@@ -9892,12 +9892,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -9929,6 +9923,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -9954,12 +9954,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -9991,6 +9985,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10016,12 +10016,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10053,6 +10047,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10097,12 +10097,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10134,6 +10128,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10178,12 +10178,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10215,6 +10209,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10240,12 +10240,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10277,6 +10271,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10302,12 +10302,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10339,6 +10333,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10364,12 +10364,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10401,6 +10395,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10426,12 +10426,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10463,6 +10457,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10488,12 +10488,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10528,6 +10522,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -10549,12 +10549,6 @@
    "last_events": 4,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": true
-    },
     {
      "date": "2026-12-19",
      "events": 1,
@@ -10587,6 +10581,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 4,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 4,
      "queued": 0,
      "carried": false
@@ -10650,12 +10650,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 25,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 25,
      "queued": 0,
@@ -10687,6 +10681,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 14,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 14,
      "queued": 0,
      "carried": false
@@ -10769,12 +10769,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 6,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 6,
      "queued": 0,
@@ -10806,6 +10800,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 5,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 5,
      "queued": 0,
      "carried": false
@@ -10831,12 +10831,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -10868,6 +10862,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -10893,12 +10893,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 8,
      "queued": 0,
@@ -10930,6 +10924,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 7,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 7,
      "queued": 0,
      "carried": false
@@ -10955,12 +10955,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 5,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 5,
      "queued": 0,
@@ -10992,6 +10986,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 5,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 5,
      "queued": 0,
      "carried": false
@@ -11013,15 +11013,9 @@
    "autopromote": false,
    "refresh": "relay",
    "notes": "Public programs. Triaged 2026-09: tribe, 2 events (jsonld/ics agreed once pointed at the real events page \u2014 the triage-time '6 events' was homepage noise before events_url was set).",
-   "last_events": 6,
+   "last_events": 7,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 4,
@@ -11055,6 +11049,12 @@
     {
      "date": "2026-12-24",
      "events": 6,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 7,
      "queued": 0,
      "carried": false
     }
@@ -11117,12 +11117,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -11154,6 +11148,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -11179,12 +11179,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -11216,6 +11210,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -11241,12 +11241,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 4,
      "queued": 0,
@@ -11281,6 +11275,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11302,12 +11302,6 @@
    "last_events": 32,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 37,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 36,
@@ -11343,6 +11337,12 @@
      "events": 32,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 32,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11364,12 +11364,6 @@
    "last_events": 31,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 36,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 32,
@@ -11402,6 +11396,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 31,
      "queued": 0,
      "carried": false
@@ -11427,12 +11427,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 46,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 45,
      "queued": 0,
@@ -11464,6 +11458,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 45,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 45,
      "queued": 0,
      "carried": false
@@ -11485,15 +11485,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. rSchoolToday iCal feed (~950 entries; most are practices/sub-varsity, dropped by schools.py).",
-   "last_events": 147,
+   "last_events": 148,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 145,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 147,
@@ -11527,6 +11521,12 @@
     {
      "date": "2026-12-24",
      "events": 147,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 148,
      "queued": 0,
      "carried": false
     }
@@ -11550,12 +11550,6 @@
    "last_events": 138,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 134,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 141,
@@ -11591,6 +11585,12 @@
      "events": 138,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 138,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11612,12 +11612,6 @@
    "last_events": 61,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 66,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 65,
@@ -11653,6 +11647,12 @@
      "events": 61,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 61,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -11671,15 +11671,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-06. SharpSchool iCal (calendarId = the calendar's objectId). Board meetings only; Spartan activities are on spartanactivities.org (not triaged).",
-   "last_events": 13,
+   "last_events": 14,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 13,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 13,
@@ -11713,6 +11707,12 @@
     {
      "date": "2026-12-24",
      "events": 13,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 14,
      "queued": 0,
      "carried": false
     }
@@ -11737,12 +11737,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 15,
      "queued": 0,
@@ -11774,6 +11768,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -11799,12 +11799,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 59,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 57,
      "queued": 0,
@@ -11836,6 +11830,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 55,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 55,
      "queued": 0,
      "carried": false
@@ -11861,12 +11861,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 23,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 23,
      "queued": 0,
@@ -11898,6 +11892,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 23,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 23,
      "queued": 0,
      "carried": false
@@ -11923,12 +11923,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -11960,6 +11954,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -11985,12 +11985,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -12022,6 +12016,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -12047,12 +12047,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -12084,6 +12078,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -12109,12 +12109,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 39,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 39,
      "queued": 0,
@@ -12146,6 +12140,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 39,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 39,
      "queued": 0,
      "carried": false
@@ -12171,12 +12171,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 17,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 17,
      "queued": 0,
@@ -12208,6 +12202,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 17,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 17,
      "queued": 0,
      "carried": false
@@ -12233,12 +12233,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 15,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 15,
      "queued": 0,
@@ -12270,6 +12264,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -12295,12 +12295,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 27,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 26,
      "queued": 0,
@@ -12332,6 +12326,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 26,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 26,
      "queued": 0,
      "carried": false
@@ -12357,12 +12357,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 45,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 44,
      "queued": 0,
@@ -12394,6 +12388,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 42,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 42,
      "queued": 0,
      "carried": false
@@ -12438,12 +12438,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 30,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 29,
      "queued": 0,
@@ -12475,6 +12469,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 29,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 29,
      "queued": 0,
      "carried": false
@@ -12500,12 +12500,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -12540,6 +12534,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12561,12 +12561,6 @@
    "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 9,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 9,
@@ -12602,6 +12596,12 @@
      "events": 6,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 6,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12623,12 +12623,6 @@
    "last_events": 10,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 10,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 10,
@@ -12661,6 +12655,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 10,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 10,
      "queued": 0,
      "carried": false
@@ -12686,12 +12686,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -12726,6 +12720,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12747,12 +12747,6 @@
    "last_events": 38,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 40,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 40,
@@ -12788,6 +12782,12 @@
      "events": 38,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 38,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12809,12 +12809,6 @@
    "last_events": 32,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 33,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 32,
@@ -12847,6 +12841,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 32,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 32,
      "queued": 0,
      "carried": false
@@ -12872,12 +12872,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 42,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 41,
      "queued": 0,
@@ -12912,6 +12906,12 @@
      "events": 40,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 40,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12933,12 +12933,6 @@
    "last_events": 18,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 18,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 18,
@@ -12974,6 +12968,12 @@
      "events": 18,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 18,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -12995,12 +12995,6 @@
    "last_events": 40,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 41,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 41,
@@ -13033,6 +13027,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 40,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 40,
      "queued": 0,
      "carried": false
@@ -13058,12 +13058,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 33,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 33,
      "queued": 0,
@@ -13095,6 +13089,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 31,
      "queued": 0,
      "carried": false
@@ -13120,12 +13120,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 58,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 57,
      "queued": 0,
@@ -13157,6 +13151,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 54,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 54,
      "queued": 0,
      "carried": false
@@ -13182,12 +13182,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -13219,6 +13213,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -13244,12 +13244,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 14,
      "queued": 0,
@@ -13281,6 +13275,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 13,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 13,
      "queued": 0,
      "carried": false
@@ -13344,12 +13344,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 79,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 77,
      "queued": 0,
@@ -13384,6 +13378,12 @@
      "events": 75,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 75,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13405,12 +13405,6 @@
    "last_events": 2,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 2,
@@ -13443,6 +13437,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -13525,12 +13525,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 18,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 17,
      "queued": 0,
@@ -13565,6 +13559,12 @@
      "events": 16,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 16,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13586,12 +13586,6 @@
    "last_events": 26,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 28,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 26,
@@ -13624,6 +13618,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 26,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 26,
      "queued": 0,
      "carried": false
@@ -13687,12 +13687,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 112,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 112,
      "queued": 0,
@@ -13727,6 +13721,12 @@
      "events": 109,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 109,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13748,12 +13748,6 @@
    "last_events": 8,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 9,
@@ -13786,6 +13780,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 8,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 8,
      "queued": 0,
      "carried": false
@@ -13811,12 +13811,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -13848,6 +13842,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -13873,12 +13873,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 4,
      "queued": 0,
@@ -13910,6 +13904,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 4,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 4,
      "queued": 0,
      "carried": false
@@ -13935,12 +13935,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -13975,6 +13969,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -13993,15 +13993,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 27116) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 61,
+   "last_events": 62,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 68,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 67,
@@ -14037,6 +14031,12 @@
      "events": 61,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 62,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14058,12 +14058,6 @@
    "last_events": 27,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 28,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 27,
@@ -14099,6 +14093,12 @@
      "events": 27,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 27,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14117,15 +14117,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 9770) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 68,
+   "last_events": 69,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 79,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 73,
@@ -14161,6 +14155,12 @@
      "events": 68,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 69,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14182,12 +14182,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -14220,6 +14214,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -14245,12 +14245,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 21,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 21,
      "queued": 0,
@@ -14282,6 +14276,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 21,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 21,
      "queued": 0,
      "carried": false
@@ -14307,12 +14307,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 19,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 18,
      "queued": 0,
@@ -14344,6 +14338,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 16,
      "queued": 0,
      "carried": false
@@ -14369,12 +14369,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 7,
      "queued": 0,
@@ -14406,6 +14400,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 7,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 7,
      "queued": 0,
      "carried": false
@@ -14431,12 +14431,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 15,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 15,
      "queued": 0,
@@ -14468,6 +14462,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -14493,12 +14493,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 32,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 32,
      "queued": 0,
@@ -14530,6 +14524,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 31,
      "queued": 0,
      "carried": false
@@ -14555,12 +14555,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 37,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 37,
      "queued": 0,
@@ -14592,6 +14586,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 33,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 33,
      "queued": 0,
      "carried": false
@@ -14617,12 +14617,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 36,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 35,
      "queued": 0,
@@ -14657,6 +14651,12 @@
      "events": 35,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 35,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14678,12 +14678,6 @@
    "last_events": 75,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 75,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 76,
@@ -14719,6 +14713,12 @@
      "events": 75,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 75,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14740,12 +14740,6 @@
    "last_events": 12,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 14,
@@ -14781,6 +14775,12 @@
      "events": 12,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 12,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14799,15 +14799,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Apptegy site behind a Fastly bot challenge (school pages only). Found once with the plain shared Chromium (owner exception, CLAUDE.md Rule 13); the feed is Apptegy's own subscription iCal (org 7500) on thrillshare-cmsv2.services.thrillshare.com, which has no robots.txt and needs no browser. Athletics: Bound (pending owner OK).",
-   "last_events": 67,
+   "last_events": 68,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 71,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 70,
@@ -14843,6 +14837,12 @@
      "events": 67,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 68,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14864,12 +14864,6 @@
    "last_events": 11,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 13,
@@ -14905,6 +14899,12 @@
      "events": 11,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 11,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14926,12 +14926,6 @@
    "last_events": 8,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 10,
@@ -14967,6 +14961,12 @@
      "events": 8,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 8,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -14985,15 +14985,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Finalsite. robots.txt disallows /fs/ (and pages 403'd once), but Finalsite's per-calendar subscription feed /calendar/calendar_<id>.ics is outside /fs/ and fetches plainly. Calendar id found once with the plain shared Chromium. 349 = District (board/committee meetings, district events). 382 = academic calendar (no-school days only), 379 = open houses (empty). Athletics: Bound (pending).",
-   "last_events": 40,
+   "last_events": 41,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 37,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 38,
@@ -15029,6 +15023,12 @@
      "events": 40,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 41,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15050,12 +15050,6 @@
    "last_events": 27,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 28,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 28,
@@ -15091,6 +15085,12 @@
      "events": 27,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 27,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15112,12 +15112,6 @@
    "last_events": 31,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 34,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 34,
@@ -15150,6 +15144,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 31,
      "queued": 0,
      "carried": false
@@ -15175,12 +15175,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -15215,6 +15209,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15236,12 +15236,6 @@
    "last_events": 38,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 32,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 40,
@@ -15277,6 +15271,12 @@
      "events": 38,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 38,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15298,12 +15298,6 @@
    "last_events": 33,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 35,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 35,
@@ -15336,6 +15330,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 33,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 33,
      "queued": 0,
      "carried": false
@@ -15361,12 +15361,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 69,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 69,
      "queued": 0,
@@ -15398,6 +15392,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 68,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 68,
      "queued": 0,
      "carried": false
@@ -15423,12 +15423,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 16,
      "queued": 0,
@@ -15460,6 +15454,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 16,
      "queued": 0,
      "carried": false
@@ -15485,12 +15485,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 36,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 34,
      "queued": 0,
@@ -15525,6 +15519,12 @@
      "events": 33,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 33,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15543,15 +15543,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Triaged 2026-12-06: Edlio subscription feed /apps/events/ical/?id=0 (~1,500 entries incl. games).",
-   "last_events": 68,
+   "last_events": 67,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 78,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 77,
@@ -15587,6 +15581,12 @@
      "events": 68,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 67,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15608,12 +15608,6 @@
    "last_events": 40,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 26,
@@ -15649,6 +15643,12 @@
      "events": 40,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 40,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15670,12 +15670,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -15708,6 +15702,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -15733,12 +15733,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -15773,6 +15767,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15794,12 +15794,6 @@
    "last_events": 43,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 45,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 44,
@@ -15835,6 +15829,12 @@
      "events": 43,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 43,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -15856,12 +15856,6 @@
    "last_events": 25,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 25,
@@ -15894,6 +15888,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 25,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 25,
      "queued": 0,
      "carried": false
@@ -15919,12 +15919,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 32,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 30,
      "queued": 0,
@@ -15956,6 +15950,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 23,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 23,
      "queued": 0,
      "carried": false
@@ -15981,12 +15981,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 20,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 19,
      "queued": 0,
@@ -16018,6 +16012,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 19,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 19,
      "queued": 0,
      "carried": false
@@ -16043,12 +16043,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 19,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 17,
      "queued": 0,
@@ -16080,6 +16074,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 16,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 16,
      "queued": 0,
      "carried": false
@@ -16105,12 +16105,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 32,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 31,
      "queued": 0,
@@ -16142,6 +16136,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 31,
      "queued": 0,
      "carried": false
@@ -16167,12 +16167,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 29,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 29,
      "queued": 0,
@@ -16204,6 +16198,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 28,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 28,
      "queued": 0,
      "carried": false
@@ -16229,12 +16229,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 35,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 35,
      "queued": 0,
@@ -16269,6 +16263,12 @@
      "events": 35,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 35,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16290,12 +16290,6 @@
    "last_events": 21,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 25,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 23,
@@ -16331,6 +16325,12 @@
      "events": 21,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 21,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16352,12 +16352,6 @@
    "last_events": 23,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 25,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 25,
@@ -16393,6 +16387,12 @@
      "events": 23,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 23,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16414,12 +16414,6 @@
    "last_events": 31,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 25,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 25,
@@ -16455,6 +16449,12 @@
      "events": 31,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 31,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16476,12 +16476,6 @@
    "last_events": 29,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 30,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 29,
@@ -16517,6 +16511,12 @@
      "events": 29,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 29,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16538,12 +16538,6 @@
    "last_events": 20,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 23,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 23,
@@ -16579,6 +16573,12 @@
      "events": 20,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 20,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16600,12 +16600,6 @@
    "last_events": 18,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 18,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 18,
@@ -16638,6 +16632,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 18,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 18,
      "queued": 0,
      "carried": false
@@ -16663,12 +16663,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 11,
      "queued": 0,
@@ -16700,6 +16694,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 20,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 20,
      "queued": 0,
      "carried": false
@@ -16725,12 +16725,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 54,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 54,
      "queued": 0,
@@ -16765,6 +16759,12 @@
      "events": 50,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 50,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16786,12 +16786,6 @@
    "last_events": 33,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 35,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 35,
@@ -16827,6 +16821,12 @@
      "events": 33,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 33,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -16848,12 +16848,6 @@
    "last_events": 47,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 50,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 48,
@@ -16886,6 +16880,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 47,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 47,
      "queued": 0,
      "carried": false
@@ -16911,12 +16911,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 14,
      "queued": 0,
@@ -16948,6 +16942,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 14,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 14,
      "queued": 0,
      "carried": false
@@ -16973,12 +16973,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 16,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 16,
      "queued": 0,
@@ -17010,6 +17004,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -17035,12 +17035,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 11,
      "queued": 0,
@@ -17072,6 +17066,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 11,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 11,
      "queued": 0,
      "carried": false
@@ -17097,12 +17097,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 20,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 18,
      "queued": 0,
@@ -17134,6 +17128,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 18,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 18,
      "queued": 0,
      "carried": false
@@ -17159,12 +17159,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 32,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 32,
      "queued": 0,
@@ -17196,6 +17190,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 30,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 30,
      "queued": 0,
      "carried": false
@@ -17221,12 +17221,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 7,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 7,
      "queued": 0,
@@ -17258,6 +17252,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 7,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 7,
      "queued": 0,
      "carried": false
@@ -17283,12 +17283,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 15,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 15,
      "queued": 0,
@@ -17320,6 +17314,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 15,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 15,
      "queued": 0,
      "carried": false
@@ -17345,12 +17345,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 24,
      "queued": 0,
@@ -17385,6 +17379,12 @@
      "events": 22,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 22,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17406,12 +17406,6 @@
    "last_events": 41,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 43,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 43,
@@ -17447,6 +17441,12 @@
      "events": 41,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 41,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -17468,12 +17468,6 @@
    "last_events": 26,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 26,
@@ -17506,6 +17500,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 26,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 26,
      "queued": 0,
      "carried": false
@@ -17531,12 +17531,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 34,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 33,
      "queued": 0,
@@ -17568,6 +17562,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 31,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 31,
      "queued": 0,
      "carried": false
@@ -17593,12 +17593,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 11,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 11,
      "queued": 0,
@@ -17630,6 +17624,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 11,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 11,
      "queued": 0,
      "carried": false
@@ -17769,12 +17769,6 @@
    "last_queued": 1,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 1,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 1,
@@ -17806,6 +17800,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 1,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 1,
      "carried": false
@@ -17831,12 +17831,6 @@
    "last_queued": 2,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 9,
-     "queued": 2,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 9,
      "queued": 2,
@@ -17868,6 +17862,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 5,
+     "queued": 2,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 5,
      "queued": 2,
      "carried": false
@@ -17893,12 +17893,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -17930,6 +17924,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -18050,12 +18050,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -18087,6 +18081,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -18112,12 +18112,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 2,
      "queued": 0,
@@ -18149,6 +18143,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 2,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 2,
      "queued": 0,
      "carried": false
@@ -18288,12 +18288,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 4,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 4,
      "queued": 0,
@@ -18328,6 +18322,12 @@
      "events": 4,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 4,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -18349,12 +18349,6 @@
    "last_events": 143,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 136,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 136,
@@ -18390,6 +18384,12 @@
      "events": 143,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 143,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -18411,12 +18411,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -18449,6 +18443,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -18493,12 +18493,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 0,
      "queued": 0,
@@ -18530,6 +18524,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -18669,12 +18669,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -18706,6 +18700,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 1,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 1,
      "queued": 0,
      "carried": false
@@ -18784,15 +18784,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11.",
-   "last_events": 107,
+   "last_events": 109,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 97,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 99,
@@ -18826,6 +18820,12 @@
     {
      "date": "2026-12-24",
      "events": 107,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 109,
      "queued": 0,
      "carried": false
     }
@@ -18869,12 +18869,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 2,
      "queued": 0,
@@ -18909,6 +18903,12 @@
      "events": 2,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 2,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -18927,15 +18927,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Events Manager plugin; its iCal feed /events.ics (= /?ical=1) gives 50 events with TZID America/Chicago. The HTML calendar only yields JSON-LD after a browser render. Aggregator (community-submitted).",
-   "last_events": 47,
+   "last_events": 48,
    "last_queued": 43,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 46,
-     "queued": 39,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 45,
@@ -18969,6 +18963,12 @@
     {
      "date": "2026-12-24",
      "events": 47,
+     "queued": 43,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 48,
      "queued": 43,
      "carried": false
     }
@@ -19050,12 +19050,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 2,
-     "queued": 2,
-     "carried": true
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 1,
@@ -19090,6 +19084,12 @@
      "events": 0,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 0,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -19111,12 +19111,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -19149,6 +19143,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
@@ -19193,12 +19193,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 26,
      "queued": 0,
@@ -19233,6 +19227,12 @@
      "events": 26,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 26,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -19254,12 +19254,6 @@
    "last_events": 21,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 26,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 25,
@@ -19295,6 +19289,12 @@
      "events": 21,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 21,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -19316,12 +19316,6 @@
    "last_events": 19,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 93,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 22,
@@ -19354,6 +19348,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 19,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 19,
      "queued": 0,
      "carried": false
@@ -19417,12 +19417,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 12,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 12,
      "queued": 0,
@@ -19454,6 +19448,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 10,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 10,
      "queued": 0,
      "carried": false
@@ -19688,12 +19688,6 @@
    "last_queued": 12,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 12,
-     "queued": 12,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 12,
      "queued": 12,
@@ -19725,6 +19719,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 12,
+     "queued": 12,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 12,
      "queued": 12,
      "carried": false
@@ -19788,12 +19788,6 @@
    "last_queued": 0,
    "runs": [
     {
-     "date": "2026-12-18",
-     "events": 1,
-     "queued": 0,
-     "carried": false
-    },
-    {
      "date": "2026-12-19",
      "events": 1,
      "queued": 0,
@@ -19828,6 +19822,12 @@
      "events": 1,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 1,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -19846,15 +19846,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Same CMS as the Daily Globe; one standing Community Events Calendar page replaced weekly (day headings, 'Title 7 p.m., place.' paragraphs). ~20 items a week. robots Crawl-delay 10.",
-   "last_events": 2,
+   "last_events": 17,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 8,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 8,
@@ -19890,6 +19884,12 @@
      "events": 2,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 17,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -19908,15 +19908,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Biweekly 'Community Calendar' story (Forum Communications): h2 day headings, '<b>Town:</b> prose' items, ~45 a story. calstory reads the newest 2. robots Crawl-delay 10.",
-   "last_events": 8,
+   "last_events": 6,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 9,
@@ -19952,6 +19946,12 @@
      "events": 8,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 6,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -19970,15 +19970,9 @@
    "autopromote": false,
    "refresh": "",
    "notes": "Added 2026-12-11. Biweekly 'Community calendar' story, same Forum layout as the Superior Telegram. calstory reads the newest 2. robots Crawl-delay 10.",
-   "last_events": 12,
+   "last_events": 11,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 14,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 9,
@@ -20014,6 +20008,12 @@
      "events": 12,
      "queued": 0,
      "carried": false
+    },
+    {
+     "date": "2026-12-25",
+     "events": 11,
+     "queued": 0,
+     "carried": false
     }
    ]
   },
@@ -20035,12 +20035,6 @@
    "last_events": 0,
    "last_queued": 0,
    "runs": [
-    {
-     "date": "2026-12-18",
-     "events": 0,
-     "queued": 0,
-     "carried": false
-    },
     {
      "date": "2026-12-19",
      "events": 0,
@@ -20073,6 +20067,12 @@
     },
     {
      "date": "2026-12-24",
+     "events": 0,
+     "queued": 0,
+     "carried": false
+    },
+    {
+     "date": "2026-12-25",
      "events": 0,
      "queued": 0,
      "carried": false
