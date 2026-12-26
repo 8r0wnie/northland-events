@@ -1,36 +1,7 @@
 {
-  "generated": "2026-12-25T10:30:54Z",
+  "generated": "2026-12-26T10:32:24Z",
   "count": 94,
   "events": [
-    {
-      "key": "10c2f2a1d2e77413",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-mi"
-      ],
-      "sources": [
-        {
-          "name": "City of Ironwood",
-          "url": "https://ironwoodmi.gov"
-        }
-      ],
-      "title": "Public Notice",
-      "start": "2026-12-25T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "The garbage and recycling pickup for Monday, December 21st through Thursday, December 24th will run as normal. The garbage pickup for Friday, December 25th (Christmas Day) will be picked up on Saturday, December 26th.",
-      "image": "",
-      "source": {
-        "name": "City of Ironwood",
-        "url": "https://ironwoodmi.gov"
-      }
-    },
     {
       "key": "028134a691e5ecab",
       "reason": "read from page text",
@@ -2030,6 +2001,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/bingo-10/"
+      }
+    },
+    {
+      "key": "0dbff2ae0b340230",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-theatre"
+      ],
+      "sources": [
+        {
+          "name": "Historic Ironwood Theatre",
+          "url": "https://www.ironwoodtheatre.net/about-us/latest-news/"
+        }
+      ],
+      "title": "What a Weekend!",
+      "start": "2027-04-25T00:00:00",
+      "end": "2027-04-26T00:00:00",
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "price": "",
+      "description": "The weekend of Saturday and Sunday April 25 & 26 was one of the most memorable we\u2019ve had at HIT in a while. On Saturday we hosted 85-year-old rock legend, Grammy winner, and Rock\u2019n\u2019Roll Hall-of-Famer, Jorma Kaukonen, along with John Hurlbut. More than 500 people turned out to witness what might very well be Jorma\u2019s last touring concert. Old hippies...",
+      "image": "",
+      "source": {
+        "name": "Historic Ironwood Theatre",
+        "url": "https://www.ironwoodtheatre.net/about-us/latest-news/"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:30:57",
+  "generated": "2026-12-26T10:32:28",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2545,6 +2545,29 @@
       "owner_decision": ""
     },
     {
+      "key": "nye|duluth",
+      "title": "NYE Celebration",
+      "venue": "Pizza Luc\u00e9",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "music",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2026-12-31",
+      "last_url": "https://duluthreader.com/events/2026/12/31/151297-nye-celebration-of-mellon-collie",
+      "predicted_next": "2027-12-31",
+      "predicted_rule": "every December 31",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "wolf moon snowshoe hike|chisholm",
       "title": "Wolf Moon Snowshoe Hike",
       "venue": "Minnesota Discovery Center",
@@ -2584,10 +2607,10 @@
       "occurrence_count": 4,
       "claimed_annual_number": null,
       "signal_reasons": [],
-      "last_date": "2027-02-17",
-      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-17/",
-      "predicted_next": "2028-02-16",
-      "predicted_rule": "3rd Wednesday of February",
+      "last_date": "2027-02-24",
+      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-24/",
+      "predicted_next": "2028-02-23",
+      "predicted_rule": "last Wednesday of February",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -8449,6 +8472,30 @@
       ],
       "last_date": "2027-02-06",
       "last_url": "https://allevents.in/ely/annual-plaid-tie-event/200031186877354",
+      "predicted_next": "2028-02-05",
+      "predicted_rule": "1st Saturday of February",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "freeze your buns off crappie ice fishing tournament|hayward",
+      "title": "15th Annual \"Freeze Your Buns Off\" Crappie Ice Fishing Tournament",
+      "venue": "8534 North Deerfoot Road, Hayward, WI, United States, Wisconsin 54843",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 15,
+      "signal_reasons": [
+        "title says \"15th Annual\""
+      ],
+      "last_date": "2027-02-06",
+      "last_url": "https://allevents.in/hayward/15th-annual-freeze-your-buns-off-crappie-ice-fishing-tournament/200031376287643",
       "predicted_next": "2028-02-05",
       "predicted_rule": "1st Saturday of February",
       "evidence": [
