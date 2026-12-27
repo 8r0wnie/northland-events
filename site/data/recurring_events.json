@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:32:28",
+  "generated": "2026-12-27T10:29:29",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2757,6 +2757,78 @@
       "last_url": "https://reifcenter.org/event/reif-dance-spring-show-2/2027-06-13/",
       "predicted_next": "2028-06-11",
       "predicted_rule": "2nd Sunday of June",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "adventurers|finland",
+      "title": "Adventurers",
+      "venue": "Wolf Ridge Environmental Learning Center",
+      "city": "Finland",
+      "area": "Finland",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-06-20",
+      "last_url": "https://wolf-ridge.org/event/adventurers-7/",
+      "predicted_next": "2028-06-25",
+      "predicted_rule": "last Sunday of June",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "discoverers|finland",
+      "title": "Discoverers",
+      "venue": "Wolf Ridge Environmental Learning Center",
+      "city": "Finland",
+      "area": "Finland",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-06-20",
+      "last_url": "https://wolf-ridge.org/event/discoverers-7/",
+      "predicted_next": "2028-06-25",
+      "predicted_rule": "last Sunday of June",
+      "evidence": [
+        "backfill-tribe",
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "voyageurs|finland",
+      "title": "Voyageurs",
+      "venue": "Wolf Ridge Environmental Learning Center",
+      "city": "Finland",
+      "area": "Finland",
+      "category": "education",
+      "years_seen": [
+        "2026",
+        "2027"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2027-06-20",
+      "last_url": "https://wolf-ridge.org/event/voyageurs-7/",
+      "predicted_next": "2028-06-25",
+      "predicted_rule": "last Sunday of June",
       "evidence": [
         "backfill-tribe",
         "scrape"
@@ -8168,6 +8240,30 @@
       "owner_decision": ""
     },
     {
+      "key": "snow ball|washburn county",
+      "title": "1st Annual Snow Ball",
+      "venue": "Shell Lake Arts Center",
+      "city": "",
+      "area": "Washburn County",
+      "category": "arts",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 1,
+      "signal_reasons": [
+        "title says \"1st Annual\""
+      ],
+      "last_date": "2027-01-02",
+      "last_url": "https://www.washburncounty.org/event/1st-annual-snow-ball/3690/",
+      "predicted_next": "2028-01-01",
+      "predicted_rule": "1st Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "alumni cookie party|duluth",
       "title": "3rd Annual Alumni Cookie Party!",
       "venue": "332 West Michigan St, Suite 300, Duluth, MN, United States, Minnesota 55802",
@@ -8282,6 +8378,30 @@
       "last_url": "https://allevents.in/duluth/the-second-annual-hunters-helmet/200031327126210",
       "predicted_next": "2028-01-08",
       "predicted_rule": "2nd Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "icebreaker invitational|duluth",
+      "title": "31st Annual Icebreaker Invitational",
+      "venue": "Duluth, Minnesota",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 31,
+      "signal_reasons": [
+        "title says \"31st Annual\""
+      ],
+      "last_date": "2027-01-08",
+      "last_url": "https://allevents.in/duluth/31st-annual-icebreaker-invitational/200030850785003",
+      "predicted_next": "2028-01-14",
+      "predicted_rule": "2nd Friday of January",
       "evidence": [
         "scrape"
       ],
