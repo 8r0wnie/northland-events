@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T10:29:29",
+  "generated": "2026-12-28T10:30:18",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -8210,30 +8210,6 @@
       "last_url": "https://allevents.in/hayward/4th-annual-new-years-night-ride-2027/200031195812818",
       "predicted_next": "2028-01-01",
       "predicted_rule": "1st Saturday of January",
-      "evidence": [
-        "scrape"
-      ],
-      "owner_decision": ""
-    },
-    {
-      "key": "first day hike|duluth",
-      "title": "Annual First Day Hike",
-      "venue": "Copper Falls State Park",
-      "city": "Mellen",
-      "area": "Duluth",
-      "category": "sports-rec",
-      "years_seen": [
-        "2027"
-      ],
-      "occurrence_count": 1,
-      "claimed_annual_number": null,
-      "signal_reasons": [
-        "title says \"annual\""
-      ],
-      "last_date": "2027-01-01",
-      "last_url": "https://duluthreader.com/events/2027/01/01/151398-annual-first-day-hike",
-      "predicted_next": "2028-01-01",
-      "predicted_rule": "every January 1",
       "evidence": [
         "scrape"
       ],

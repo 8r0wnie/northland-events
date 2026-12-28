@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T10:29:26Z",
-  "count": 96,
+  "generated": "2026-12-28T10:30:15Z",
+  "count": 79,
   "events": [
     {
       "key": "58f8198b48bd5e72",
@@ -206,6 +206,64 @@
       }
     },
     {
+      "key": "a4692e9ef4db8eef",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+        }
+      ],
+      "title": "Based",
+      "start": "2026-12-31T00:00:00",
+      "end": "2027-01-01T00:00:00",
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Based on car accident statistics from previous years.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+      }
+    },
+    {
+      "key": "9a0cc65260e477af",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+        }
+      ],
+      "title": "Methodology",
+      "start": "2026-12-31T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Or",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+      }
+    },
+    {
       "key": "4116088c76d0e076",
       "reason": "read from page text",
       "source_ids": [
@@ -232,6 +290,64 @@
       "source": {
         "name": "CHUM",
         "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "f0fb95ea997ba1d7",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+        }
+      ],
+      "title": "Methodology",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Over 10 years (2015-2024) with county and state populations to calculate per capita rates. Population data and the 200 largest counties are based on\u2026",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+      }
+    },
+    {
+      "key": "fd3ad905fd92ef38",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+        }
+      ],
+      "title": "When many revelers are heading home",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "When many revelers are heading home after the festivities, is the most dangerous time to drive.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
       }
     },
     {
@@ -1015,35 +1131,6 @@
       "source": {
         "name": "Red Cliff Band of Lake Superior Chippewa",
         "url": "https://www.redcliff-nsn.gov/newslist.php"
-      }
-    },
-    {
-      "key": "8d013ebe99484126",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/23/trail-by-trail-ironwood-hermantown-duluth/"
-        }
-      ],
-      "title": "Trail by Trail: Ironwood, Hermantown, Duluth",
-      "start": "2027-02-06T11:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "IRONWOOD, Mich.- The Mt. Zion Snocross National has kicked off. There will be a club ride on Saturday, Feb. 6.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/23/trail-by-trail-ironwood-hermantown-duluth/"
       }
     },
     {
@@ -2091,64 +2178,6 @@
       }
     },
     {
-      "key": "5ea2b9e915a76091",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Eau Claire Express at Duluth Huskies",
-      "start": "2027-06-01T11:35:00",
-      "end": "2027-06-01T15:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "9c3447fd35eecb14",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Eau Claire Express at Duluth Huskies",
-      "start": "2027-06-02T18:35:00",
-      "end": "2027-06-02T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
       "key": "5b3d83594afc5291",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -2171,325 +2200,6 @@
       "category": "other",
       "price": "",
       "description": "A Jason Isbell record always lands like a decoder ring in the ears and hearts of his audience, a soundtrack to his world and magically to theirs, too. Weathervanes carries the same revelatory power. This is a storyteller at the peak of his craft, observing his fellow wanderers, looking inside and trying to understand, reducing a universe to four minutes. He shrinks life small enough to name the fear and then strip it away, helping his listeners make sense of how two plus two stops equaling four once you reach a certain age -- and carry a certain amount of scars.",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "c6f7f977a90ae8f6",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Eau Claire Express at Duluth Huskies",
-      "start": "2027-06-10T18:35:00",
-      "end": "2027-06-10T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "3c132a4b5bded200",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Eau Claire Express at Duluth Huskies",
-      "start": "2027-06-11T18:35:00",
-      "end": "2027-06-11T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "6acd4f7d119a9367",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Thunder Bay Border Cats at Duluth Huskies",
-      "start": "2027-06-12T17:35:00",
-      "end": "2027-06-12T21:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "fd620ae83ee20495",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Thunder Bay Border Cats at Duluth Huskies",
-      "start": "2027-06-13T15:05:00",
-      "end": "2027-06-13T19:05:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "addbba9d6a70d944",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Wisconsin Rapids Rafters at Duluth Huskies",
-      "start": "2027-06-15T18:35:00",
-      "end": "2027-06-15T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "803ec35f57bb61f9",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Wisconsin Rapids Rafters at Duluth Huskies",
-      "start": "2027-06-16T18:35:00",
-      "end": "2027-06-16T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "eca3c482a47c6879",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Waterloo Bucks at Duluth Huskies",
-      "start": "2027-06-21T18:35:00",
-      "end": "2027-06-21T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "087d1f30696b9154",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Waterloo Bucks at Duluth Huskies",
-      "start": "2027-06-22T18:35:00",
-      "end": "2027-06-22T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "a702045c1f95a5b4",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "La Crosse Loggers at Duluth Huskies",
-      "start": "2027-06-25T18:35:00",
-      "end": "2027-06-25T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "80da85aebbad634f",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "La Crosse Loggers at Duluth Huskies",
-      "start": "2027-06-26T15:05:00",
-      "end": "2027-06-26T19:05:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "59aac8817ff47a44",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Mankato MoonDogs at Duluth Huskies",
-      "start": "2027-07-01T18:35:00",
-      "end": "2027-07-01T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
@@ -2526,64 +2236,6 @@
       }
     },
     {
-      "key": "945bc8ce511741fb",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Mankato MoonDogs at Duluth Huskies",
-      "start": "2027-07-02T18:35:00",
-      "end": "2027-07-02T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "53abd19ee6303d12",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Badlands Big Sticks at Duluth Huskies",
-      "start": "2027-07-03T18:35:00",
-      "end": "2027-07-03T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
       "key": "42e5b77b81586838",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -2610,151 +2262,6 @@
       "source": {
         "name": "Adams Publishing Wisconsin Local Events (evvnt)",
         "url": "https://www.apg-wi.com"
-      }
-    },
-    {
-      "key": "ddaf66842c41cf7b",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Badlands Big Sticks at Duluth Huskies",
-      "start": "2027-07-04T13:05:00",
-      "end": "2027-07-04T17:05:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "cba91945e0d75ddb",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Wausau Woodchucks at Duluth Huskies",
-      "start": "2027-07-06T18:35:00",
-      "end": "2027-07-06T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "9da41ed0e5c74185",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Wausau Woodchucks at Duluth Huskies",
-      "start": "2027-07-07T18:35:00",
-      "end": "2027-07-07T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "cf2373638ed434ec",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Bismarck Larks at Duluth Huskies",
-      "start": "2027-07-08T18:35:00",
-      "end": "2027-07-08T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "8a450877b05cbbb0",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "mesabi-tribune-events"
-      ],
-      "sources": [
-        {
-          "name": "Mesabi Tribune Local Events (evvnt)",
-          "url": "https://www.mesabitribune.com/local-events"
-        }
-      ],
-      "title": "Bismarck Larks at Duluth Huskies",
-      "start": "2027-07-09T18:35:00",
-      "end": "2027-07-09T22:35:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Wade Stadium",
-      "city": "Duluth",
-      "area": "Iron Range",
-      "category": "other",
-      "price": "",
-      "description": "",
-      "image": "",
-      "source": {
-        "name": "Mesabi Tribune Local Events (evvnt)",
-        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
