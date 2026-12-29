@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T10:30:18",
+  "generated": "2026-12-29T10:30:23",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -8840,6 +8840,30 @@
       "owner_decision": ""
     },
     {
+      "key": "fundraiser gala|washburn county",
+      "title": "5th Annual Fundraiser & Gala",
+      "venue": "Shell Lake Arts Center",
+      "city": "",
+      "area": "Washburn County",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 5,
+      "signal_reasons": [
+        "title says \"5th Annual\""
+      ],
+      "last_date": "2027-05-15",
+      "last_url": "https://www.washburncounty.org/event/5th-annual-fundraiser-%26-gala/3422/",
+      "predicted_next": "2028-05-20",
+      "predicted_rule": "3rd Saturday of May",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "spooner school of dance recital|spooner",
       "title": "Spooner School of Dance 25th Annual Recital",
       "venue": "",
@@ -9179,6 +9203,30 @@
       "last_url": "https://naturallybetterhere.com/event/palisades-38th-annual-midwinter-festival/",
       "predicted_next": "2027-02-06",
       "predicted_rule": "1st Saturday of February",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "confirmed"
+    },
+    {
+      "key": "winter family camp|finland",
+      "title": "Winter Family Camp 2025",
+      "venue": "Wolf Ridge Environmental Learning Center",
+      "city": "Finland",
+      "area": "Finland",
+      "category": "family",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2026-02-13",
+      "last_url": "https://wolf-ridge.org/event/winter-family-camp-2026/",
+      "predicted_next": "2027-02-12",
+      "predicted_rule": "2nd Friday of February",
       "evidence": [
         "backfill-tribe"
       ],
