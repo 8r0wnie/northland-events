@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T10:30:20Z",
-  "count": 80,
+  "generated": "2026-12-30T10:35:27Z",
+  "count": 83,
   "events": [
     {
       "key": "3dd7a91b054228c7",
@@ -29,6 +29,35 @@
       "source": {
         "name": "Ironwood Area Chamber",
         "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "dec966872cc266bb",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/second-harvest-northland-food-distribution-postponed-to-december-30/"
+        }
+      ],
+      "title": "Second Harvest Northland Food Distribution Postponed to December 30",
+      "start": "2026-12-30T13:30:00",
+      "end": "2026-12-30T14:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "other",
+      "price": "",
+      "description": "The food distributions through Second Harvest that were scheduled for December 23 have been rescheduled to Wednesday, December 30. They will be held 11:30 - noon at the Grand Portage Community Center, and 1:30 - 2 PM at the Grand Marais Community Center.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/second-harvest-northland-food-distribution-postponed-to-december-30/"
       }
     },
     {
@@ -61,6 +90,35 @@
       }
     },
     {
+      "key": "3a11984df8267a8f",
+      "reason": "read from page text",
+      "source_ids": [
+        "grand-portage-mn"
+      ],
+      "sources": [
+        {
+          "name": "Grand Portage Band",
+          "url": "https://www.grandportage.com/index.php/events/glow-event"
+        }
+      ],
+      "title": "GLOW PARTY",
+      "start": "2026-12-31T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Grand Portage",
+      "area": "Grand Portage",
+      "category": "community",
+      "price": "",
+      "description": "Dec 31, 2026",
+      "image": "",
+      "source": {
+        "name": "Grand Portage Band",
+        "url": "https://www.grandportage.com/index.php/events/glow-event"
+      }
+    },
+    {
       "key": "0d01a32a7b0a4c4f",
       "reason": "read from page text",
       "source_ids": [
@@ -87,6 +145,35 @@
       "source": {
         "name": "CHUM",
         "url": "https://www.chumduluth.org/events"
+      }
+    },
+    {
+      "key": "61d106662bdb8767",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/cook-county-co-op-holiday-hours/"
+        }
+      ],
+      "title": "Cook County Co-Op Holiday Hours",
+      "start": "2026-12-31T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "Cook County Co-op",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "holiday",
+      "price": "",
+      "description": "The Cook County Co-Op hours on December 31st are 8 AM to 4 PM; the co-op will be closed Friday, January 1.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/cook-county-co-op-holiday-hours/"
       }
     },
     {
@@ -119,64 +206,6 @@
       }
     },
     {
-      "key": "a4692e9ef4db8eef",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
-        }
-      ],
-      "title": "Based",
-      "start": "2026-12-31T00:00:00",
-      "end": "2027-01-01T00:00:00",
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Based on car accident statistics from previous years.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
-      }
-    },
-    {
-      "key": "9a0cc65260e477af",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
-        }
-      ],
-      "title": "Methodology",
-      "start": "2026-12-31T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Or",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
-      }
-    },
-    {
       "key": "4116088c76d0e076",
       "reason": "read from page text",
       "source_ids": [
@@ -206,36 +235,36 @@
       }
     },
     {
-      "key": "f0fb95ea997ba1d7",
+      "key": "fb02b5f9a77d5981",
       "reason": "read from page text",
       "source_ids": [
-        "northern-news-now"
+        "ironwood-chamber"
       ],
       "sources": [
         {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "Methodology",
-      "start": "2027-01-01T00:00:00",
+      "title": "ROCK-IT X LIVE at Iron Horse Saloon",
+      "start": "2026-12-31T21:00:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "times": [],
       "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "music",
       "price": "",
-      "description": "Over 10 years (2015-2024) with county and state populations to calculate per capita rates. Population data and the 200 largest counties are based on...",
+      "description": "December 31 @ 9:00 pm",
       "image": "",
       "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
-      "key": "fd3ad905fd92ef38",
+      "key": "81f2c6d055ac8edc",
       "reason": "read from page text",
       "source_ids": [
         "northern-news-now"
@@ -243,10 +272,10 @@
       "sources": [
         {
           "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+          "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
         }
       ],
-      "title": "When many revelers are heading home",
+      "title": "Placing 5.3 million Americans",
       "start": "2027-01-01T00:00:00",
       "end": null,
       "all_day": true,
@@ -256,11 +285,69 @@
       "area": "Duluth",
       "category": "community",
       "price": "",
-      "description": "When many revelers are heading home after the festivities, is the most dangerous time to drive.",
+      "description": "Placing 5.3 million Americans at risk of losing coverage. Several million additional recipients who are exempt from the requirements face additional paperwork before accessing their benefits, Aeroflow Urology reports.",
       "image": "",
       "source": {
         "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/"
+        "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+      }
+    },
+    {
+      "key": "e883c286dc8d26c4",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+        }
+      ],
+      "title": "Now, the",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Implementation deadline remains in place.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+      }
+    },
+    {
+      "key": "6cb7d5b31acf850a",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "First Day Hike",
+      "start": "2027-01-01T10:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "price": "",
+      "description": "January 1 @ 10:00 am",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
@@ -322,6 +409,35 @@
       }
     },
     {
+      "key": "5f89b38969170c66",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+        }
+      ],
+      "title": "Deadline arrives just two days",
+      "start": "2027-01-03T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": ".",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+      }
+    },
+    {
       "key": "d510e625bd366540",
       "reason": "read from page text",
       "source_ids": [
@@ -351,6 +467,35 @@
       }
     },
     {
+      "key": "8c5ae07452cbe159",
+      "reason": "read from page text",
+      "source_ids": [
+        "northern-news-now"
+      ],
+      "sources": [
+        {
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/29/man-accused-killing-18-year-old-who-vanished-train-station-before-dad-arrived-33-years-ago/"
+        }
+      ],
+      "title": "His preliminary hearing is",
+      "start": "2027-01-06T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": ". It was not immediately clear whether he had entered a plea or hired an attorney.",
+      "image": "",
+      "source": {
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/29/man-accused-killing-18-year-old-who-vanished-train-station-before-dad-arrived-33-years-ago/"
+      }
+    },
+    {
       "key": "ce3c28c6f2534dba",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -377,6 +522,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06/"
+      }
+    },
+    {
+      "key": "f76eff48a9c57a0a",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-10/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-01-10T16:00:00",
+      "end": "2027-01-10T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-10/"
       }
     },
     {
@@ -583,6 +757,35 @@
       }
     },
     {
+      "key": "34a59c19d5332cd7",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-17/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-01-17T16:00:00",
+      "end": "2027-01-17T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-17/"
+      }
+    },
+    {
       "key": "085cd028fe82b5ed",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -725,6 +928,35 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "0f600caae06117d7",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-24/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-01-24T16:00:00",
+      "end": "2027-01-24T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-24/"
       }
     },
     {
@@ -931,6 +1163,35 @@
       }
     },
     {
+      "key": "6af22fe093c8c18a",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-31/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-01-31T16:00:00",
+      "end": "2027-01-31T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-01-31/"
+      }
+    },
+    {
       "key": "6431f4654876e3be",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1073,6 +1334,35 @@
       "source": {
         "name": "Red Cliff Band of Lake Superior Chippewa",
         "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
+      "key": "da29ad77e5d6b0c4",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-07/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-02-07T16:00:00",
+      "end": "2027-02-07T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-07/"
       }
     },
     {
@@ -1250,6 +1540,35 @@
       }
     },
     {
+      "key": "a43c6607e960d71f",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-14/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-02-14T16:00:00",
+      "end": "2027-02-14T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-14/"
+      }
+    },
+    {
       "key": "7dd8aada26a8bb9f",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1363,6 +1682,64 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/bingo-7/"
+      }
+    },
+    {
+      "key": "b9e6d5d3f000780b",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/violence-prevention-center-annual-event/"
+        }
+      ],
+      "title": "Violence Prevention Center Annual Event",
+      "start": "2027-02-20T17:00:00",
+      "end": "2027-02-20T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Johnson Heritage Post",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "other",
+      "price": "",
+      "description": "The Violence Prevention Center invites the public to attend their 2027 Annual Event at Johnson Heritage Post on Saturday, February 20th, starting at 5 PM.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/violence-prevention-center-annual-event/"
+      }
+    },
+    {
+      "key": "a6ab4293fd0c84ae",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-21/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-02-21T16:00:00",
+      "end": "2027-02-21T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-21/"
       }
     },
     {
@@ -1482,6 +1859,64 @@
       }
     },
     {
+      "key": "f3039ed87efebd69",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/lutsen-trail-breakers-second-annual-caribou-classic-ice-fishing-tournament/"
+        }
+      ],
+      "title": "Lutsen Trail Breakers Second Annual Caribou Classic Ice Fishing Tournament",
+      "start": "2027-02-27T09:00:00",
+      "end": "2027-02-27T14:15:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Caribou Lake",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "The Lutsen Trail Breakers Snowmobile Club is hosting the second annual Caribou Classic Ice Fishing Tournament at Caribou Lake in Lutsen on Saturday, February 27th. Register onsite starting at 9 AM. More information is available via the Lutsen Trailbreakers Facebook page.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/lutsen-trail-breakers-second-annual-caribou-classic-ice-fishing-tournament/"
+      }
+    },
+    {
+      "key": "e3119840f59f94fd",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-28/"
+        }
+      ],
+      "title": "Sunday Afternoon Pick-up Hockey for Women, Girls, and Nonbinary People",
+      "start": "2027-02-28T16:00:00",
+      "end": "2027-02-28T17:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "Cook County Community Center",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Women, girls, and nonbinary people are invited to join in a drop-in hockey gathering at the Community Center hockey rink on Sundays at 4 PM. Bring your own skates and stick. Pucks and personal protective equipment not required, but recommended if you have them. These drop-in events are open to all girls and nonbinary people ages 10 and up. For more information or to get added to the email list, contact Ada at sundayhockeycookcounty@gmail.com.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/sunday-afternoon-pick-up-hockey-for-women-girls-and-nonbinary-people-2027-02-28/"
+      }
+    },
+    {
       "key": "cf5b6d433d597f3c",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1569,35 +2004,6 @@
       }
     },
     {
-      "key": "8a00caa719588789",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
-        }
-      ],
-      "title": "Tofte Township meeting",
-      "start": "2027-03-11T19:00:00",
-      "end": "2027-03-11T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Tofte Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11/"
-      }
-    },
-    {
       "key": "f55be5cbc3483d73",
       "reason": "read from page text",
       "source_ids": [
@@ -1656,64 +2062,6 @@
       }
     },
     {
-      "key": "559c25a803554cdd",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
-        }
-      ],
-      "title": "Lutsen Township meeting",
-      "start": "2027-03-16T19:00:00",
-      "end": "2027-03-16T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Lutsen Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16/"
-      }
-    },
-    {
-      "key": "908a855c74509bbe",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/bingo-9/"
-        }
-      ],
-      "title": "BINGO",
-      "start": "2027-03-19T18:00:00",
-      "end": "2027-03-19T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Up Yonder",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The American Legion Unit 413 hosts BINGO Friday, March 19th at Up Yonder, 6-8 pm. All are welcome.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/bingo-9/"
-      }
-    },
-    {
       "key": "38351c34556f4a1d",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -1740,64 +2088,6 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
-      }
-    },
-    {
-      "key": "7840bfd0107df482",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
-        }
-      ],
-      "title": "Restore and Reset: Seasonal Yoga Mini-Retreats",
-      "start": "2027-03-21T13:00:00",
-      "end": "2027-03-21T15:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Community YMCA",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "sports-rec",
-      "price": "",
-      "description": "Sonja Saunders and Amanda Hand are hosting Restore and Reset, a series of seasonal two-hour workshops that include time for reflection, intention-setting, and a 75-minute yoga practice that's suitable for all ability levels. This second session will be just after the Spring Equinox, on Sunday, March 21st, from 1 to 3 PM. For more information or to pre-register, go to lakesuperiorymca.org.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/restore-and-reset-seasonal-yoga-mini-retreats-2/"
-      }
-    },
-    {
-      "key": "c9aeddc99e0bd4fb",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
-        }
-      ],
-      "title": "Regular Meeting of the Board of Commissioners",
-      "start": "2027-03-23T08:30:00",
-      "end": "2027-03-23T08:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Courthouse",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-03-23/"
       }
     },
     {
@@ -1917,93 +2207,6 @@
       }
     },
     {
-      "key": "836c6d569f4372c5",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
-        }
-      ],
-      "title": "Grand Marais City Council Meeting",
-      "start": "2027-04-07T18:30:00",
-      "end": "2027-04-07T18:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Grand Marais City Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-03-2027-04-07/"
-      }
-    },
-    {
-      "key": "1329e4ba0334cda9",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
-        }
-      ],
-      "title": "Tofte Township meeting",
-      "start": "2027-04-08T19:00:00",
-      "end": "2027-04-08T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Tofte Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Tofte Township Board of Supervisors meets on the second Thursday of each month at the Tofte Town Hall at 7 pm. More information at toftemn.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14-2027-02-11-2027-03-11-2027-04-08/"
-      }
-    },
-    {
-      "key": "175a7148b9543090",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-09-2027-04-13/"
-        }
-      ],
-      "title": "Schroeder Township meeting",
-      "start": "2027-04-13T19:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Schroeder Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-09-2027-04-13/"
-      }
-    },
-    {
       "key": "273f9faf309d0c75",
       "reason": "read from page text",
       "source_ids": [
@@ -2033,64 +2236,6 @@
       }
     },
     {
-      "key": "3453bcd24adf47f9",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/bingo-10/"
-        }
-      ],
-      "title": "BINGO",
-      "start": "2027-04-16T18:00:00",
-      "end": "2027-04-16T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Up Yonder",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The American Legion Unit 413 hosts BINGO Friday, April 16th at Up Yonder, 6-8 pm. All are welcome.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/bingo-10/"
-      }
-    },
-    {
-      "key": "cc216739f3da57d8",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16-2027-04-20/"
-        }
-      ],
-      "title": "Lutsen Township meeting",
-      "start": "2027-04-20T19:00:00",
-      "end": "2027-04-20T19:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Lutsen Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Lutsen Township board meets on the third Tuesday of each month at the Lutsen Town Hall at 7 pm. More information at lutsentownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19-2027-02-16-2027-03-16-2027-04-20/"
-      }
-    },
-    {
       "key": "0dbff2ae0b340230",
       "reason": "read from page text",
       "source_ids": [
@@ -2117,93 +2262,6 @@
       "source": {
         "name": "Historic Ironwood Theatre",
         "url": "https://www.ironwoodtheatre.net/about-us/latest-news/"
-      }
-    },
-    {
-      "key": "e4097b3619435c3f",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-04-27/"
-        }
-      ],
-      "title": "Regular Meeting of the Board of Commissioners",
-      "start": "2027-04-27T08:30:00",
-      "end": "2027-04-27T08:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Cook County Courthouse",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Cook County Board of Commissioners meets on the second and fourth Tuesday of each month at 8:30 a.m. in the Commissioners Room.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/regular-meeting-of-the-board-of-commissioners-3-2026-01-27-2026-02-24-2026-03-24-2026-04-28-2026-05-26-2026-06-23-2026-07-28-2026-08-25-2026-09-22-2026-10-27-2026-11-24-2026-12-22-2027-0-23-2027-04-27/"
-      }
-    },
-    {
-      "key": "1ea1e36f87b59c72",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-07-2027-05-05/"
-        }
-      ],
-      "title": "Grand Marais City Council Meeting",
-      "start": "2027-05-05T18:30:00",
-      "end": "2027-05-05T18:30:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Grand Marais City Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The Grand Marais City Council meets on the first and third Wednesdays of the month at 6:30 pm in the Council Chambers at City Hall. More information at ci.grand-marais.mn.us.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06-2027-02-0-07-2027-05-05/"
-      }
-    },
-    {
-      "key": "456d4e4dc3ae26bd",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-13-2027-05-11/"
-        }
-      ],
-      "title": "Schroeder Township meeting",
-      "start": "2027-05-11T19:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "Schroeder Town Hall",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "community",
-      "price": "",
-      "description": "The regular Schroeder Township Board of Supervisors meeting is held on the second Tuesday of the month at the Schroeder Town Hall at 7 pm. More information at schroedertownship.com.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/schroeder-township-meeting-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08-2027-01-12-2027-02-09-202-13-2027-05-11/"
       }
     },
     {
@@ -2316,6 +2374,35 @@
       "category": "sports-rec",
       "price": "",
       "description": "The Fox is a two day stage race that features 60+ mile days through the heart of the North Shore wilds. The Fox will start in Finland, MN, on Saturday July 10. Riders will travel to Grand Marais for their overnight camping experience. On Sunday, riders will travel a different route back to Finland for the finish. The Fox is a timed event. Day 1: Finland to Grand Marais 62 miles: 4000 ft of climbing. Mostly well maintained gravel road. Dropping the final few paved miles into Grand Marais is a magical experience. Day 2: Grand Marais to Finland 70 miles: 2700 ft of climbing.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "fcc9078c405a8bd7",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Clearwater Forest Adventure-A-Thon",
+      "start": "2027-07-17T10:30:00",
+      "end": "2027-07-17T14:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "16595 Crooked Lake Road",
+      "city": "Deerwood",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "Join us for a fun event in the heart of Clearwater Forest! Kayak/Canoe, bike, and run among the beautiful Clearwater Forest property! Race as an individual, team, or relay! Paddle 1.8 miles Bike 1.7 miles (option to bike on our camp road or on our mountain bike trails!) Run/Walk 1.7 miles Relay: Relays consist of 2-3 relay team members per relay team. Each team member does 1 or 2 segments of the triathlon. Do not complete a registration for each relay team member. Only the relay team captain should register for their relay. Team: Teams consist of 2-3 team members per team.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",

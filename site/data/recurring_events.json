@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T10:30:23",
+  "generated": "2026-12-30T10:35:30",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -8600,6 +8600,30 @@
       "owner_decision": ""
     },
     {
+      "key": "manoomin wild rice showcase at folsr s meeting|superior",
+      "title": "Manoomin (Wild Rice) Showcase at FOLSR's 2027 Annual Meeting",
+      "venue": "Lake Superior Estuarium",
+      "city": "Superior",
+      "area": "Superior",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-02-09",
+      "last_url": "https://allevents.in/superior/manoomin-wild-rice-showcase-at-folsrs-2027-annual-meeting/100002007580720979",
+      "predicted_next": "2028-02-08",
+      "predicted_rule": "2nd Tuesday of February",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "gull lake ice fishing contest|washburn county",
       "title": "47th Annual Gull Lake Ice Fishing Contest",
       "venue": "Wolf Point Bar & Grill",
@@ -9232,6 +9256,31 @@
       ],
       "owner_decision": "",
       "status": "confirmed"
+    },
+    {
+      "key": "vintage snowmobile ride|aitkin",
+      "title": "Annual Vintage Snowmobile Ride",
+      "venue": "The Landing",
+      "city": "Aitkin",
+      "area": "Aitkin",
+      "category": "family",
+      "years_seen": [
+        "2024"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2024-02-10",
+      "last_url": "https://naturallybetterhere.com/event/annual-vintage-snowmobile-ride/",
+      "predicted_next": "2027-02-13",
+      "predicted_rule": "2nd Saturday of February",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "likely"
     }
   ],
   "rejected": [
