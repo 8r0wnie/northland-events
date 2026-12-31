@@ -1330,7 +1330,7 @@
      "url": "https://ely.org/events/ping-pong/"
     },
     "2027": {
-     "date": "2027-02-21",
+     "date": "2027-02-28",
      "title": "Ping Pong",
      "source_count": 1,
      "url": "https://ely.org/events/ping-pong/"
@@ -2028,7 +2028,7 @@
      "url": "https://visitduluth.com/event/between-howls-september-residency-in-the-yard/"
     },
     "2027": {
-     "date": "2027-02-22",
+     "date": "2027-03-01",
      "title": "Between Howls | September Residency in The Yard!",
      "source_count": 1,
      "url": "https://visitduluth.com/event/between-howls-september-residency-in-the-yard/"
@@ -2478,6 +2478,12 @@
      "title": "Story Time at Hibbing Public Library",
      "source_count": 1,
      "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=1968"
+    },
+    "2027": {
+     "date": "2027-01-12",
+     "title": "Story Time at Hibbing Public Library",
+     "source_count": 1,
+     "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=2000"
     }
    },
    "too_frequent": false
@@ -2845,8 +2851,8 @@
    "too_frequent": true
   },
   "cultural ceremonies community drum group|cloquet": {
-   "title": "Cultural Ceremonies - Community Drum Group",
-   "venue": "1713 Animikii Road, Cloquet, MN",
+   "title": "Cultural Ceremonies: Community Drum Group",
+   "venue": "1713 Animikii Rd",
    "city": "Cloquet",
    "area": "Cloquet",
    "category": "community",
@@ -2854,6 +2860,12 @@
     "2026": {
      "date": "2026-12-29",
      "title": "Cultural Ceremonies - Community Drum Group",
+     "source_count": 1,
+     "url": "https://fdlband.org/calendar.php"
+    },
+    "2027": {
+     "date": "2027-01-26",
+     "title": "Cultural Ceremonies: Community Drum Group",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
     }
@@ -3281,12 +3293,18 @@
    "venue": "109 W Superior St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "community",
+   "category": "food-drink",
    "occurrences": {
     "2026": {
      "date": "2026-12-30",
      "title": "Trivia Night Wednesdays!",
      "source_count": 1,
+     "url": "https://allevents.in/duluth/trivia-night-wednesdays/200031372679221"
+    },
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Trivia Night Wednesdays!",
+     "source_count": 2,
      "url": "https://allevents.in/duluth/trivia-night-wednesdays/200031372679221"
     }
    },
@@ -4239,7 +4257,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "arts",
+   "category": "other",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -4634,6 +4652,12 @@
      "title": "Executive Committee Meeting",
      "source_count": 1,
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=10096"
+    },
+    "2027": {
+     "date": "2027-01-14",
+     "title": "Executive Committee Meeting",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=13038"
     }
    },
    "too_frequent": false
@@ -4666,6 +4690,12 @@
      "title": "Health & Human Services",
      "source_count": 1,
      "url": "https://www.douglascountywi.gov/Calendar.aspx?EID=5082"
+    },
+    "2027": {
+     "date": "2027-01-14",
+     "title": "Health & Human Services",
+     "source_count": 1,
+     "url": "https://www.douglascountywi.gov/Calendar.aspx?EID=5083"
     }
    },
    "too_frequent": false
@@ -4870,6 +4900,12 @@
      "title": "Trivia",
      "source_count": 1,
      "url": "https://wildstatecider.com/event/trivia-33/"
+    },
+    "2027": {
+     "date": "2027-01-28",
+     "title": "Trivia",
+     "source_count": 2,
+     "url": "https://wildstatecider.com/event/trivia-9/"
     }
    },
    "too_frequent": true
@@ -5720,9 +5756,15 @@
      "title": "Exchange Day",
      "source_count": 1,
      "url": "https://www.silverbaymn.gov/calendar.php"
+    },
+    "2027": {
+     "date": "2027-06-12",
+     "title": "Exchange Day",
+     "source_count": 1,
+     "url": "https://www.silverbaymn.gov/calendar.php"
     }
    },
-   "too_frequent": false
+   "too_frequent": true
   },
   "uw superior men s soccer vs saint john s|superior": {
    "title": "UW-Superior Men's Soccer vs Saint John's",
@@ -7233,8 +7275,8 @@
    "too_frequent": true
   },
   "cultural ceremonies men s drum group|cloquet": {
-   "title": "Cultural Ceremonies - Men's Drum Group",
-   "venue": "1713 Animikii Road, Cloquet, MN",
+   "title": "Cultural Ceremonies: Men's Drum Group",
+   "venue": "1713 Animikii Rd",
    "city": "Cloquet",
    "area": "Cloquet",
    "category": "community",
@@ -7242,6 +7284,12 @@
     "2026": {
      "date": "2026-12-15",
      "title": "Cultural Ceremonies - Men's Drum Group",
+     "source_count": 1,
+     "url": "https://fdlband.org/calendar.php"
+    },
+    "2027": {
+     "date": "2027-01-19",
+     "title": "Cultural Ceremonies: Men's Drum Group",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
     }
@@ -8197,8 +8245,8 @@
    "too_frequent": true
   },
   "cultural ceremonies women s group|cloquet": {
-   "title": "Cultural Ceremonies - Women's Group",
-   "venue": "1713 Animikii Road, Cloquet, MN",
+   "title": "Cultural Ceremonies: Women's Group",
+   "venue": "1713 Animikii Rd",
    "city": "Cloquet",
    "area": "Cloquet",
    "category": "community",
@@ -8206,6 +8254,12 @@
     "2026": {
      "date": "2026-12-17",
      "title": "Cultural Ceremonies - Women's Group",
+     "source_count": 1,
+     "url": "https://fdlband.org/calendar.php"
+    },
+    "2027": {
+     "date": "2027-01-21",
+     "title": "Cultural Ceremonies: Women's Group",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
     }
@@ -9450,7 +9504,7 @@
      "url": "https://fdlband.org/calendar.php"
     },
     "2027": {
-     "date": "2027-06-20",
+     "date": "2027-07-18",
      "title": "Elder Sunday Movies",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
@@ -9936,6 +9990,12 @@
      "title": "Mandala Rock Painting Class",
      "source_count": 1,
      "url": "https://wildstatecider.com/event/mandala-rock-painting-class-5/"
+    },
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Mandala Rock Painting Class",
+     "source_count": 1,
+     "url": "https://wildstatecider.com/event/mandala-rock-painting-class-6/"
     }
    },
    "too_frequent": true
@@ -11255,8 +11315,8 @@
    "too_frequent": false
   },
   "cultural ceremonies full moon ceremony|cloquet": {
-   "title": "Cultural Ceremonies - Full Moon Ceremony",
-   "venue": "1713 Animikii Road, Cloquet, MN",
+   "title": "Cultural Ceremonies: Full Moon Ceremony",
+   "venue": "1713 Animikii Rd",
    "city": "Cloquet",
    "area": "Cloquet",
    "category": "community",
@@ -11264,6 +11324,12 @@
     "2026": {
      "date": "2026-12-27",
      "title": "Cultural Ceremonies - Full Moon Ceremony",
+     "source_count": 1,
+     "url": "https://fdlband.org/calendar.php"
+    },
+    "2027": {
+     "date": "2027-01-24",
+     "title": "Cultural Ceremonies: Full Moon Ceremony",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
     }
@@ -19654,7 +19720,7 @@
   },
   "room for grief|duluth": {
    "title": "Room for Grief",
-   "venue": "Halcyon House",
+   "venue": "11 East Michigan St, Duluth, MN, United States, Minnesota 55802",
    "city": "Duluth",
    "area": "Duluth",
    "category": "community",
@@ -19668,8 +19734,8 @@
     "2027": {
      "date": "2027-01-10",
      "title": "Room for Grief",
-     "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/room-for-grief/2027-01-10/"
+     "source_count": 2,
+     "url": "https://allevents.in/duluth/room-for-grief/200031410110908"
     }
    },
    "too_frequent": true
@@ -19896,10 +19962,10 @@
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12853"
     },
     "2027": {
-     "date": "2027-01-07",
+     "date": "2027-01-14",
      "title": "Xtreme Bar Bingo - Mason Jar Pub",
      "source_count": 1,
-     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12854"
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12855"
     }
    },
    "too_frequent": false
@@ -21872,7 +21938,7 @@
   },
   "live in lounge|bayfield county": {
    "title": "Live in the Lounge",
-   "venue": "",
+   "venue": "StageNorth Lounge",
    "city": "Washburn",
    "area": "Bayfield County",
    "category": "music",
@@ -21882,6 +21948,12 @@
      "title": "Live in the Lounge",
      "source_count": 1,
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12291"
+    },
+    "2027": {
+     "date": "2027-01-14",
+     "title": "Live in the Lounge",
+     "source_count": 2,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12585"
     }
    },
    "too_frequent": false
@@ -22261,8 +22333,8 @@
    "too_frequent": false
   },
   "cultural ceremonies men s sweat lodge|cloquet": {
-   "title": "Cultural Ceremonies - Men's Sweat Lodge",
-   "venue": "1713 Animikii Road, Cloquet, MN",
+   "title": "Cultural Ceremonies: Men's Sweat Lodge",
+   "venue": "1713 Animikii Rd",
    "city": "Cloquet",
    "area": "Cloquet",
    "category": "community",
@@ -22270,6 +22342,12 @@
     "2026": {
      "date": "2026-12-16",
      "title": "Cultural Ceremonies - Men's Sweat Lodge",
+     "source_count": 1,
+     "url": "https://fdlband.org/calendar.php"
+    },
+    "2027": {
+     "date": "2027-01-20",
+     "title": "Cultural Ceremonies: Men's Sweat Lodge",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
     }
@@ -22329,7 +22407,7 @@
    "venue": "209 E. Sheridan Street Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "other",
+   "category": "arts",
    "occurrences": {
     "2026": {
      "date": "2026-12-31",
@@ -22408,10 +22486,10 @@
      "url": "https://www.perfectduluthday.com/the-event/canta-conmigo-spanish-music-for-kids-and-caregivers/2026-12-18/"
     },
     "2027": {
-     "date": "2027-01-29",
+     "date": "2027-02-05",
      "title": "Canta Conmigo: Spanish Music for Kids and Caregivers",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/canta-conmigo-spanish-music-for-kids-and-caregivers/2027-01-29/"
+     "url": "https://www.perfectduluthday.com/the-event/canta-conmigo-spanish-music-for-kids-and-caregivers/2027-02-05/"
     }
    },
    "too_frequent": false
@@ -23795,8 +23873,8 @@
    "too_frequent": false
   },
   "cultural ceremonies women s sweat lodge|cloquet": {
-   "title": "Cultural Ceremonies - Women's Sweat Lodge",
-   "venue": "1713 Animikii Road, Cloquet, MN",
+   "title": "Cultural Ceremonies: Women's Sweat Lodge",
+   "venue": "1713 Animikii Rd",
    "city": "Cloquet",
    "area": "Cloquet",
    "category": "community",
@@ -23804,6 +23882,12 @@
     "2026": {
      "date": "2026-12-11",
      "title": "Cultural Ceremonies - Women's Sweat Lodge",
+     "source_count": 1,
+     "url": "https://fdlband.org/calendar.php"
+    },
+    "2027": {
+     "date": "2027-01-22",
+     "title": "Cultural Ceremonies: Women's Sweat Lodge",
      "source_count": 1,
      "url": "https://fdlband.org/calendar.php"
     }
@@ -25786,7 +25870,7 @@
     "2027": {
      "date": "2027-01-29",
      "title": "Cosmic Tour: Adventure to the Edge of the Universe",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://calendar.d.umn.edu/event/107564-cosmic-tour-adventure-to-the-edge-of-the-universe"
     }
    },
@@ -26182,6 +26266,12 @@
      "title": "Wiggles & Giggles at Hibbing Public Library",
      "source_count": 1,
      "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=1972"
+    },
+    "2027": {
+     "date": "2027-01-14",
+     "title": "Wiggles & Giggles at Hibbing Public Library",
+     "source_count": 1,
+     "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=1996"
     }
    },
    "too_frequent": false
@@ -26358,6 +26448,12 @@
      "title": "Popcorn Fridays at Hibbing Public Library",
      "source_count": 1,
      "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=1978"
+    },
+    "2027": {
+     "date": "2027-01-08",
+     "title": "Popcorn Fridays at Hibbing Public Library",
+     "source_count": 1,
+     "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=2004"
     }
    },
    "too_frequent": false
@@ -26534,6 +26630,12 @@
      "title": "Team Trivia",
      "source_count": 1,
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12419"
+    },
+    "2027": {
+     "date": "2027-01-14",
+     "title": "Team Trivia",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12420"
     }
    },
    "too_frequent": false
@@ -27664,10 +27766,10 @@
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12404"
     },
     "2027": {
-     "date": "2027-01-11",
+     "date": "2027-01-14",
      "title": "StrongBodies: Port Wing",
      "source_count": 1,
-     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12957"
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12968"
     }
    },
    "too_frequent": false
@@ -32872,10 +32974,10 @@
      "url": "https://www.perfectduluthday.com/the-event/igloo-dining/2026-12-27/"
     },
     "2027": {
-     "date": "2027-01-31",
+     "date": "2027-02-05",
      "title": "Igloo Dining",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/igloo-dining/2027-01-31/"
+     "url": "https://www.perfectduluthday.com/the-event/igloo-dining/2027-02-05/"
     }
    },
    "too_frequent": false
@@ -32894,10 +32996,10 @@
      "url": "https://www.perfectduluthday.com/the-event/snow-globe-dining/2026-12-27/"
     },
     "2027": {
-     "date": "2027-02-04",
+     "date": "2027-02-05",
      "title": "Snow Globe Dining",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/snow-globe-dining/2027-02-04/"
+     "url": "https://www.perfectduluthday.com/the-event/snow-globe-dining/2027-02-05/"
     }
    },
    "too_frequent": false
@@ -33152,10 +33254,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-sh7d4qp9464jirfiv7u9ckt62b_R20261109T140000_202612301400?calid=g-19"
     },
     "2027": {
-     "date": "2027-02-26",
+     "date": "2027-03-01",
      "title": "Babbitt Pickleball",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-sh7d4qp9464jirfiv7u9ckt62b_R20261109T140000_202702261400?calid=g-19"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-sh7d4qp9464jirfiv7u9ckt62b_R20261109T140000_202703011400?calid=g-19"
     }
    },
    "too_frequent": false
@@ -33212,10 +33314,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-4lf1n32jdgc9upvendhc1qp2rh_202612311330?calid=g-19"
     },
     "2027": {
-     "date": "2027-02-15",
+     "date": "2027-02-16",
      "title": "Open Gym",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-4lf1n32jdgc9upvendhc1qp2rh_202702151330?calid=g-19"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-4lf1n32jdgc9upvendhc1qp2rh_202702161330?calid=g-19"
     }
    },
    "too_frequent": false
@@ -33428,6 +33530,12 @@
      "title": "Bingo Night at VFW Post 3673",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+    },
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Bingo Night at VFW Post 3673",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -33911,7 +34019,7 @@
    "too_frequent": false
   },
   "music bingo|ironwood": {
-   "title": "Music Bingo",
+   "title": "Music BINGO",
    "venue": "Uncle Sam\u2019s Bar",
    "city": "Bessemer",
    "area": "Ironwood",
@@ -33930,6 +34038,12 @@
      "url": "https://felivelife.org/event/music-bingo/",
      "origin": "backfill-tribe",
      "approx": false
+    },
+    "2027": {
+     "date": "2027-01-26",
+     "title": "Music BINGO",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/music-bingo-13/2027-01-26/"
     }
    },
    "too_frequent": true
@@ -35392,10 +35506,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-cfspmpabiq85gj7mdb7s75im8o_R20260304T010000_202701010100?calid=g-19"
     },
     "2027": {
-     "date": "2027-02-25",
+     "date": "2027-02-28",
      "title": "Pickleball",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-cfspmpabiq85gj7mdb7s75im8o_R20260304T010000_202702260100?calid=g-19"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-69317cmaefa1d37ijhqdstm7g9_202703010100?calid=g-19"
     }
    },
    "too_frequent": false
@@ -39582,7 +39696,7 @@
      "url": "https://www.bayfield.org/event/mahjong-mondays/5982/"
     },
     "2027": {
-     "date": "2027-02-22",
+     "date": "2027-03-01",
      "title": "Mahjong Mondays",
      "source_count": 1,
      "url": "https://www.bayfield.org/event/mahjong-mondays/5982/"
@@ -40022,7 +40136,7 @@
      "url": "https://allevents.in/hayward/celebrate-recovery/200031192440140"
     },
     "2027": {
-     "date": "2027-01-05",
+     "date": "2027-01-12",
      "title": "Celebrate Recovery",
      "source_count": 1,
      "url": "https://allevents.in/hayward/celebrate-recovery/200031192440140"
@@ -40706,6 +40820,12 @@
      "title": "Celebrate Recovery",
      "source_count": 1,
      "url": "https://allevents.in/spooner/celebrate-recovery/200030722293034"
+    },
+    "2027": {
+     "date": "2027-01-21",
+     "title": "Celebrate Recovery",
+     "source_count": 1,
+     "url": "https://allevents.in/spooner/celebrate-recovery/200030722293034"
     }
    },
    "too_frequent": false
@@ -40944,7 +41064,7 @@
      "url": "https://allevents.in/cloquet/beading-circle/200030744241935"
     },
     "2027": {
-     "date": "2027-01-15",
+     "date": "2027-05-21",
      "title": "Beading Circle",
      "source_count": 1,
      "url": "https://allevents.in/cloquet/beading-circle/200030744241935"
@@ -42060,7 +42180,7 @@
      "url": "https://allevents.in/superior/dj-trivia/200031269072730"
     },
     "2027": {
-     "date": "2027-01-26",
+     "date": "2027-01-05",
      "title": "DJ Trivia",
      "source_count": 1,
      "url": "https://allevents.in/superior/dj-trivia/200031269072730"
@@ -48942,7 +49062,7 @@
      "url": "https://allevents.in/ironwood/cold-iron-brewing/200031166603025"
     },
     "2027": {
-     "date": "2027-03-11",
+     "date": "2027-01-14",
      "title": "Cold Iron Brewing",
      "source_count": 1,
      "url": "https://allevents.in/ironwood/cold-iron-brewing/200031166603025"
@@ -51032,6 +51152,12 @@
      "title": "Lazy Lightning 420 | Grateful Dead Cover Show",
      "source_count": 2,
      "url": "https://allevents.in/superior/lazy-lightning-420-grateful-dead-cover-show/100002003301286074"
+    },
+    "2027": {
+     "date": "2027-03-04",
+     "title": "Lazy Lightning 420 | Grateful Dead Cover Show",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/lazy-lightning-420-grateful-dead-cover-show/100002008236851483"
     }
    },
    "too_frequent": false
@@ -55338,7 +55464,7 @@
    "category": "sports-rec",
    "occurrences": {
     "2026": {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "title": "Open Skate/Open Hockey",
      "source_count": 1,
      "url": "https://www.washburncounty.org/event/open-skate-open-hockey/3380/"
@@ -57126,7 +57252,7 @@
      "url": ""
     },
     "2027": {
-     "date": "2027-06-21",
+     "date": "2027-07-05",
      "title": "City Council Meeting",
      "source_count": 1,
      "url": ""
@@ -58129,7 +58255,7 @@
    "venue": "Northwoods Partners 760 Miners Dr.",
    "city": "Ely",
    "area": "Ely",
-   "category": "education",
+   "category": "other",
    "occurrences": {
     "2026": {
      "date": "2026-12-15",
@@ -60048,6 +60174,12 @@
      "title": "One Piece!",
      "source_count": 1,
      "url": "https://allevents.in/superior/one-piece/200030859979137"
+    },
+    "2027": {
+     "date": "2027-01-07",
+     "title": "One Piece!",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/one-piece/200030859979137"
     }
    },
    "too_frequent": false
@@ -60814,7 +60946,7 @@
      "url": "https://allevents.in/superior/yoga-strength-sundays-weekly-registration/200030859978335"
     },
     "2027": {
-     "date": "2027-01-10",
+     "date": "2027-02-14",
      "title": "Yoga Strength - Sundays (Weekly Registration)",
      "source_count": 1,
      "url": "https://allevents.in/superior/yoga-strength-sundays-weekly-registration/200031340877038"
@@ -66318,7 +66450,7 @@
      "url": "https://www.instagram.com/johnnybsfoodtruckduluth/?igshid=YmMyMTA2M2Y%3D"
     },
     "2027": {
-     "date": "2027-01-29",
+     "date": "2027-01-30",
      "title": "Johnny B's - Food Truck",
      "source_count": 1,
      "url": "https://www.instagram.com/johnnybsfoodtruckduluth/?igshid=YmMyMTA2M2Y%3D"
@@ -69160,7 +69292,7 @@
      "url": "https://allevents.in/duluth/candlelit-qigong-slow-down-and-unwind/200031075252149"
     },
     "2027": {
-     "date": "2027-01-11",
+     "date": "2027-01-18",
      "title": "Candlelit Qigong: Slow Down & Unwind",
      "source_count": 1,
      "url": "https://allevents.in/duluth/candlelit-qigong-slow-down-and-unwind/200031075252149"
@@ -70954,10 +71086,10 @@
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12861"
     },
     "2027": {
-     "date": "2027-01-07",
+     "date": "2027-01-14",
      "title": "Xtreme Bar Bingo - Battle Axe Saloon",
      "source_count": 1,
-     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12862"
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12863"
     }
    },
    "too_frequent": false
@@ -71490,10 +71622,10 @@
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12838"
     },
     "2027": {
-     "date": "2027-01-07",
+     "date": "2027-01-14",
      "title": "Xtreme Bar Bingo - Morty's Pub",
      "source_count": 1,
-     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12839"
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12840"
     }
    },
    "too_frequent": false
@@ -72172,7 +72304,7 @@
     "2027": {
      "date": "2027-02-05",
      "title": "Out on a Limb: Textured Birch Painting Class",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://duluthfolkschool.org/event/out-on-a-limb-textured-birch-painting-class-february-2027/"
     }
    },
@@ -79264,7 +79396,7 @@
     "2027": {
      "date": "2027-01-31",
      "title": "John Beargrease Sled Dog Marathon",
-     "source_count": 2,
+     "source_count": 3,
      "url": "https://visitduluth.com/event/john-beargrease-sled-dog-marathon/"
     }
    },
@@ -92569,7 +92701,7 @@
      "date": "2027-01-01",
      "title": "Meat Raffle | Friday Nights",
      "source_count": 1,
-     "url": "https://allevents.in/duluth/meat-raffle-friday-nights/200031327151115"
+     "url": "https://allevents.in/duluth/meat-raffle-friday-nights/200031047673057"
     }
    },
    "too_frequent": false
@@ -92696,7 +92828,7 @@
      "url": "https://allevents.in/two-harbors/veterans-movie-matinee/200031103971537"
     },
     "2027": {
-     "date": "2027-01-16",
+     "date": "2027-05-15",
      "title": "Veteran's Movie Matinee",
      "source_count": 1,
      "url": "https://allevents.in/two-harbors/veterans-movie-matinee/200031103971537"
@@ -93236,6 +93368,12 @@
      "title": "Homeschool Hangout",
      "source_count": 1,
      "url": "https://allevents.in/spooner/homeschool-hangout/200031044782651"
+    },
+    "2027": {
+     "date": "2027-01-08",
+     "title": "Homeschool Hangout",
+     "source_count": 1,
+     "url": "https://allevents.in/spooner/homeschool-hangout/200031406842556"
     }
    },
    "too_frequent": false
@@ -93492,7 +93630,7 @@
     "2027": {
      "date": "2027-01-10",
      "title": "Quilting for Beginners",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.perfectduluthday.com/the-event/quilting-for-beginners/"
     }
    },
@@ -93566,7 +93704,7 @@
      "url": "https://allevents.in/cloquet/bingo/200031048847024"
     },
     "2027": {
-     "date": "2027-01-18",
+     "date": "2027-01-04",
      "title": "BINGO",
      "source_count": 1,
      "url": "https://allevents.in/cloquet/bingo/200031048847024"
@@ -93878,7 +94016,7 @@
      "url": "https://allevents.in/duluth/play-and-learn/200031047671550"
     },
     "2027": {
-     "date": "2027-01-27",
+     "date": "2027-02-24",
      "title": "Play & Learn",
      "source_count": 1,
      "url": "https://allevents.in/duluth/play-and-learn/200031047671550"
@@ -96982,7 +97120,7 @@
    "category": "community",
    "occurrences": {
     "2026": {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "title": "Long Lake Luminary",
      "source_count": 1,
      "url": "https://www.washburncounty.org/event/long-lake-luminary/3667/"
@@ -97905,13 +98043,19 @@
    "venue": "Great Northern Hotel & Wolf\u2019s Den Bar & Grill",
    "city": "Mercer",
    "area": "Ironwood",
-   "category": "sports-rec",
+   "category": "community",
    "occurrences": {
     "2026": {
      "date": "2026-11-28",
      "title": "Board Game Event",
      "source_count": 1,
      "url": "https://felivelife.org/event/board-game-event/"
+    },
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Board Game Event",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/board-game-event-2/"
     }
    },
    "too_frequent": false
@@ -99230,7 +99374,7 @@
    "category": "holiday",
    "occurrences": {
     "2026": {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "title": "Glensheen Candlelight Tours",
      "source_count": 1,
      "url": "https://visitduluth.com/event/glensheen-candlelight-tours-2/"
@@ -102320,7 +102464,7 @@
    "category": "holiday",
    "occurrences": {
     "2026": {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "title": "Gift Card Bonus",
      "source_count": 1,
      "url": "https://allevents.in/duluth/gift-card-bonus/200031392507635"
@@ -104490,7 +104634,7 @@
     "2026": {
      "date": "2026-12-31",
      "title": "Wakefield\u2019s Winter Wonderlights",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://felivelife.org/event/wakefields-winter-wonderlights-3/2026-12-31/"
     },
     "2025": {
@@ -106140,7 +106284,7 @@
    "category": "holiday",
    "occurrences": {
     "2026": {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "title": "Exhibition Drive Holiday Sound & Light Show",
      "source_count": 1,
      "url": "https://allevents.in/duluth/exhibition-drive-holiday-sound-and-light-show/200031154278220"
@@ -108446,7 +108590,7 @@
      "url": "https://www.washburncounty.org/event/christmas-lights-walk/1537/"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "title": "Christmas Lights Walk",
      "source_count": 1,
      "url": "https://www.washburncounty.org/event/christmas-lights-walk/1537/"
@@ -109277,7 +109421,7 @@
    "too_frequent": false
   },
   "evening book club|ironwood": {
-   "title": "Evening Book Club",
+   "title": "The Evening Edition Book Club",
    "venue": "Wakefield Public Library",
    "city": "Wakefield",
    "area": "Ironwood",
@@ -109288,9 +109432,15 @@
      "title": "Evening Book Club",
      "source_count": 1,
      "url": "https://felivelife.org/event/evening-book-club/"
+    },
+    "2027": {
+     "date": "2027-03-09",
+     "title": "The Evening Edition Book Club",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/the-evening-edition-book-club/2027-03-09/"
     }
    },
-   "too_frequent": false
+   "too_frequent": true
   },
   "mid month movie matinee elf|ironwood": {
    "title": "Mid-Month Movie Matinee \u2013 ELF",
@@ -110942,7 +111092,7 @@
    "category": "arts",
    "occurrences": {
     "2026": {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "title": "Create Organic Lip Balm",
      "source_count": 1,
      "url": "https://allevents.in/superior/create-organic-lip-balm/200031327684549"
@@ -112644,10 +112794,10 @@
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12800"
     },
     "2027": {
-     "date": "2027-01-10",
+     "date": "2027-01-14",
      "title": "CBAC Exhibition - \"Drawn Together\" & \"Spirit of Washburn\"",
      "source_count": 1,
-     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12807"
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12808"
     }
    },
    "too_frequent": false
@@ -113754,7 +113904,7 @@
   },
   "deerfoot lodge new year s eve|hayward": {
    "title": "Deerfoot Lodge New Year's Eve Celebration",
-   "venue": "",
+   "venue": "9126 W Johnson Rd, Hayward, WI",
    "city": "Hayward",
    "area": "Hayward",
    "category": "holiday",
@@ -113762,7 +113912,7 @@
     "2026": {
      "date": "2026-12-31",
      "title": "Deerfoot Lodge New Year's Eve Celebration",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.facebook.com/DeerfootLodgeResort/"
     }
    },
@@ -115176,7 +115326,7 @@
    "category": "holiday",
    "occurrences": {
     "2026": {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "title": "GLOW Holiday Festival 2026",
      "source_count": 1,
      "url": "https://visitduluth.com/event/glow-holiday-festival-2026/"
@@ -115610,7 +115760,7 @@
      "url": "https://allevents.in/superior/thursday-book-bedazzling/200031219480225"
     },
     "2027": {
-     "date": "2027-01-07",
+     "date": "2027-01-21",
      "title": "Thursday book bedazzling",
      "source_count": 1,
      "url": "https://allevents.in/superior/thursday-book-bedazzling/200031359789052"
@@ -116636,7 +116786,7 @@
     "2027": {
      "date": "2027-01-24",
      "title": "Georgia Jacobson & Ryan Wolfe in Concert",
-     "source_count": 3,
+     "source_count": 4,
      "url": "https://visitduluth.com/event/georgia-jacobson-ryan-wolfe-in-concert/"
     }
    },
@@ -130696,6 +130846,12 @@
      "url": "https://felivelife.org/event/gogebic-conservation-district-annual-meeting-and-election/",
      "origin": "backfill-tribe",
      "approx": false
+    },
+    "2027": {
+     "date": "2027-01-14",
+     "title": "Gogebic Conservation District Annual Meeting and Election",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/gogebic-conservation-district-annual-meeting-and-election-2/"
     }
    },
    "too_frequent": false
@@ -133390,8 +133546,8 @@
   },
   "ink drinkers book club|ironwood": {
    "title": "Ink Drinkers Book Club",
-   "venue": "",
-   "city": "Ironwood",
+   "venue": "Wakefield Public Library",
+   "city": "Wakefield",
    "area": "Ironwood",
    "category": "arts",
    "occurrences": {
@@ -133410,6 +133566,12 @@
      "url": "https://felivelife.org/event/ink-drinkers-book-club-2/",
      "origin": "backfill-tribe",
      "approx": false
+    },
+    "2027": {
+     "date": "2027-03-01",
+     "title": "Ink Drinkers Book Club",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/ink-drinkers-book-club-4/2027-03-01/"
     }
    },
    "too_frequent": true
@@ -144037,7 +144199,7 @@
      "date": "2026-12-31",
      "title": "Open Skate",
      "source_count": 1,
-     "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -152116,6 +152278,12 @@
      "url": "https://www.yourdailyglobe.com/story/2026/12/17/calendar/community-calendar/21131.html",
      "origin": "backfill-tribe",
      "approx": false
+    },
+    "2027": {
+     "date": "2027-01-05",
+     "title": "Tech Support",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -156730,7 +156898,13 @@
     "2027": {
      "date": "2027-01-09",
      "title": "Duluth Area Kindergarten Fair",
-     "source_count": 2,
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/duluth-area-kindergarten-fair/"
+    },
+    "2026": {
+     "date": "2026-12-31",
+     "title": "Duluth Area Kindergarten Fair",
+     "source_count": 1,
      "url": "https://allevents.in/duluth/duluth-area-kindergarten-fair/200031398416513"
     }
    },
@@ -156779,7 +156953,7 @@
      "date": "2027-01-22",
      "title": "Serial Killer Speakeasy - Duluth, MN Tickets",
      "source_count": 1,
-     "url": "https://allevents.in/duluth/serial-killer-speakeasy-duluth-mn-tickets/200031199198726"
+     "url": "https://allevents.in/duluth/serial-killer-speakeasy-duluth-mn-tickets/200031199197620"
     }
    },
    "too_frequent": false
@@ -166796,7 +166970,7 @@
    "category": "sports-rec",
    "occurrences": {
     "2027": {
-     "date": "2027-01-21",
+     "date": "2027-01-20",
      "title": "Girls Basketball: Hurley vs Bayfield (Varsity)",
      "source_count": 1,
      "url": "https://www.bayfield.k12.wi.us/pro/events_ical_subscribe.cfm?detailid=795329&categoryids=all&categoryids2=all&facultyflag=0"
@@ -168956,7 +169130,7 @@
   },
   "girls varsity basketball vs cherry high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Cherry High School",
-   "venue": "5720 Marble Ave",
+   "venue": "5529 EMERALD AVE.",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -170828,7 +171002,7 @@
   },
   "girls varsity basketball vs proctor isd 704|mountain iron": {
    "title": "Girls Varsity Basketball vs Proctor - ISD 704",
-   "venue": "5720 Marble Ave",
+   "venue": "5529 EMERALD AVE.",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -173157,7 +173331,7 @@
      "date": "2027-04-15",
      "title": "Boys Golf: Northwestern vs Ashland (Varsity)",
      "source_count": 2,
-     "url": "https://gobound.com/direct/comps/h20260926014249630ad494b601be64a/show"
+     "url": "https://gobound.com/direct/comps/h20260925125518796b959b0efb48b46/show"
     }
    },
    "too_frequent": false
@@ -183568,8 +183742,8 @@
     "2027": {
      "date": "2027-01-12",
      "title": "Boys Basketball: Braham vs East Central (Varsity)",
-     "source_count": 1,
-     "url": "https://www.gobound.com/mn/schools/eastcentral"
+     "source_count": 2,
+     "url": "https://www.eastcentral.k12.mn.us/ICalendarHandler?calendarId=659551"
     }
    },
    "too_frequent": false
@@ -206376,10 +206550,10 @@
      "url": "https://duluthfolkschool.org/event/open-mic/2026-12-27/"
     },
     "2027": {
-     "date": "2027-02-21",
+     "date": "2027-02-28",
      "title": "Open Mic",
      "source_count": 1,
-     "url": "https://duluthfolkschool.org/event/open-mic/2027-02-21/"
+     "url": "https://duluthfolkschool.org/event/open-mic/2027-02-28/"
     }
    },
    "too_frequent": false
@@ -207492,6 +207666,12 @@
      "title": "Ian Alexy",
      "source_count": 2,
      "url": "https://duluthreader.com/events/2026/12/19/159970-ian-alexy"
+    },
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Ian Alexy",
+     "source_count": 1,
+     "url": "https://duluthreader.com/events/2027/01/16/153292-ian-alexy"
     }
    },
    "too_frequent": false
@@ -208934,6 +209114,12 @@
      "title": "Mercer Food Pantry",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+    },
+    "2027": {
+     "date": "2027-01-01",
+     "title": "Mercer Food Pantry",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -209222,6 +209408,12 @@
      "title": "Union Station Food Pantry and Northern Food Bank",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+    },
+    "2027": {
+     "date": "2027-01-02",
+     "title": "Union Station Food Pantry and Northern Food Bank",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -209740,6 +209932,12 @@
      "title": "Iron County Food Pantry",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/17/calendar/community-calendar/21131.html"
+    },
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Iron County Food Pantry",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -209771,7 +209969,13 @@
      "date": "2026-12-31",
      "title": "Mercer Health and Wellness StrongBodies exercise program",
      "source_count": 1,
-     "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    },
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Mercer Health and Wellness StrongBodies exercise program",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -209889,7 +210093,13 @@
      "date": "2026-12-31",
      "title": "Ironwood St. Vincent de Paul, food pantry and financial assistance",
      "source_count": 1,
-     "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    },
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Ironwood St. Vincent de Paul, food pantry and financial assistance",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -210114,6 +210324,12 @@
      "title": "Bessemer St. Vincent de Paul, financial assistance",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+    },
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Bessemer St. Vincent de Paul, financial assistance",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -210129,7 +210345,13 @@
      "date": "2026-12-31",
      "title": "Gogebic County Veterans Service Officer",
      "source_count": 1,
-     "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    },
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Gogebic County Veterans Service Officer",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -210258,6 +210480,12 @@
      "title": "Saint Maud\u2019s Fibre Club",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+    },
+    "2027": {
+     "date": "2027-01-05",
+     "title": "Saint Maud\u2019s Fibre Club",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -210343,7 +210571,7 @@
    "too_frequent": false
   },
   "ironwood hurley rotary club|ironwood": {
-   "title": "Ironwood/Hurley Rotary Club",
+   "title": "Ironwood-Hurley Rotary Club",
    "venue": "Sharon\u2019s Coffee Company",
    "city": "Hurley",
    "area": "Ironwood",
@@ -210354,6 +210582,12 @@
      "title": "Ironwood/Hurley Rotary Club",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+    },
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Ironwood-Hurley Rotary Club",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -210386,6 +210620,12 @@
      "title": "Iron County Veterans Service Officer",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+    },
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Iron County Veterans Service Officer",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -212524,7 +212764,7 @@
      "url": "https://allevents.in/duluth/casual-board-games-proctor-vfw-137/200031053162315"
     },
     "2027": {
-     "date": "2027-01-07",
+     "date": "2027-02-18",
      "title": "Casual Board Games (Proctor VFW 137)",
      "source_count": 1,
      "url": "https://allevents.in/duluth/casual-board-games-proctor-vfw-137/200031053162315"
@@ -212780,6 +213020,12 @@
      "title": "Junkyard Mule",
      "source_count": 1,
      "url": "https://duluthreader.com/events/2026/12/23/142700-junkyard-mule"
+    },
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Junkyard Mule",
+     "source_count": 1,
+     "url": "https://duluthreader.com/events/2027/01/16/142700-junkyard-mule"
     }
    },
    "too_frequent": false
@@ -215724,7 +215970,7 @@
      "url": "https://allevents.in/duluth/1-2-off-thursdays/200031303130311"
     },
     "2027": {
-     "date": "2027-01-21",
+     "date": "2027-02-18",
      "title": "1/2 OFF THURSDAY'S",
      "source_count": 1,
      "url": "https://allevents.in/duluth/1-2-off-thursdays/200031303130311"
@@ -216198,6 +216444,12 @@
      "title": "Homegrown Tomatoes",
      "source_count": 1,
      "url": "https://duluthreader.com/events/2026/12/29/159347-homegrown-tomatoes"
+    },
+    "2027": {
+     "date": "2027-01-12",
+     "title": "Homegrown Tomatoes",
+     "source_count": 1,
+     "url": "https://duluthreader.com/events/2027/01/12/159347-homegrown-tomatoes"
     }
    },
    "too_frequent": false
@@ -217606,6 +217858,12 @@
      "title": "Mercer Town Board",
      "source_count": 1,
      "url": "https://www.yourdailyglobe.com/story/2026/12/17/calendar/community-calendar/21131.html"
+    },
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Mercer Town Board",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -218260,7 +218518,7 @@
   },
   "candlelight snowshoe walk|ironwood": {
    "title": "Candlelight Snowshoe Walk",
-   "venue": "Aurora Club",
+   "venue": "Aurora Club, 101 Penokee Road",
    "city": "Ironwood",
    "area": "Ironwood",
    "category": "sports-rec",
@@ -218268,8 +218526,8 @@
     "2026": {
      "date": "2026-12-30",
      "title": "Candlelight Snowshoe Walk",
-     "source_count": 3,
-     "url": "https://felivelife.org/event/candlelight-snowshoe-walk/"
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
     }
    },
    "too_frequent": false
@@ -218476,7 +218734,7 @@
     "2027": {
      "date": "2027-01-01",
      "title": "First Day Hike",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://felivelife.org/event/first-day-hike/"
     }
    },
@@ -218595,7 +218853,7 @@
    "too_frequent": false
   },
   "an evening with mystery author lily gardner|duluth": {
-   "title": "An Evening with Mystery Author: Lily Gardner",
+   "title": "An Evening with Mystery Author Lily Gardner",
    "venue": "Zenith Bookstore",
    "city": "Duluth",
    "area": "Duluth",
@@ -218603,7 +218861,7 @@
    "occurrences": {
     "2027": {
      "date": "2027-01-07",
-     "title": "An Evening with Mystery Author: Lily Gardner",
+     "title": "An Evening with Mystery Author Lily Gardner",
      "source_count": 2,
      "url": "https://www.perfectduluthday.com/the-event/an-evening-with-mystery-author-lily-gardner/"
     }
@@ -220515,7 +220773,7 @@
      "date": "2027-01-02",
      "title": "Lakeside Thrift: Open Saturdays 9-4!",
      "source_count": 1,
-     "url": "https://allevents.in/duluth/lakeside-thrift-open-saturdays-9-4/200031318016443"
+     "url": "https://allevents.in/duluth/lakeside-thrift-open-saturdays-9-4/200031318013325"
     }
    },
    "too_frequent": false
@@ -220624,7 +220882,7 @@
    "category": "arts",
    "occurrences": {
     "2027": {
-     "date": "2027-01-13",
+     "date": "2027-01-20",
      "title": "Art Mini Series - January 2027",
      "source_count": 1,
      "url": "https://allevents.in/hayward/art-mini-series-january-2027/200031314988731"
@@ -221714,8 +221972,8 @@
     "2027": {
      "date": "2027-01-08",
      "title": "Fantasy Book Bingo",
-     "source_count": 1,
-     "url": "https://allevents.in/duluth/fantasy-book-bingo/200031322879023"
+     "source_count": 2,
+     "url": "https://wildstatecider.com/event/fantasy-book-bingo/"
     }
    },
    "too_frequent": false
@@ -221731,7 +221989,7 @@
      "date": "2027-01-08",
      "title": "Hayward: Wisconsin Singers Show!",
      "source_count": 1,
-     "url": "https://allevents.in/hayward/hayward-wisconsin-singers-show/200031319147953"
+     "url": "https://allevents.in/hayward/hayward-wisconsin-singers-show/200031319138156"
     }
    },
    "too_frequent": false
@@ -221984,7 +222242,7 @@
    "category": "community",
    "occurrences": {
     "2027": {
-     "date": "2027-01-19",
+     "date": "2027-02-16",
      "title": "Coffee in Community in Ironwood",
      "source_count": 1,
      "url": "https://allevents.in/ironwood/coffee-in-community-in-ironwood/200031322205413"
@@ -223036,7 +223294,7 @@
    "category": "community",
    "occurrences": {
     "2027": {
-     "date": "2027-06-07",
+     "date": "2027-07-05",
      "title": "Library Board Meeting",
      "source_count": 1,
      "url": ""
@@ -224350,7 +224608,7 @@
     "2027": {
      "date": "2027-02-06",
      "title": "The Art of Wintering Well - Using Your Senses",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://allevents.in/duluth/the-art-of-wintering-well-using-your-senses/200031331448122"
     }
    },
@@ -225522,7 +225780,7 @@
    "category": "arts",
    "occurrences": {
     "2027": {
-     "date": "2027-07-17",
+     "date": "2027-07-18",
      "title": "Sister Act",
      "source_count": 2,
      "url": "https://www.norshortheatre.com/events"
@@ -225819,7 +226077,7 @@
      "date": "2026-12-31",
      "title": "Northwoods Hub New Year\u2019s Eve",
      "source_count": 1,
-     "url": "https://www.yourdailyglobe.com/story/2026/12/23/calendar/community-calendar/21151.html"
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -227547,7 +227805,7 @@
    "venue": "The Mead 15 E. Sheridan St. Ely",
    "city": "Ely",
    "area": "Ely",
-   "category": "arts",
+   "category": "food-drink",
    "occurrences": {
     "2027": {
      "date": "2027-02-27",
@@ -228059,7 +228317,7 @@
    "venue": "400 N Pioneer Road",
    "city": "Ely",
    "area": "Ely",
-   "category": "arts",
+   "category": "other",
    "occurrences": {
     "2027": {
      "date": "2027-03-08",
@@ -228334,7 +228592,7 @@
    "category": "music",
    "occurrences": {
     "2027": {
-     "date": "2027-02-01",
+     "date": "2027-03-01",
      "title": "Karaoke at StageNorth",
      "source_count": 1,
      "url": "https://www.bayfield.org/event/karaoke-at-stagenorth/6204/"
@@ -229638,7 +229896,7 @@
     "2027": {
      "date": "2027-01-01",
      "title": "First Hair of the Dog Day",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://duluthreader.com/events/2027/01/01/169343-first-hair-of-the-dog-day"
     }
    },
@@ -230244,13 +230502,13 @@
    "category": "sports-rec",
    "occurrences": {
     "2027": {
-     "date": "2027-06-16",
+     "date": "2027-07-18",
      "title": "Wisconsin Rapids Rafters at Duluth Huskies",
      "source_count": 2,
      "url": "https://visitduluth.com/event/wisconsin-rapids-rafters-at-duluth-huskies/"
     }
    },
-   "too_frequent": false
+   "too_frequent": true
   },
   "waterloo bucks at duluth huskies|duluth": {
    "title": "Waterloo Bucks at Duluth Huskies",
@@ -232374,7 +232632,7 @@
     "2027": {
      "date": "2027-01-30",
      "title": "Ian HoIan Hopp, Taylor Shykes, & Emanuel Eisele | Live Music at Bent Paddle",
-     "source_count": 3,
+     "source_count": 4,
      "url": "https://www.thenorth1033.org/community-calendar/event/ian-hoian-hopp-taylor-shykes-amp-emanuel-eisele-live-music-at-bent-paddle-29-12-2026-10-33-42"
     }
    },
@@ -232648,6 +232906,1532 @@
      "title": "Bayfront Reggae & World Music Festival",
      "source_count": 1,
      "url": "https://visitduluth.com/event/bayfront-reggae-world-music-festival/"
+    }
+   },
+   "too_frequent": false
+  },
+  "bessemer st vincent de paul|ironwood": {
+   "title": "Bessemer St. Vincent de Paul",
+   "venue": "",
+   "city": "Bessemer",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "Bessemer St. Vincent de Paul",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "100 for 100 lucid veil tattoo new year flash event|superior": {
+   "title": "100 FOR $100 \u2013 Lucid Veil Tattoo New Year Flash Event",
+   "venue": "709 Belknap Street, Superior, WI",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "100 FOR $100 \u2013 Lucid Veil Tattoo New Year Flash Event",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/100-for-100-lucid-veil-tattoo-new-year-flash-event/200031406786252"
+    }
+   },
+   "too_frequent": false
+  },
+  "new year s eve at lux city|superior": {
+   "title": "New Year's Eve at Lux City",
+   "venue": "Lux City",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "New Year's Eve at Lux City",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/new-years-eve-at-lux-city/4600031262721144"
+    }
+   },
+   "too_frequent": false
+  },
+  "full range band|duluth": {
+   "title": "Full Range Band",
+   "venue": "Birds\u2019s Bar",
+   "city": "Superior",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "Full Range Band",
+     "source_count": 2,
+     "url": "https://www.thenorth1033.org/community-calendar/event/full-range-band-29-12-2026-15-23-49"
+    }
+   },
+   "too_frequent": false
+  },
+  "live music and karaoke at wolf s den|ironwood": {
+   "title": "LIVE MUSIC and Karaoke at the Wolf\u2019s Den",
+   "venue": "Great Northern Hotel & Wolf\u2019s Den Bar & Grill",
+   "city": "Mercer",
+   "area": "Ironwood",
+   "category": "music",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "LIVE MUSIC and Karaoke at the Wolf\u2019s Den",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/live-music-and-karaoke-at-the-wolfs-den/2026-12-31/"
+    },
+    "2027": {
+     "date": "2027-02-27",
+     "title": "LIVE MUSIC and Karaoke at the Wolf\u2019s Den",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/live-music-and-karaoke-at-the-wolfs-den/2027-02-27/"
+    }
+   },
+   "too_frequent": false
+  },
+  "new years eve at pizza luce|duluth": {
+   "title": "NEW YEARS EVE at Pizza Luce!!!!",
+   "venue": "Pizza Luc\u00e9 (Located at the corner of Superior street and Lake Avenue)",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "holiday",
+   "occurrences": {
+    "2026": {
+     "date": "2026-12-31",
+     "title": "NEW YEARS EVE at Pizza Luce!!!!",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/new-years-eve-at-pizza-luce/200031409554813"
+    }
+   },
+   "too_frequent": false
+  },
+  "great pizza pursuit|spooner": {
+   "title": "The Great Pizza Pursuit",
+   "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
+   "city": "Spooner",
+   "area": "Spooner",
+   "category": "family",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-01",
+     "title": "The Great Pizza Pursuit",
+     "source_count": 1,
+     "url": "https://allevents.in/spooner/the-great-pizza-pursuit/200031406842355"
+    }
+   },
+   "too_frequent": false
+  },
+  "new year s day brunch|bayfield": {
+   "title": "New Year's Day Brunch!",
+   "venue": "Lakeside Dining Room & Lounge at the Bayfield Inn",
+   "city": "Bayfield",
+   "area": "Bayfield",
+   "category": "food-drink",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-01",
+     "title": "New Year's Day Brunch!",
+     "source_count": 1,
+     "url": "https://www.bayfield.org/event/new-years-day-brunch!/6209/"
+    }
+   },
+   "too_frequent": false
+  },
+  "1st hair of dog day new years recovery|washburn": {
+   "title": "1st Hair of the Dog Day - New Years Recovery",
+   "venue": "123 E Omaha St, Washburn, WI, United States, Wisconsin",
+   "city": "Washburn",
+   "area": "Washburn",
+   "category": "holiday",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-01",
+     "title": "1st Hair of the Dog Day - New Years Recovery",
+     "source_count": 2,
+     "url": "https://allevents.in/washburn/1st-hair-of-the-dog-day-new-years-recovery/200031407866859"
+    }
+   },
+   "too_frequent": false
+  },
+  "january open skate|ironwood": {
+   "title": "January Open Skate",
+   "venue": "and Open Hockey, 7:15 p.m., Pat O\u2019Donnell Civic Center",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-06",
+     "title": "January Open Skate",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "figure drawing open studio no start date available or registration link as of 12 30 26 will come to it kc|duluth": {
+   "title": "Figure Drawing Open Studio\u2013NO START DATE AVAILABLE OR REGISTRATION LINK as of 12/30/26. Will come back to it. KC",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-02",
+     "title": "Figure Drawing Open Studio\u2013NO START DATE AVAILABLE OR REGISTRATION LINK as of 12/30/26. Will come back to it. KC",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/figure-drawing-open-studio-no-start-date-available-or-registration-link-as-of-12-30-26-will-come-back-to-it-kc/"
+    }
+   },
+   "too_frequent": false
+  },
+  "letter writing club|ironwood": {
+   "title": "Letter Writing Club",
+   "venue": "Saint Maud\u2019s",
+   "city": "Pence",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-03-06",
+     "title": "Letter Writing Club",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/letter-writing-club/2027-03-06/"
+    }
+   },
+   "too_frequent": true
+  },
+  "8 week wheel throwing class|washburn": {
+   "title": "8 Week Wheel Throwing Class",
+   "venue": "431 W Bayfield St, Washburn, WI",
+   "city": "Washburn",
+   "area": "Washburn",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-02",
+     "title": "8 Week Wheel Throwing Class",
+     "source_count": 1,
+     "url": "https://allevents.in/washburn/8-week-wheel-throwing-class/200031408490231"
+    }
+   },
+   "too_frequent": false
+  },
+  "lemon dish scrubby crochet workshop|superior": {
+   "title": "Lemon Dish Scrubby Crochet Workshop",
+   "venue": "1320 Tower Avenue, Superior, WI, United States, Wisconsin 54880",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-02",
+     "title": "Lemon Dish Scrubby Crochet Workshop",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/lemon-dish-scrubby-crochet-workshop/200031406787502"
+    }
+   },
+   "too_frequent": false
+  },
+  "grand opening silver street book cafe|hurley": {
+   "title": "Grand Opening \u2013 Silver Street Book Cafe",
+   "venue": "Silver Street Books",
+   "city": "Hurley",
+   "area": "Hurley",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-02",
+     "title": "Grand Opening \u2013 Silver Street Book Cafe",
+     "source_count": 1,
+     "url": "https://www.hurleywi.com/events/grand-opening-silver-street-book-cafe/"
+    }
+   },
+   "too_frequent": false
+  },
+  "free movie moana live action|ironwood": {
+   "title": "Free Movie \u201cMoana\u201d (live action)",
+   "venue": "Wesley United Methodist Church",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-02",
+     "title": "Free Movie \u201cMoana\u201d (live action)",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "glensheen community day|duluth": {
+   "title": "Glensheen Community Day",
+   "venue": "Glensheen",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-03",
+     "title": "Glensheen Community Day",
+     "source_count": 3,
+     "url": "https://allevents.in/duluth/glensheen-community-day/200031410109758"
+    }
+   },
+   "too_frequent": false
+  },
+  "senior bingo|ironwood": {
+   "title": "Senior BINGO",
+   "venue": "Northwoods Hub",
+   "city": "Mercer",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-04",
+     "title": "Senior BINGO",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/senior-bingo/2027-04-04/"
+    }
+   },
+   "too_frequent": true
+  },
+  "musical theatre workshop registration|ironwood": {
+   "title": "Musical Theatre Workshop Registration",
+   "venue": "Zion Lutheran Church",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-03",
+     "title": "Musical Theatre Workshop Registration",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/musical-theatre-workshop-registration/"
+    }
+   },
+   "too_frequent": false
+  },
+  "livewell weekly hike|superior": {
+   "title": "LiveWell Weekly Hike",
+   "venue": "",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-31",
+     "title": "LiveWell Weekly Hike",
+     "source_count": 1,
+     "url": "https://uwsuper.edu/event/livewell-weekly-hike-2027-01-31/"
+    }
+   },
+   "too_frequent": false
+  },
+  "sunday sound bath|duluth": {
+   "title": "Sunday Sound Bath",
+   "venue": "101 2nd street, Proctor, MN",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "holiday",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-03",
+     "title": "Sunday Sound Bath",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/sunday-sound-bath/200031405907025"
+    }
+   },
+   "too_frequent": false
+  },
+  "when snow doesn t show|ironwood": {
+   "title": "When the Snow Doesn\u2019t Show",
+   "venue": "A J \u2018s Lodge & Oven",
+   "city": "Bergland",
+   "area": "Ironwood",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "When the Snow Doesn\u2019t Show",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/when-the-snow-doesnt-show/"
+    }
+   },
+   "too_frequent": false
+  },
+  "ironwood parks and recreation committee|ironwood": {
+   "title": "Ironwood Parks and Recreation Committee",
+   "venue": "Women\u2019s Club Room, Ironwood Memorial Building",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Ironwood Parks and Recreation Committee",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "western upper peninsula health deprtment|ironwood": {
+   "title": "Western Upper Peninsula Health Deprtment",
+   "venue": "540 Depot Street, Hancock, or via Google Meet, link at http://www.wupdhd.org/2019-board-of-health-meeting-schedule/",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Western Upper Peninsula Health Deprtment",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "cookbook club a little taste of italy|spooner": {
+   "title": "Cookbook Club-A Little Taste of Italy",
+   "venue": "421 High St, Spooner, WI, United States, Wisconsin 54801",
+   "city": "Spooner",
+   "area": "Spooner",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Cookbook Club-A Little Taste of Italy",
+     "source_count": 1,
+     "url": "https://allevents.in/spooner/cookbook-club-a-little-taste-of-italy/200031406843401"
+    }
+   },
+   "too_frequent": false
+  },
+  "ironwood sports hall of fame|ironwood": {
+   "title": "Ironwood Sports Hall of Fame",
+   "venue": "Luther L",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Ironwood Sports Hall of Fame",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "mi trale meeting and elections|ironwood": {
+   "title": "MI-TRALE Annual Meeting and Elections",
+   "venue": "Stannard Township Hall, 14927 State Hwy M-28 East, Bruce Crossing",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "MI-TRALE Annual Meeting and Elections",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "reorganizational regulary school board meeting|nashwauk": {
+   "title": "Reorganizational/Regulary School Board Meeting",
+   "venue": "",
+   "city": "Nashwauk",
+   "area": "Nashwauk",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Reorganizational/Regulary School Board Meeting",
+     "source_count": 1,
+     "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/596/cms/events/generate_ical?filter_ids\u00a7ion_ids"
+    }
+   },
+   "too_frequent": false
+  },
+  "erwin community club|ironwood": {
+   "title": "Erwin Community Club",
+   "venue": "Erwin Township Hall",
+   "city": "Erwin",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-04",
+     "title": "Erwin Community Club",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "tot art classes|ironwood": {
+   "title": "Tot Art Classes",
+   "venue": "Downtown Art Place",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-03-16",
+     "title": "Tot Art Classes",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/tot-art-classes/2027-03-16/"
+    }
+   },
+   "too_frequent": false
+  },
+  "wakefield seniors|ironwood": {
+   "title": "Wakefield Seniors",
+   "venue": "Wakefield Senior Center",
+   "city": "Wakefield",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-05",
+     "title": "Wakefield Seniors",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "heda meeting|hibbing": {
+   "title": "HEDA Meeting",
+   "venue": "",
+   "city": "Hibbing",
+   "area": "Hibbing",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-05",
+     "title": "HEDA Meeting",
+     "source_count": 1,
+     "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=2014"
+    }
+   },
+   "too_frequent": false
+  },
+  "wakefield township board|ironwood": {
+   "title": "Wakefield Township Board",
+   "venue": "Township Hall",
+   "city": "Wakefield",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-05",
+     "title": "Wakefield Township Board",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "bessemer planning commission|ironwood": {
+   "title": "Bessemer Planning Commission",
+   "venue": "Council Chambers, City Hall",
+   "city": "Bessemer",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-05",
+     "title": "Bessemer Planning Commission",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "midweek mingle and learn january|ironwood": {
+   "title": "Midweek Mingle and Learn \u2013 January",
+   "venue": "Northwoods Hub",
+   "city": "Mercer",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-27",
+     "title": "Midweek Mingle and Learn \u2013 January",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/midweek-mingle-and-learn-january/2027-01-27/"
+    }
+   },
+   "too_frequent": false
+  },
+  "january kick off stronger together|duluth": {
+   "title": "January Kick Off- Stronger Together",
+   "venue": "Miller Hill Mall",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-06",
+     "title": "January Kick Off- Stronger Together",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/january-kick-off-stronger-together/200031410109959"
+    }
+   },
+   "too_frequent": false
+  },
+  "ironwood economic development corporation|ironwood": {
+   "title": "Ironwood Economic Development Corporation",
+   "venue": "Women\u2019s Club Room, Ironwood Memorial Building",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Ironwood Economic Development Corporation",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "paavo nurmi committee meeting|ironwood": {
+   "title": "Paavo Nurmi Committee Meeting",
+   "venue": "Hurley Area Chamber of Commerce, 316 Silver Street",
+   "city": "Hurley",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Paavo Nurmi Committee Meeting",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "hibbing city council meeting workshop retreat|hibbing": {
+   "title": "Hibbing City Council Meeting + Workshop/Retreat",
+   "venue": "",
+   "city": "Hibbing",
+   "area": "Hibbing",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Hibbing City Council Meeting + Workshop/Retreat",
+     "source_count": 1,
+     "url": "https://www.hibbingmn.gov/Calendar.aspx?EID=2015"
+    }
+   },
+   "too_frequent": false
+  },
+  "bessemer booster club|ironwood": {
+   "title": "Bessemer Booster Club",
+   "venue": "A.D",
+   "city": "Bessemer",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Bessemer Booster Club",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "bessemer women s club|ironwood": {
+   "title": "Bessemer Women\u2019s Club",
+   "venue": "Bessemer City Hall DDA room",
+   "city": "Bessemer",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-06",
+     "title": "Bessemer Women\u2019s Club",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "eggs issues pre session legislative update|duluth": {
+   "title": "Eggs & Issues: 2027 Pre Session - Legislative Update",
+   "venue": "Black Woods Event Center",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Eggs & Issues: 2027 Pre Session - Legislative Update",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/eggs-and-issues-2027-pre-session-legislative-update/200031405906822"
+    }
+   },
+   "too_frequent": false
+  },
+  "events committee meeting|ironwood": {
+   "title": "Events Committee Meeting",
+   "venue": "Hurley Area Chamber of Commerce, 316 Silver Street",
+   "city": "Hurley",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Events Committee Meeting",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "virtual author talk with jeff kinney|ironwood": {
+   "title": "Virtual Author Talk with Jeff Kinney",
+   "venue": "online",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Virtual Author Talk with Jeff Kinney",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/virtual-author-talk-with-jeff-kinney/"
+    }
+   },
+   "too_frequent": false
+  },
+  "ironwood planning commission|ironwood": {
+   "title": "Ironwood Planning Commission",
+   "venue": "Women\u2019s Club Room, Memorial Building",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Ironwood Planning Commission",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "grandma s marathon training group informational meeting|duluth": {
+   "title": "Grandma's Marathon Training Group Informational Meeting",
+   "venue": "Grandma's Marathon - Duluth, Inc.",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Grandma's Marathon Training Group Informational Meeting",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/grandmas-marathon-training-group-informational-meeting/200031410110100"
+    }
+   },
+   "too_frequent": false
+  },
+  "bessemer recreation commission|ironwood": {
+   "title": "Bessemer Recreation Commission",
+   "venue": "City Hall",
+   "city": "Bessemer",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Bessemer Recreation Commission",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "knights of columbus 4th degree pere menard assembly 471|ironwood": {
+   "title": "Knights of Columbus 4th Degree Pere Menard Assembly 471",
+   "venue": "Our Lady of Peace Catholic Church fellowship hall",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Knights of Columbus 4th Degree Pere Menard Assembly 471",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "ironwood knights of columbus council 1396|ironwood": {
+   "title": "Ironwood Knights of Columbus Council 1396",
+   "venue": "Our Lady of Peace Catholic Church fellowship hall",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-07",
+     "title": "Ironwood Knights of Columbus Council 1396",
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
+    }
+   },
+   "too_frequent": false
+  },
+  "only living pickpocket in new york|ashland": {
+   "title": "The Only Living Pickpocket in New York",
+   "venue": "Bay Theater",
+   "city": "Ashland",
+   "area": "Ashland",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-08",
+     "title": "The Only Living Pickpocket in New York",
+     "source_count": 1,
+     "url": "https://allevents.in/ashland/the-only-living-pickpocket-in-new-york/200031408490532"
+    }
+   },
+   "too_frequent": false
+  },
+  "finding freedom through somayoga with robin davidson|duluth": {
+   "title": "Finding Freedom through SomaYoga with Robin Davidson",
+   "venue": "Halcyon House",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-08",
+     "title": "Finding Freedom through SomaYoga with Robin Davidson",
+     "source_count": 2,
+     "url": "https://duluthreader.com/events/2027/01/08/169364-tea-talks-finding-freedom-through-somayoga-with"
+    }
+   },
+   "too_frequent": false
+  },
+  "beginning spinning class drop spindle|washburn": {
+   "title": "Beginning Spinning Class: Drop Spindle",
+   "venue": "306 W Bayfield St, 54891",
+   "city": "Washburn",
+   "area": "Washburn",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-09",
+     "title": "Beginning Spinning Class: Drop Spindle",
+     "source_count": 1,
+     "url": "https://allevents.in/washburn/beginning-spinning-class-drop-spindle/200031405034352"
+    }
+   },
+   "too_frequent": false
+  },
+  "tracking together workshop|ironwood": {
+   "title": "Tracking Together Workshop",
+   "venue": "Saint Maud\u2019s",
+   "city": "Pence",
+   "area": "Ironwood",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-09",
+     "title": "Tracking Together Workshop",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/tracking-together-workshop/"
+    }
+   },
+   "too_frequent": false
+  },
+  "surf turf meat raffle|hayward": {
+   "title": "SURF & TURF Meat Raffle",
+   "venue": "W904 State Hwy 77, Hayward, WI",
+   "city": "Hayward",
+   "area": "Hayward",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-09",
+     "title": "SURF & TURF Meat Raffle",
+     "source_count": 1,
+     "url": "https://allevents.in/hayward/surf-and-turf-meat-raffle/200031411494958"
+    }
+   },
+   "too_frequent": false
+  },
+  "duluth yacht club from acquisition to aloha|duluth": {
+   "title": "Duluth Yacht Club presents From Acquisition to Aloha",
+   "venue": "Blacklist Brewing",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-11",
+     "title": "Duluth Yacht Club presents From Acquisition to Aloha",
+     "source_count": 2,
+     "url": "https://duluthreader.com/events/2027/01/11/169368-duluth-yacht-club-presentation-from-acquisition"
+    }
+   },
+   "too_frequent": false
+  },
+  "uw extension committee meeting|bayfield county": {
+   "title": "UW-Extension Committee Meeting",
+   "venue": "",
+   "city": "Washburn",
+   "area": "Bayfield County",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-13",
+     "title": "UW-Extension Committee Meeting",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=13050"
+    }
+   },
+   "too_frequent": false
+  },
+  "boreal drifters|duluth": {
+   "title": "Boreal Drifters",
+   "venue": "Sir Benedict's Tavern",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-13",
+     "title": "Boreal Drifters",
+     "source_count": 1,
+     "url": "https://duluthreader.com/events/2027/01/13/158576-boreal-drifters"
+    }
+   },
+   "too_frequent": false
+  },
+  "big water film festival bayfield|bayfield county": {
+   "title": "Big Water Film Festival: Bayfield Edition",
+   "venue": "",
+   "city": "Bayfield",
+   "area": "Bayfield County",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-14",
+     "title": "Big Water Film Festival: Bayfield Edition",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=11369"
+    }
+   },
+   "too_frequent": false
+  },
+  "nightsong jazz trio|duluth": {
+   "title": "Nightsong Jazz Trio",
+   "venue": "Sir Benedict's Tavern",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-15",
+     "title": "Nightsong Jazz Trio",
+     "source_count": 1,
+     "url": "https://duluthreader.com/events/2027/01/15/134936-nightsong-jazz-trio"
+    }
+   },
+   "too_frequent": false
+  },
+  "blizzard 3 v 3|ironwood": {
+   "title": "Blizzard 3 V 3",
+   "venue": "AD Johnston High School",
+   "city": "Bessemer",
+   "area": "Ironwood",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Blizzard 3 V 3",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/blizzard-3-v-3/"
+    }
+   },
+   "too_frequent": false
+  },
+  "spooner wi scrapbooking crop|spooner": {
+   "title": "Spooner WI Scrapbooking Crop",
+   "venue": "Spooner, Wisconsin",
+   "city": "Spooner",
+   "area": "Spooner",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Spooner WI Scrapbooking Crop",
+     "source_count": 1,
+     "url": "https://allevents.in/spooner/spooner-wi-scrapbooking-crop/200031406843000"
+    }
+   },
+   "too_frequent": false
+  },
+  "winter watercolor workshop|duluth": {
+   "title": "Winter Watercolor Workshop",
+   "venue": "Island Lake Inn",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-19",
+     "title": "Winter Watercolor Workshop",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/winter-watercolor-workshop/200031405906413"
+    }
+   },
+   "too_frequent": false
+  },
+  "neil fest|washburn": {
+   "title": "Neil Fest 2027",
+   "venue": "26490 Freedom Valley Dr, Washburn, WI",
+   "city": "Washburn",
+   "area": "Washburn",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-21",
+     "title": "Neil Fest 2027",
+     "source_count": 1,
+     "url": "https://allevents.in/washburn/neil-fest-2027/200031407866758"
+    }
+   },
+   "too_frequent": false
+  },
+  "maybe launch party wild state s new energy drink here|duluth": {
+   "title": "maybe launch party: Wild State\u2019s new energy drink is here",
+   "venue": "Wild State Cider",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "food-drink",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-22",
+     "title": "maybe launch party: Wild State\u2019s new energy drink is here",
+     "source_count": 1,
+     "url": "https://wildstatecider.com/event/maybe-launch-party-wild-states-new-energy-drink-is-here/"
+    }
+   },
+   "too_frequent": false
+  },
+  "iktomi stories in yurt|duluth": {
+   "title": "Iktomi Stories in the Yurt",
+   "venue": "Hartley Nature Center",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-22",
+     "title": "Iktomi Stories in the Yurt",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/iktomi-stories-in-the-yurt/100002008176017527"
+    }
+   },
+   "too_frequent": false
+  },
+  "wellness market|duluth": {
+   "title": "Wellness Market",
+   "venue": "Wild State Cider",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-23",
+     "title": "Wellness Market",
+     "source_count": 1,
+     "url": "https://wildstatecider.com/event/wellness-market/"
+    }
+   },
+   "too_frequent": false
+  },
+  "awards ceremony for winter bookmark contest|duluth": {
+   "title": "Awards Ceremony for Winter Bookmark Contest!",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-24",
+     "title": "Awards Ceremony for Winter Bookmark Contest!",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/awards-ceremony-for-winter-bookmark-contest/"
+    }
+   },
+   "too_frequent": false
+  },
+  "downtown art place classes|ironwood": {
+   "title": "Downtown Art Place Classes",
+   "venue": "Downtown Art Place",
+   "city": "Ironwood",
+   "area": "Ironwood",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-03-15",
+     "title": "Downtown Art Place Classes",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/downtown-art-place-classes/2027-03-15/"
+    }
+   },
+   "too_frequent": false
+  },
+  "community clothing swap|duluth": {
+   "title": "Community Clothing Swap",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-26",
+     "title": "Community Clothing Swap",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/community-clothing-swap/"
+    }
+   },
+   "too_frequent": false
+  },
+  "cultural ceremonies co ed sweat lodge|cloquet": {
+   "title": "Cultural Ceremonies: CO-ED Sweat Lodge",
+   "venue": "1713 Animikii Rd",
+   "city": "Cloquet",
+   "area": "Cloquet",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-27",
+     "title": "Cultural Ceremonies: CO-ED Sweat Lodge",
+     "source_count": 1,
+     "url": "https://fdlband.org/calendar.php"
+    }
+   },
+   "too_frequent": false
+  },
+  "plant bingo game 2|duluth": {
+   "title": "Plant Bingo: Game 2",
+   "venue": "Wild State Cider",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-27",
+     "title": "Plant Bingo: Game 2",
+     "source_count": 1,
+     "url": "https://wildstatecider.com/event/plant-bingo-game-2/"
+    }
+   },
+   "too_frequent": false
+  },
+  "hayward curling club timberspiel|hayward": {
+   "title": "Hayward Curling Club Timberspiel",
+   "venue": "12475 Hwy 63, Hayward, WI, United States, Wisconsin 54843",
+   "city": "Hayward",
+   "area": "Hayward",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-30",
+     "title": "Hayward Curling Club Timberspiel",
+     "source_count": 1,
+     "url": "https://allevents.in/hayward/hayward-curling-club-timberspiel/200031411494555"
+    }
+   },
+   "too_frequent": false
+  },
+  "lake superior ice festival pet coronation ceremony|superior": {
+   "title": "Lake Superior Ice Festival Pet Coronation Ceremony",
+   "venue": "906 E 2nd St, Superior, WI, United States, Wisconsin 54880",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-30",
+     "title": "Lake Superior Ice Festival Pet Coronation Ceremony",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/lake-superior-ice-festival-pet-coronation-ceremony/200031408139151"
+    }
+   },
+   "too_frequent": false
+  },
+  "east central spurs blaze orange pheasant gold banquet|hinckley": {
+   "title": "East Central Spurs Blaze Orange & Pheasant Gold Banquet",
+   "venue": "Tobies Restaurant",
+   "city": "Hinckley",
+   "area": "Hinckley",
+   "category": "family",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-30",
+     "title": "East Central Spurs Blaze Orange & Pheasant Gold Banquet",
+     "source_count": 1,
+     "url": "https://allevents.in/hinckley/east-central-spurs-blaze-orange-and-pheasant-gold-banquet/200031412284550"
+    }
+   },
+   "too_frequent": false
+  },
+  "candlelit trail ski snowshoe walk|ironwood": {
+   "title": "Candlelit Trail Ski-Snowshoe-Walk",
+   "venue": "MECCA Trails",
+   "city": "Mercer",
+   "area": "Ironwood",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-30",
+     "title": "Candlelit Trail Ski-Snowshoe-Walk",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/candlelit-trail-ski-snowshoe-walk/"
+    }
+   },
+   "too_frequent": false
+  },
+  "flannel frost party|ironwood": {
+   "title": "3rd Annual Flannel & Frost Party",
+   "venue": "Yukon 51",
+   "city": "Hurley",
+   "area": "Ironwood",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-30",
+     "title": "3rd Annual Flannel & Frost Party",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/3rd-annual-flannel-frost-party/"
+    }
+   },
+   "too_frequent": false
+  },
+  "american birkebeiner 50 years of skiing stories and history|duluth": {
+   "title": "The American Birkebeiner: 50 Years of Skiing, Stories and History",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-04",
+     "title": "The American Birkebeiner: 50 Years of Skiing, Stories and History",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/the-american-birkebeiner-50-years-of-skiing-stories-and-history/"
+    }
+   },
+   "too_frequent": false
+  },
+  "erik koskinen residency thursdays in february|duluth": {
+   "title": "Erik Koskinen Residency | Thursdays in February",
+   "venue": "Cedar Lounge | Earth Rider Brewery",
+   "city": "Superior",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-25",
+     "title": "Erik Koskinen Residency | Thursdays in February",
+     "source_count": 2,
+     "url": "https://www.thenorth1033.org/community-calendar/event/erik-koskinen-residency-thursdays-in-february-30-12-2026-13-41-12"
+    }
+   },
+   "too_frequent": false
+  },
+  "erik koskinen residency|duluth": {
+   "title": "Erik Koskinen Residency",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-04",
+     "title": "Erik Koskinen Residency",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/erik-koskinen-residency/2027-02-04/"
+    }
+   },
+   "too_frequent": false
+  },
+  "ice fishing contest|ironwood": {
+   "title": "Annual Ice Fishing Contest",
+   "venue": "Sunday Lake",
+   "city": "Wakefield",
+   "area": "Ironwood",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-13",
+     "title": "Annual Ice Fishing Contest",
+     "source_count": 1,
+     "url": "https://felivelife.org/event/annual-ice-fishing-contest/"
+    }
+   },
+   "too_frequent": false
+  },
+  "soup lunch science of ice|washburn county": {
+   "title": "Soup Lunch: The Science of Ice",
+   "venue": "Hunt Hill Nature Center",
+   "city": "",
+   "area": "Washburn County",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-16",
+     "title": "Soup Lunch: The Science of Ice",
+     "source_count": 1,
+     "url": "https://www.washburncounty.org/event/soup-lunch%3a-the-science-of-ice/3699/"
+    }
+   },
+   "too_frequent": false
+  },
+  "ninety pound rucksack challenge|duluth": {
+   "title": "Ninety-pound Rucksack Challenge",
+   "venue": "9500 Spirit Mountain Place, Duluth, MN",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-18",
+     "title": "Ninety-pound Rucksack Challenge",
+     "source_count": 2,
+     "url": "https://allevents.in/duluth/ninety-pound-rucksack-challenge/200031410110504"
+    }
+   },
+   "too_frequent": false
+  },
+  "midnight kiss fight blood thirsty babe|superior": {
+   "title": "Midnight Kiss Fight + Blood Thirsty Babe",
+   "venue": "Cedar Lounge Earth Rider Brewery taproom",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-27",
+     "title": "Midnight Kiss Fight + Blood Thirsty Babe",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/midnight-kiss-fight-blood-thirsty-babe/100002008238697003"
+    }
+   },
+   "too_frequent": false
+  },
+  "bird walk|grand rapids": {
+   "title": "The Bird Walk",
+   "venue": "Forest History Center",
+   "city": "Grand Rapids",
+   "area": "Grand Rapids",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-07-03",
+     "title": "The Bird Walk",
+     "source_count": 1,
+     "url": "https://www.mnhs.org/events/69806725383"
+    }
+   },
+   "too_frequent": true
+  },
+  "soul spark a fireside wellness retreat for rest reflection renewal|superior": {
+   "title": "Soul Spark: A Fireside Wellness Retreat for Rest, Reflection & Renewal",
+   "venue": "Minnesuing Acres",
+   "city": "Lake Nebagamon",
+   "area": "Superior",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-03-12",
+     "title": "Soul Spark: A Fireside Wellness Retreat for Rest, Reflection & Renewal",
+     "source_count": 1,
+     "url": "https://www.superiorchamber.org/events/details/soul-spark-a-fireside-wellness-retreat-for-rest-reflection-renewal-22249"
+    }
+   },
+   "too_frequent": false
+  },
+  "soup lunch macroinvertebrates|washburn county": {
+   "title": "Soup Lunch: Macroinvertebrates",
+   "venue": "Hunt Hill Nature Center",
+   "city": "",
+   "area": "Washburn County",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-03-16",
+     "title": "Soup Lunch: Macroinvertebrates",
+     "source_count": 1,
+     "url": "https://www.washburncounty.org/event/soup-lunch%3a-macroinvertebrates/3700/"
+    }
+   },
+   "too_frequent": false
+  },
+  "fire apparatus operator pumper initial duluth area|cloquet": {
+   "title": "Fire Apparatus Operator - Pumper Initial - Duluth Area",
+   "venue": "Solway Volunteer Fire Department",
+   "city": "Cloquet",
+   "area": "Cloquet",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-03-30",
+     "title": "Fire Apparatus Operator - Pumper Initial - Duluth Area",
+     "source_count": 1,
+     "url": "https://allevents.in/cloquet/fire-apparatus-operator-pumper-initial-duluth-area/100002008242267683"
+    }
+   },
+   "too_frequent": false
+  },
+  "beasts and beer resurgent large carnivores of great lakes region|washburn county": {
+   "title": "Beasts and Beer: Resurgent Large Carnivores of the Great Lakes Region",
+   "venue": "Mary's Bluegill Bar",
+   "city": "",
+   "area": "Washburn County",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-07",
+     "title": "Beasts and Beer: Resurgent Large Carnivores of the Great Lakes Region",
+     "source_count": 1,
+     "url": "https://www.washburncounty.org/event/beasts-and-beer%3a-resurgent-large-carnivores-of-the-great-lakes-region/3696/"
+    }
+   },
+   "too_frequent": false
+  },
+  "service strength sisterhood|virginia": {
+   "title": "Service, Strength, & Sisterhood",
+   "venue": "Kunnari's Farm Market",
+   "city": "Virginia",
+   "area": "Virginia",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-09",
+     "title": "Service, Strength, & Sisterhood",
+     "source_count": 1,
+     "url": "https://allevents.in/virginia/service-strength-and-sisterhood/200031411616906"
+    }
+   },
+   "too_frequent": false
+  },
+  "midwest crane count|washburn county": {
+   "title": "Annual Midwest Crane Count",
+   "venue": "Hunt Hill Nature Center",
+   "city": "",
+   "area": "Washburn County",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-10",
+     "title": "Annual Midwest Crane Count",
+     "source_count": 1,
+     "url": "https://www.washburncounty.org/event/annual-midwest-crane-count/3109/"
+    }
+   },
+   "too_frequent": false
+  },
+  "soup lunch herbal medicine|washburn county": {
+   "title": "Soup Lunch: Herbal Medicine",
+   "venue": "Hunt Hill Nature Center",
+   "city": "",
+   "area": "Washburn County",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-13",
+     "title": "Soup Lunch: Herbal Medicine",
+     "source_count": 1,
+     "url": "https://www.washburncounty.org/event/soup-lunch%3a-herbal-medicine/3701/"
+    }
+   },
+   "too_frequent": false
+  },
+  "baseball saint croix falls vs superior varsity|superior": {
+   "title": "Baseball: Saint Croix Falls vs Superior (Varsity)",
+   "venue": "Superior High School",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-04-17",
+     "title": "Baseball: Saint Croix Falls vs Superior (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/wi/schools/superior"
+    }
+   },
+   "too_frequent": false
+  },
+  "girls soccer osceola vs superior varsity|superior": {
+   "title": "Girls Soccer: Osceola vs Superior (Varsity)",
+   "venue": "Superior High School",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-05-08",
+     "title": "Girls Soccer: Osceola vs Superior (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/wi/schools/superior"
+    }
+   },
+   "too_frequent": false
+  },
+  "softball chisholm vs greenway nashwauk keewatin varsity|coleraine": {
+   "title": "Softball: Chisholm vs Greenway/Nashwauk-Keewatin (Varsity)",
+   "venue": "Greenway Sports Complex",
+   "city": "Coleraine",
+   "area": "Coleraine",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-05-13",
+     "title": "Softball: Chisholm vs Greenway/Nashwauk-Keewatin (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/mn/schools/greenway"
+    }
+   },
+   "too_frequent": false
+  },
+  "girls soccer northland pines vs superior varsity|superior": {
+   "title": "Girls Soccer: Northland Pines vs Superior (Varsity)",
+   "venue": "Superior High School",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-05-14",
+     "title": "Girls Soccer: Northland Pines vs Superior (Varsity)",
+     "source_count": 1,
+     "url": "https://www.gobound.com/wi/schools/superior"
     }
    },
    "too_frequent": false

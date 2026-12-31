@@ -1,36 +1,7 @@
 {
-  "generated": "2026-12-30T10:35:27Z",
-  "count": 83,
+  "generated": "2026-12-31T10:35:17Z",
+  "count": 89,
   "events": [
-    {
-      "key": "3dd7a91b054228c7",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "Winter Family Play Day",
-      "start": "2026-12-30T11:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "community",
-      "price": "",
-      "description": "December 30 @ 11:00 am",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
     {
       "key": "dec966872cc266bb",
       "reason": "single source, not yet corroborated",
@@ -264,6 +235,35 @@
       }
     },
     {
+      "key": "64f39754c9e390de",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "LIVE MUSIC and Karaoke at the Wolf\u2019s Den",
+      "start": "2026-12-31T21:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "music",
+      "price": "",
+      "description": "December 31 @ 9:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
       "key": "81f2c6d055ac8edc",
       "reason": "read from page text",
       "source_ids": [
@@ -344,6 +344,35 @@
       "category": "sports-rec",
       "price": "",
       "description": "January 1 @ 10:00 am",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
+      "key": "392adc0abc38b3a2",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "LIVE MUSIC and Karaoke at the Wolf\u2019s Den",
+      "start": "2027-01-01T21:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "music",
+      "price": "",
+      "description": "January 1 @ 9:00 pm",
       "image": "",
       "source": {
         "name": "Ironwood Area Chamber",
@@ -1308,6 +1337,35 @@
       }
     },
     {
+      "key": "6d9c5f8f8bdef432",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Another Betrayal",
+      "start": "2027-02-06T18:30:00",
+      "end": "2027-02-06T22:30:00",
+      "all_day": false,
+      "times": [],
+      "venue": "NorShor Theatre",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "arts",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
       "key": "b3cea4f12b73ddb6",
       "reason": "read from page text",
       "source_ids": [
@@ -1830,6 +1888,35 @@
       }
     },
     {
+      "key": "d021dfe9b3e73cee",
+      "reason": "read from page text",
+      "source_ids": [
+        "second-harvest-northern-lakes"
+      ],
+      "sources": [
+        {
+          "name": "Second Harvest Northern Lakes Food Bank",
+          "url": "https://secondharvestnorthland.org/get-involved/events/"
+        }
+      ],
+      "title": "SHN Behind the Scenes Tour",
+      "start": "2027-02-24T13:30:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Wednesday, February 24, 2027 / 12:00 \u2013 1:30 p.m. 2302 Commonwealth Ave. / Duluth, MN",
+      "image": "",
+      "source": {
+        "name": "Second Harvest Northern Lakes Food Bank",
+        "url": "https://secondharvestnorthland.org/get-involved/events/"
+      }
+    },
+    {
       "key": "3340dc4e9537e30a",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -2062,6 +2149,35 @@
       }
     },
     {
+      "key": "78d31379f1426aaf",
+      "reason": "read from page text",
+      "source_ids": [
+        "second-harvest-northern-lakes"
+      ],
+      "sources": [
+        {
+          "name": "Second Harvest Northern Lakes Food Bank",
+          "url": "https://secondharvestnorthland.org/get-involved/events/"
+        }
+      ],
+      "title": "Taste at Fitgers",
+      "start": "2027-03-19T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Friday, March 19, 2027",
+      "image": "",
+      "source": {
+        "name": "Second Harvest Northern Lakes Food Bank",
+        "url": "https://secondharvestnorthland.org/get-involved/events/"
+      }
+    },
+    {
       "key": "38351c34556f4a1d",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -2262,6 +2378,64 @@
       "source": {
         "name": "Historic Ironwood Theatre",
         "url": "https://www.ironwoodtheatre.net/about-us/latest-news/"
+      }
+    },
+    {
+      "key": "ed53bc47d04769fd",
+      "reason": "read from page text",
+      "source_ids": [
+        "second-harvest-northern-lakes"
+      ],
+      "sources": [
+        {
+          "name": "Second Harvest Northern Lakes Food Bank",
+          "url": "https://secondharvestnorthland.org/get-involved/events/"
+        }
+      ],
+      "title": "Fresh Market Program Grand Opening Celebration \u2013 Grand Rapids, MN",
+      "start": "2027-04-29T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Thursday, April 29, 2027",
+      "image": "",
+      "source": {
+        "name": "Second Harvest Northern Lakes Food Bank",
+        "url": "https://secondharvestnorthland.org/get-involved/events/"
+      }
+    },
+    {
+      "key": "6c43d8b92ab1a4fc",
+      "reason": "read from page text",
+      "source_ids": [
+        "second-harvest-northern-lakes"
+      ],
+      "sources": [
+        {
+          "name": "Second Harvest Northern Lakes Food Bank",
+          "url": "https://secondharvestnorthland.org/get-involved/events/"
+        }
+      ],
+      "title": "Second Harvest Northland Grand Opening Celebration \u2013 Duluth, MN",
+      "start": "2027-05-25T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "May 25, 2027",
+      "image": "",
+      "source": {
+        "name": "Second Harvest Northern Lakes Food Bank",
+        "url": "https://secondharvestnorthland.org/get-involved/events/"
       }
     },
     {

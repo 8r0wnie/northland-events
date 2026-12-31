@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T10:35:30",
+  "generated": "2026-12-31T10:35:20",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -8264,6 +8264,30 @@
       "owner_decision": ""
     },
     {
+      "key": "mi trale meeting and elections|ironwood",
+      "title": "MI-TRALE Annual Meeting and Elections",
+      "venue": "Stannard Township Hall, 14927 State Hwy M-28 East, Bruce Crossing",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-01-04",
+      "last_url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html",
+      "predicted_next": "2028-01-03",
+      "predicted_rule": "1st Monday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "county board of commissioners meeting|carlton county",
       "title": "County Board of Commissioners-Annual Meeting",
       "venue": "",
@@ -8456,6 +8480,30 @@
       "owner_decision": ""
     },
     {
+      "key": "flannel frost party|ironwood",
+      "title": "3rd Annual Flannel & Frost Party",
+      "venue": "Yukon 51",
+      "city": "Hurley",
+      "area": "Ironwood",
+      "category": "music",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 3,
+      "signal_reasons": [
+        "title says \"3rd Annual\""
+      ],
+      "last_date": "2027-01-30",
+      "last_url": "https://felivelife.org/event/3rd-annual-flannel-frost-party/",
+      "predicted_next": "2028-01-29",
+      "predicted_rule": "last Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "duluth st louis county at capitol days grand reception|duluth",
       "title": "30th Annual Duluth & St. Louis County at the Capitol Days - Grand Reception",
       "venue": "InterContinental St. Paul Riverfront Hotel - Great River Ballroom",
@@ -8618,6 +8666,30 @@
       "last_url": "https://allevents.in/superior/manoomin-wild-rice-showcase-at-folsrs-2027-annual-meeting/100002007580720979",
       "predicted_next": "2028-02-08",
       "predicted_rule": "2nd Tuesday of February",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "ice fishing contest|ironwood",
+      "title": "Annual Ice Fishing Contest",
+      "venue": "Sunday Lake",
+      "city": "Wakefield",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-02-13",
+      "last_url": "https://felivelife.org/event/annual-ice-fishing-contest/",
+      "predicted_next": "2028-02-12",
+      "predicted_rule": "2nd Saturday of February",
       "evidence": [
         "scrape"
       ],
@@ -8808,6 +8880,30 @@
       ],
       "last_date": "2027-04-10",
       "last_url": "https://allevents.in/hayward/19th-annual-fundraiser/200030002078232",
+      "predicted_next": "2028-04-08",
+      "predicted_rule": "2nd Saturday of April",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "midwest crane count|washburn county",
+      "title": "Annual Midwest Crane Count",
+      "venue": "Hunt Hill Nature Center",
+      "city": "",
+      "area": "Washburn County",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2027-04-10",
+      "last_url": "https://www.washburncounty.org/event/annual-midwest-crane-count/3109/",
       "predicted_next": "2028-04-08",
       "predicted_rule": "2nd Saturday of April",
       "evidence": [
@@ -9281,6 +9377,80 @@
       ],
       "owner_decision": "",
       "status": "likely"
+    },
+    {
+      "key": "valentine s day dinner movie|chisholm",
+      "title": "Valentine\u2019s Day Dinner & Movie",
+      "venue": "",
+      "city": "Chisholm",
+      "area": "Chisholm",
+      "category": "holiday",
+      "years_seen": [
+        "2025",
+        "2026"
+      ],
+      "occurrence_count": 2,
+      "claimed_annual_number": null,
+      "signal_reasons": [],
+      "last_date": "2026-02-14",
+      "last_url": "https://www.mndiscoverycenter.org/event/valentines-day-dinner-movie-2/",
+      "predicted_next": "2027-02-14",
+      "predicted_rule": "every February 14",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "confirmed"
+    },
+    {
+      "key": "wakefield fire department ice fishing contest|ironwood",
+      "title": "Wakefield Fire Department Annual Ice Fishing Contest",
+      "venue": "Wakefield VFW Post 9084",
+      "city": "Wakefield",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-02-14",
+      "last_url": "https://felivelife.org/event/wakefield-fire-department-annual-ice-fishing-contest/",
+      "predicted_next": "2027-02-14",
+      "predicted_rule": "every February 14",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "likely"
+    },
+    {
+      "key": "white thunder riders auction|ironwood",
+      "title": "White Thunder Riders Annual Auction",
+      "venue": "Iron County Memorial Building",
+      "city": "Hurley",
+      "area": "Ironwood",
+      "category": "sports-rec",
+      "years_seen": [
+        "2026"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": null,
+      "signal_reasons": [
+        "title says \"annual\""
+      ],
+      "last_date": "2026-02-14",
+      "last_url": "https://felivelife.org/event/white-thunder-riders-annual-auction/",
+      "predicted_next": "2027-02-14",
+      "predicted_rule": "every February 14",
+      "evidence": [
+        "backfill-tribe"
+      ],
+      "owner_decision": "",
+      "status": "likely"
     }
   ],
   "rejected": [
@@ -9292,19 +9462,21 @@
       "area": "Ironwood",
       "category": "community",
       "years_seen": [
-        "2026"
+        "2026",
+        "2027"
       ],
-      "occurrence_count": 1,
+      "occurrence_count": 2,
       "claimed_annual_number": null,
       "signal_reasons": [
         "title says \"annual\""
       ],
-      "last_date": "2026-01-16",
-      "last_url": "https://felivelife.org/event/gogebic-conservation-district-annual-meeting-and-election/",
-      "predicted_next": "2027-01-15",
-      "predicted_rule": "3rd Friday of January",
+      "last_date": "2027-01-14",
+      "last_url": "https://felivelife.org/event/gogebic-conservation-district-annual-meeting-and-election-2/",
+      "predicted_next": "2028-01-13",
+      "predicted_rule": "2nd Thursday of January",
       "evidence": [
-        "backfill-tribe"
+        "backfill-tribe",
+        "scrape"
       ],
       "owner_decision": "reject"
     },
