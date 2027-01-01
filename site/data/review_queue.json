@@ -1,108 +1,21 @@
 {
-  "generated": "2026-12-31T10:35:17Z",
-  "count": 89,
+  "generated": "2027-01-01T10:28:40Z",
+  "count": 97,
   "events": [
     {
-      "key": "dec966872cc266bb",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/second-harvest-northland-food-distribution-postponed-to-december-30/"
-        }
-      ],
-      "title": "Second Harvest Northland Food Distribution Postponed to December 30",
-      "start": "2026-12-30T13:30:00",
-      "end": "2026-12-30T14:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Community Center",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "other",
-      "price": "",
-      "description": "The food distributions through Second Harvest that were scheduled for December 23 have been rescheduled to Wednesday, December 30. They will be held 11:30 - noon at the Grand Portage Community Center, and 1:30 - 2 PM at the Grand Marais Community Center.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/second-harvest-northland-food-distribution-postponed-to-december-30/"
-      }
-    },
-    {
-      "key": "239157c82586b349",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-23-2026-12-30/"
-        }
-      ],
-      "title": "Northern Lotus Meditation",
-      "start": "2026-12-30T19:00:00",
-      "end": "2026-12-30T20:00:00",
-      "all_day": false,
-      "times": [],
-      "venue": "Two Birds Healing Arts Center",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "arts",
-      "price": "",
-      "description": "Northern Lotus Meditation takes place on Wednesdays from 7 to 8 pm, with instruction in meditation and room manners at 6:45 pm, at Two Birds Healing Arts Center in Grand Marais.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/northern-lotus-meditation-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-0-23-2026-12-30/"
-      }
-    },
-    {
-      "key": "3a11984df8267a8f",
+      "key": "d9abbaeeac7f2f5f",
       "reason": "read from page text",
       "source_ids": [
-        "grand-portage-mn"
+        "northern-news-now"
       ],
       "sources": [
         {
-          "name": "Grand Portage Band",
-          "url": "https://www.grandportage.com/index.php/events/glow-event"
+          "name": "Northern News Now (KBJR/KDLH) news feed",
+          "url": "https://www.northernnewsnow.com/2026/12/31/community-action-duluth-names-interim-director-announces-temporary-closure/"
         }
       ],
-      "title": "GLOW PARTY",
-      "start": "2026-12-31T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Grand Portage",
-      "area": "Grand Portage",
-      "category": "community",
-      "price": "",
-      "description": "Dec 31, 2026",
-      "image": "",
-      "source": {
-        "name": "Grand Portage Band",
-        "url": "https://www.grandportage.com/index.php/events/glow-event"
-      }
-    },
-    {
-      "key": "0d01a32a7b0a4c4f",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "Multiple Dates",
-      "start": "2026-12-31T00:00:00",
+      "title": "As the nonprofit works to address state compliance requirements",
+      "start": "2027-01-01T00:00:00",
       "end": null,
       "all_day": true,
       "times": [],
@@ -111,44 +24,15 @@
       "area": "Duluth",
       "category": "community",
       "price": "",
-      "description": "Multiple Dates Thu, Dec 31 Walk-In Clinic / Damiano Center Dec 31, 2026, 8:30 AM \u2013 11:00 AM Damiano Center, 206 W 4th St, Duluth, MN 55806, USA Free medical services at Chum's Drop-In on the 3rd floor of the Damiano. Receive things such as wound care, blood pressure checks, urgent care needs, and basic medical care and advice in a confidential, free, and informal environment. No appointment needed. Staffed by professional medical providers.",
+      "description": "As the nonprofit works to address state compliance requirements, its board of directors announced.",
       "image": "",
       "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
+        "name": "Northern News Now (KBJR/KDLH) news feed",
+        "url": "https://www.northernnewsnow.com/2026/12/31/community-action-duluth-names-interim-director-announces-temporary-closure/"
       }
     },
     {
-      "key": "61d106662bdb8767",
-      "reason": "single source, not yet corroborated",
-      "source_ids": [
-        "wtip-calendar"
-      ],
-      "sources": [
-        {
-          "name": "WTIP Community Radio \u2014 event calendar",
-          "url": "https://wtip.org/events/cook-county-co-op-holiday-hours/"
-        }
-      ],
-      "title": "Cook County Co-Op Holiday Hours",
-      "start": "2026-12-31T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "Cook County Co-op",
-      "city": "Grand Marais",
-      "area": "Grand Marais",
-      "category": "holiday",
-      "price": "",
-      "description": "The Cook County Co-Op hours on December 31st are 8 AM to 4 PM; the co-op will be closed Friday, January 1.",
-      "image": "",
-      "source": {
-        "name": "WTIP Community Radio \u2014 event calendar",
-        "url": "https://wtip.org/events/cook-county-co-op-holiday-hours/"
-      }
-    },
-    {
-      "key": "e90a047e1ac0c924",
+      "key": "38d409c2c16c89f9",
       "reason": "read from page text",
       "source_ids": [
         "wdio-news"
@@ -156,12 +40,12 @@
       "sources": [
         {
           "name": "WDIO local news (feed)",
-          "url": "https://www.wdio.com/ap-top-news/ap-top-news-international/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
+          "url": "https://www.wdio.com/top-stories/community-action-duluth-names-interim-director-announces-temporary-closure-beginning-jan-1/"
         }
       ],
-      "title": "Conscripts from the Kainuu Brigade guard a roadblock in the Havukkam\u00e4ki area in Pyh\u00e4j\u00e4rvi, an area cordoned off by the Finnish Defense Forces",
-      "start": "2026-12-31T00:00:00",
-      "end": "2027-01-02T00:00:00",
+      "title": "Community Action Duluth names interim director, announces temporary closure beginning",
+      "start": "2027-01-01T00:00:00",
+      "end": null,
       "all_day": true,
       "times": [],
       "venue": "",
@@ -169,156 +53,11 @@
       "area": "Duluth",
       "category": "community",
       "price": "",
-      "description": "And from",
+      "description": "",
       "image": "",
       "source": {
         "name": "WDIO local news (feed)",
-        "url": "https://www.wdio.com/ap-top-news/ap-top-news-international/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
-      }
-    },
-    {
-      "key": "4116088c76d0e076",
-      "reason": "read from page text",
-      "source_ids": [
-        "chum-duluth"
-      ],
-      "sources": [
-        {
-          "name": "CHUM",
-          "url": "https://www.chumduluth.org/events"
-        }
-      ],
-      "title": "Walk-In Clinic / Damiano Center",
-      "start": "2026-12-31T08:30:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Multiple Dates Thu, Dec 31 Walk-In Clinic / Damiano Center Dec 31, 2026, 8:30 AM \u2013 11:00 AM Damiano Center, 206 W 4th St, Duluth, MN 55806, USA Free medical services at Chum's Drop-In on the 3rd floor of the Damiano. Receive things such as wound care, blood pressure checks, urgent care needs, and basic medical care and advice in a confidential, free, and informal environment. No appointment needed. Staffed by professional medical providers.",
-      "image": "",
-      "source": {
-        "name": "CHUM",
-        "url": "https://www.chumduluth.org/events"
-      }
-    },
-    {
-      "key": "fb02b5f9a77d5981",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "ROCK-IT X LIVE at Iron Horse Saloon",
-      "start": "2026-12-31T21:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "music",
-      "price": "",
-      "description": "December 31 @ 9:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "64f39754c9e390de",
-      "reason": "read from page text",
-      "source_ids": [
-        "ironwood-chamber"
-      ],
-      "sources": [
-        {
-          "name": "Ironwood Area Chamber",
-          "url": "https://www.ironwoodchamber.org"
-        }
-      ],
-      "title": "LIVE MUSIC and Karaoke at the Wolf\u2019s Den",
-      "start": "2026-12-31T21:00:00",
-      "end": null,
-      "all_day": false,
-      "times": [],
-      "venue": "",
-      "city": "Ironwood",
-      "area": "Ironwood",
-      "category": "music",
-      "price": "",
-      "description": "December 31 @ 9:00 pm",
-      "image": "",
-      "source": {
-        "name": "Ironwood Area Chamber",
-        "url": "https://www.ironwoodchamber.org"
-      }
-    },
-    {
-      "key": "81f2c6d055ac8edc",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
-        }
-      ],
-      "title": "Placing 5.3 million Americans",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Placing 5.3 million Americans at risk of losing coverage. Several million additional recipients who are exempt from the requirements face additional paperwork before accessing their benefits, Aeroflow Urology reports.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
-      }
-    },
-    {
-      "key": "e883c286dc8d26c4",
-      "reason": "read from page text",
-      "source_ids": [
-        "northern-news-now"
-      ],
-      "sources": [
-        {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
-        }
-      ],
-      "title": "Now, the",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "all_day": true,
-      "times": [],
-      "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
-      "category": "community",
-      "price": "",
-      "description": "Implementation deadline remains in place.",
-      "image": "",
-      "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+        "url": "https://www.wdio.com/top-stories/community-action-duluth-names-interim-director-announces-temporary-closure-beginning-jan-1/"
       }
     },
     {
@@ -409,6 +148,64 @@
       }
     },
     {
+      "key": "9fd563d9f5e6397b",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Barstool Bandits",
+      "start": "2027-01-02T19:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "January 2 @ 7:00 PM \u2013 9:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "f7104c9ad8a26655",
+      "reason": "read from page text",
+      "source_ids": [
+        "ironwood-chamber"
+      ],
+      "sources": [
+        {
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
+        }
+      ],
+      "title": "LIVE MUSIC and Karaoke at the Wolf\u2019s Den",
+      "start": "2027-01-02T21:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Ironwood",
+      "area": "Ironwood",
+      "category": "music",
+      "price": "",
+      "description": "January 2 @ 9:00 pm",
+      "image": "",
+      "source": {
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
+      }
+    },
+    {
       "key": "23de062388ec038b",
       "reason": "read from page text",
       "source_ids": [
@@ -438,90 +235,119 @@
       }
     },
     {
-      "key": "5f89b38969170c66",
+      "key": "991cb11b4a3848ed",
       "reason": "read from page text",
       "source_ids": [
-        "northern-news-now"
+        "ironwood-chamber"
       ],
       "sources": [
         {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "Deadline arrives just two days",
-      "start": "2027-01-03T00:00:00",
+      "title": "Senior BINGO",
+      "start": "2027-01-03T12:00:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "times": [],
       "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
+      "city": "Ironwood",
+      "area": "Ironwood",
       "category": "community",
       "price": "",
-      "description": ".",
+      "description": "January 3 @ 12:00 pm",
       "image": "",
       "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/29/medicaid-is-changing-jan-1-2027-53-million-americans-are-risk-losing-coverage/"
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
-      "key": "d510e625bd366540",
+      "key": "4e34cced180e07b7",
       "reason": "read from page text",
       "source_ids": [
-        "wdio-news"
+        "ironwood-chamber"
       ],
       "sources": [
         {
-          "name": "WDIO local news (feed)",
-          "url": "https://www.wdio.com/ap-top-news/ap-top-news-international/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
+          "name": "Ironwood Area Chamber",
+          "url": "https://www.ironwoodchamber.org"
         }
       ],
-      "title": "Conscripts from the Kainuu Brigade guard a roadblock in the Havukkam\u00e4ki area in Pyh\u00e4j\u00e4rvi, an area cordoned off by the Finnish Defense Forces",
-      "start": "2027-01-06T00:00:00",
-      "end": "2027-01-08T00:00:00",
-      "all_day": true,
+      "title": "When the Snow Doesn\u2019t Show",
+      "start": "2027-01-04T13:00:00",
+      "end": null,
+      "all_day": false,
       "times": [],
       "venue": "",
-      "city": "Duluth",
-      "area": "Duluth",
+      "city": "Ironwood",
+      "area": "Ironwood",
       "category": "community",
       "price": "",
-      "description": "For Orthodox Christmas. The ceasefire agreements represent a tentative sign of progress in the latest White House-led negotiations between the two sides \u2014 although Ukrainian President Volodymyr Zelenskyy claimed on Saturday that Moscow is preparing a \u201cmassive\u201d attack.",
+      "description": "January 4 @ 1:00 pm",
       "image": "",
       "source": {
-        "name": "WDIO local news (feed)",
-        "url": "https://www.wdio.com/ap-top-news/ap-top-news-international/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
+        "name": "Ironwood Area Chamber",
+        "url": "https://www.ironwoodchamber.org"
       }
     },
     {
-      "key": "8c5ae07452cbe159",
+      "key": "6fca9b91697f80e8",
       "reason": "read from page text",
       "source_ids": [
-        "northern-news-now"
+        "ursa-minor"
       ],
       "sources": [
         {
-          "name": "Northern News Now (KBJR/KDLH) news feed",
-          "url": "https://www.northernnewsnow.com/2026/12/29/man-accused-killing-18-year-old-who-vanished-train-station-before-dad-arrived-33-years-ago/"
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
         }
       ],
-      "title": "His preliminary hearing is",
-      "start": "2027-01-06T00:00:00",
+      "title": "Live: Gavin St. Clair",
+      "start": "2027-01-04T17:00:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "times": [],
       "venue": "",
       "city": "Duluth",
       "area": "Duluth",
       "category": "community",
       "price": "",
-      "description": ". It was not immediately clear whether he had entered a plea or hired an attorney.",
+      "description": "January 4 @ 5:00 PM \u2013 8:00 PM",
       "image": "",
       "source": {
-        "name": "Northern News Now (KBJR/KDLH) news feed",
-        "url": "https://www.northernnewsnow.com/2026/12/29/man-accused-killing-18-year-old-who-vanished-train-station-before-dad-arrived-33-years-ago/"
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "5d7ef168d324e5de",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Fix-It With Paige!",
+      "start": "2027-01-06T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "January 6 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
@@ -551,6 +377,122 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/grand-marais-city-council-meeting-2026-01-07-2026-02-04-2026-03-04-2026-04-01-2026-05-06-2026-06-03-2026-07-01-2026-08-05-2026-09-02-2026-10-07-2026-11-04-2026-12-02-2027-01-06/"
+      }
+    },
+    {
+      "key": "843f7c76ac32fc1a",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Bingo Night!",
+      "start": "2027-01-07T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "January 7 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "a1301c85a7063d93",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Eric Cyr",
+      "start": "2027-01-08T19:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "January 8 @ 7:00 PM \u2013 9:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "696f22c156518f28",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Brody & The Roadies",
+      "start": "2027-01-09T19:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "January 9 @ 7:00 PM \u2013 9:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
+      "key": "f35276141c5a33d8",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Ross Thorn",
+      "start": "2027-01-10T13:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "January 10 @ 1:00 PM \u2013 3:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
       }
     },
     {
@@ -670,6 +612,35 @@
       }
     },
     {
+      "key": "0718e354c4a6d27d",
+      "reason": "read from page text",
+      "source_ids": [
+        "ursa-minor"
+      ],
+      "sources": [
+        {
+          "name": "Ursa Minor Brewing",
+          "url": "https://ursaminorbrewing.com/events/"
+        }
+      ],
+      "title": "Live: Adam Moe",
+      "start": "2027-01-13T18:00:00",
+      "end": null,
+      "all_day": false,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "January 13 @ 6:00 PM \u2013 8:00 PM",
+      "image": "",
+      "source": {
+        "name": "Ursa Minor Brewing",
+        "url": "https://ursaminorbrewing.com/events/"
+      }
+    },
+    {
       "key": "6d8129fb6baaaf90",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -696,6 +667,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/tofte-township-meeting-2-2026-01-08-2026-02-12-2026-03-12-2026-04-09-2026-05-14-2026-06-11-2026-07-09-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10-2027-01-14/"
+      }
+    },
+    {
+      "key": "4a772d27357e6ea3",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/north-house-community-weekend-dinner-on-a-stick-north-to-the-pole-film-screening-and-qa-with-paul-schurke/"
+        }
+      ],
+      "title": "North House Community Weekend: Dinner On a Stick, 'North to the Pole' Film Screening and Q&A with Paul Schurke",
+      "start": "2027-01-15T17:30:00",
+      "end": "2027-01-15T19:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "North House Folk School",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "arts",
+      "price": "",
+      "description": "North House's Community Weekends series provides a screening on Friday, January 15th, of North to the Pole, a National Geographic TV documentary about a team of explorers, including Minnesotans Will Steger, Paul Schurke and Ann Bancroft, making the journey to the North Pole and enduring 56 days and a thousand miles across Arctic Ocean sea ice in frigid temps. There will be a Q & A following the film with Paul Schurke.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/north-house-community-weekend-dinner-on-a-stick-north-to-the-pole-film-screening-and-qa-with-paul-schurke/"
       }
     },
     {
@@ -757,6 +757,67 @@
       }
     },
     {
+      "key": "a2e6f5323784ffee",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/drop-in-crafts/"
+        }
+      ],
+      "title": "Drop-In Crafts",
+      "start": "2027-01-16T10:00:00",
+      "end": "2027-01-16T16:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "North House Folk School",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "family",
+      "price": "",
+      "description": "As part of North House Folk School's Community Weekends, everyone is invited to drop by the Blue Building on the North House Folk School Campus on Saturday, January 16 from 10 AM to 4 PM to make some games with sticks with Jake Fee! All ages are welcome, and all tools and materials provided.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/drop-in-crafts/"
+      }
+    },
+    {
+      "key": "62e387fde481f777",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Forgotten Forest",
+      "start": "2027-01-16T14:00:00",
+      "end": "2027-01-16T21:00:00",
+      "all_day": false,
+      "times": [
+        "2:00 PM",
+        "5:00 PM"
+      ],
+      "venue": "NorShor Theatre",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "arts",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
       "key": "65c66c630475a6e8",
       "reason": "single source, not yet corroborated",
       "source_ids": [
@@ -783,6 +844,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/january-16th-screening-with-the-grand-marais-film-society/"
+      }
+    },
+    {
+      "key": "8970f65843bd6afe",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Forgotten Forest",
+      "start": "2027-01-17T14:00:00",
+      "end": "2027-01-17T18:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "NorShor Theatre",
+      "city": "Duluth",
+      "area": "Iron Range",
+      "category": "arts",
+      "price": "",
+      "description": "",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
       }
     },
     {
@@ -870,6 +960,35 @@
       "source": {
         "name": "WTIP Community Radio \u2014 event calendar",
         "url": "https://wtip.org/events/lutsen-township-meeting-2026-01-20-2026-02-17-2026-03-17-2026-04-21-2026-05-19-2026-06-16-2026-07-21-2026-08-18-2026-09-15-2026-10-20-2026-11-17-2026-12-15-2027-01-19/"
+      }
+    },
+    {
+      "key": "09c430e5f794ca1f",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "wtip-calendar"
+      ],
+      "sources": [
+        {
+          "name": "WTIP Community Radio \u2014 event calendar",
+          "url": "https://wtip.org/events/second-annual-ges-chili-cook-off-registration-deadline/"
+        }
+      ],
+      "title": "Second Annual GES Chili Cook-Off Registration Deadline",
+      "start": "2027-01-20T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Grand Marais",
+      "area": "Grand Marais",
+      "category": "food-drink",
+      "price": "",
+      "description": "Great Expectations School is holding their Second Annual Chili Cook-Off in February, and is seeking teams of chili-makers to enter this year's competition. Entries are due by Wednesday, January 20, and any questions and entry forms can be directed to Jennifer Yeary: by emailing jennerbenner82@yahoo.com or by texting 218-370-1148.",
+      "image": "",
+      "source": {
+        "name": "WTIP Community Radio \u2014 event calendar",
+        "url": "https://wtip.org/events/second-annual-ges-chili-cook-off-registration-deadline/"
       }
     },
     {
@@ -2410,6 +2529,64 @@
       }
     },
     {
+      "key": "4393c22fa94fa983",
+      "reason": "read from page text",
+      "source_ids": [
+        "bayfront-park"
+      ],
+      "sources": [
+        {
+          "name": "Bayfront Festival Park",
+          "url": "https://www.bayfrontfestivalpark.com/rentals"
+        }
+      ],
+      "title": "Park Rentals",
+      "start": "2027-05-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Bayfront Festival Park is available for special event rentals beginning May 1 through mid-September each year. Events are scheduled for three separate areas of Bayfront depending on the size of the event. for map. Descriptions of each area are below.",
+      "image": "",
+      "source": {
+        "name": "Bayfront Festival Park",
+        "url": "https://www.bayfrontfestivalpark.com/rentals"
+      }
+    },
+    {
+      "key": "7d1d9af9007c4c7b",
+      "reason": "read from page text",
+      "source_ids": [
+        "red-cliff-band"
+      ],
+      "sources": [
+        {
+          "name": "Red Cliff Band of Lake Superior Chippewa",
+          "url": "https://www.redcliff-nsn.gov/newslist.php"
+        }
+      ],
+      "title": "Seeking Volunteers & Boats",
+      "start": "2027-05-01T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Bayfield",
+      "area": "Bayfield",
+      "category": "community",
+      "price": "",
+      "description": "Youth & Family Spearing Night Set For May 1 - Seeking Volunteers & Boats",
+      "image": "",
+      "source": {
+        "name": "Red Cliff Band of Lake Superior Chippewa",
+        "url": "https://www.redcliff-nsn.gov/newslist.php"
+      }
+    },
+    {
       "key": "6c43d8b92ab1a4fc",
       "reason": "read from page text",
       "source_ids": [
@@ -2465,6 +2642,35 @@
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",
         "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "66437ffcbe4e918b",
+      "reason": "read from page text",
+      "source_ids": [
+        "chum-duluth"
+      ],
+      "sources": [
+        {
+          "name": "CHUM",
+          "url": "https://www.chumduluth.org/events"
+        }
+      ],
+      "title": "Community Events Calendar",
+      "start": "2027-06-26T00:00:00",
+      "end": null,
+      "all_day": true,
+      "times": [],
+      "venue": "",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "price": "",
+      "description": "Chum Event Sat, Jun 26 2027 Rhubarb Festival / Asbury United Methodist Church Jun 26, 2027, 9:00 AM \u2013 3:00 PM Asbury United Methodist Church, 6822 Grand Ave, Duluth, MN 55807, USA Rhubarb for a Compassionate Duluth! The 22nd Annual Rhubarb Festival will be on June 26th, 2027. For more information, please visit chumduluth.org.",
+      "image": "",
+      "source": {
+        "name": "CHUM",
+        "url": "https://www.chumduluth.org/events"
       }
     },
     {
@@ -2577,6 +2783,35 @@
       "category": "sports-rec",
       "price": "",
       "description": "Join us for a fun event in the heart of Clearwater Forest! Kayak/Canoe, bike, and run among the beautiful Clearwater Forest property! Race as an individual, team, or relay! Paddle 1.8 miles Bike 1.7 miles (option to bike on our camp road or on our mountain bike trails!) Run/Walk 1.7 miles Relay: Relays consist of 2-3 relay team members per relay team. Each team member does 1 or 2 segments of the triathlon. Do not complete a registration for each relay team member. Only the relay team captain should register for their relay. Team: Teams consist of 2-3 team members per team.",
+      "image": "",
+      "source": {
+        "name": "Mesabi Tribune Local Events (evvnt)",
+        "url": "https://www.mesabitribune.com/local-events"
+      }
+    },
+    {
+      "key": "bdf06378b807e566",
+      "reason": "single source, not yet corroborated",
+      "source_ids": [
+        "mesabi-tribune-events"
+      ],
+      "sources": [
+        {
+          "name": "Mesabi Tribune Local Events (evvnt)",
+          "url": "https://www.mesabitribune.com/local-events"
+        }
+      ],
+      "title": "Maxton Gudowski 5K Memorial run/walk",
+      "start": "2027-07-19T18:00:00",
+      "end": "2027-07-19T22:00:00",
+      "all_day": false,
+      "times": [],
+      "venue": "3903 N 18th Street",
+      "city": "Superior",
+      "area": "Iron Range",
+      "category": "sports-rec",
+      "price": "",
+      "description": "5K Run/Walk in honor of Maxton Gudowski with race proceeds going to Mentor North. We're hosting the third annual Maxton Gudowski 5K Memorial Run/Walk. Maxton was tragically taken from us on July 25th, 2024. Maxton was an avid runner when he was younger and was always loving, caring, and willing to help anyone in need. We feel this is a suitable way to memorialize him. Each year we will be choosing a few different nonprofit organizations to spread Maxton's love and kindness on his behalf.",
       "image": "",
       "source": {
         "name": "Mesabi Tribune Local Events (evvnt)",

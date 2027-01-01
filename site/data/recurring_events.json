@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T10:35:20",
+  "generated": "2027-01-01T10:28:43",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -2523,10 +2523,10 @@
     {
       "key": "wakefield s winter wonderlights|ironwood",
       "title": "Wakefield\u2019s Winter Wonderlights",
-      "venue": "Sunday Lake Park",
+      "venue": "free drive-through Christmas lights event at Sunday Lake Campground, with a decorated walking path in Eddy Park",
       "city": "Wakefield",
       "area": "Ironwood",
-      "category": "sports-rec",
+      "category": "holiday",
       "years_seen": [
         "2025",
         "2026"
@@ -2535,7 +2535,7 @@
       "claimed_annual_number": null,
       "signal_reasons": [],
       "last_date": "2026-12-31",
-      "last_url": "https://felivelife.org/event/wakefields-winter-wonderlights-3/2026-12-31/",
+      "last_url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html",
       "predicted_next": "2027-12-31",
       "predicted_rule": "every December 31",
       "evidence": [
@@ -2608,7 +2608,7 @@
       "claimed_annual_number": null,
       "signal_reasons": [],
       "last_date": "2027-02-24",
-      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members/2027-02-24/",
+      "last_url": "https://castledangerbrewery.com/event/double-points-for-loyalty-members-58/",
       "predicted_next": "2028-02-23",
       "predicted_rule": "last Wednesday of February",
       "evidence": [
@@ -2850,8 +2850,8 @@
       "occurrence_count": 3,
       "claimed_annual_number": null,
       "signal_reasons": [],
-      "last_date": "2027-06-23",
-      "last_url": "https://wolf-ridge.org/event/bird-banding-drop-in-18/",
+      "last_date": "2027-06-30",
+      "last_url": "https://wolf-ridge.org/event/bird-banding-drop-in-17/",
       "predicted_next": "2028-06-28",
       "predicted_rule": "last Wednesday of June",
       "evidence": [
@@ -8384,6 +8384,30 @@
       "owner_decision": ""
     },
     {
+      "key": "pat s landing tipper tourney|hayward",
+      "title": "15th Annual Pat's Landing Tipper Tourney",
+      "venue": "",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "family",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 15,
+      "signal_reasons": [
+        "title says \"15th Annual\""
+      ],
+      "last_date": "2027-01-09",
+      "last_url": "https://www.patslandingresort.com/hayward-resort-information/tipper-tourney/",
+      "predicted_next": "2028-01-08",
+      "predicted_rule": "2nd Saturday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "icebreaker invitational|duluth",
       "title": "31st Annual Icebreaker Invitational",
       "venue": "Duluth, Minnesota",
@@ -8402,6 +8426,30 @@
       "last_url": "https://allevents.in/duluth/31st-annual-icebreaker-invitational/200030850785003",
       "predicted_next": "2028-01-14",
       "predicted_rule": "2nd Friday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "100 mile vintage snowmobile challenge ride|hayward",
+      "title": "9th Annual 100 Mile Vintage Snowmobile \"Challenge\" Ride",
+      "venue": "",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 9,
+      "signal_reasons": [
+        "title says \"9th Annual\""
+      ],
+      "last_date": "2027-01-21",
+      "last_url": "https://haywardareachamber.com/calendar-of-events/",
+      "predicted_next": "2028-01-20",
+      "predicted_rule": "3rd Thursday of January",
       "evidence": [
         "scrape"
       ],
