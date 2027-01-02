@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:28:43",
+  "generated": "2027-01-02T10:33:18",
   "confirmed": [
     {
       "key": "open mic with liz|ironwood",
@@ -8216,6 +8216,30 @@
       "owner_decision": ""
     },
     {
+      "key": "deerfoot dunk polar plunge|hayward",
+      "title": "3rd Annual Deerfoot Dunk Polar Plunge",
+      "venue": "8534 North Deerfoot Road, Hayward, WI, United States, Wisconsin 54843",
+      "city": "Hayward",
+      "area": "Hayward",
+      "category": "music",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 3,
+      "signal_reasons": [
+        "title says \"3rd Annual\""
+      ],
+      "last_date": "2027-01-01",
+      "last_url": "https://haywardareachamber.com/calendar-of-events/",
+      "predicted_next": "2028-01-01",
+      "predicted_rule": "every January 1",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "snow ball|washburn county",
       "title": "1st Annual Snow Ball",
       "venue": "Shell Lake Arts Center",
@@ -8504,6 +8528,30 @@
       "owner_decision": ""
     },
     {
+      "key": "winter out west connect explore shop|duluth",
+      "title": "6th Annual Winter Out West 2027 \u2013 Connect. Explore. Celebrate. Shop!",
+      "venue": "West Duluth, Minnesota",
+      "city": "Duluth",
+      "area": "Duluth",
+      "category": "community",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 6,
+      "signal_reasons": [
+        "title says \"6th Annual\""
+      ],
+      "last_date": "2027-01-22",
+      "last_url": "https://allevents.in/duluth/6th-annual-winter-out-west-2027-connect-explore-celebrate-shop/200031420251009",
+      "predicted_next": "2028-01-28",
+      "predicted_rule": "4th Friday of January",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
       "key": "first winter festival at depot|duluth",
       "title": "First Annual Winter Festival at The Depot",
       "venue": "St. Louis County Depot",
@@ -8688,6 +8736,30 @@
       ],
       "last_date": "2027-02-06",
       "last_url": "https://allevents.in/hayward/15th-annual-freeze-your-buns-off-crappie-ice-fishing-tournament/200031376287643",
+      "predicted_next": "2028-02-05",
+      "predicted_rule": "1st Saturday of February",
+      "evidence": [
+        "scrape"
+      ],
+      "owner_decision": ""
+    },
+    {
+      "key": "hibbing ice bowl no wimps no whiners|hibbing",
+      "title": "20th Annual Hibbing Ice Bowl 2027 \"No Wimps, No Whiners\"",
+      "venue": "12148 Lilliquist Rd, Hibbing, MN 55746-8560, United States",
+      "city": "Hibbing",
+      "area": "Hibbing",
+      "category": "sports-rec",
+      "years_seen": [
+        "2027"
+      ],
+      "occurrence_count": 1,
+      "claimed_annual_number": 20,
+      "signal_reasons": [
+        "title says \"20th Annual\""
+      ],
+      "last_date": "2027-02-06",
+      "last_url": "https://allevents.in/hibbing/20th-annual-hibbing-ice-bowl-2027-no-wimps-no-whiners/200031419937608",
       "predicted_next": "2028-02-05",
       "predicted_rule": "1st Saturday of February",
       "evidence": [

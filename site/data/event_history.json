@@ -996,6 +996,12 @@
      "title": "Live Music at Honest Dog Books",
      "source_count": 1,
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=9461"
+    },
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Live Music at Honest Dog Books",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=11974"
     }
    },
    "too_frequent": false
@@ -1180,10 +1186,10 @@
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12544"
     },
     "2027": {
-     "date": "2027-01-09",
+     "date": "2027-01-16",
      "title": "Live Music at the Taphouse",
      "source_count": 1,
-     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12911"
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12912"
     }
    },
    "too_frequent": false
@@ -2186,10 +2192,10 @@
      "url": "https://www.perfectduluthday.com/the-event/twin-ports-chess-club-2026-06-29/2026-12-28/"
     },
     "2027": {
-     "date": "2027-02-08",
+     "date": "2027-02-01",
      "title": "Twin Ports Chess Club",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/twin-ports-chess-club-2026-06-29/2027-02-08/"
+     "url": "https://www.perfectduluthday.com/the-event/twin-ports-chess-club-2026-06-29/2027-02-01/"
     }
    },
    "too_frequent": false
@@ -2208,7 +2214,7 @@
      "url": "https://ely.org/events/chair-yoga/"
     },
     "2027": {
-     "date": "2027-02-23",
+     "date": "2027-03-02",
      "title": "Chair Yoga",
      "source_count": 1,
      "url": "https://ely.org/events/chair-yoga/"
@@ -2318,7 +2324,7 @@
      "url": "https://ely.org/events/community-exercise-tower/"
     },
     "2027": {
-     "date": "2027-02-25",
+     "date": "2027-03-02",
      "title": "Community Exercise Tower",
      "source_count": 1,
      "url": "https://ely.org/events/community-exercise-tower/"
@@ -2726,7 +2732,7 @@
      "url": "https://visitduluth.com/event/teen-open-studio-fall-2026/"
     },
     "2027": {
-     "date": "2027-02-25",
+     "date": "2027-03-02",
      "title": "Teen Open Studio (Fall 2026)",
      "source_count": 1,
      "url": "https://visitduluth.com/event/teen-open-studio-fall-2026/"
@@ -3194,7 +3200,7 @@
      "url": "https://www.bayfield.org/event/sit-n-knit/1629/"
     },
     "2027": {
-     "date": "2027-02-24",
+     "date": "2027-03-03",
      "title": "Sit n' Knit",
      "source_count": 1,
      "url": "https://www.bayfield.org/event/sit-n-knit/1629/"
@@ -6994,7 +7000,7 @@
      "url": "https://cookcountymn.gov/calendar.php"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "Cook County/Grand Marais EDA",
      "source_count": 1,
      "url": "https://cookcountymn.gov/calendar.php"
@@ -7016,7 +7022,7 @@
      "url": "https://www.pinecountymn.gov/calendar.php"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "County Board - Sandstone/North Pine Government Center And Via ZOOM",
      "source_count": 1,
      "url": "https://www.pinecountymn.gov/calendar.php"
@@ -10336,6 +10342,12 @@
      "url": "https://www.mndiscoverycenter.org/event/late-night-in-the-research-center/",
      "origin": "backfill-tribe",
      "approx": false
+    },
+    "2027": {
+     "date": "2027-01-28",
+     "title": "Late Night in the Research Center",
+     "source_count": 1,
+     "url": "https://www.mndiscoverycenter.org/event/late-night-in-the-research-center-21/"
     }
    },
    "too_frequent": true
@@ -14076,7 +14088,7 @@
      "url": "https://cookcountymn.gov/calendar.php"
     },
     "2027": {
-     "date": "2027-05-18",
+     "date": "2027-07-20",
      "title": "Committee of the Whole",
      "source_count": 1,
      "url": "https://cookcountymn.gov/calendar.php"
@@ -17815,13 +17827,13 @@
    "venue": "Symphony Hall",
    "city": "Duluth",
    "area": "Duluth",
-   "category": "sports-rec",
+   "category": "music",
    "occurrences": {
     "2027": {
      "date": "2027-01-23",
      "title": "DSSO Masterworks 4 \u2013 Across the Sea",
-     "source_count": 3,
-     "url": "https://visitduluth.com/event/dsso-masterworks-4-across-the-sea/"
+     "source_count": 1,
+     "url": "https://decc.org/event/masterworks-4-across-the-sea/"
     }
    },
    "too_frequent": false
@@ -18147,17 +18159,17 @@
    "too_frequent": false
   },
   "riverdance 30 new generation|duluth": {
-   "title": "Riverdance 30 - The New Generation",
-   "venue": "DECC Symphony Hall",
+   "title": "Riverdance 30 \u2013 The New Generation",
+   "venue": "Symphony Hall",
    "city": "Duluth",
    "area": "Duluth",
    "category": "arts",
    "occurrences": {
     "2027": {
-     "date": "2027-03-13",
-     "title": "Riverdance 30 - The New Generation",
-     "source_count": 3,
-     "url": "https://allevents.in/duluth/riverdance-30-the-new-generation/210003344996630"
+     "date": "2027-03-14",
+     "title": "Riverdance 30 \u2013 The New Generation",
+     "source_count": 2,
+     "url": "https://visitduluth.com/event/riverdance-30-the-new-generation/"
     }
    },
    "too_frequent": false
@@ -18256,7 +18268,7 @@
      "url": "https://www.northwoodspartners.org/"
     },
     "2027": {
-     "date": "2027-02-25",
+     "date": "2027-03-02",
      "title": "SAIL- Stay Active and Independent for life",
      "source_count": 1,
      "url": "https://www.northwoodspartners.org/"
@@ -18278,7 +18290,7 @@
      "url": "https://ely.org/events/outdoor-walking-club/"
     },
     "2027": {
-     "date": "2027-02-25",
+     "date": "2027-03-02",
      "title": "Outdoor Walking Club",
      "source_count": 1,
      "url": "https://ely.org/events/outdoor-walking-club/"
@@ -28352,6 +28364,12 @@
      "title": "Warren Nelson & Friends",
      "source_count": 1,
      "url": "https://www.bayfieldcounty.wi.gov/m/calendar/event/detail/10197"
+    },
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Warren Nelson & Friends",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=10198"
     }
    },
    "too_frequent": false
@@ -33056,10 +33074,10 @@
      "url": "https://www.perfectduluthday.com/the-event/snow-globe-dining/2026-12-27/"
     },
     "2027": {
-     "date": "2027-02-07",
+     "date": "2027-02-06",
      "title": "Snow Globe Dining",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/snow-globe-dining/2027-02-07/"
+     "url": "https://www.perfectduluthday.com/the-event/snow-globe-dining/2027-02-06/"
     }
    },
    "too_frequent": false
@@ -33314,10 +33332,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-sh7d4qp9464jirfiv7u9ckt62b_R20261109T140000_202612301400?calid=g-19"
     },
     "2027": {
-     "date": "2027-03-01",
+     "date": "2027-03-03",
      "title": "Babbitt Pickleball",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-sh7d4qp9464jirfiv7u9ckt62b_R20261109T140000_202703011400?calid=g-19"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-sh7d4qp9464jirfiv7u9ckt62b_R20261109T140000_202703031400?calid=g-19"
     }
    },
    "too_frequent": false
@@ -33810,10 +33828,10 @@
      "url": "https://felivelife.org/event/caregiver-discussion-group/2026-12-29/"
     },
     "2027": {
-     "date": "2027-02-23",
+     "date": "2027-03-02",
      "title": "Caregiver Discussion Group",
      "source_count": 1,
-     "url": "https://felivelife.org/event/caregiver-discussion-group/2027-02-23/"
+     "url": "https://felivelife.org/event/caregiver-discussion-group/2027-03-02/"
     }
    },
    "too_frequent": false
@@ -35566,10 +35584,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-cfspmpabiq85gj7mdb7s75im8o_R20260304T010000_202701010100?calid=g-19"
     },
     "2027": {
-     "date": "2027-02-28",
+     "date": "2027-03-02",
      "title": "Pickleball",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-69317cmaefa1d37ijhqdstm7g9_202703010100?calid=g-19"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-19-cfspmpabiq85gj7mdb7s75im8o_R20260304T010000_202703030100?calid=g-19"
     }
    },
    "too_frequent": false
@@ -35672,7 +35690,7 @@
     "2027": {
      "date": "2027-07-19",
      "title": "City Council Meeting",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://calendar.google.com/calendar/ical/961uvrgnl35jaq50j9ldd19e8s%40group.calendar.google.com/public/basic.ics"
     }
    },
@@ -35762,7 +35780,7 @@
      "url": "https://calendar.google.com/calendar/ical/c_ac0c4dc26771daab6420748db4a68c89f6e8ccd515a640b367bd60f3139b8e74%40group.calendar.google.com/public/basic.ics"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "HRA Meeting",
      "source_count": 1,
      "url": "https://calendar.google.com/calendar/ical/c_ac0c4dc26771daab6420748db4a68c89f6e8ccd515a640b367bd60f3139b8e74%40group.calendar.google.com/public/basic.ics"
@@ -35784,7 +35802,7 @@
      "url": "https://calendar.google.com/calendar/ical/cityofbayfield%40gmail.com/public/basic.ics"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "Planning",
      "source_count": 1,
      "url": "https://calendar.google.com/calendar/ical/cityofbayfield%40gmail.com/public/basic.ics"
@@ -35806,7 +35824,7 @@
      "url": "https://calendar.google.com/calendar/ical/cityofbayfield%40gmail.com/public/basic.ics"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "Council",
      "source_count": 1,
      "url": "https://calendar.google.com/calendar/ical/cityofbayfield%40gmail.com/public/basic.ics"
@@ -35828,10 +35846,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-23-o8iqk7i0dio6dalq7ueith2nin_202612160000?calid=g-23"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "City Council & EDA Meeting",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-23-o8iqk7i0dio6dalq7ueith2nin_202706152200?calid=g-23"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-23-o8iqk7i0dio6dalq7ueith2nin_202707202200?calid=g-23"
     }
    },
    "too_frequent": true
@@ -40466,10 +40484,10 @@
      "url": "https://allevents.in/superior/pruitt-center-yoga/200031313105042"
     },
     "2027": {
-     "date": "2027-02-24",
+     "date": "2027-03-03",
      "title": "Pruitt Center Yoga",
      "source_count": 1,
-     "url": "https://uwsuper.edu/event/pruitt-center-yoga-2027-02-24/"
+     "url": "https://uwsuper.edu/event/pruitt-center-yoga-2027-03-03/"
     }
    },
    "too_frequent": false
@@ -41026,6 +41044,12 @@
      "title": "Bingo Night!",
      "source_count": 1,
      "url": "https://ursaminorbrewing.com/events/"
+    },
+    "2027": {
+     "date": "2027-01-21",
+     "title": "Bingo Night!",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/bingo-night/"
     }
    },
    "too_frequent": false
@@ -41102,10 +41126,10 @@
   },
   "community chess club|cloquet": {
    "title": "Community Chess Club",
-   "venue": "Cloquet Public Library",
+   "venue": "320 14th St, Cloquet, MN, United States, Minnesota 55720",
    "city": "Cloquet",
    "area": "Cloquet",
-   "category": "other",
+   "category": "family",
    "occurrences": {
     "2026": {
      "date": "2026-12-25",
@@ -41116,8 +41140,8 @@
     "2027": {
      "date": "2027-01-08",
      "title": "Community Chess Club",
-     "source_count": 1,
-     "url": "https://www.pineknotnews.com/page/community-events-calendar/105.html"
+     "source_count": 2,
+     "url": "https://allevents.in/cloquet/community-chess-club/200030782931552"
     }
    },
    "too_frequent": false
@@ -42578,10 +42602,10 @@
      "url": "https://www.bayfield.org/event/open-mic/5979/"
     },
     "2027": {
-     "date": "2027-02-17",
+     "date": "2027-03-03",
      "title": "Open Mic",
      "source_count": 1,
-     "url": "https://www.bayfield.org/event/open-mic/5979/"
+     "url": "https://www.bayfield.org/event/open-mic/5980/"
     }
    },
    "too_frequent": true
@@ -55626,7 +55650,7 @@
      "url": "https://www.washburncounty.org/event/open-skate-open-hockey/3380/"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "title": "Open Skate/Open Hockey",
      "source_count": 2,
      "url": "https://www.washburncounty.org/event/open-skate-open-hockey/3380/"
@@ -58426,7 +58450,7 @@
      "url": "https://ely.org/events/tasty-tuesday/"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "Tasty Tuesday",
      "source_count": 1,
      "url": "https://ely.org/events/tasty-tuesday/"
@@ -63730,7 +63754,7 @@
      "url": "https://www.washburncounty.org/event/trivia-mafia/3636/"
     },
     "2027": {
-     "date": "2027-02-24",
+     "date": "2027-03-03",
      "title": "Trivia Mafia",
      "source_count": 1,
      "url": "https://www.washburncounty.org/event/trivia-mafia/3636/"
@@ -66484,7 +66508,7 @@
      "url": "https://bentpaddlebrewing.com/events/"
     },
     "2027": {
-     "date": "2027-01-25",
+     "date": "2027-02-01",
      "title": "Burger Joint - Food Truck",
      "source_count": 1,
      "url": "https://bentpaddlebrewing.com/events/"
@@ -74260,7 +74284,7 @@
      "url": "https://bentpaddlebrewing.com/events/"
     },
     "2027": {
-     "date": "2027-01-25",
+     "date": "2027-02-01",
      "title": "Tortoise & Hare Footwear Weekly Fun Run",
      "source_count": 1,
      "url": "https://bentpaddlebrewing.com/events/"
@@ -85276,7 +85300,7 @@
      "url": "https://allevents.in/virginia/booster-meeting/200030993577338"
     },
     "2027": {
-     "date": "2027-04-06",
+     "date": "2027-01-05",
      "title": "BOOSTER MEETING!",
      "source_count": 1,
      "url": "https://allevents.in/virginia/booster-meeting/200031363938136"
@@ -87340,7 +87364,7 @@
     "2027": {
      "date": "2027-01-23",
      "title": "Winter Wonderland All Inclusive Dance",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://allevents.in/virginia/winter-wonderland-all-inclusive-dance/100002004200361232"
     }
    },
@@ -92914,7 +92938,7 @@
      "url": "https://allevents.in/duluth/meat-raffle-friday-nights/200031047673057"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-08",
      "title": "Meat Raffle | Friday Nights",
      "source_count": 1,
      "url": "https://allevents.in/duluth/meat-raffle-friday-nights/200031047673057"
@@ -94856,10 +94880,10 @@
      "url": "https://www.perfectduluthday.com/the-event/creating-in-community-weekly-open-art-time/2026-12-29/"
     },
     "2027": {
-     "date": "2027-02-09",
+     "date": "2027-02-02",
      "title": "Creating in Community: Weekly Open Art Time",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/creating-in-community-weekly-open-art-time/2027-02-09/"
+     "url": "https://www.perfectduluthday.com/the-event/creating-in-community-weekly-open-art-time/2027-02-02/"
     }
    },
    "too_frequent": false
@@ -95060,9 +95084,9 @@
      "url": "https://allevents.in/ely/game-night/200031056821730"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-08",
      "title": "Game Night",
-     "source_count": 3,
+     "source_count": 1,
      "url": "https://allevents.in/ely/game-night/200031379903541"
     }
    },
@@ -97360,7 +97384,7 @@
      "url": "https://www.washburncounty.org/event/long-lake-luminary/3667/"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "title": "Long Lake Luminary",
      "source_count": 1,
      "url": "https://www.washburncounty.org/event/long-lake-luminary/3667/"
@@ -99620,7 +99644,7 @@
      "url": "https://visitduluth.com/event/glensheen-candlelight-tours-2/"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "title": "Glensheen Candlelight Tours",
      "source_count": 1,
      "url": "https://visitduluth.com/event/glensheen-candlelight-tours-2/"
@@ -107540,6 +107564,12 @@
      "title": "HighKey Mondays + Industry Night!",
      "source_count": 1,
      "url": "https://bentpaddlebrewing.com/events/"
+    },
+    "2027": {
+     "date": "2027-02-01",
+     "title": "HighKey Mondays + Industry Night!",
+     "source_count": 1,
+     "url": "https://bentpaddlebrewing.com/events/"
     }
    },
    "too_frequent": false
@@ -111968,10 +111998,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1nfvt8147o1t9k58rh75vdgra8_202612311600?calid=g-13"
     },
     "2027": {
-     "date": "2027-03-01",
+     "date": "2027-03-02",
      "title": "Open Skating",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1nfvt8147o1t9k58rh75vdgra8_202703011600?calid=g-13"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1nfvt8147o1t9k58rh75vdgra8_202703021600?calid=g-13"
     }
    },
    "too_frequent": false
@@ -111990,10 +112020,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1mrrslq4vuaj22ocsnkjlmjhdi_202612312215?calid=g-13"
     },
     "2027": {
-     "date": "2027-03-01",
+     "date": "2027-03-02",
      "title": "BFSC",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1mrrslq4vuaj22ocsnkjlmjhdi_202703012215?calid=g-13"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-1mrrslq4vuaj22ocsnkjlmjhdi_202703022215?calid=g-13"
     }
    },
    "too_frequent": false
@@ -112106,10 +112136,10 @@
      "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-22aq9eeb4khddv6oivg3gtn26d_202612310030?calid=g-13"
     },
     "2027": {
-     "date": "2027-02-23",
+     "date": "2027-03-02",
      "title": "Ely Blueline",
      "source_count": 1,
-     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-22aq9eeb4khddv6oivg3gtn26d_202702240030?calid=g-13"
+     "url": "https://www.babbittmn.gov/component/dpcalendar/event/g-13-22aq9eeb4khddv6oivg3gtn26d_202703030030?calid=g-13"
     }
    },
    "too_frequent": false
@@ -113064,10 +113094,10 @@
      "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12800"
     },
     "2027": {
-     "date": "2027-01-15",
+     "date": "2027-01-16",
      "title": "CBAC Exhibition - \"Drawn Together\" & \"Spirit of Washburn\"",
      "source_count": 1,
-     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12809"
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=12810"
     }
    },
    "too_frequent": false
@@ -114040,6 +114070,12 @@
      "title": "Next Stop Comedy at Wild Rose at Norway Hall",
      "source_count": 1,
      "url": "https://www.thenorth1033.org/community-calendar/event/next-stop-comedy-at-wild-rose-at-norway-hall-06-12-2026-10-12-34"
+    },
+    "2027": {
+     "date": "2027-01-29",
+     "title": "Next Stop Comedy at Wild Rose at Norway Hall",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/next-stop-comedy-at-wild-rose-at-norway-hall-2/"
     }
    },
    "too_frequent": false
@@ -115608,7 +115644,7 @@
      "url": "https://visitduluth.com/event/glow-holiday-festival-2026/"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "title": "GLOW Holiday Festival 2026",
      "source_count": 1,
      "url": "https://visitduluth.com/event/glow-holiday-festival-2026/"
@@ -116222,6 +116258,12 @@
      "title": "Death Cafe: A Pleasure and Belonging Community Event",
      "source_count": 1,
      "url": "https://allevents.in/duluth/death-cafe-a-pleasure-and-belonging-community-event/200031209029932"
+    },
+    "2027": {
+     "date": "2027-01-13",
+     "title": "Death Cafe: A Pleasure and Belonging Community Event",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/death-cafe-a-pleasure-and-belonging-community-event/200031418175318"
     }
    },
    "too_frequent": false
@@ -157234,8 +157276,8 @@
     "2027": {
      "date": "2027-01-22",
      "title": "Serial Killer Speakeasy - Duluth, MN Tickets",
-     "source_count": 1,
-     "url": "https://allevents.in/duluth/serial-killer-speakeasy-duluth-mn-tickets/200031199197620"
+     "source_count": 2,
+     "url": "https://allevents.in/duluth/serial-killer-speakeasy-duluth-mn-tickets/200031199198726"
     }
    },
    "too_frequent": false
@@ -158102,7 +158144,7 @@
      "url": "https://hurley.k12.wi.us/apps/events/59082989/"
     },
     "2027": {
-     "date": "2027-02-23",
+     "date": "2027-03-02",
      "title": "TOP Club",
      "source_count": 1,
      "url": "https://hurley.k12.wi.us/apps/events/59082989/"
@@ -161186,7 +161228,7 @@
      "url": "https://www.isd709.org/calendar/calendar_349.ics"
     },
     "2027": {
-     "date": "2027-06-22",
+     "date": "2027-07-20",
      "title": "School Board Listening Session",
      "source_count": 1,
      "url": "https://www.isd709.org/calendar/calendar_349.ics"
@@ -161256,7 +161298,7 @@
      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/4286/cms/events/generate_ical?filter_ids\u00a7ion_ids"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "Board Meeting",
      "source_count": 1,
      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/4286/cms/events/generate_ical?filter_ids\u00a7ion_ids"
@@ -161342,7 +161384,7 @@
      "url": "https://www.isd709.org/calendar/calendar_349.ics"
     },
     "2027": {
-     "date": "2027-06-22",
+     "date": "2027-07-20",
      "title": "School Board Meeting",
      "source_count": 1,
      "url": "https://www.isd709.org/calendar/calendar_349.ics"
@@ -164680,7 +164722,7 @@
   },
   "girls varsity basketball vs barnum high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Barnum High School",
-   "venue": "5529 EMERALD AVE.",
+   "venue": "5720 Marble Ave",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -169412,7 +169454,7 @@
   },
   "girls varsity basketball vs cherry high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Cherry High School",
-   "venue": "5529 EMERALD AVE.",
+   "venue": "5720 Marble Ave",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -171284,7 +171326,7 @@
   },
   "girls varsity basketball vs proctor isd 704|mountain iron": {
    "title": "Girls Varsity Basketball vs Proctor - ISD 704",
-   "venue": "5720 Marble Ave",
+   "venue": "5529 EMERALD AVE.",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -171892,7 +171934,7 @@
   },
   "girls varsity basketball vs mayer lutheran high school|mountain iron": {
    "title": "Girls Varsity Basketball vs Mayer Lutheran High School",
-   "venue": "5529 EMERALD AVE.",
+   "venue": "5720 Marble Ave",
    "city": "Mountain Iron",
    "area": "Mountain Iron",
    "category": "sports-rec",
@@ -176794,10 +176836,10 @@
    "category": "sports-rec",
    "occurrences": {
     "2027": {
-     "date": "2027-05-27",
+     "date": "2027-05-25",
      "title": "Softball: vs (Varsity)",
      "source_count": 1,
-     "url": "https://gobound.com/direct/comps/h2026080405492669873db2f96b77a4f/show"
+     "url": "https://gobound.com/direct/comps/h2026080405472531143f899b6667942/show"
     }
    },
    "too_frequent": false
@@ -197265,7 +197307,7 @@
    "too_frequent": false
   },
   "deerfoot dunk polar plunge|hayward": {
-   "title": "Deerfoot Dunk Polar Plunge 2027",
+   "title": "3rd Annual Deerfoot Dunk Polar Plunge",
    "venue": "8534 North Deerfoot Road, Hayward, WI, United States, Wisconsin 54843",
    "city": "Hayward",
    "area": "Hayward",
@@ -197273,9 +197315,9 @@
    "occurrences": {
     "2027": {
      "date": "2027-01-01",
-     "title": "Deerfoot Dunk Polar Plunge 2027",
-     "source_count": 2,
-     "url": "https://allevents.in/hayward/deerfoot-dunk-polar-plunge-2027/200031237661205"
+     "title": "3rd Annual Deerfoot Dunk Polar Plunge",
+     "source_count": 1,
+     "url": "https://haywardareachamber.com/calendar-of-events/"
     }
    },
    "too_frequent": false
@@ -202838,7 +202880,7 @@
      "url": "https://visitduluth.com/event/the-bridge-cocktail-room-monthly-pinball-tournament/"
     },
     "2027": {
-     "date": "2027-06-15",
+     "date": "2027-07-20",
      "title": "The Bridge Cocktail Room Monthly Pinball Tournament",
      "source_count": 1,
      "url": "https://visitduluth.com/event/the-bridge-cocktail-room-monthly-pinball-tournament/"
@@ -204408,7 +204450,7 @@
      "url": "https://www.bayfield.org/event/wednesday-chicken-night!/5400/"
     },
     "2027": {
-     "date": "2027-02-24",
+     "date": "2027-03-03",
      "title": "Wednesday Chicken Night!",
      "source_count": 1,
      "url": "https://www.bayfield.org/event/wednesday-chicken-night!/5400/"
@@ -205596,7 +205638,7 @@
     "2027": {
      "date": "2027-01-17",
      "title": "Jim Gaffigan: Still Fighting It \u2013 2ND SHOW ADDED",
-     "source_count": 6,
+     "source_count": 5,
      "url": "https://visitduluth.com/event/jim-gaffigan-still-fighting-it/"
     }
    },
@@ -208648,10 +208690,10 @@
    "category": "other",
    "occurrences": {
     "2027": {
-     "date": "2027-06-03",
+     "date": "2027-07-01",
      "title": "Caf\u00e9 Scientifique",
      "source_count": 1,
-     "url": "https://duluthfolkschool.org/event/cafe-scientifique/2027-06-03/"
+     "url": "https://duluthfolkschool.org/event/cafe-scientifique/2027-07-01/"
     }
    },
    "too_frequent": true
@@ -214036,7 +214078,7 @@
     "2027": {
      "date": "2027-01-14",
      "title": "Dark Sky Art Exhibit Opening Event",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.bayfield.org/event/dark-sky-art-exhibit-opening-event/6094/"
     }
    },
@@ -215334,7 +215376,7 @@
     "2027": {
      "date": "2027-01-15",
      "title": "Dark Sky Star Bright Festival Opens",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.bayfield.org/event/dark-sky-star-bright-festival-opens/6184/"
     }
    },
@@ -217134,7 +217176,7 @@
     "2027": {
      "date": "2027-01-16",
      "title": "Landmark Conservancy Candlelight Snowshoe Hike and Nordic Ski",
-     "source_count": 1,
+     "source_count": 2,
      "url": "https://www.bayfield.org/event/landmark-conservancy-candlelight-snowshoe-hike-and-nordic-ski/6129/"
     }
    },
@@ -219044,7 +219086,7 @@
   },
   "first day hike|ironwood": {
    "title": "First Day Hike",
-   "venue": "MECCA Trails",
+   "venue": "MECCA Trails, 4686 Fierick Road",
    "city": "Mercer",
    "area": "Ironwood",
    "category": "sports-rec",
@@ -219052,8 +219094,8 @@
     "2027": {
      "date": "2027-01-01",
      "title": "First Day Hike",
-     "source_count": 2,
-     "url": "https://felivelife.org/event/first-day-hike/"
+     "source_count": 1,
+     "url": "https://www.yourdailyglobe.com/story/2026/12/31/calendar/community-calendar/21177.html"
     }
    },
    "too_frequent": false
@@ -221097,7 +221139,7 @@
      "date": "2027-01-02",
      "title": "Lakeside Thrift: Open Saturdays 9-4!",
      "source_count": 1,
-     "url": "https://allevents.in/duluth/lakeside-thrift-open-saturdays-9-4/200031318016443"
+     "url": "https://allevents.in/duluth/lakeside-thrift-open-saturdays-9-4/200031318013325"
     }
    },
    "too_frequent": false
@@ -223464,7 +223506,7 @@
      "url": "https://visitduluth.com/event/bellisios-new-years-weekend/"
     },
     "2027": {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "title": "Bellisio\u2019s New Years Weekend",
      "source_count": 1,
      "url": "https://visitduluth.com/event/bellisios-new-years-weekend/"
@@ -223898,7 +223940,7 @@
     "2027": {
      "date": "2027-02-07",
      "title": "International Fly Fishing Film Festival - Duluth",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://allevents.in/duluth/international-fly-fishing-film-festival-duluth/200031324625258"
     }
    },
@@ -224490,7 +224532,7 @@
     "2027": {
      "date": "2027-01-02",
      "title": "Sam Zimmerman, 'Walking My Ancestors' Path'",
-     "source_count": 3,
+     "source_count": 2,
      "url": "https://duluthreader.com/events/2027/01/02/169146-sam-zimmerman-walking-my-ancestors-path"
     }
    },
@@ -228925,7 +228967,7 @@
      "date": "2027-03-01",
      "title": "Karaoke at StageNorth",
      "source_count": 1,
-     "url": "https://www.bayfield.org/event/karaoke-at-stagenorth/6204/"
+     "url": "https://www.bayfield.org/event/karaoke-at-stagenorth/6203/"
     }
    },
    "too_frequent": true
@@ -229322,10 +229364,10 @@
    "category": "arts",
    "occurrences": {
     "2027": {
-     "date": "2027-02-08",
+     "date": "2027-02-01",
      "title": "Long-Form Improv Foundations (8-Week Class)",
      "source_count": 1,
-     "url": "https://www.perfectduluthday.com/the-event/long-form-improv-foundations-8-week-class/2027-02-08/"
+     "url": "https://www.perfectduluthday.com/the-event/long-form-improv-foundations-8-week-class/2027-02-01/"
     }
    },
    "too_frequent": false
@@ -233518,7 +233560,7 @@
     "2027": {
      "date": "2027-01-03",
      "title": "Glensheen Community Day",
-     "source_count": 2,
+     "source_count": 3,
      "url": "https://allevents.in/duluth/glensheen-community-day/200031410109758"
     }
    },
@@ -234062,7 +234104,7 @@
     "2027": {
      "date": "2027-01-08",
      "title": "Finding Freedom through SomaYoga with Robin Davidson",
-     "source_count": 2,
+     "source_count": 1,
      "url": "https://duluthreader.com/events/2027/01/08/169364-tea-talks-finding-freedom-through-somayoga-with"
     }
    },
@@ -236016,6 +236058,294 @@
      "title": "So What + Cain & Company + Iron Range Outlaw Brigade",
      "source_count": 1,
      "url": "https://allevents.in/superior/so-what-cain-and-company-iron-range-outlaw-brigade/100002008239834405"
+    }
+   },
+   "too_frequent": false
+  },
+  "decades of dance living legends show sevenwinds casino|hayward": {
+   "title": "Decades of Dance - The Living Legends Show @ Sevenwinds Casino",
+   "venue": "",
+   "city": "Hayward",
+   "area": "Hayward",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-01",
+     "title": "Decades of Dance - The Living Legends Show @ Sevenwinds Casino",
+     "source_count": 1,
+     "url": "https://www.google.com/url?q=https://events.eventgroove.com/event/Decades-Of-Dance-A-3-Day-New-Year-Celebration-135073/purchase?fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFHZ2pwNXE1UUY1NFZaRDZkc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH4rZeU8PTXB2ReVnkv09QwcN2LqlVVplIVKQ5CHh58rBH6nqX8X0-WxpVZtf_aem_2ZFYRttra1oY0WZ3zTf65g&sa=D&source=calendar&ust=1796838319100391&usg=AOvVaw3ufdDfsN7efx-JwP1o5jmV"
+    }
+   },
+   "too_frequent": false
+  },
+  "sunrise coffee|duluth": {
+   "title": "Sunrise Coffee",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-28",
+     "title": "Sunrise Coffee",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/sunrise-coffee/2027-01-28/"
+    }
+   },
+   "too_frequent": false
+  },
+  "tea talk finding freedom through somayoga with robin davidson|duluth": {
+   "title": "Tea Talk - Finding Freedom through SomaYoga with Robin Davidson",
+   "venue": "11 East Michigan St, Duluth, MN, United States, Minnesota 55802",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-08",
+     "title": "Tea Talk - Finding Freedom through SomaYoga with Robin Davidson",
+     "source_count": 2,
+     "url": "https://allevents.in/duluth/tea-talk-finding-freedom-through-somayoga-with-robin-davidson/200031419584820"
+    }
+   },
+   "too_frequent": false
+  },
+  "men s breakfast|duluth": {
+   "title": "Men\u2019s Breakfast",
+   "venue": "115 W Myrtle St, Duluth, MN",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-09",
+     "title": "Men\u2019s Breakfast",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/mens-breakfast/200031418175522"
+    }
+   },
+   "too_frequent": false
+  },
+  "a user s guide to inaturalist|duluth": {
+   "title": "A User\u2019s Guide to iNaturalist",
+   "venue": "",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-10",
+     "title": "A User\u2019s Guide to iNaturalist",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/a-users-guide-to-inaturalist/"
+    }
+   },
+   "too_frequent": false
+  },
+  "ai in your office|duluth": {
+   "title": "AI in Your Office",
+   "venue": "1831 W Michigan St, Duluth, MN 55806-2811, United States",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-15",
+     "title": "AI in Your Office",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/ai-in-your-office/200031420964150"
+    }
+   },
+   "too_frequent": false
+  },
+  "art reception barry ryan|duluth": {
+   "title": "Art reception: Barry Ryan",
+   "venue": "210 Gallery & Art Center",
+   "city": "Sandstone",
+   "area": "Duluth",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-15",
+     "title": "Art reception: Barry Ryan",
+     "source_count": 1,
+     "url": "https://duluthreader.com/events/2027/01/15/169421-art-reception-barry-ryan"
+    }
+   },
+   "too_frequent": false
+  },
+  "roger holmes nathan frazer|duluth": {
+   "title": "Roger Holmes & Nathan Frazer",
+   "venue": "SandRocks",
+   "city": "Sandstone",
+   "area": "Duluth",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-15",
+     "title": "Roger Holmes & Nathan Frazer",
+     "source_count": 1,
+     "url": "https://duluthreader.com/events/2027/01/15/169413-roger-holmes-nathan-frazer"
+    }
+   },
+   "too_frequent": false
+  },
+  "forgotten forest a marionette fairytale|duluth": {
+   "title": "The Forgotten Forest: A Marionette Fairytale",
+   "venue": "NorShor Theatre",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-17",
+     "title": "The Forgotten Forest: A Marionette Fairytale",
+     "source_count": 1,
+     "url": "https://www.perfectduluthday.com/the-event/the-forgotten-forest-a-marionette-fairytale/2027-01-17/"
+    }
+   },
+   "too_frequent": false
+  },
+  "fishin chicks ice fishing tournament|bayfield county": {
+   "title": "Fishin' Chicks Ice Fishing Tournament",
+   "venue": "County Highway HIron River, WI 54847",
+   "city": "Iron River",
+   "area": "Bayfield County",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-16",
+     "title": "Fishin' Chicks Ice Fishing Tournament",
+     "source_count": 1,
+     "url": "https://www.bayfieldcounty.wi.gov/Calendar.aspx?EID=9926"
+    }
+   },
+   "too_frequent": false
+  },
+  "january volunteer training|superior": {
+   "title": "January 2027 Volunteer Training",
+   "venue": "138 Moccasin Mike Rd, Superior, WI, United States, Wisconsin 54880",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "education",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-20",
+     "title": "January 2027 Volunteer Training",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/january-2027-volunteer-training/200031417916230"
+    }
+   },
+   "too_frequent": false
+  },
+  "winter out west connect explore shop|duluth": {
+   "title": "6th Annual Winter Out West 2027 \u2013 Connect. Explore. Celebrate. Shop!",
+   "venue": "West Duluth, Minnesota",
+   "city": "Duluth",
+   "area": "Duluth",
+   "category": "community",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-22",
+     "title": "6th Annual Winter Out West 2027 \u2013 Connect. Explore. Celebrate. Shop!",
+     "source_count": 1,
+     "url": "https://allevents.in/duluth/6th-annual-winter-out-west-2027-connect-explore-celebrate-shop/200031420251009"
+    }
+   },
+   "too_frequent": false
+  },
+  "maco turns 4 anniversary mindbody session|virginia": {
+   "title": "Maco Turns 4! Anniversary Mindbody Session",
+   "venue": "415 Chestnut St., 55792",
+   "city": "Virginia",
+   "area": "Virginia",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-23",
+     "title": "Maco Turns 4! Anniversary Mindbody Session",
+     "source_count": 1,
+     "url": "https://allevents.in/virginia/maco-turns-4-anniversary-mindbody-session/200031418593752"
+    }
+   },
+   "too_frequent": false
+  },
+  "iron range cheer club winter wonderland dance|virginia": {
+   "title": "Iron Range Cheer Club Winter Wonderland Dance 2027",
+   "venue": "919 6th St S, Virginia, MN, United States, Minnesota 55792",
+   "city": "Virginia",
+   "area": "Virginia",
+   "category": "arts",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-23",
+     "title": "Iron Range Cheer Club Winter Wonderland Dance 2027",
+     "source_count": 2,
+     "url": "https://allevents.in/virginia/iron-range-cheer-club-winter-wonderland-dance-2027/200031418594256"
+    }
+   },
+   "too_frequent": false
+  },
+  "maco turns 4 let s live music ranger things|virginia": {
+   "title": "Maco Turns 4! Let's Celebrate! Live Music | Ranger Things",
+   "venue": "415 Chestnut St., 55792",
+   "city": "Virginia",
+   "area": "Virginia",
+   "category": "music",
+   "occurrences": {
+    "2027": {
+     "date": "2027-01-23",
+     "title": "Maco Turns 4! Let's Celebrate! Live Music | Ranger Things",
+     "source_count": 1,
+     "url": "https://allevents.in/virginia/maco-turns-4-lets-celebrate-live-music-ranger-things/200031418593652"
+    }
+   },
+   "too_frequent": false
+  },
+  "nanas creative gathering give me your heart paint event superior|superior": {
+   "title": "Nanas Creative Gathering....Give me your Heart Paint Event - Superior",
+   "venue": "Aces On Twentyninth",
+   "city": "Superior",
+   "area": "Superior",
+   "category": "holiday",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-01",
+     "title": "Nanas Creative Gathering....Give me your Heart Paint Event - Superior",
+     "source_count": 1,
+     "url": "https://allevents.in/superior/nanas-creative-gatheringgive-me-your-heart-paint-event-superior/200031417916638"
+    }
+   },
+   "too_frequent": false
+  },
+  "hibbing ice bowl no wimps no whiners|hibbing": {
+   "title": "20th Annual Hibbing Ice Bowl 2027 \"No Wimps, No Whiners\"",
+   "venue": "12148 Lilliquist Rd, Hibbing, MN 55746-8560, United States",
+   "city": "Hibbing",
+   "area": "Hibbing",
+   "category": "sports-rec",
+   "occurrences": {
+    "2027": {
+     "date": "2027-02-06",
+     "title": "20th Annual Hibbing Ice Bowl 2027 \"No Wimps, No Whiners\"",
+     "source_count": 1,
+     "url": "https://allevents.in/hibbing/20th-annual-hibbing-ice-bowl-2027-no-wimps-no-whiners/200031419937608"
+    }
+   },
+   "too_frequent": false
+  },
+  "summer school begins|solon springs": {
+   "title": "Summer School Begins",
+   "venue": "",
+   "city": "Solon Springs",
+   "area": "Solon Springs",
+   "category": "other",
+   "occurrences": {
+    "2027": {
+     "date": "2027-06-21",
+     "title": "Summer School Begins",
+     "source_count": 1,
+     "url": "https://www.solonk12.net/pro/events_ical_subscribe.cfm?detailid=815228&categoryids=all&categoryids2=all&facultyflag=0"
     }
    },
    "too_frequent": false
